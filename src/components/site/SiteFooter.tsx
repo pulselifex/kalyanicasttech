@@ -36,9 +36,9 @@ export function SiteFooter() {
         ))}
       </div>
       <div className="border-t border-primary-foreground/15">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-6 text-xs text-primary-foreground/60 lg:px-8">
+        <div className="mx-auto grid max-w-7xl gap-4 px-5 py-6 text-xs text-primary-foreground/60 lg:grid-cols-[minmax(0,1fr)_auto] lg:px-8">
           <span>© {new Date().getFullYear()} Kalyani Cast Tech Limited. Review preview — not for publication.</span>
-          <span className="flex gap-5">
+          <span className="flex flex-wrap gap-x-5 gap-y-3">
             <SiteLink to="/contact" className="hover:text-primary-foreground">Contact</SiteLink>
             <SiteLink to="/business-enquiry" className="hover:text-primary-foreground">Business Enquiry</SiteLink>
             <SiteLink to="/investors" className="hover:text-primary-foreground">Investor Relations</SiteLink>
