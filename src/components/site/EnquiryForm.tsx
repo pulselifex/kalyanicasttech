@@ -58,17 +58,18 @@ export function EnquiryForm() {
     <div className="border border-border bg-card">
       <div className="grid grid-cols-2 border-b border-border" role="tablist">
         {(["A", "B"] as const).map((k) => (
-          <button
+          <Button
             key={k}
             type="button"
             role="tab"
             aria-selected={kind === k}
             onClick={() => { setKind(k); setErrors({}); setSent(false); }}
-            className={cn("px-5 py-4 text-left text-sm font-semibold transition-colors", kind === k ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:bg-muted")}
+            variant="ghost"
+            className={cn("h-auto min-h-20 flex-col items-start justify-center whitespace-normal rounded-none px-4 py-4 text-left text-sm font-semibold sm:px-6", kind === k ? "bg-primary text-primary-foreground hover:bg-primary hover:text-primary-foreground" : "text-muted-foreground hover:bg-muted")}
           >
             <span className="eyebrow block opacity-70">Form {k}</span>
             {k === "A" ? "Container / product enquiry" : "Cargo / logistics enquiry"}
-          </button>
+          </Button>
         ))}
       </div>
       {sent ? (
