@@ -10,33 +10,490 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BusinessEnquiryRouteImport } from './routes/business-enquiry'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CompanyIndexRouteImport } from './routes/company.index'
+import { Route as CompanyOurBusinessRouteImport } from './routes/company.our-business'
+import { Route as CompanyOurJourneyRouteImport } from './routes/company.our-journey'
+import { Route as ContainersSolutionsIndexRouteImport } from './routes/containers-solutions.index'
+import { Route as ContainersSolutionsApplicationSpecificDesignsRouteImport } from './routes/containers-solutions.application-specific-designs'
+import { Route as ContainersSolutionsRailParcelVehicleCargoRouteImport } from './routes/containers-solutions.rail-parcel-vehicle-cargo'
+import { Route as ContainersSolutionsSpecialisedContainersRouteImport } from './routes/containers-solutions.specialised-containers'
+import { Route as ContainersSolutionsStandardContainersRouteImport } from './routes/containers-solutions.standard-containers'
+import { Route as ContainersSolutionsTechnicalDataSheetsRouteImport } from './routes/containers-solutions.technical-data-sheets'
+import { Route as InvestorsIndexRouteImport } from './routes/investors.index'
+import { Route as InvestorsCorporateGovernanceRouteImport } from './routes/investors.corporate-governance'
+import { Route as InvestorsFinancialInformationRouteImport } from './routes/investors.financial-information'
+import { Route as InvestorsInvestorGrievanceContactRouteImport } from './routes/investors.investor-grievance-contact'
+import { Route as InvestorsIpoCorporateActionsRouteImport } from './routes/investors.ipo-corporate-actions'
+import { Route as InvestorsMeetingsPresentationsRouteImport } from './routes/investors.meetings-presentations'
+import { Route as InvestorsShareholderInformationRouteImport } from './routes/investors.shareholder-information'
+import { Route as InvestorsStockExchangeDisclosuresRouteImport } from './routes/investors.stock-exchange-disclosures'
+import { Route as ManufacturingIndexRouteImport } from './routes/manufacturing.index'
+import { Route as ManufacturingContainerManufacturingRouteImport } from './routes/manufacturing.container-manufacturing'
+import { Route as ManufacturingDesignEngineeringRouteImport } from './routes/manufacturing.design-engineering'
+import { Route as ManufacturingFacilitiesLocationsRouteImport } from './routes/manufacturing.facilities-locations'
+import { Route as ManufacturingTestingQualityRouteImport } from './routes/manufacturing.testing-quality'
+import { Route as ResourcesIndexRouteImport } from './routes/resources.index'
+import { Route as ResourcesCorporateProfileBrochuresRouteImport } from './routes/resources.corporate-profile-brochures'
+import { Route as ResourcesNewsMediaRouteImport } from './routes/resources.news-media'
+import { Route as ResourcesProductDataSheetsRouteImport } from './routes/resources.product-data-sheets'
+import { Route as ResourcesQualityCertificationsRouteImport } from './routes/resources.quality-certifications'
+import { Route as ShivlakhaRailLogisticsIndexRouteImport } from './routes/shivlakha-rail-logistics.index'
+import { Route as ShivlakhaRailLogisticsCargoOpportunitiesRouteImport } from './routes/shivlakha-rail-logistics.cargo-opportunities'
+import { Route as ShivlakhaRailLogisticsGatiShaktiCargoTerminalRouteImport } from './routes/shivlakha-rail-logistics.gati-shakti-cargo-terminal'
+import { Route as ShivlakhaRailLogisticsInlandContainerDepotRouteImport } from './routes/shivlakha-rail-logistics.inland-container-depot'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BusinessEnquiryRoute = BusinessEnquiryRouteImport.update({
+  id: '/business-enquiry',
+  path: '/business-enquiry',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompanyIndexRoute = CompanyIndexRouteImport.update({
+  id: '/company/',
+  path: '/company/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompanyOurBusinessRoute = CompanyOurBusinessRouteImport.update({
+  id: '/company/our-business',
+  path: '/company/our-business',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompanyOurJourneyRoute = CompanyOurJourneyRouteImport.update({
+  id: '/company/our-journey',
+  path: '/company/our-journey',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContainersSolutionsIndexRoute =
+  ContainersSolutionsIndexRouteImport.update({
+    id: '/containers-solutions/',
+    path: '/containers-solutions/',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ContainersSolutionsApplicationSpecificDesignsRoute =
+  ContainersSolutionsApplicationSpecificDesignsRouteImport.update({
+    id: '/containers-solutions/application-specific-designs',
+    path: '/containers-solutions/application-specific-designs',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ContainersSolutionsRailParcelVehicleCargoRoute =
+  ContainersSolutionsRailParcelVehicleCargoRouteImport.update({
+    id: '/containers-solutions/rail-parcel-vehicle-cargo',
+    path: '/containers-solutions/rail-parcel-vehicle-cargo',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ContainersSolutionsSpecialisedContainersRoute =
+  ContainersSolutionsSpecialisedContainersRouteImport.update({
+    id: '/containers-solutions/specialised-containers',
+    path: '/containers-solutions/specialised-containers',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ContainersSolutionsStandardContainersRoute =
+  ContainersSolutionsStandardContainersRouteImport.update({
+    id: '/containers-solutions/standard-containers',
+    path: '/containers-solutions/standard-containers',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ContainersSolutionsTechnicalDataSheetsRoute =
+  ContainersSolutionsTechnicalDataSheetsRouteImport.update({
+    id: '/containers-solutions/technical-data-sheets',
+    path: '/containers-solutions/technical-data-sheets',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InvestorsIndexRoute = InvestorsIndexRouteImport.update({
+  id: '/investors/',
+  path: '/investors/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InvestorsCorporateGovernanceRoute =
+  InvestorsCorporateGovernanceRouteImport.update({
+    id: '/investors/corporate-governance',
+    path: '/investors/corporate-governance',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InvestorsFinancialInformationRoute =
+  InvestorsFinancialInformationRouteImport.update({
+    id: '/investors/financial-information',
+    path: '/investors/financial-information',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InvestorsInvestorGrievanceContactRoute =
+  InvestorsInvestorGrievanceContactRouteImport.update({
+    id: '/investors/investor-grievance-contact',
+    path: '/investors/investor-grievance-contact',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InvestorsIpoCorporateActionsRoute =
+  InvestorsIpoCorporateActionsRouteImport.update({
+    id: '/investors/ipo-corporate-actions',
+    path: '/investors/ipo-corporate-actions',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InvestorsMeetingsPresentationsRoute =
+  InvestorsMeetingsPresentationsRouteImport.update({
+    id: '/investors/meetings-presentations',
+    path: '/investors/meetings-presentations',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InvestorsShareholderInformationRoute =
+  InvestorsShareholderInformationRouteImport.update({
+    id: '/investors/shareholder-information',
+    path: '/investors/shareholder-information',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InvestorsStockExchangeDisclosuresRoute =
+  InvestorsStockExchangeDisclosuresRouteImport.update({
+    id: '/investors/stock-exchange-disclosures',
+    path: '/investors/stock-exchange-disclosures',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ManufacturingIndexRoute = ManufacturingIndexRouteImport.update({
+  id: '/manufacturing/',
+  path: '/manufacturing/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ManufacturingContainerManufacturingRoute =
+  ManufacturingContainerManufacturingRouteImport.update({
+    id: '/manufacturing/container-manufacturing',
+    path: '/manufacturing/container-manufacturing',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ManufacturingDesignEngineeringRoute =
+  ManufacturingDesignEngineeringRouteImport.update({
+    id: '/manufacturing/design-engineering',
+    path: '/manufacturing/design-engineering',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ManufacturingFacilitiesLocationsRoute =
+  ManufacturingFacilitiesLocationsRouteImport.update({
+    id: '/manufacturing/facilities-locations',
+    path: '/manufacturing/facilities-locations',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ManufacturingTestingQualityRoute =
+  ManufacturingTestingQualityRouteImport.update({
+    id: '/manufacturing/testing-quality',
+    path: '/manufacturing/testing-quality',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ResourcesIndexRoute = ResourcesIndexRouteImport.update({
+  id: '/resources/',
+  path: '/resources/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResourcesCorporateProfileBrochuresRoute =
+  ResourcesCorporateProfileBrochuresRouteImport.update({
+    id: '/resources/corporate-profile-brochures',
+    path: '/resources/corporate-profile-brochures',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ResourcesNewsMediaRoute = ResourcesNewsMediaRouteImport.update({
+  id: '/resources/news-media',
+  path: '/resources/news-media',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResourcesProductDataSheetsRoute =
+  ResourcesProductDataSheetsRouteImport.update({
+    id: '/resources/product-data-sheets',
+    path: '/resources/product-data-sheets',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ResourcesQualityCertificationsRoute =
+  ResourcesQualityCertificationsRouteImport.update({
+    id: '/resources/quality-certifications',
+    path: '/resources/quality-certifications',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ShivlakhaRailLogisticsIndexRoute =
+  ShivlakhaRailLogisticsIndexRouteImport.update({
+    id: '/shivlakha-rail-logistics/',
+    path: '/shivlakha-rail-logistics/',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ShivlakhaRailLogisticsCargoOpportunitiesRoute =
+  ShivlakhaRailLogisticsCargoOpportunitiesRouteImport.update({
+    id: '/shivlakha-rail-logistics/cargo-opportunities',
+    path: '/shivlakha-rail-logistics/cargo-opportunities',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute =
+  ShivlakhaRailLogisticsGatiShaktiCargoTerminalRouteImport.update({
+    id: '/shivlakha-rail-logistics/gati-shakti-cargo-terminal',
+    path: '/shivlakha-rail-logistics/gati-shakti-cargo-terminal',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ShivlakhaRailLogisticsInlandContainerDepotRoute =
+  ShivlakhaRailLogisticsInlandContainerDepotRouteImport.update({
+    id: '/shivlakha-rail-logistics/inland-container-depot',
+    path: '/shivlakha-rail-logistics/inland-container-depot',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/business-enquiry': typeof BusinessEnquiryRoute
+  '/contact': typeof ContactRoute
+  '/company/our-business': typeof CompanyOurBusinessRoute
+  '/company/our-journey': typeof CompanyOurJourneyRoute
+  '/containers-solutions/application-specific-designs': typeof ContainersSolutionsApplicationSpecificDesignsRoute
+  '/containers-solutions/rail-parcel-vehicle-cargo': typeof ContainersSolutionsRailParcelVehicleCargoRoute
+  '/containers-solutions/specialised-containers': typeof ContainersSolutionsSpecialisedContainersRoute
+  '/containers-solutions/standard-containers': typeof ContainersSolutionsStandardContainersRoute
+  '/containers-solutions/technical-data-sheets': typeof ContainersSolutionsTechnicalDataSheetsRoute
+  '/investors/corporate-governance': typeof InvestorsCorporateGovernanceRoute
+  '/investors/financial-information': typeof InvestorsFinancialInformationRoute
+  '/investors/investor-grievance-contact': typeof InvestorsInvestorGrievanceContactRoute
+  '/investors/ipo-corporate-actions': typeof InvestorsIpoCorporateActionsRoute
+  '/investors/meetings-presentations': typeof InvestorsMeetingsPresentationsRoute
+  '/investors/shareholder-information': typeof InvestorsShareholderInformationRoute
+  '/investors/stock-exchange-disclosures': typeof InvestorsStockExchangeDisclosuresRoute
+  '/manufacturing/container-manufacturing': typeof ManufacturingContainerManufacturingRoute
+  '/manufacturing/design-engineering': typeof ManufacturingDesignEngineeringRoute
+  '/manufacturing/facilities-locations': typeof ManufacturingFacilitiesLocationsRoute
+  '/manufacturing/testing-quality': typeof ManufacturingTestingQualityRoute
+  '/resources/corporate-profile-brochures': typeof ResourcesCorporateProfileBrochuresRoute
+  '/resources/news-media': typeof ResourcesNewsMediaRoute
+  '/resources/product-data-sheets': typeof ResourcesProductDataSheetsRoute
+  '/resources/quality-certifications': typeof ResourcesQualityCertificationsRoute
+  '/shivlakha-rail-logistics/cargo-opportunities': typeof ShivlakhaRailLogisticsCargoOpportunitiesRoute
+  '/shivlakha-rail-logistics/gati-shakti-cargo-terminal': typeof ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute
+  '/shivlakha-rail-logistics/inland-container-depot': typeof ShivlakhaRailLogisticsInlandContainerDepotRoute
+  '/company/': typeof CompanyIndexRoute
+  '/containers-solutions/': typeof ContainersSolutionsIndexRoute
+  '/investors/': typeof InvestorsIndexRoute
+  '/manufacturing/': typeof ManufacturingIndexRoute
+  '/resources/': typeof ResourcesIndexRoute
+  '/shivlakha-rail-logistics/': typeof ShivlakhaRailLogisticsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/business-enquiry': typeof BusinessEnquiryRoute
+  '/contact': typeof ContactRoute
+  '/company/our-business': typeof CompanyOurBusinessRoute
+  '/company/our-journey': typeof CompanyOurJourneyRoute
+  '/containers-solutions/application-specific-designs': typeof ContainersSolutionsApplicationSpecificDesignsRoute
+  '/containers-solutions/rail-parcel-vehicle-cargo': typeof ContainersSolutionsRailParcelVehicleCargoRoute
+  '/containers-solutions/specialised-containers': typeof ContainersSolutionsSpecialisedContainersRoute
+  '/containers-solutions/standard-containers': typeof ContainersSolutionsStandardContainersRoute
+  '/containers-solutions/technical-data-sheets': typeof ContainersSolutionsTechnicalDataSheetsRoute
+  '/investors/corporate-governance': typeof InvestorsCorporateGovernanceRoute
+  '/investors/financial-information': typeof InvestorsFinancialInformationRoute
+  '/investors/investor-grievance-contact': typeof InvestorsInvestorGrievanceContactRoute
+  '/investors/ipo-corporate-actions': typeof InvestorsIpoCorporateActionsRoute
+  '/investors/meetings-presentations': typeof InvestorsMeetingsPresentationsRoute
+  '/investors/shareholder-information': typeof InvestorsShareholderInformationRoute
+  '/investors/stock-exchange-disclosures': typeof InvestorsStockExchangeDisclosuresRoute
+  '/manufacturing/container-manufacturing': typeof ManufacturingContainerManufacturingRoute
+  '/manufacturing/design-engineering': typeof ManufacturingDesignEngineeringRoute
+  '/manufacturing/facilities-locations': typeof ManufacturingFacilitiesLocationsRoute
+  '/manufacturing/testing-quality': typeof ManufacturingTestingQualityRoute
+  '/resources/corporate-profile-brochures': typeof ResourcesCorporateProfileBrochuresRoute
+  '/resources/news-media': typeof ResourcesNewsMediaRoute
+  '/resources/product-data-sheets': typeof ResourcesProductDataSheetsRoute
+  '/resources/quality-certifications': typeof ResourcesQualityCertificationsRoute
+  '/shivlakha-rail-logistics/cargo-opportunities': typeof ShivlakhaRailLogisticsCargoOpportunitiesRoute
+  '/shivlakha-rail-logistics/gati-shakti-cargo-terminal': typeof ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute
+  '/shivlakha-rail-logistics/inland-container-depot': typeof ShivlakhaRailLogisticsInlandContainerDepotRoute
+  '/company': typeof CompanyIndexRoute
+  '/containers-solutions': typeof ContainersSolutionsIndexRoute
+  '/investors': typeof InvestorsIndexRoute
+  '/manufacturing': typeof ManufacturingIndexRoute
+  '/resources': typeof ResourcesIndexRoute
+  '/shivlakha-rail-logistics': typeof ShivlakhaRailLogisticsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/business-enquiry': typeof BusinessEnquiryRoute
+  '/contact': typeof ContactRoute
+  '/company/our-business': typeof CompanyOurBusinessRoute
+  '/company/our-journey': typeof CompanyOurJourneyRoute
+  '/containers-solutions/application-specific-designs': typeof ContainersSolutionsApplicationSpecificDesignsRoute
+  '/containers-solutions/rail-parcel-vehicle-cargo': typeof ContainersSolutionsRailParcelVehicleCargoRoute
+  '/containers-solutions/specialised-containers': typeof ContainersSolutionsSpecialisedContainersRoute
+  '/containers-solutions/standard-containers': typeof ContainersSolutionsStandardContainersRoute
+  '/containers-solutions/technical-data-sheets': typeof ContainersSolutionsTechnicalDataSheetsRoute
+  '/investors/corporate-governance': typeof InvestorsCorporateGovernanceRoute
+  '/investors/financial-information': typeof InvestorsFinancialInformationRoute
+  '/investors/investor-grievance-contact': typeof InvestorsInvestorGrievanceContactRoute
+  '/investors/ipo-corporate-actions': typeof InvestorsIpoCorporateActionsRoute
+  '/investors/meetings-presentations': typeof InvestorsMeetingsPresentationsRoute
+  '/investors/shareholder-information': typeof InvestorsShareholderInformationRoute
+  '/investors/stock-exchange-disclosures': typeof InvestorsStockExchangeDisclosuresRoute
+  '/manufacturing/container-manufacturing': typeof ManufacturingContainerManufacturingRoute
+  '/manufacturing/design-engineering': typeof ManufacturingDesignEngineeringRoute
+  '/manufacturing/facilities-locations': typeof ManufacturingFacilitiesLocationsRoute
+  '/manufacturing/testing-quality': typeof ManufacturingTestingQualityRoute
+  '/resources/corporate-profile-brochures': typeof ResourcesCorporateProfileBrochuresRoute
+  '/resources/news-media': typeof ResourcesNewsMediaRoute
+  '/resources/product-data-sheets': typeof ResourcesProductDataSheetsRoute
+  '/resources/quality-certifications': typeof ResourcesQualityCertificationsRoute
+  '/shivlakha-rail-logistics/cargo-opportunities': typeof ShivlakhaRailLogisticsCargoOpportunitiesRoute
+  '/shivlakha-rail-logistics/gati-shakti-cargo-terminal': typeof ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute
+  '/shivlakha-rail-logistics/inland-container-depot': typeof ShivlakhaRailLogisticsInlandContainerDepotRoute
+  '/company/': typeof CompanyIndexRoute
+  '/containers-solutions/': typeof ContainersSolutionsIndexRoute
+  '/investors/': typeof InvestorsIndexRoute
+  '/manufacturing/': typeof ManufacturingIndexRoute
+  '/resources/': typeof ResourcesIndexRoute
+  '/shivlakha-rail-logistics/': typeof ShivlakhaRailLogisticsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/business-enquiry'
+    | '/contact'
+    | '/company/our-business'
+    | '/company/our-journey'
+    | '/containers-solutions/application-specific-designs'
+    | '/containers-solutions/rail-parcel-vehicle-cargo'
+    | '/containers-solutions/specialised-containers'
+    | '/containers-solutions/standard-containers'
+    | '/containers-solutions/technical-data-sheets'
+    | '/investors/corporate-governance'
+    | '/investors/financial-information'
+    | '/investors/investor-grievance-contact'
+    | '/investors/ipo-corporate-actions'
+    | '/investors/meetings-presentations'
+    | '/investors/shareholder-information'
+    | '/investors/stock-exchange-disclosures'
+    | '/manufacturing/container-manufacturing'
+    | '/manufacturing/design-engineering'
+    | '/manufacturing/facilities-locations'
+    | '/manufacturing/testing-quality'
+    | '/resources/corporate-profile-brochures'
+    | '/resources/news-media'
+    | '/resources/product-data-sheets'
+    | '/resources/quality-certifications'
+    | '/shivlakha-rail-logistics/cargo-opportunities'
+    | '/shivlakha-rail-logistics/gati-shakti-cargo-terminal'
+    | '/shivlakha-rail-logistics/inland-container-depot'
+    | '/company/'
+    | '/containers-solutions/'
+    | '/investors/'
+    | '/manufacturing/'
+    | '/resources/'
+    | '/shivlakha-rail-logistics/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/business-enquiry'
+    | '/contact'
+    | '/company/our-business'
+    | '/company/our-journey'
+    | '/containers-solutions/application-specific-designs'
+    | '/containers-solutions/rail-parcel-vehicle-cargo'
+    | '/containers-solutions/specialised-containers'
+    | '/containers-solutions/standard-containers'
+    | '/containers-solutions/technical-data-sheets'
+    | '/investors/corporate-governance'
+    | '/investors/financial-information'
+    | '/investors/investor-grievance-contact'
+    | '/investors/ipo-corporate-actions'
+    | '/investors/meetings-presentations'
+    | '/investors/shareholder-information'
+    | '/investors/stock-exchange-disclosures'
+    | '/manufacturing/container-manufacturing'
+    | '/manufacturing/design-engineering'
+    | '/manufacturing/facilities-locations'
+    | '/manufacturing/testing-quality'
+    | '/resources/corporate-profile-brochures'
+    | '/resources/news-media'
+    | '/resources/product-data-sheets'
+    | '/resources/quality-certifications'
+    | '/shivlakha-rail-logistics/cargo-opportunities'
+    | '/shivlakha-rail-logistics/gati-shakti-cargo-terminal'
+    | '/shivlakha-rail-logistics/inland-container-depot'
+    | '/company'
+    | '/containers-solutions'
+    | '/investors'
+    | '/manufacturing'
+    | '/resources'
+    | '/shivlakha-rail-logistics'
+  id:
+    | '__root__'
+    | '/'
+    | '/business-enquiry'
+    | '/contact'
+    | '/company/our-business'
+    | '/company/our-journey'
+    | '/containers-solutions/application-specific-designs'
+    | '/containers-solutions/rail-parcel-vehicle-cargo'
+    | '/containers-solutions/specialised-containers'
+    | '/containers-solutions/standard-containers'
+    | '/containers-solutions/technical-data-sheets'
+    | '/investors/corporate-governance'
+    | '/investors/financial-information'
+    | '/investors/investor-grievance-contact'
+    | '/investors/ipo-corporate-actions'
+    | '/investors/meetings-presentations'
+    | '/investors/shareholder-information'
+    | '/investors/stock-exchange-disclosures'
+    | '/manufacturing/container-manufacturing'
+    | '/manufacturing/design-engineering'
+    | '/manufacturing/facilities-locations'
+    | '/manufacturing/testing-quality'
+    | '/resources/corporate-profile-brochures'
+    | '/resources/news-media'
+    | '/resources/product-data-sheets'
+    | '/resources/quality-certifications'
+    | '/shivlakha-rail-logistics/cargo-opportunities'
+    | '/shivlakha-rail-logistics/gati-shakti-cargo-terminal'
+    | '/shivlakha-rail-logistics/inland-container-depot'
+    | '/company/'
+    | '/containers-solutions/'
+    | '/investors/'
+    | '/manufacturing/'
+    | '/resources/'
+    | '/shivlakha-rail-logistics/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BusinessEnquiryRoute: typeof BusinessEnquiryRoute
+  ContactRoute: typeof ContactRoute
+  CompanyOurBusinessRoute: typeof CompanyOurBusinessRoute
+  CompanyOurJourneyRoute: typeof CompanyOurJourneyRoute
+  ContainersSolutionsApplicationSpecificDesignsRoute: typeof ContainersSolutionsApplicationSpecificDesignsRoute
+  ContainersSolutionsRailParcelVehicleCargoRoute: typeof ContainersSolutionsRailParcelVehicleCargoRoute
+  ContainersSolutionsSpecialisedContainersRoute: typeof ContainersSolutionsSpecialisedContainersRoute
+  ContainersSolutionsStandardContainersRoute: typeof ContainersSolutionsStandardContainersRoute
+  ContainersSolutionsTechnicalDataSheetsRoute: typeof ContainersSolutionsTechnicalDataSheetsRoute
+  InvestorsCorporateGovernanceRoute: typeof InvestorsCorporateGovernanceRoute
+  InvestorsFinancialInformationRoute: typeof InvestorsFinancialInformationRoute
+  InvestorsInvestorGrievanceContactRoute: typeof InvestorsInvestorGrievanceContactRoute
+  InvestorsIpoCorporateActionsRoute: typeof InvestorsIpoCorporateActionsRoute
+  InvestorsMeetingsPresentationsRoute: typeof InvestorsMeetingsPresentationsRoute
+  InvestorsShareholderInformationRoute: typeof InvestorsShareholderInformationRoute
+  InvestorsStockExchangeDisclosuresRoute: typeof InvestorsStockExchangeDisclosuresRoute
+  ManufacturingContainerManufacturingRoute: typeof ManufacturingContainerManufacturingRoute
+  ManufacturingDesignEngineeringRoute: typeof ManufacturingDesignEngineeringRoute
+  ManufacturingFacilitiesLocationsRoute: typeof ManufacturingFacilitiesLocationsRoute
+  ManufacturingTestingQualityRoute: typeof ManufacturingTestingQualityRoute
+  ResourcesCorporateProfileBrochuresRoute: typeof ResourcesCorporateProfileBrochuresRoute
+  ResourcesNewsMediaRoute: typeof ResourcesNewsMediaRoute
+  ResourcesProductDataSheetsRoute: typeof ResourcesProductDataSheetsRoute
+  ResourcesQualityCertificationsRoute: typeof ResourcesQualityCertificationsRoute
+  ShivlakhaRailLogisticsCargoOpportunitiesRoute: typeof ShivlakhaRailLogisticsCargoOpportunitiesRoute
+  ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute: typeof ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute
+  ShivlakhaRailLogisticsInlandContainerDepotRoute: typeof ShivlakhaRailLogisticsInlandContainerDepotRoute
+  CompanyIndexRoute: typeof CompanyIndexRoute
+  ContainersSolutionsIndexRoute: typeof ContainersSolutionsIndexRoute
+  InvestorsIndexRoute: typeof InvestorsIndexRoute
+  ManufacturingIndexRoute: typeof ManufacturingIndexRoute
+  ResourcesIndexRoute: typeof ResourcesIndexRoute
+  ShivlakhaRailLogisticsIndexRoute: typeof ShivlakhaRailLogisticsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +505,287 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/business-enquiry': {
+      id: '/business-enquiry'
+      path: '/business-enquiry'
+      fullPath: '/business-enquiry'
+      preLoaderRoute: typeof BusinessEnquiryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/company/': {
+      id: '/company/'
+      path: '/company'
+      fullPath: '/company/'
+      preLoaderRoute: typeof CompanyIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/company/our-business': {
+      id: '/company/our-business'
+      path: '/company/our-business'
+      fullPath: '/company/our-business'
+      preLoaderRoute: typeof CompanyOurBusinessRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/company/our-journey': {
+      id: '/company/our-journey'
+      path: '/company/our-journey'
+      fullPath: '/company/our-journey'
+      preLoaderRoute: typeof CompanyOurJourneyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/containers-solutions/': {
+      id: '/containers-solutions/'
+      path: '/containers-solutions'
+      fullPath: '/containers-solutions/'
+      preLoaderRoute: typeof ContainersSolutionsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/containers-solutions/application-specific-designs': {
+      id: '/containers-solutions/application-specific-designs'
+      path: '/containers-solutions/application-specific-designs'
+      fullPath: '/containers-solutions/application-specific-designs'
+      preLoaderRoute: typeof ContainersSolutionsApplicationSpecificDesignsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/containers-solutions/rail-parcel-vehicle-cargo': {
+      id: '/containers-solutions/rail-parcel-vehicle-cargo'
+      path: '/containers-solutions/rail-parcel-vehicle-cargo'
+      fullPath: '/containers-solutions/rail-parcel-vehicle-cargo'
+      preLoaderRoute: typeof ContainersSolutionsRailParcelVehicleCargoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/containers-solutions/specialised-containers': {
+      id: '/containers-solutions/specialised-containers'
+      path: '/containers-solutions/specialised-containers'
+      fullPath: '/containers-solutions/specialised-containers'
+      preLoaderRoute: typeof ContainersSolutionsSpecialisedContainersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/containers-solutions/standard-containers': {
+      id: '/containers-solutions/standard-containers'
+      path: '/containers-solutions/standard-containers'
+      fullPath: '/containers-solutions/standard-containers'
+      preLoaderRoute: typeof ContainersSolutionsStandardContainersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/containers-solutions/technical-data-sheets': {
+      id: '/containers-solutions/technical-data-sheets'
+      path: '/containers-solutions/technical-data-sheets'
+      fullPath: '/containers-solutions/technical-data-sheets'
+      preLoaderRoute: typeof ContainersSolutionsTechnicalDataSheetsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/investors/': {
+      id: '/investors/'
+      path: '/investors'
+      fullPath: '/investors/'
+      preLoaderRoute: typeof InvestorsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/investors/corporate-governance': {
+      id: '/investors/corporate-governance'
+      path: '/investors/corporate-governance'
+      fullPath: '/investors/corporate-governance'
+      preLoaderRoute: typeof InvestorsCorporateGovernanceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/investors/financial-information': {
+      id: '/investors/financial-information'
+      path: '/investors/financial-information'
+      fullPath: '/investors/financial-information'
+      preLoaderRoute: typeof InvestorsFinancialInformationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/investors/investor-grievance-contact': {
+      id: '/investors/investor-grievance-contact'
+      path: '/investors/investor-grievance-contact'
+      fullPath: '/investors/investor-grievance-contact'
+      preLoaderRoute: typeof InvestorsInvestorGrievanceContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/investors/ipo-corporate-actions': {
+      id: '/investors/ipo-corporate-actions'
+      path: '/investors/ipo-corporate-actions'
+      fullPath: '/investors/ipo-corporate-actions'
+      preLoaderRoute: typeof InvestorsIpoCorporateActionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/investors/meetings-presentations': {
+      id: '/investors/meetings-presentations'
+      path: '/investors/meetings-presentations'
+      fullPath: '/investors/meetings-presentations'
+      preLoaderRoute: typeof InvestorsMeetingsPresentationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/investors/shareholder-information': {
+      id: '/investors/shareholder-information'
+      path: '/investors/shareholder-information'
+      fullPath: '/investors/shareholder-information'
+      preLoaderRoute: typeof InvestorsShareholderInformationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/investors/stock-exchange-disclosures': {
+      id: '/investors/stock-exchange-disclosures'
+      path: '/investors/stock-exchange-disclosures'
+      fullPath: '/investors/stock-exchange-disclosures'
+      preLoaderRoute: typeof InvestorsStockExchangeDisclosuresRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/manufacturing/': {
+      id: '/manufacturing/'
+      path: '/manufacturing'
+      fullPath: '/manufacturing/'
+      preLoaderRoute: typeof ManufacturingIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/manufacturing/container-manufacturing': {
+      id: '/manufacturing/container-manufacturing'
+      path: '/manufacturing/container-manufacturing'
+      fullPath: '/manufacturing/container-manufacturing'
+      preLoaderRoute: typeof ManufacturingContainerManufacturingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/manufacturing/design-engineering': {
+      id: '/manufacturing/design-engineering'
+      path: '/manufacturing/design-engineering'
+      fullPath: '/manufacturing/design-engineering'
+      preLoaderRoute: typeof ManufacturingDesignEngineeringRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/manufacturing/facilities-locations': {
+      id: '/manufacturing/facilities-locations'
+      path: '/manufacturing/facilities-locations'
+      fullPath: '/manufacturing/facilities-locations'
+      preLoaderRoute: typeof ManufacturingFacilitiesLocationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/manufacturing/testing-quality': {
+      id: '/manufacturing/testing-quality'
+      path: '/manufacturing/testing-quality'
+      fullPath: '/manufacturing/testing-quality'
+      preLoaderRoute: typeof ManufacturingTestingQualityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resources/': {
+      id: '/resources/'
+      path: '/resources'
+      fullPath: '/resources/'
+      preLoaderRoute: typeof ResourcesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resources/corporate-profile-brochures': {
+      id: '/resources/corporate-profile-brochures'
+      path: '/resources/corporate-profile-brochures'
+      fullPath: '/resources/corporate-profile-brochures'
+      preLoaderRoute: typeof ResourcesCorporateProfileBrochuresRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resources/news-media': {
+      id: '/resources/news-media'
+      path: '/resources/news-media'
+      fullPath: '/resources/news-media'
+      preLoaderRoute: typeof ResourcesNewsMediaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resources/product-data-sheets': {
+      id: '/resources/product-data-sheets'
+      path: '/resources/product-data-sheets'
+      fullPath: '/resources/product-data-sheets'
+      preLoaderRoute: typeof ResourcesProductDataSheetsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resources/quality-certifications': {
+      id: '/resources/quality-certifications'
+      path: '/resources/quality-certifications'
+      fullPath: '/resources/quality-certifications'
+      preLoaderRoute: typeof ResourcesQualityCertificationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shivlakha-rail-logistics/': {
+      id: '/shivlakha-rail-logistics/'
+      path: '/shivlakha-rail-logistics'
+      fullPath: '/shivlakha-rail-logistics/'
+      preLoaderRoute: typeof ShivlakhaRailLogisticsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shivlakha-rail-logistics/cargo-opportunities': {
+      id: '/shivlakha-rail-logistics/cargo-opportunities'
+      path: '/shivlakha-rail-logistics/cargo-opportunities'
+      fullPath: '/shivlakha-rail-logistics/cargo-opportunities'
+      preLoaderRoute: typeof ShivlakhaRailLogisticsCargoOpportunitiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shivlakha-rail-logistics/gati-shakti-cargo-terminal': {
+      id: '/shivlakha-rail-logistics/gati-shakti-cargo-terminal'
+      path: '/shivlakha-rail-logistics/gati-shakti-cargo-terminal'
+      fullPath: '/shivlakha-rail-logistics/gati-shakti-cargo-terminal'
+      preLoaderRoute: typeof ShivlakhaRailLogisticsGatiShaktiCargoTerminalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shivlakha-rail-logistics/inland-container-depot': {
+      id: '/shivlakha-rail-logistics/inland-container-depot'
+      path: '/shivlakha-rail-logistics/inland-container-depot'
+      fullPath: '/shivlakha-rail-logistics/inland-container-depot'
+      preLoaderRoute: typeof ShivlakhaRailLogisticsInlandContainerDepotRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BusinessEnquiryRoute: BusinessEnquiryRoute,
+  ContactRoute: ContactRoute,
+  CompanyOurBusinessRoute: CompanyOurBusinessRoute,
+  CompanyOurJourneyRoute: CompanyOurJourneyRoute,
+  ContainersSolutionsApplicationSpecificDesignsRoute:
+    ContainersSolutionsApplicationSpecificDesignsRoute,
+  ContainersSolutionsRailParcelVehicleCargoRoute:
+    ContainersSolutionsRailParcelVehicleCargoRoute,
+  ContainersSolutionsSpecialisedContainersRoute:
+    ContainersSolutionsSpecialisedContainersRoute,
+  ContainersSolutionsStandardContainersRoute:
+    ContainersSolutionsStandardContainersRoute,
+  ContainersSolutionsTechnicalDataSheetsRoute:
+    ContainersSolutionsTechnicalDataSheetsRoute,
+  InvestorsCorporateGovernanceRoute: InvestorsCorporateGovernanceRoute,
+  InvestorsFinancialInformationRoute: InvestorsFinancialInformationRoute,
+  InvestorsInvestorGrievanceContactRoute:
+    InvestorsInvestorGrievanceContactRoute,
+  InvestorsIpoCorporateActionsRoute: InvestorsIpoCorporateActionsRoute,
+  InvestorsMeetingsPresentationsRoute: InvestorsMeetingsPresentationsRoute,
+  InvestorsShareholderInformationRoute: InvestorsShareholderInformationRoute,
+  InvestorsStockExchangeDisclosuresRoute:
+    InvestorsStockExchangeDisclosuresRoute,
+  ManufacturingContainerManufacturingRoute:
+    ManufacturingContainerManufacturingRoute,
+  ManufacturingDesignEngineeringRoute: ManufacturingDesignEngineeringRoute,
+  ManufacturingFacilitiesLocationsRoute: ManufacturingFacilitiesLocationsRoute,
+  ManufacturingTestingQualityRoute: ManufacturingTestingQualityRoute,
+  ResourcesCorporateProfileBrochuresRoute:
+    ResourcesCorporateProfileBrochuresRoute,
+  ResourcesNewsMediaRoute: ResourcesNewsMediaRoute,
+  ResourcesProductDataSheetsRoute: ResourcesProductDataSheetsRoute,
+  ResourcesQualityCertificationsRoute: ResourcesQualityCertificationsRoute,
+  ShivlakhaRailLogisticsCargoOpportunitiesRoute:
+    ShivlakhaRailLogisticsCargoOpportunitiesRoute,
+  ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute:
+    ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute,
+  ShivlakhaRailLogisticsInlandContainerDepotRoute:
+    ShivlakhaRailLogisticsInlandContainerDepotRoute,
+  CompanyIndexRoute: CompanyIndexRoute,
+  ContainersSolutionsIndexRoute: ContainersSolutionsIndexRoute,
+  InvestorsIndexRoute: InvestorsIndexRoute,
+  ManufacturingIndexRoute: ManufacturingIndexRoute,
+  ResourcesIndexRoute: ResourcesIndexRoute,
+  ShivlakhaRailLogisticsIndexRoute: ShivlakhaRailLogisticsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
