@@ -6,12 +6,12 @@ export function ImageSlot({ brief, className, dark }: { brief?: string | undefin
   return (
     <figure
       className={cn(
-        "relative flex min-h-64 flex-col justify-end p-6",
-        dark ? "border border-primary-foreground/20 text-primary-foreground" : "hatch border border-border text-muted-foreground",
+        "relative flex min-h-64 flex-col justify-end border-l-2 p-6 sm:p-8",
+        dark ? "border-signal bg-primary-foreground/5 text-primary-foreground" : "hatch border-primary text-muted-foreground",
         className,
       )}
     >
-      <Camera className="absolute right-5 top-5 h-5 w-5 opacity-50" aria-hidden />
+      <Camera className="absolute right-6 top-6 h-5 w-5 opacity-50" aria-hidden />
       <span className={cn("eyebrow", dark ? "text-signal" : "text-primary")}>Approved photograph required</span>
       {brief && <figcaption className="mt-2 max-w-md text-sm leading-relaxed">{brief}</figcaption>}
     </figure>

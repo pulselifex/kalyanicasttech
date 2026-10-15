@@ -11,3 +11,5 @@
 
 - Page copy lives in src/content/pages.json (extracted from the client's content master); route files are thin wrappers rendering ContentPage by URL — edit copy in JSON, not in components.
 - Never invent product specs, statuses, contacts or photos; missing items render as labelled "awaiting confirmation" / "approved photograph required" slots, because the client brief forbids unverified claims.
+- Shared presentation stays in the site components and semantic global tokens so all content routes retain one consistent industrial layout.
+- Enquiry-capable pages place the form before supporting content and use local form anchors; this avoids self-navigation and makes the enquiry journey direct.

@@ -70,7 +70,7 @@
 :root {
   --radius: 0.125rem;
   --background: oklch(0.985 0.003 250);
-  --foreground: oklch(0.2 0.03 258);
+  --foreground: oklch(0.23 0.008 258);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.2 0.03 258);
   --popover: oklch(1 0 0);
@@ -81,7 +81,7 @@
   --secondary: oklch(0.94 0.008 250);
   --secondary-foreground: oklch(0.2 0.03 258);
   --muted: oklch(0.955 0.005 250);
-  --muted-foreground: oklch(0.48 0.02 258);
+  --muted-foreground: oklch(0.45 0.012 258);
   --accent: oklch(0.93 0.03 255);
   --accent-foreground: oklch(0.3 0.1 260);
   --signal: oklch(0.78 0.15 75);
@@ -120,26 +120,29 @@
 
 @layer base {
   body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
-  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.02em; }
+  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: 0; text-wrap: balance; }
+  p { text-wrap: pretty; }
   :focus-visible { outline: 2px solid var(--color-ring); outline-offset: 2px; }
 }
 
 @utility eyebrow {
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  letter-spacing: 0.14em;
+  letter-spacing: 0;
   text-transform: uppercase;
 }
 
 @utility blueprint {
   background-color: var(--primary-deep);
-  background-image:
-    linear-gradient(var(--grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-  background-size: 40px 40px;
 }
 
 @utility hatch {
   background-color: var(--muted);
-  background-image: repeating-linear-gradient(135deg, transparent 0 10px, color-mix(in oklab, var(--foreground) 5%, transparent) 10px 11px);
+}
+
+@layer base {
+  html { scroll-padding-top: 9rem; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  }
 }
