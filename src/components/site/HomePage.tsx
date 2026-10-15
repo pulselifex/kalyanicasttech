@@ -1,5 +1,5 @@
 import { ArrowRight, Newspaper } from "lucide-react";
-import { getPage, pages, investorGroup } from "@/content/site";
+import { getPage, pages, investorGroup, type Section } from "@/content/site";
 import { Button } from "@/components/ui/button";
 import { SiteLink } from "./SiteLink";
 import { ImageSlot } from "./ImageSlot";
@@ -10,7 +10,7 @@ const childrenOf = (prefix: string) => pages.filter((p) => p.url.startsWith(pref
 
 export function HomePage() {
   const home = getPage("/");
-  const [containers, manufacturing, shivlakha, start] = home.sections;
+  const [containers, manufacturing, shivlakha, start] = home.sections as [Section, Section, Section, Section];
   const mfg = getPage("/manufacturing");
 
   return (

@@ -105,7 +105,7 @@ export function EnquiryForm() {
               <input type="checkbox" name="consent" className="mt-1 accent-primary" />
               I consent to Kalyani Cast Tech using these details to respond to my enquiry. [Approved privacy notice wording to be inserted.]
             </label>
-            {errors.consent && <p className="mt-1 text-xs text-destructive">{errors.consent}</p>}
+            {errors["consent"] && <p className="mt-1 text-xs text-destructive">{errors["consent"]}</p>}
           </div>
           <div className="flex flex-wrap items-center gap-4 sm:col-span-2">
             <Button type="submit" size="lg" className="rounded-none">Submit enquiry</Button>

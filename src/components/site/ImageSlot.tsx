@@ -2,7 +2,7 @@ import { Camera } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 /** Clearly labelled slot for an approved company photograph that has not been supplied yet. */
-export function ImageSlot({ brief, className, dark }: { brief?: string; className?: string; dark?: boolean }) {
+export function ImageSlot({ brief, className, dark }: { brief?: string | undefined; className?: string; dark?: boolean }) {
   return (
     <figure
       className={cn(
