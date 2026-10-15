@@ -49,7 +49,7 @@ export function EnquiryForm() {
       if (f.required && !v) next[f.name] = "This field is required.";
       else if (f.type === "email" && v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) next[f.name] = "Enter a valid email address.";
     }
-    if (!data.get("consent")) next.consent = "Please confirm consent to continue.";
+    if (!data.get("consent")) next["consent"] = "Please confirm consent to continue.";
     setErrors(next);
     setSent(Object.keys(next).length === 0);
   }

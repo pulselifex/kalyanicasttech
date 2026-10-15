@@ -8,3 +8,6 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Page copy lives in src/content/pages.json (extracted from the client's content master); route files are thin wrappers rendering ContentPage by URL — edit copy in JSON, not in components.
+- Never invent product specs, statuses, contacts or photos; missing items render as labelled "awaiting confirmation" / "approved photograph required" slots, because the client brief forbids unverified claims.

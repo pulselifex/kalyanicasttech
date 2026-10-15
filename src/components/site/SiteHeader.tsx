@@ -12,7 +12,7 @@ export function SiteHeader() {
       <div className="mx-auto flex h-20 max-w-7xl items-center gap-6 px-5 lg:px-8">
         <SiteLink to="/" className="flex shrink-0 items-center gap-3">
           <img src={logo.url} alt="Kalyani Cast Tech Ltd. logo" className="h-12 w-12 object-contain" />
-          <span className="hidden font-display text-sm font-bold uppercase leading-tight tracking-wide text-foreground sm:block">
+          <span className="hidden font-display text-sm font-bold uppercase leading-tight tracking-wide text-foreground sm:block xl:hidden 2xl:block">
             Kalyani Cast Tech
             <span className="block font-sans text-[0.65rem] font-medium tracking-[0.2em] text-muted-foreground">
               Limited
@@ -25,7 +25,7 @@ export function SiteHeader() {
             <div key={g.to} className="group relative">
               <SiteLink
                 to={g.to}
-                className="flex items-center gap-1 px-3 py-7 text-sm font-medium text-foreground transition-colors hover:text-primary"
+                className="flex items-center gap-1 whitespace-nowrap px-2.5 py-7 text-sm font-medium text-foreground transition-colors hover:text-primary"
               >
                 {g.label}
                 <ChevronDown className="h-3.5 w-3.5 opacity-60" />
@@ -45,7 +45,7 @@ export function SiteHeader() {
           ))}
           <SiteLink
             to="/investors"
-            className="ml-2 border-l border-border px-4 py-2 text-sm font-semibold text-primary hover:underline"
+            className="ml-2 whitespace-nowrap border-l border-border px-4 py-2 text-sm font-semibold text-primary hover:underline"
           >
             Investor Relations
           </SiteLink>
