@@ -16,8 +16,8 @@ export function HomePage() {
     <>
       <section className="border-b border-border bg-background">
         <div className="mx-auto max-w-7xl px-5 pb-10 pt-10 sm:pt-14 lg:px-8 lg:pb-12 lg:pt-16">
-          <h1 className="font-display text-4xl font-bold leading-tight text-primary sm:text-5xl lg:text-6xl">Kalyani Cast Tech Limited</h1>
-          <p className="mt-5 max-w-4xl font-display text-3xl font-semibold leading-tight text-foreground sm:text-4xl lg:text-5xl">{home.h1}</p>
+          <h1 className="max-w-4xl font-display text-3xl font-bold leading-tight text-primary sm:text-4xl lg:text-5xl">Kalyani Cast Tech Limited</h1>
+          <p className="mt-5 max-w-4xl font-display text-4xl font-semibold leading-tight text-foreground sm:text-5xl lg:text-6xl">{home.h1}</p>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">{home.hero}</p>
           <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
             <Button asChild size="lg" className="h-auto min-h-12 max-w-full whitespace-normal rounded-none px-5 py-3"><SiteLink to="/containers-solutions">{home.secondaryCta}<ArrowRight /></SiteLink></Button>

@@ -13,3 +13,7 @@
 - Never invent product specs, statuses, contacts or photos; missing items render as labelled "awaiting confirmation" / "approved photograph required" slots, because the client brief forbids unverified claims.
 - Shared presentation stays in the site components and semantic global tokens so all content routes retain one consistent industrial layout.
 - Enquiry-capable pages place the form before supporting content and use local form anchors; this avoids self-navigation and makes the enquiry journey direct.
+- Site search indexes the existing approved page model in the browser; no external search dependency is needed for this static content set.
+- Navigation menus and search dialogs use the existing Radix controls for keyboard navigation, dismissal and focus management.
+- Enquiry forms accept a context-specific initial variant and validate locally until a real delivery integration is approved and tested.
+- Canonical metadata is generated centrally from the public site origin and each approved content URL to keep all leaf pages consistent.
