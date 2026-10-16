@@ -1,20 +1,14 @@
 import { Link } from "@tanstack/react-router";
-import type { ReactNode } from "react";
+import type { ComponentProps } from "react";
 
 /** Link for content-driven paths that are known to exist as route files. */
 export function SiteLink({
   to,
-  className,
   children,
-  onClick,
-}: {
-  to: string;
-  className?: string;
-  children: ReactNode;
-  onClick?: () => void;
-}) {
+  ...props
+}: Omit<ComponentProps<typeof Link>, "to"> & { to: string }) {
   return (
-    <Link to={to as "/"} className={className} onClick={onClick}>
+    <Link to={to as "/"} {...props}>
       {children}
     </Link>
   );
