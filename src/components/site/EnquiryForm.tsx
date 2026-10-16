@@ -111,7 +111,7 @@ export function EnquiryForm({ initialKind = "A" }: { initialKind?: EnquiryKind }
           ))}
           <div className="sm:col-span-2">
             <label className="flex items-start gap-3 text-sm text-muted-foreground">
-              <input type="checkbox" name="consent" aria-required="true" aria-invalid={!!errors.consent} aria-describedby={errors.consent ? "consent-error" : undefined} className="mt-1 accent-primary" />
+              <input type="checkbox" name="consent" aria-required="true" aria-invalid={!!errors["consent"]} aria-describedby={errors["consent"] ? "consent-error" : undefined} className="mt-1 accent-primary" />
               I consent to Kalyani Cast Tech using these details to respond to my enquiry. [Approved privacy notice wording to be inserted.]
             </label>
             {errors["consent"] && <p id="consent-error" className="mt-1 text-xs text-destructive">{errors["consent"]}</p>}
