@@ -72,7 +72,7 @@ export function ContentPage({ url }: { url: string }) {
         {withForm && (
           <section id="enquiry" className="mb-14 max-w-4xl scroll-mt-36">
             <h2 className="mb-6 text-2xl font-semibold text-foreground">Send an enquiry</h2>
-            <EnquiryForm />
+            <EnquiryForm initialKind={url === "/contact" ? "general" : url === "/shivlakha-rail-logistics/cargo-opportunities" ? "B" : "A"} />
           </section>
         )}
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-16">

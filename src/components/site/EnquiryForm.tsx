@@ -6,6 +6,15 @@ import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 
 type Field = { name: string; label: string; required: boolean; type?: "text" | "email" | "tel" | "textarea" | "select" | "date"; options?: string[] };
+type EnquiryKind = "general" | "A" | "B";
+
+const generalFields: Field[] = [
+  { name: "contact", label: "Contact person", required: true },
+  { name: "company", label: "Company name", required: true },
+  { name: "email", label: "Business email", required: true, type: "email" },
+  { name: "phone", label: "Telephone", required: false, type: "tel" },
+  { name: "details", label: "Message", required: true, type: "textarea" },
+];
 
 const formA: Field[] = [
   { name: "category", label: "Enquiry category", required: true, type: "select", options: ["Standard container", "Specialised container", "Application-specific design", "Technical data sheet", "Other"] },
@@ -34,11 +43,11 @@ const formB: Field[] = [
   { name: "details", label: "Additional details", required: false, type: "textarea" },
 ];
 
-export function EnquiryForm() {
-  const [kind, setKind] = useState<"A" | "B">("A");
+export function EnquiryForm({ initialKind = "A" }: { initialKind?: EnquiryKind }) {
+  const [kind, setKind] = useState<EnquiryKind>(initialKind);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [sent, setSent] = useState(false);
-  const fields = kind === "A" ? formA : formB;
+  const fields = kind === "general" ? generalFields : kind === "A" ? formA : formB;
 
   function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -52,23 +61,22 @@ export function EnquiryForm() {
     if (!data.get("consent")) next["consent"] = "Please confirm consent to continue.";
     setErrors(next);
     setSent(Object.keys(next).length === 0);
+    if (Object.keys(next).length > 0) e.currentTarget.querySelector<HTMLElement>(`[name="${Object.keys(next)[0]}"]`)?.focus();
   }
 
   return (
     <div className="border border-border bg-card">
-      <div className="grid grid-cols-2 border-b border-border" role="tablist">
-        {(["A", "B"] as const).map((k) => (
+      <div className="grid grid-cols-3 border-b border-border" role="group" aria-label="Enquiry type">
+        {(["general", "A", "B"] as const).map((k) => (
           <Button
             key={k}
             type="button"
-            role="tab"
-            aria-selected={kind === k}
+            aria-pressed={kind === k}
             onClick={() => { setKind(k); setErrors({}); setSent(false); }}
             variant="ghost"
             className={cn("h-auto min-h-20 flex-col items-start justify-center whitespace-normal rounded-none px-4 py-4 text-left text-sm font-semibold sm:px-6", kind === k ? "bg-primary text-primary-foreground hover:bg-primary hover:text-primary-foreground" : "text-muted-foreground hover:bg-muted")}
           >
-            <span className="eyebrow block opacity-70">Form {k}</span>
-            {k === "A" ? "Container / product enquiry" : "Cargo / logistics enquiry"}
+            {k === "general" ? "General enquiry" : k === "A" ? "Container / product enquiry" : "Cargo / logistics enquiry"}
           </Button>
         ))}
       </div>
@@ -89,27 +97,27 @@ export function EnquiryForm() {
                 {f.label} {f.required ? <span className="text-destructive">*</span> : <span className="text-xs font-normal text-muted-foreground">(optional)</span>}
               </Label>
               {f.type === "textarea" ? (
-                <Textarea id={`${kind}-${f.name}`} name={f.name} rows={4} className="rounded-none" aria-invalid={!!errors[f.name]} />
+                <Textarea id={`${kind}-${f.name}`} name={f.name} rows={4} className="rounded-none" aria-required={f.required} aria-describedby={errors[f.name] ? `${kind}-${f.name}-error` : undefined} aria-invalid={!!errors[f.name]} />
               ) : f.type === "select" ? (
-                <select id={`${kind}-${f.name}`} name={f.name} defaultValue="" aria-invalid={!!errors[f.name]} className="flex h-10 w-full border border-input bg-background px-3 text-sm aria-invalid:border-destructive">
+                <select id={`${kind}-${f.name}`} name={f.name} defaultValue="" aria-required={f.required} aria-describedby={errors[f.name] ? `${kind}-${f.name}-error` : undefined} aria-invalid={!!errors[f.name]} className="flex h-10 w-full border border-input bg-background px-3 text-sm aria-invalid:border-destructive">
                   <option value="" disabled>Select a category</option>
                   {f.options?.map((o) => <option key={o}>{o}</option>)}
                 </select>
               ) : (
-                <Input id={`${kind}-${f.name}`} name={f.name} type={f.type ?? "text"} className="rounded-none" aria-invalid={!!errors[f.name]} />
+                <Input id={`${kind}-${f.name}`} name={f.name} type={f.type ?? "text"} className="rounded-none" aria-required={f.required} aria-describedby={errors[f.name] ? `${kind}-${f.name}-error` : undefined} aria-invalid={!!errors[f.name]} />
               )}
-              {errors[f.name] && <p className="text-xs text-destructive">{errors[f.name]}</p>}
+              {errors[f.name] && <p id={`${kind}-${f.name}-error`} className="text-xs text-destructive">{errors[f.name]}</p>}
             </div>
           ))}
           <div className="sm:col-span-2">
             <label className="flex items-start gap-3 text-sm text-muted-foreground">
-              <input type="checkbox" name="consent" className="mt-1 accent-primary" />
+              <input type="checkbox" name="consent" aria-required="true" aria-invalid={!!errors["consent"]} aria-describedby={errors["consent"] ? "consent-error" : undefined} className="mt-1 accent-primary" />
               I consent to Kalyani Cast Tech using these details to respond to my enquiry. [Approved privacy notice wording to be inserted.]
             </label>
-            {errors["consent"] && <p className="mt-1 text-xs text-destructive">{errors["consent"]}</p>}
+            {errors["consent"] && <p id="consent-error" className="mt-1 text-xs text-destructive">{errors["consent"]}</p>}
           </div>
           <div className="flex flex-wrap items-center gap-4 sm:col-span-2">
-            <Button type="submit" size="lg" className="rounded-none">Submit enquiry</Button>
+            <Button type="submit" size="lg" className="rounded-none">Validate enquiry</Button>
             <span className="text-xs text-muted-foreground">Preview: submissions are validated but not sent.</span>
           </div>
         </form>

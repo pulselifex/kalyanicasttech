@@ -54,6 +54,7 @@
   --color-primary-deep: var(--primary-deep);
   --color-signal: var(--signal);
   --color-signal-foreground: var(--signal-foreground);
+  --color-overlay: var(--overlay);
   --font-display: "Archivo", ui-sans-serif, sans-serif;
   --font-sans: "IBM Plex Sans", ui-sans-serif, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -92,6 +93,7 @@
   --input: oklch(0.86 0.01 255);
   --ring: oklch(0.45 0.14 260);
   --grid-line: oklch(1 0 0 / 7%);
+  --overlay: oklch(0.18 0.008 258 / 70%);
   --chart-1: oklch(0.45 0.14 260);
   --chart-2: oklch(0.6 0.1 220);
   --chart-3: oklch(0.78 0.15 75);
@@ -141,7 +143,7 @@
 }
 
 @layer base {
-  html { scroll-padding-top: 9rem; }
+  html { scroll-padding-top: 9rem; scroll-behavior: smooth; }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   }

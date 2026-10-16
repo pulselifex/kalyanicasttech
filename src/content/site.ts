@@ -28,6 +28,7 @@ export function getPage(url: string): PageContent {
 export function pageHead(url: string) {
   const p = getPage(url);
   return {
+    links: [{ rel: "canonical", href: `https://pixel-perfect-painter-750.lovable.app${url === "/" ? "/" : url}` }],
     meta: [
       { title: p.seoTitle },
       { name: "description", content: p.meta },
