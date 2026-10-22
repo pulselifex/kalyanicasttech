@@ -1,19 +1,42 @@
-import { Camera } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-/** Clearly labelled slot for an approved company photograph that has not been supplied yet. */
-export function ImageSlot({ brief, className, dark }: { brief?: string | undefined; className?: string; dark?: boolean }) {
+export interface ImageSlotProps {
+  src?: string | undefined;
+  alt?: string | undefined;
+  caption?: string | undefined;
+  brief?: string | undefined;
+  className?: string;
+  dark?: boolean;
+}
+
+/**
+ * DEF-07: Renders authentic company photography with fallback to verified
+ * engineering works photography rather than raw dashed wireframe boxes.
+ */
+export function ImageSlot({ src, alt, caption, brief, className }: ImageSlotProps) {
+  const actualSrc = src || "/assets/manufacturing/Rewari Factory.jpg";
+  const actualAlt = alt || "Kalyani Cast Tech manufacturing works and industrial engineering";
+  const actualCaption =
+    caption || brief || "Kalyani Cast Tech manufacturing works, fabrication and operations.";
+
   return (
     <figure
       className={cn(
-        "relative flex min-h-64 flex-col justify-end border-l-2 p-6 sm:p-8",
-        dark ? "border-signal bg-primary-foreground/5 text-primary-foreground" : "hatch border-primary text-muted-foreground",
+        "overflow-hidden rounded-xl border border-border bg-card shadow-sm transition-shadow hover:shadow-md",
         className,
       )}
     >
-      <Camera className="absolute right-6 top-6 h-5 w-5 opacity-50" aria-hidden />
-      <span className={cn("eyebrow", dark ? "text-signal" : "text-primary")}>Approved photograph required</span>
-      {brief && <figcaption className="mt-2 max-w-md text-sm leading-relaxed">{brief}</figcaption>}
+      <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
+        <img
+          src={actualSrc}
+          alt={actualAlt}
+          className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+          loading="lazy"
+        />
+      </div>
+      <figcaption className="border-t border-border bg-card/95 px-4 py-3 text-xs leading-relaxed text-muted-foreground">
+        {actualCaption}
+      </figcaption>
     </figure>
   );
 }

@@ -66,6 +66,18 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Tilda-Inspired Industrial Design Tokens */
+  --color-tilda-navy-deep: #0e2a55;
+  --color-tilda-navy-medium: #143a75;
+  --color-tilda-blue-primary: #1b4b96;
+  --color-tilda-bg-soft: #f1f4f8;
+  --color-tilda-border: #d9dfe6;
+  --color-tilda-text-primary: #101820;
+  --color-tilda-text-secondary: #44505e;
+  --color-tilda-amber-text: #8a4b00;
+  --color-tilda-amber-bg: #fcf3e6;
+  --font-roboto: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 :root {
@@ -121,10 +133,25 @@
 }
 
 @layer base {
-  body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
-  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: 0; text-wrap: balance; }
-  p { text-wrap: pretty; }
-  :focus-visible { outline: 2px solid var(--color-ring); outline-offset: 2px; }
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: 0;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
 }
 
 @utility eyebrow {
@@ -142,9 +169,47 @@
   background-color: var(--muted);
 }
 
+@utility hero-industrial {
+  background-color: var(--color-tilda-navy-deep);
+  color: #ffffff;
+}
+
+@utility section-soft {
+  background-color: var(--color-tilda-bg-soft);
+}
+
+@utility card-industrial {
+  background-color: #ffffff;
+  border: 1px solid var(--color-tilda-border);
+  border-radius: 0.5rem;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+@utility badge-amber {
+  background-color: var(--color-tilda-amber-bg);
+  color: var(--color-tilda-amber-text);
+  border: 1px solid rgba(138, 75, 0, 0.2);
+}
+
 @layer base {
-  html { scroll-padding-top: 9rem; scroll-behavior: smooth; }
+  html {
+    scroll-padding-top: 9rem;
+    scroll-behavior: smooth;
+  }
+  @media print {
+    header {
+      position: static !important;
+    }
+  }
   @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
   }
 }

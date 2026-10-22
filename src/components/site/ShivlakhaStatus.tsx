@@ -1,34 +1,111 @@
 import { SiteLink } from "./SiteLink";
 
 const components = [
-  { name: "Container and railway wagon manufacturing", status: "Status to be confirmed", to: "/manufacturing/facilities-locations", confirmed: false },
-  { name: "Gati Shakti Cargo Terminal", status: "Status to be confirmed", to: "/shivlakha-rail-logistics/gati-shakti-cargo-terminal", confirmed: false },
-  { name: "Inland container depot", status: "Under development", to: "/shivlakha-rail-logistics/inland-container-depot", confirmed: true },
+  {
+    name: "Container Manufacturing (Shivlakha)",
+    status: "Operational",
+    color: "emerald" as const,
+    copy: "Container fabrication is active at Shivlakha alongside our Rewari works.",
+    to: "/manufacturing",
+  },
+  {
+    name: "Gati Shakti Cargo Terminal (GCT)",
+    status: "Operational",
+    color: "emerald" as const,
+    copy: "Terminal infrastructure is operational. Specific cargo movements are evaluated by commodity, volume, route and railway permissions.",
+    to: "/shivlakha-rail-logistics",
+  },
+  {
+    name: "Railway Wagon Manufacturing",
+    status: "Under Development · Target Q4 FY 2026-27",
+    color: "amber" as const,
+    copy: "Rolling-stock fabrication is under development and is not yet taking commercial production orders.",
+    to: "/shivlakha-rail-logistics",
+  },
+  {
+    name: "Inland Container Depot (ICD)",
+    status: "Under Development · Target Q1 FY 2027-28",
+    color: "amber" as const,
+    copy: "The inland depot is under development. Customs and depot services open only after regulatory commissioning.",
+    to: "/shivlakha-rail-logistics",
+  },
 ];
 
-/** Shows each Shivlakha component separately so none implies an end-to-end operational service. */
+const statusColors = {
+  emerald: {
+    dot: "bg-emerald-500",
+    badge: "border-emerald-500/30 bg-emerald-50 text-emerald-800",
+    badgeDark: "border-emerald-400/30 bg-emerald-500/15 text-emerald-300",
+  },
+  amber: {
+    dot: "bg-amber-500",
+    badge: "border-amber-500/30 bg-amber-50 text-amber-800",
+    badgeDark: "border-amber-400/30 bg-amber-500/15 text-amber-300",
+  },
+};
+
+/** Shows each Shivlakha component separately with statutory status disclosures */
 export function ShivlakhaStatus({ dark }: { dark?: boolean }) {
   return (
-    <div className={dark ? "text-primary-foreground" : "text-foreground"}>
-      <p className={`eyebrow ${dark ? "text-signal" : "text-primary"}`}>Village Shivlakha · Taluka Bachau · District Kachchh, Gujarat</p>
-      <ol className={`mt-5 grid border-t md:grid-cols-3 ${dark ? "border-primary-foreground/25" : "border-border"}`}>
-        {components.map((c, i) => (
-          <li key={c.name}>
-            <SiteLink
-              to={c.to}
-              className={`flex h-full flex-col justify-between gap-5 border-b py-6 pr-6 md:border-b-0 md:border-r md:pl-6 ${dark ? "border-primary-foreground/25 hover:bg-primary-foreground/5" : "border-border hover:bg-muted"}`}
-            >
-              <span className="eyebrow opacity-60">Component 0{i + 1}</span>
-              <span className="font-display text-lg font-semibold leading-snug">{c.name}</span>
-              <span className={`inline-flex w-fit items-center gap-2 px-2.5 py-1 text-xs font-semibold ${c.confirmed ? "bg-signal text-signal-foreground" : dark ? "border border-primary-foreground/30" : "border border-border text-muted-foreground"}`}>
-                {c.status}
-              </span>
-            </SiteLink>
-          </li>
-        ))}
+    <div className={`${dark ? "text-white" : "text-[#101820]"}`}>
+      <div
+        className={`flex flex-wrap items-center justify-between gap-3 border-b pb-4 ${dark ? "border-white/20" : "border-[#d9dfe6]"}`}
+      >
+        <div>
+          <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-emerald-800">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
+            Phased Operations & Development
+          </span>
+          <p
+            className={`mt-2 font-mono text-xs uppercase tracking-wider ${dark ? "text-white/70" : "text-[#44505e]"}`}
+          >
+            Village Shivlakha · Taluka Bhachau · District Kachchh, Gujarat – 370145
+          </p>
+        </div>
+      </div>
+
+      <ol className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+        {components.map((c, i) => {
+          const colors = statusColors[c.color];
+          return (
+            <li key={c.name}>
+              <SiteLink
+                to={c.to}
+                className={`flex h-full flex-col justify-between gap-4 rounded-lg border p-5 transition-all ${
+                  dark
+                    ? "border-white/15 bg-white/5 hover:border-white/30 hover:bg-white/10"
+                    : "border-[#d9dfe6] bg-white hover:border-[#1b4b96] hover:shadow-sm"
+                }`}
+              >
+                <div className="space-y-2">
+                  <span className="font-mono text-[11px] uppercase tracking-wider opacity-60">
+                    Component 0{i + 1}
+                  </span>
+                  <h4 className="font-display text-base font-bold leading-snug">{c.name}</h4>
+                  <p
+                    className={`text-xs leading-relaxed ${dark ? "text-white/70" : "text-[#44505e]"}`}
+                  >
+                    {c.copy}
+                  </p>
+                </div>
+                <div>
+                  <span
+                    className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-semibold ${dark ? colors.badgeDark : colors.badge}`}
+                  >
+                    <span className={`h-1.5 w-1.5 rounded-full ${colors.dot}`} />
+                    {c.status}
+                  </span>
+                </div>
+              </SiteLink>
+            </li>
+          );
+        })}
       </ol>
-      <p className={`mt-4 text-xs ${dark ? "text-primary-foreground/60" : "text-muted-foreground"}`}>
-        Separate components at different stages. Not presented as a single operational end-to-end service.
+      <p
+        className={`mt-4 text-xs leading-relaxed ${dark ? "text-white/60" : "text-muted-foreground"}`}
+      >
+        Separate infrastructure components at different development stages. Having infrastructure
+        operational does not mean every service is available for every cargo stream.
       </p>
     </div>
   );

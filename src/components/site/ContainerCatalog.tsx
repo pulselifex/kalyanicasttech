@@ -1,0 +1,896 @@
+import { useState, useMemo } from "react";
+import {
+  Search,
+  Filter,
+  FileSpreadsheet,
+  ArrowRight,
+  ShieldCheck,
+  Scale,
+  Maximize2,
+  Box,
+  Truck,
+  CheckCircle2,
+  SlidersHorizontal,
+} from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import {
+  Sheet,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetDescription,
+} from "@/components/ui/sheet";
+import { SiteLink } from "./SiteLink";
+
+export interface ContainerModelSpec {
+  id: number;
+  name: string;
+  nominalSize: string;
+  category: "standard-iso" | "dwarf" | "coiltainers" | "tank-hopper" | "cuboid";
+  categoryLabel: string;
+  externalDim: string;
+  internalDim: string;
+  doorOpening?: string;
+  sideDoorOpening?: string;
+  topHatchOpening?: string;
+  grossWeight: string;
+  tareWeight: string;
+  maxPayload: string;
+  cubicCapacity: string;
+  floorStrength: string;
+  stackingTestLoad: string;
+  handlingRating?: string;
+  handlingMethod?: string;
+  unitVehicleCapacity?: string;
+  railWagonLoading?: string;
+  parcelCargoPerRake?: string;
+  twoWheelerPerRake?: string;
+  threeWheelerPerRake?: string;
+  tolerancesNote?: string;
+  sourceRef: string;
+  featured?: boolean;
+}
+
+export const CONTAINER_MODELS: ContainerModelSpec[] = [
+  {
+    id: 1,
+    name: "20 Feet GP Container",
+    nominalSize: "20' x 8' x 8.5'",
+    category: "standard-iso",
+    categoryLabel: "Standard ISO",
+    externalDim: "Length 6058 +0/-6 · Width 2438 +0/-5 · Height 2590 +0/-5 mm",
+    internalDim: "Length 5900 +0/-5 · Width 2346 +0/-5 · Height 2389 +0/-5 mm",
+    doorOpening: "Width 2338 +0/-5 · Height 2281 +0/-5 mm",
+    grossWeight: "30,500 kg / 67,240 lb",
+    tareWeight: "2,250 kg / 4,960 lb (±2%)",
+    maxPayload: "28,250 kg / 62,875 lb",
+    cubicCapacity: "33.07 m³ / 1,168 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    stackingTestLoad: "96,012 kg / 211,670 lb per post",
+    sourceRef: "Section 6.5.1",
+  },
+  {
+    id: 2,
+    name: "20 Feet HC Container",
+    nominalSize: "20' x 8' x 9.6'",
+    category: "standard-iso",
+    categoryLabel: "Standard ISO",
+    externalDim: "Length 6058 +0/-6 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
+    internalDim: "Length 5900 +0/-5 · Width 2346 +0/-5 · Height 2695 +0/-5 mm",
+    doorOpening: "Width 2338 +0/-5 · Height 2587 +0/-5 mm",
+    grossWeight: "36,500 kg / 80,468 lb",
+    tareWeight: "2,450 kg / 5,401 lb",
+    maxPayload: "34,050 kg / 75,067 lb (28,500 kg at 30,950 kg gross)",
+    cubicCapacity: "37.30 m³ / 1,317 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    stackingTestLoad: "96,012 kg / 211,670 lb per post",
+    sourceRef: "Section 6.5.2",
+  },
+  {
+    id: 3,
+    name: "20 Feet HC Side Access Container",
+    nominalSize: "20' x 8' x 9.5'",
+    category: "standard-iso",
+    categoryLabel: "Standard ISO",
+    externalDim: "Length 6058 +0/-6 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
+    internalDim: "Length 5897 +0/-5 · Width 2350 +0/-5 · Height 2697 +0/-5 mm",
+    doorOpening: "Width 2338 +0/-5 · Height 2592 +0/-5 mm (Rear)",
+    sideDoorOpening: "Width 1510 +0/-5 · Height 2480 +0/-5 mm (Side)",
+    grossWeight: "36,500 kg / 80,468 lb",
+    tareWeight: "3,100 kg / 6,834 lb (±2%)",
+    maxPayload: "33,400 kg / 73,634 lb",
+    cubicCapacity: "37.37 m³ / 1,320 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    stackingTestLoad: "96,000 kg / 211,644 lb per post",
+    sourceRef: "Section 6.5.3",
+  },
+  {
+    id: 4,
+    name: "40 Feet HC Container",
+    nominalSize: "40' x 8' x 9.5'",
+    category: "standard-iso",
+    categoryLabel: "Standard ISO",
+    externalDim: "Length 12192 +0/-10 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
+    internalDim: "Length 12027 +0/-10 · Width 2350 +0/-5 · Height 2692 +0/-5 mm",
+    doorOpening: "Width 2338 +0/-5 · Height 2594 +0/-5 mm",
+    grossWeight: "40,000 kg / 88,185 lb",
+    tareWeight: "4,700 kg / 10,362 lb (±2%)",
+    maxPayload: "35,300 kg / 77,823 lb",
+    cubicCapacity: "76.09 m³ / 2,687 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    stackingTestLoad: "96,000 kg / 211,644 lb per post",
+    sourceRef: "Section 6.5.4",
+  },
+  {
+    id: 5,
+    name: "40 Feet Side Access Dwarf Container",
+    nominalSize: "40' x 8.5' x 6.3'",
+    category: "dwarf",
+    categoryLabel: "Dwarf Containers",
+    externalDim: "Length 12192 +0/-10 · Width 2600 +0/-5 · Height 1930 +0/-5 mm",
+    internalDim: "Length 12038 +0/-5 · Width 2508 +0/-5 · Height 1792 +0/-5 mm",
+    doorOpening: "Width 2500 +0/-5 · Height 1719.5 +0/-5 mm (End)",
+    sideDoorOpening: "Width 764 +0/-5 · Height 1482 +0/-5 mm (Side)",
+    grossWeight: "36,000 kg / 79,366 lb",
+    tareWeight: "4,300 kg / 9,479 lb (±2%)",
+    maxPayload: "31,700 kg / 69,886 lb",
+    cubicCapacity: "54.10 m³ / 1,911 cu.ft (Alt rear-door: 55.00 m³)",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    stackingTestLoad: "41,148 kg / 90,715 lb per post",
+    tolerancesNote:
+      "Fitted with in-house FRP composite flooring and 242 × 115 × 178 mm corner castings.",
+    sourceRef: "Section 6.5.5",
+    featured: true,
+  },
+  {
+    id: 6,
+    name: "40 Feet Open Top Coiltainer",
+    nominalSize: "40' x 8' x 8.5'",
+    category: "coiltainers",
+    categoryLabel: "Coiltainers & Heavy Cargo",
+    externalDim: "Length 12192 +0/-10 · Width 2438 +0/-5 · Height 2591 +0/-5 mm",
+    internalDim: "Length 12084 +0/-10 · Width 2347 +0/-5 · Height 2152 +0/-5 mm",
+    doorOpening: "Mid-side: 1510 +0/-5 × 1860 +0/-5 mm",
+    sideDoorOpening: "Side: 764 +0/-5 × 1860 +0/-5 mm",
+    grossWeight: "80,000 kg / 176,369 lb",
+    tareWeight: "5,000 kg / 11,023 lb (±2%)",
+    maxPayload: "75,000 kg / 165,347 lb",
+    cubicCapacity: "61.03 m³ / 2,155 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    handlingRating:
+      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
+    stackingTestLoad: "88,888 kg / 195,964 lb per post",
+    sourceRef: "Section 6.5.6",
+  },
+  {
+    id: 7,
+    name: "40 Feet HC Open Top Coiltainer",
+    nominalSize: "40' x 8' x 9.5'",
+    category: "coiltainers",
+    categoryLabel: "Coiltainers & Heavy Cargo",
+    externalDim: "Length 12192 +0/-10 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
+    internalDim: "Length 12084 +0/-10 · Width 2330 +0/-5 · Height 2470 +0/-5 mm",
+    doorOpening: "Mid-side: 1510 +0/-5 × 2077 +0/-5 mm",
+    sideDoorOpening: "Side: 764 +0/-5 × 2077 +0/-5 mm",
+    grossWeight: "80,000 kg / 176,369 lb",
+    tareWeight: "5,500 kg / 12,125 lb (±2%)",
+    maxPayload: "74,500 kg / 164,244 lb",
+    cubicCapacity: "69.54 m³ / 2,456 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    handlingRating:
+      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
+    stackingTestLoad: "Per approved model datasheet",
+    sourceRef: "Section 6.5.7",
+  },
+  {
+    id: 8,
+    name: "40 Feet Dwarf Open Top Coiltainer",
+    nominalSize: "40' x 8.5' x 6.3'",
+    category: "coiltainers",
+    categoryLabel: "Coiltainers & Heavy Cargo",
+    externalDim: "Length 12192 +0/-10 · Width 2600 +0/-5 · Height 1930 +0/-5 mm",
+    internalDim: "Length 12086 +0/-10 · Width 2461 +0/-5 · Height 1584 +0/-5 mm",
+    doorOpening: "Mid-side: 764 +0/-5 × 1296 +0/-5 mm",
+    sideDoorOpening: "Side: 764 +0/-5 × 1296 +0/-5 mm",
+    grossWeight: "73,000 kg / 160,937 lb",
+    tareWeight: "5,000 kg / 11,023 lb (±2% with roof bow & tarpaulin)",
+    maxPayload: "68,000 kg / 149,914 lb",
+    cubicCapacity: "47.11 m³ / 1,664 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    handlingRating:
+      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
+    stackingTestLoad: "41,148 kg / 90,715 lb per post",
+    sourceRef: "Section 6.5.8",
+  },
+  {
+    id: 9,
+    name: "40 Feet Universal Openable Top Container",
+    nominalSize: "40' x 8' x 9.5'",
+    category: "coiltainers",
+    categoryLabel: "Coiltainers & Heavy Cargo",
+    externalDim: "Length 12192 +0/-10 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
+    internalDim: "Length 12033 +0/-10 · Width 2338 +0/-5 · Height 2439 +0/-5 mm",
+    doorOpening: "Rear: 2338 +0/-5 × 2340 +0/-5 mm",
+    sideDoorOpening: "Side: 764 +0/-5 × 2038 +0/-5 mm",
+    grossWeight: "72,000 kg / 158,732 lb",
+    tareWeight: "5,500 kg / 12,125 lb (±2%)",
+    maxPayload: "66,500 kg / 146,607 lb",
+    cubicCapacity: "68.62 m³ / 2,423 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    handlingRating:
+      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
+    stackingTestLoad: "Per approved model datasheet",
+    sourceRef: "Section 6.5.9",
+  },
+  {
+    id: 10,
+    name: "42 Feet HC Open Coiltainer (8.5' Wide)",
+    nominalSize: "42' x 8.5' x 9.5'",
+    category: "coiltainers",
+    categoryLabel: "Coiltainers & Heavy Cargo",
+    externalDim: "Length 12802 +0/-10 · Width 2600 +0/-5 · Height 2896 +0/-5 mm",
+    internalDim: "Length 12704 +0/-10 · Width 2513 +0/-5 · Height 2549 +0/-5 mm",
+    doorOpening: "Mid-side: 1176 +0/-5 × 2262 +0/-5 mm",
+    sideDoorOpening: "Side: 764 +0/-5 × 2262 +0/-5 mm",
+    grossWeight: "70,000 kg / 154,323 lb",
+    tareWeight: "7,900 kg / 17,416 lb (±2%)",
+    maxPayload: "62,100 kg / 136,907 lb",
+    cubicCapacity: "81.38 m³ / 2,874 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    handlingRating:
+      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
+    stackingTestLoad: "91,440 kg / 201,590 lb per post",
+    sourceRef: "Section 6.5.10",
+  },
+  {
+    id: 11,
+    name: "42 Feet Dwarf Open Top Container",
+    nominalSize: "42' x 8.5' x 6.3'",
+    category: "dwarf",
+    categoryLabel: "Dwarf Containers",
+    externalDim: "Length 12802 +0/-10 · Width 2600 +0/-5 · Height 1930 +0/-5 mm",
+    internalDim: "Length 12704 +0/-10 · Width 2476 +0/-5 · Height 1756 +0/-5 mm",
+    doorOpening: "Mid-side: 764 +0/-5 × 1468 +0/-5 mm",
+    sideDoorOpening: "Side: 764 +0/-5 × 1468 +0/-5 mm",
+    grossWeight: "68,000 kg / 149,914 lb",
+    tareWeight: "6,000 kg / 13,228 lb (±2%)",
+    maxPayload: "62,000 kg / 136,686 lb",
+    cubicCapacity: "55.24 m³ / 1,951 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    handlingRating:
+      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
+    stackingTestLoad: "91,440 kg / 201,590 lb (Allowable stacking load 1.8*G)",
+    sourceRef: "Section 6.5.11",
+  },
+  {
+    id: 12,
+    name: "42 Feet HC Open Top Coiltainer (8' Wide)",
+    nominalSize: "42' x 8' x 9.5'",
+    category: "coiltainers",
+    categoryLabel: "Coiltainers & Heavy Cargo",
+    externalDim: "Length 12802 +0/-10 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
+    internalDim: "Length 12688 +0/-10 · Width 2331 +0/-5 · Height 2352 +0/-5 mm",
+    doorOpening: "Mid-side: 1510 +0/-5 × 2046 +0/-5 mm",
+    sideDoorOpening: "Side: 764 +0/-5 × 2046 +0/-5 mm",
+    grossWeight: "67,320 kg / 148,415 lb",
+    tareWeight: "7,100 kg / 15,653 lb (±2%)",
+    maxPayload: "60,220 kg / 132,762 lb",
+    cubicCapacity: "69.56 m³ / 2,457 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    handlingRating:
+      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
+    stackingTestLoad: "91,440 kg / 201,590 lb per post",
+    sourceRef: "Section 6.5.12",
+  },
+  {
+    id: 13,
+    name: "42 Feet HC for Coil and TMT Bars",
+    nominalSize: "42' x 8' x 9.5'",
+    category: "coiltainers",
+    categoryLabel: "Coiltainers & Heavy Cargo",
+    externalDim: "Length 12802 +0/-10 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
+    internalDim: "Length 12694 +0/-10 · Width 2351 +0/-5 · Height 2550 +0/-5 mm",
+    doorOpening: "Mid-side: 1176 +0/-5 × 2262 +0/-5 mm",
+    sideDoorOpening: "Side: 764 +0/-5 × 2262 +0/-5 mm",
+    grossWeight: "70,000 kg / 154,323 lb",
+    tareWeight: "7,200 kg / 15,873 lb (±2%)",
+    maxPayload: "62,800 kg / 138,450 lb",
+    cubicCapacity: "76.10 m³ / 2,687 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    handlingRating:
+      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
+    stackingTestLoad: "91,440 kg / 201,590 lb per post",
+    sourceRef: "Section 6.5.13",
+  },
+  {
+    id: 14,
+    name: "20 Feet Tank Container",
+    nominalSize: "20' x 8.5' x 9.5'",
+    category: "tank-hopper",
+    categoryLabel: "Tank & Hopper",
+    externalDim: "Length 6058 +0/-6 · Width 2600 +0/-5 · Height 2896 +0/-5 mm",
+    internalDim: "Standard Tank Vessel internal volume (bulk liquids)",
+    grossWeight: "36,600 kg / 80,689 lb",
+    tareWeight: "3,600 kg / 7,936 lb (±2%)",
+    maxPayload: "33,000 kg / 72,752 lb",
+    cubicCapacity: "31.00 m³ / 1,094 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    stackingTestLoad: "96,000 kg / 211,644 lb per post",
+    sourceRef: "Section 6.5.14",
+  },
+  {
+    id: 15,
+    name: "20 Feet Hopper Container",
+    nominalSize: "20' x 8.5' x 9.6'",
+    category: "tank-hopper",
+    categoryLabel: "Tank & Hopper",
+    externalDim: "Length 6058 +0/-6 · Width 2600 +0/-5 · Height 2956 +0/-5 mm",
+    internalDim: "Length 5946 +0/-5 · Width 2504 +0/-5 · Height 1987 +0/-5 mm",
+    topHatchOpening: "Width 473 +0/-5 · Height 2730 +0/-5 mm (Discharge/Top Hatch)",
+    grossWeight: "36,500 kg / 80,468 lb",
+    tareWeight: "3,800 kg / 8,377 lb (±2%)",
+    maxPayload: "32,700 kg / 72,091 lb",
+    cubicCapacity: "37.00 m³ / 1,306 cu.ft (flyash, cement, grain)",
+    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
+    stackingTestLoad: "96,000 kg / 211,643 lb per post",
+    sourceRef: "Section 6.5.15",
+  },
+  {
+    id: 16,
+    name: "CUBOID Container (Parcel & Auto Box)",
+    nominalSize: "2.55 x 2.00 x 2.73 m",
+    category: "cuboid",
+    categoryLabel: "CUBOID & Rail Boxes",
+    externalDim: "Length 2550 · Width 2000 · Height 2730 mm",
+    internalDim: "12.5 m³ internal usable volume",
+    grossWeight: "3,300 kg / 7,275 lb",
+    tareWeight: "800 kg / 1,764 lb",
+    maxPayload: "2,500 kg / 5,512 lb",
+    cubicCapacity: "12.50 m³ / 441 cu.ft",
+    floorStrength: "Internal racking & floor support",
+    stackingTestLoad: "Multi-tier rail and yard stacking",
+    handlingMethod: "5 MT forklift with load centre at 1.225 m",
+    unitVehicleCapacity: "10 motorbikes per CUBOID · 4 three-wheelers per CUBOID",
+    railWagonLoading: "6 CUBOIDs per BLC flat wagon · 45 wagons per rake · 270 CUBOIDs per rake",
+    parcelCargoPerRake: "15 MT per wagon · 675 MT parcel cargo per rake",
+    twoWheelerPerRake: "48 motorbikes per wagon · 2,160 motorbikes per rake",
+    threeWheelerPerRake: "18 three-wheelers per wagon · 810 three-wheelers per rake",
+    sourceRef: "Section 6.5.16",
+    featured: true,
+  },
+];
+
+export function ContainerCatalog() {
+  const [selectedModel, setSelectedModel] = useState<ContainerModelSpec | null>(null);
+  const [searchQuery, setSearchQuery] = useState("");
+  const [activeCategory, setActiveCategory] = useState<string>("all");
+
+  const categories = [
+    { id: "all", label: "All 16 Models" },
+    { id: "standard-iso", label: "Standard ISO", anchor: "standard-iso" },
+    { id: "dwarf", label: "Dwarf Containers", anchor: "dwarf" },
+    { id: "coiltainers", label: "Coiltainers & Heavy", anchor: "coiltainers" },
+    { id: "tank-hopper", label: "Tank & Hopper", anchor: "tank-hopper" },
+    { id: "cuboid", label: "CUBOID Rail Boxes", anchor: "cuboid" },
+  ];
+
+  const filteredModels = useMemo(() => {
+    return CONTAINER_MODELS.filter((m) => {
+      const matchCat = activeCategory === "all" || m.category === activeCategory;
+      const q = searchQuery.toLowerCase();
+      const matchQuery =
+        !q ||
+        m.name.toLowerCase().includes(q) ||
+        m.nominalSize.toLowerCase().includes(q) ||
+        m.categoryLabel.toLowerCase().includes(q) ||
+        m.grossWeight.toLowerCase().includes(q) ||
+        m.cubicCapacity.toLowerCase().includes(q);
+      return matchCat && matchQuery;
+    });
+  }, [activeCategory, searchQuery]);
+
+  return (
+    <div className="space-y-16">
+      {/* ============================================================ */}
+      {/* Layer 1: Category Filter Pills & Search Bar                  */}
+      {/* ============================================================ */}
+      <div className="rounded-xl border border-[#d9dfe6] bg-white p-6 shadow-sm">
+        <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+          {/* Category Tabs */}
+          <div className="flex flex-wrap gap-2">
+            {categories.map((c) => (
+              <button
+                key={c.id}
+                onClick={() => setActiveCategory(c.id)}
+                className={`rounded-full px-4 py-2 text-xs font-semibold transition-all ${
+                  activeCategory === c.id
+                    ? "bg-[#0e2a55] text-white shadow-sm"
+                    : "bg-[#f1f4f8] text-[#44505e] hover:bg-[#e2e8f0] hover:text-[#101820]"
+                }`}
+              >
+                {c.label}
+              </button>
+            ))}
+          </div>
+
+          {/* Search Box */}
+          <div className="relative w-full md:w-72">
+            <Search className="absolute left-3 top-2.5 h-4 w-4 text-muted-foreground" />
+            <Input
+              placeholder="Search model, dimension, cargo..."
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              className="pl-9 text-xs"
+            />
+          </div>
+        </div>
+
+        <div className="mt-4 flex items-center justify-between border-t border-[#d9dfe6] pt-3 text-xs text-[#44505e]">
+          <span>
+            Showing <strong>{filteredModels.length}</strong> of 16 published models
+          </span>
+          <span className="font-mono text-[11px] text-[#1b4b96]">
+            Tolerances &amp; specs verified per Section 6.5
+          </span>
+        </div>
+      </div>
+
+      {/* ============================================================ */}
+      {/* Layer 2: Engineering Highlight Cards (Dwarf & CUBOID)        */}
+      {/* ============================================================ */}
+      <div className="grid gap-8 lg:grid-cols-2">
+        {/* Highlight 1: Double-Stack Dwarf */}
+        <div
+          id="dwarf"
+          className="scroll-mt-28 flex flex-col justify-between rounded-xl border border-[#b8c9e5] bg-gradient-to-br from-[#ebf3fe] via-white to-white p-7 shadow-sm"
+        >
+          <div>
+            <div className="inline-flex items-center gap-2 rounded-full bg-[#1b4b96] px-3 py-1 text-xs font-bold text-white">
+              <ShieldCheck className="h-3.5 w-3.5" />
+              Proprietary Patent Design &middot; Model 05
+            </div>
+            <h3 className="mt-4 font-display text-2xl font-bold text-[#101820]">
+              Double-Stack Dwarf Container
+            </h3>
+            <p className="mt-1 font-mono text-xs font-semibold text-[#1b4b96]">
+              2,600 mm Wide &times; 1,930 mm High &middot; Double-Stack Under Electrified Wires
+            </p>
+            <p className="mt-4 text-xs leading-relaxed text-[#44505e] sm:text-sm">
+              Shorter and wider than standard containers, engineered specifically to run
+              double-stacked beneath electrified Indian Railways overhead catenary wires. Fitted
+              with in-house variable-thickness FRP composite flooring (reducing floor weight by ~400
+              kg against wood while supporting heavy fork-lift entry) and modified 242 &times; 115
+              &times; 178 mm corner castings.
+            </p>
+
+            <div className="mt-5 grid grid-cols-2 gap-3 rounded-lg border border-[#d9dfe6] bg-white p-4 text-xs">
+              <div>
+                <span className="text-[11px] text-[#44505e]">External Dimensions:</span>
+                <p className="font-mono font-bold text-[#101820]">
+                  12,192 &times; 2,600 &times; 1,930 mm
+                </p>
+              </div>
+              <div>
+                <span className="text-[11px] text-[#44505e]">Max Payload:</span>
+                <p className="font-mono font-bold text-[#101820]">31,700 kg / 69,886 lb</p>
+              </div>
+              <div>
+                <span className="text-[11px] text-[#44505e]">Cubic Volume:</span>
+                <p className="font-mono font-bold text-[#101820]">54.10 m³ / 1,911 cu.ft</p>
+              </div>
+              <div>
+                <span className="text-[11px] text-[#44505e]">Flooring System:</span>
+                <p className="font-mono font-bold text-emerald-700">FRP Composite (-400 kg)</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[#d9dfe6] pt-4">
+            <Button
+              onClick={() => setSelectedModel(CONTAINER_MODELS[4])}
+              className="h-10 rounded-md bg-[#1b4b96] px-5 text-xs font-bold text-white hover:bg-[#143a75]"
+            >
+              Open Full Dwarf Specification &rarr;
+            </Button>
+            <SiteLink
+              to="/business-enquiry"
+              className="text-xs font-semibold text-[#1b4b96] hover:underline"
+            >
+              Request Controlled Dwarf Datasheet
+            </SiteLink>
+          </div>
+        </div>
+
+        {/* Highlight 2: CUBOID Parcel & Auto Box */}
+        <div
+          id="cuboid"
+          className="scroll-mt-28 flex flex-col justify-between rounded-xl border border-amber-300 bg-gradient-to-br from-amber-50/70 via-white to-white p-7 shadow-sm"
+        >
+          <div>
+            <div className="inline-flex items-center gap-2 rounded-full bg-amber-600 px-3 py-1 text-xs font-bold text-white">
+              <Box className="h-3.5 w-3.5" />
+              LTL &amp; Automotive Logistics &middot; Model 16
+            </div>
+            <h3 className="mt-4 font-display text-2xl font-bold text-[#101820]">
+              CUBOID Parcel &amp; Auto Box
+            </h3>
+            <p className="mt-1 font-mono text-xs font-semibold text-amber-800">
+              2.55 &times; 2.00 &times; 2.73 m &middot; 12.5 m³ Usable Volume &middot; 2.5 MT
+              Payload
+            </p>
+            <p className="mt-4 text-xs leading-relaxed text-[#44505e] sm:text-sm">
+              Modular parcel box handled by standard 5 MT forklifts (1.225 m load centre). Six
+              CUBOIDs fit on one BLC flat wagon (270 per rake), revolutionising supply chain
+              economics for parcels, two-wheelers, three-wheelers, white goods and FMCG cargo.
+            </p>
+
+            <div className="mt-5 grid grid-cols-2 gap-3 rounded-lg border border-amber-200 bg-white p-4 text-xs">
+              <div>
+                <span className="text-[11px] text-[#44505e]">Unit Vehicles:</span>
+                <p className="font-mono font-bold text-[#101820]">10 Motorbikes / 4 Trikes</p>
+              </div>
+              <div>
+                <span className="text-[11px] text-[#44505e]">Per Train Rake:</span>
+                <p className="font-mono font-bold text-[#101820]">2,160 Bikes / 810 Trikes</p>
+              </div>
+              <div>
+                <span className="text-[11px] text-[#44505e]">Parcel Capacity:</span>
+                <p className="font-mono font-bold text-[#101820]">15 MT / Wagon (675 MT / Rake)</p>
+              </div>
+              <div>
+                <span className="text-[11px] text-[#44505e]">Handling Mode:</span>
+                <p className="font-mono font-bold text-amber-700">5 MT Forklift Handling</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-amber-200 pt-4">
+            <Button
+              onClick={() => setSelectedModel(CONTAINER_MODELS[15])}
+              className="h-10 rounded-md bg-[#0e2a55] px-5 text-xs font-bold text-white hover:bg-[#1b4b96]"
+            >
+              Open Full CUBOID Specification &rarr;
+            </Button>
+            <SiteLink
+              to="/business-enquiry"
+              className="text-xs font-semibold text-amber-900 hover:underline"
+            >
+              Evaluate CUBOID Freight Economics
+            </SiteLink>
+          </div>
+        </div>
+      </div>
+
+      {/* ============================================================ */}
+      {/* Layer 3: Interactive 16-Model Master Table (§6.2)            */}
+      {/* ============================================================ */}
+      <div className="rounded-xl border border-[#d9dfe6] bg-white shadow-sm overflow-hidden">
+        <div className="border-b border-[#d9dfe6] bg-[#f8fafc] px-6 py-5">
+          <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+            <div>
+              <p className="eyebrow text-[#1b4b96]">
+                Section 6.2 &middot; Engineering Specification Master
+              </p>
+              <h3 className="font-display text-xl font-bold text-[#101820]">
+                Published 16-Model Specification Table
+              </h3>
+            </div>
+            <p className="text-xs text-[#44505e]">
+              Click any row to open the complete Section 6.5 tolerance drawer
+            </p>
+          </div>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full text-left text-xs">
+            <thead className="border-b border-[#d9dfe6] bg-[#f1f4f8] text-[#44505e]">
+              <tr>
+                <th className="py-3.5 pl-6 pr-3 font-mono font-bold uppercase">#</th>
+                <th className="py-3.5 px-3 font-bold uppercase">Model Name</th>
+                <th className="py-3.5 px-3 font-bold uppercase">Nominal Size</th>
+                <th className="py-3.5 px-3 font-bold uppercase">External L&times;W&times;H</th>
+                <th className="py-3.5 px-3 font-bold uppercase">Internal L&times;W&times;H</th>
+                <th className="py-3.5 px-3 font-bold uppercase">Gross / Tare / Payload</th>
+                <th className="py-3.5 px-3 font-bold uppercase">Floor / Stacking</th>
+                <th className="py-3.5 pl-3 pr-6 text-right font-bold uppercase">Action</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-[#d9dfe6]">
+              {filteredModels.map((model) => (
+                <tr
+                  key={model.id}
+                  onClick={() => setSelectedModel(model)}
+                  className="group cursor-pointer transition-colors hover:bg-[#f8fafc]"
+                >
+                  <td className="py-4 pl-6 pr-3 font-mono font-bold text-[#1b4b96]">
+                    {String(model.id).padStart(2, "0")}
+                  </td>
+                  <td className="py-4 px-3">
+                    <span className="font-display font-bold text-[#101820] group-hover:text-[#1b4b96]">
+                      {model.name}
+                    </span>
+                    <span className="block text-[10px] font-medium text-[#44505e]">
+                      {model.categoryLabel}
+                    </span>
+                  </td>
+                  <td className="py-4 px-3 font-mono text-[#44505e]">{model.nominalSize}</td>
+                  <td className="py-4 px-3 font-mono text-[11px] text-[#44505e]">
+                    {model.externalDim.replace(/ · /g, " ")}
+                  </td>
+                  <td className="py-4 px-3 font-mono text-[11px] text-[#44505e]">
+                    {model.internalDim.replace(/ · /g, " ")}
+                  </td>
+                  <td className="py-4 px-3 font-mono text-[11px] text-[#101820]">
+                    <span className="font-bold">{model.grossWeight.split(" / ")[0]}</span> /{" "}
+                    {model.tareWeight.split(" / ")[0]}
+                  </td>
+                  <td className="py-4 px-3 text-[11px] text-[#44505e]">
+                    <span className="block font-semibold text-emerald-700">7,260 kg floor</span>
+                    <span>{model.stackingTestLoad.split(" / ")[0]}</span>
+                  </td>
+                  <td className="py-4 pl-3 pr-6 text-right">
+                    <Button
+                      size="sm"
+                      variant="outline"
+                      className="rounded border-[#d9dfe6] text-[11px] font-semibold text-[#1b4b96] group-hover:border-[#1b4b96] group-hover:bg-[#1b4b96] group-hover:text-white transition-all"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setSelectedModel(model);
+                      }}
+                    >
+                      Spec Drawer &rarr;
+                    </Button>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      {/* ============================================================ */}
+      {/* Layer 4: Slide-Over Engineering Specification Drawer (§6.5)  */}
+      {/* ============================================================ */}
+      <Sheet open={!!selectedModel} onOpenChange={(open) => !open && setSelectedModel(null)}>
+        <SheetContent side="right" className="w-full sm:max-w-2xl overflow-y-auto p-6 lg:p-8">
+          {selectedModel && (
+            <div className="space-y-6">
+              <SheetHeader className="border-b border-[#d9dfe6] pb-5">
+                <div className="flex items-center gap-2">
+                  <span className="rounded bg-[#1b4b96] px-2.5 py-0.5 font-mono text-xs font-bold text-white">
+                    Model #{selectedModel.id}
+                  </span>
+                  <span className="rounded bg-[#f1f4f8] px-2.5 py-0.5 text-xs font-semibold text-[#44505e]">
+                    {selectedModel.categoryLabel}
+                  </span>
+                  <span className="font-mono text-xs text-[#1b4b96]">
+                    {selectedModel.sourceRef}
+                  </span>
+                </div>
+                <SheetTitle className="mt-3 font-display text-2xl font-bold text-[#101820]">
+                  {selectedModel.name}
+                </SheetTitle>
+                <SheetDescription className="font-mono text-sm text-[#44505e]">
+                  Nominal: {selectedModel.nominalSize}
+                </SheetDescription>
+              </SheetHeader>
+
+              {/* Exact Section 6.5 Spec Table */}
+              <div>
+                <p className="eyebrow text-[#1b4b96] mb-3">
+                  Approved Section 6.5 Engineering Specifications
+                </p>
+                <div className="rounded-lg border border-[#d9dfe6] overflow-hidden bg-white shadow-sm text-xs">
+                  <div className="divide-y divide-[#d9dfe6]">
+                    <div className="grid grid-cols-3 p-3 bg-slate-50">
+                      <span className="font-bold text-[#101820]">External Dimensions</span>
+                      <span className="col-span-2 font-mono text-[#44505e]">
+                        {selectedModel.externalDim}
+                      </span>
+                    </div>
+
+                    <div className="grid grid-cols-3 p-3">
+                      <span className="font-bold text-[#101820]">Internal Dimensions</span>
+                      <span className="col-span-2 font-mono text-[#44505e]">
+                        {selectedModel.internalDim}
+                      </span>
+                    </div>
+
+                    {selectedModel.doorOpening && (
+                      <div className="grid grid-cols-3 p-3 bg-slate-50">
+                        <span className="font-bold text-[#101820]">End / Door Opening</span>
+                        <span className="col-span-2 font-mono text-[#44505e]">
+                          {selectedModel.doorOpening}
+                        </span>
+                      </div>
+                    )}
+
+                    {selectedModel.sideDoorOpening && (
+                      <div className="grid grid-cols-3 p-3">
+                        <span className="font-bold text-[#101820]">Side Door Opening</span>
+                        <span className="col-span-2 font-mono text-[#44505e]">
+                          {selectedModel.sideDoorOpening}
+                        </span>
+                      </div>
+                    )}
+
+                    {selectedModel.topHatchOpening && (
+                      <div className="grid grid-cols-3 p-3 bg-slate-50">
+                        <span className="font-bold text-[#101820]">Top Hatch / Discharge</span>
+                        <span className="col-span-2 font-mono text-[#44505e]">
+                          {selectedModel.topHatchOpening}
+                        </span>
+                      </div>
+                    )}
+
+                    <div className="grid grid-cols-3 p-3 bg-slate-50">
+                      <span className="font-bold text-[#101820]">Max. Gross Weight</span>
+                      <span className="col-span-2 font-mono font-bold text-[#101820]">
+                        {selectedModel.grossWeight}
+                      </span>
+                    </div>
+
+                    <div className="grid grid-cols-3 p-3">
+                      <span className="font-bold text-[#101820]">Tare Weight</span>
+                      <span className="col-span-2 font-mono text-[#44505e]">
+                        {selectedModel.tareWeight}
+                      </span>
+                    </div>
+
+                    <div className="grid grid-cols-3 p-3 bg-slate-50">
+                      <span className="font-bold text-[#101820]">Max. Payload</span>
+                      <span className="col-span-2 font-mono font-bold text-[#1b4b96]">
+                        {selectedModel.maxPayload}
+                      </span>
+                    </div>
+
+                    <div className="grid grid-cols-3 p-3">
+                      <span className="font-bold text-[#101820]">Cubic Capacity</span>
+                      <span className="col-span-2 font-mono font-bold text-[#101820]">
+                        {selectedModel.cubicCapacity}
+                      </span>
+                    </div>
+
+                    <div className="grid grid-cols-3 p-3 bg-slate-50">
+                      <span className="font-bold text-[#101820]">Floor Strength</span>
+                      <span className="col-span-2 font-mono font-bold text-emerald-700">
+                        {selectedModel.floorStrength}
+                      </span>
+                    </div>
+
+                    <div className="grid grid-cols-3 p-3">
+                      <span className="font-bold text-[#101820]">Stacking Test Load</span>
+                      <span className="col-span-2 font-mono text-[#44505e]">
+                        {selectedModel.stackingTestLoad}
+                      </span>
+                    </div>
+
+                    {selectedModel.handlingRating && (
+                      <div className="grid grid-cols-3 p-3 bg-amber-50">
+                        <span className="font-bold text-amber-900">Handling Rating</span>
+                        <span className="col-span-2 font-mono font-bold text-amber-900">
+                          {selectedModel.handlingRating}
+                        </span>
+                      </div>
+                    )}
+
+                    {selectedModel.handlingMethod && (
+                      <div className="grid grid-cols-3 p-3">
+                        <span className="font-bold text-[#101820]">Handling Method</span>
+                        <span className="col-span-2 font-mono text-[#44505e]">
+                          {selectedModel.handlingMethod}
+                        </span>
+                      </div>
+                    )}
+
+                    {selectedModel.unitVehicleCapacity && (
+                      <div className="grid grid-cols-3 p-3 bg-slate-50">
+                        <span className="font-bold text-[#101820]">Vehicle Capacity</span>
+                        <span className="col-span-2 font-mono text-[#44505e]">
+                          {selectedModel.unitVehicleCapacity}
+                        </span>
+                      </div>
+                    )}
+
+                    {selectedModel.railWagonLoading && (
+                      <div className="grid grid-cols-3 p-3">
+                        <span className="font-bold text-[#101820]">Rail Wagon Loading</span>
+                        <span className="col-span-2 font-mono text-[#44505e]">
+                          {selectedModel.railWagonLoading}
+                        </span>
+                      </div>
+                    )}
+
+                    {selectedModel.parcelCargoPerRake && (
+                      <div className="grid grid-cols-3 p-3 bg-slate-50">
+                        <span className="font-bold text-[#101820]">Rake Logistics</span>
+                        <span className="col-span-2 font-mono text-[#44505e]">
+                          {selectedModel.parcelCargoPerRake} &middot;{" "}
+                          {selectedModel.twoWheelerPerRake}
+                        </span>
+                      </div>
+                    )}
+                  </div>
+                </div>
+
+                {selectedModel.tolerancesNote && (
+                  <p className="mt-3 text-xs text-[#44505e] italic">
+                    Note: {selectedModel.tolerancesNote}
+                  </p>
+                )}
+
+                {/* Approved Engineering Standards Block (Content Master Section 6.5) */}
+                <div className="mt-4 rounded-lg border border-[#d9dfe6] bg-[#f8fafc] p-4 text-xs">
+                  <span className="font-bold text-[#101820] block mb-2">
+                    Applicable Approved Engineering Standards
+                  </span>
+                  <ul className="space-y-1.5 text-[#44505e]">
+                    <li className="flex items-start gap-1.5">
+                      <span className="font-bold text-[#1b4b96]">&bull;</span>
+                      <span>
+                        <strong className="text-[#101820]">
+                          Structural design &amp; testing rig:
+                        </strong>{" "}
+                        ISO 1496 Series-1 freight container testing rig at Rewari works
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-1.5">
+                      <span className="font-bold text-[#1b4b96]">&bull;</span>
+                      <span>
+                        <strong className="text-[#101820]">Corner fittings:</strong> ISO 1161
+                        (standard) and 242 &times; 115 &times; 178 mm (wide-body dwarf)
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-1.5">
+                      <span className="font-bold text-[#1b4b96]">&bull;</span>
+                      <span>
+                        <strong className="text-[#101820]">Foundry:</strong> IS 12117:1996
+                        (Reaffirmed 2007) Class A Foundry
+                      </span>
+                    </li>
+                    {selectedModel.id === 2 && (
+                      <li className="flex items-start gap-1.5">
+                        <span className="font-bold text-[#1b4b96]">&bull;</span>
+                        <span>
+                          <strong className="text-[#101820]">
+                            IRS Certificate (Report No. DLH21X014):
+                          </strong>{" "}
+                          Applicable specifically to 20-Feet High Cube End Open ISO Containers, 34T
+                          under ISO 1496:2013 and CSC 1972
+                        </span>
+                      </li>
+                    )}
+                  </ul>
+                </div>
+              </div>
+
+              {/* Action Buttons in Drawer */}
+              <div className="space-y-3 pt-4 border-t border-[#d9dfe6]">
+                <Button
+                  asChild
+                  className="w-full h-11 rounded-md bg-[#1b4b96] text-sm font-bold text-white hover:bg-[#143a75]"
+                >
+                  <SiteLink
+                    to={`/contact?product=${encodeURIComponent(selectedModel.name)}#enquiry-form`}
+                  >
+                    Request Controlled Datasheet for This Model &rarr;
+                  </SiteLink>
+                </Button>
+                <Button
+                  asChild
+                  variant="outline"
+                  className="w-full h-10 rounded-md border-[#d9dfe6] text-xs font-semibold text-[#101820]"
+                >
+                  <SiteLink to="/resources/product-data-sheets">
+                    Browse All Technical Documents
+                  </SiteLink>
+                </Button>
+              </div>
+            </div>
+          )}
+        </SheetContent>
+      </Sheet>
+    </div>
+  );
+}

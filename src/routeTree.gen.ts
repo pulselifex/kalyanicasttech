@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as BusinessEnquiryRouteImport } from './routes/business-enquiry'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CompanyIndexRouteImport } from './routes/company.index'
+import { Route as CompanyLeadershipRouteImport } from './routes/company.leadership'
 import { Route as CompanyOurBusinessRouteImport } from './routes/company.our-business'
 import { Route as CompanyOurJourneyRouteImport } from './routes/company.our-journey'
 import { Route as ContainersSolutionsIndexRouteImport } from './routes/containers-solutions.index'
@@ -62,6 +63,11 @@ const ContactRoute = ContactRouteImport.update({
 const CompanyIndexRoute = CompanyIndexRouteImport.update({
   id: '/company/',
   path: '/company/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompanyLeadershipRoute = CompanyLeadershipRouteImport.update({
+  id: '/company/leadership',
+  path: '/company/leadership',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CompanyOurBusinessRoute = CompanyOurBusinessRouteImport.update({
@@ -243,6 +249,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/business-enquiry': typeof BusinessEnquiryRoute
   '/contact': typeof ContactRoute
+  '/company/leadership': typeof CompanyLeadershipRoute
   '/company/our-business': typeof CompanyOurBusinessRoute
   '/company/our-journey': typeof CompanyOurJourneyRoute
   '/containers-solutions/application-specific-designs': typeof ContainersSolutionsApplicationSpecificDesignsRoute
@@ -279,6 +286,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/business-enquiry': typeof BusinessEnquiryRoute
   '/contact': typeof ContactRoute
+  '/company/leadership': typeof CompanyLeadershipRoute
   '/company/our-business': typeof CompanyOurBusinessRoute
   '/company/our-journey': typeof CompanyOurJourneyRoute
   '/containers-solutions/application-specific-designs': typeof ContainersSolutionsApplicationSpecificDesignsRoute
@@ -316,6 +324,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/business-enquiry': typeof BusinessEnquiryRoute
   '/contact': typeof ContactRoute
+  '/company/leadership': typeof CompanyLeadershipRoute
   '/company/our-business': typeof CompanyOurBusinessRoute
   '/company/our-journey': typeof CompanyOurJourneyRoute
   '/containers-solutions/application-specific-designs': typeof ContainersSolutionsApplicationSpecificDesignsRoute
@@ -354,6 +363,7 @@ export interface FileRouteTypes {
     | '/'
     | '/business-enquiry'
     | '/contact'
+    | '/company/leadership'
     | '/company/our-business'
     | '/company/our-journey'
     | '/containers-solutions/application-specific-designs'
@@ -390,6 +400,7 @@ export interface FileRouteTypes {
     | '/'
     | '/business-enquiry'
     | '/contact'
+    | '/company/leadership'
     | '/company/our-business'
     | '/company/our-journey'
     | '/containers-solutions/application-specific-designs'
@@ -426,6 +437,7 @@ export interface FileRouteTypes {
     | '/'
     | '/business-enquiry'
     | '/contact'
+    | '/company/leadership'
     | '/company/our-business'
     | '/company/our-journey'
     | '/containers-solutions/application-specific-designs'
@@ -463,6 +475,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   BusinessEnquiryRoute: typeof BusinessEnquiryRoute
   ContactRoute: typeof ContactRoute
+  CompanyLeadershipRoute: typeof CompanyLeadershipRoute
   CompanyOurBusinessRoute: typeof CompanyOurBusinessRoute
   CompanyOurJourneyRoute: typeof CompanyOurJourneyRoute
   ContainersSolutionsApplicationSpecificDesignsRoute: typeof ContainersSolutionsApplicationSpecificDesignsRoute
@@ -524,6 +537,13 @@ declare module '@tanstack/react-router' {
       path: '/company'
       fullPath: '/company/'
       preLoaderRoute: typeof CompanyIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/company/leadership': {
+      id: '/company/leadership'
+      path: '/company/leadership'
+      fullPath: '/company/leadership'
+      preLoaderRoute: typeof CompanyLeadershipRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/company/our-business': {
@@ -743,6 +763,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   BusinessEnquiryRoute: BusinessEnquiryRoute,
   ContactRoute: ContactRoute,
+  CompanyLeadershipRoute: CompanyLeadershipRoute,
   CompanyOurBusinessRoute: CompanyOurBusinessRoute,
   CompanyOurJourneyRoute: CompanyOurJourneyRoute,
   ContainersSolutionsApplicationSpecificDesignsRoute:

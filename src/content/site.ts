@@ -1,4 +1,5 @@
 import pagesData from "./pages.json";
+import { getCanonicalUrl } from "./site-config";
 
 export type Block = { p?: string; li?: string };
 export type Section = { heading: string; body: Block[] };
@@ -28,7 +29,12 @@ export function getPage(url: string): PageContent {
 export function pageHead(url: string) {
   const p = getPage(url);
   return {
-    links: [{ rel: "canonical", href: `https://pixel-perfect-painter-750.lovable.app${url === "/" ? "/" : url}` }],
+    links: [
+      {
+        rel: "canonical",
+        href: getCanonicalUrl(url),
+      },
+    ],
     meta: [
       { title: p.seoTitle },
       { name: "description", content: p.meta },
@@ -52,9 +58,9 @@ const group = (label: string, to: string, prefix: string): NavGroup => ({
 
 export const navGroups: NavGroup[] = [
   group("Company", "/company", "/company"),
-  group("Containers & Solutions", "/containers-solutions", "/containers-solutions"),
-  group("Manufacturing", "/manufacturing", "/manufacturing"),
-  group("Shivlakha Project", "/shivlakha-rail-logistics", "/shivlakha-rail-logistics"),
+  group("Containers & Castings", "/containers-solutions", "/containers-solutions"),
+  group("Manufacturing & Quality", "/manufacturing", "/manufacturing"),
+  group("Shivlakha Platform", "/shivlakha-rail-logistics", "/shivlakha-rail-logistics"),
   group("Resources", "/resources", "/resources"),
 ];
 
@@ -64,7 +70,9 @@ export const investorGroup = group("Investor Relations", "/investors", "/investo
 export function ctaTarget(label: string, page: PageContent): string {
   const l = label.toLowerCase();
   if (/enquir|discuss|talk|requirement|contact|request a/.test(l) && !/data sheet/.test(l))
-    return /investor|grievance/.test(l) ? "/investors/investor-grievance-contact" : "/business-enquiry";
+    return /investor|grievance/.test(l)
+      ? "/investors/investor-grievance-contact"
+      : "/business-enquiry";
   if (/data sheet/.test(l)) return "/containers-solutions/technical-data-sheets";
   const match = pages.find((p) => l.includes(p.name.toLowerCase()));
   if (match) return match.url;
