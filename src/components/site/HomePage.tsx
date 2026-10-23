@@ -112,7 +112,7 @@ const processSteps = [
     tag: "ISO 1496 Series-1",
     caption:
       "Physical testing on our ISO 1496 Series-1 rig for stacking loads, floor wheel loads and water tightness.",
-    src: "/assets/containers/salt_container_inspection_01.jpeg",
+    src: "/assets/manufacturing/Container Final After Logo Designing.jpg",
   },
 ];
 

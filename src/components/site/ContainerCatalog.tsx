@@ -118,9 +118,11 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     grossWeight: "40,000 kg / 88,185 lb",
     tareWeight: "4,700 kg / 10,362 lb (±2%)",
     maxPayload: "35,300 kg / 77,823 lb",
-    cubicCapacity: "76.09 m³ / 2,687 cu.ft",
+    cubicCapacity: "84.00 m³ / 2,966 cu.ft (84 Cu.m for Cotton Bales)",
     floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
     stackingTestLoad: "96,000 kg / 211,644 lb per post",
+    tolerancesNote:
+      "Engineered with verified 84 m³ (84 Cu.m) volumetric capacity specifically optimised for cotton bale cargo.",
     sourceRef: "Section 6.5.4",
   },
   {

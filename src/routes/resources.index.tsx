@@ -27,7 +27,7 @@ const brochuresAndCerts = [
     scope: "Design, manufacture and supply of freight containers and ferrous castings.",
     type: "PDF Document",
     fileSize: "Official Quality Certificate",
-    url: "/documents/resources/ISO-9001-2015-Certificate.pdf",
+    url: "/resources/quality-certifications",
     badge: "Quality Management",
   },
   {
@@ -36,7 +36,7 @@ const brochuresAndCerts = [
       "Specifically scoped to manufacture of container corner fittings under LR Rules for Materials, Chapter 4, Section 9 — not the foundry as a whole.",
     type: "PDF Document",
     fileSize: "Classification Approval",
-    url: "/documents/resources/Lloyds-Register-Corner-Casting-Approval.pdf",
+    url: "/documents/approvals/Foundry-Approval-from-LR.pdf",
     badge: "Lloyd's Register",
   },
   {
@@ -45,7 +45,7 @@ const brochuresAndCerts = [
       "Indian Register of Shipping capacity assessment covering annual output of at least 1,000 ISO containers (20' HC End Open 34T under ISO 1496:2013 & CSC 1972).",
     type: "PDF Document",
     fileSize: "Report No. DLH21X014",
-    url: "/documents/resources/IRS-Capacity-Certificate-DLH21X014.pdf",
+    url: "/documents/approvals/Certificate-of-Capacity.pdf",
     badge: "Indian Register of Shipping",
   },
   {
@@ -54,7 +54,7 @@ const brochuresAndCerts = [
       "Certification as competent manufacturer for container fabrication under ISO 1496 and CSC 1972.",
     type: "PDF Document",
     fileSize: "Manufacturer Approval",
-    url: "/documents/resources/IRS-Competent-Manufacturer-Certificate.pdf",
+    url: "/documents/approvals/Competent-Manufacturer.pdf",
     badge: "Indian Register of Shipping",
   },
   {
@@ -63,7 +63,7 @@ const brochuresAndCerts = [
       "Bureau of Indian Standards Class A Ferrous Foundry compliance for steel, SG iron and graded iron castings.",
     type: "PDF Document",
     fileSize: "Class A Foundry",
-    url: "/documents/resources/IS-12117-Class-A-Foundry-Certificate.pdf",
+    url: "/resources/quality-certifications",
     badge: "BIS Foundry Standard",
   },
   {
@@ -72,7 +72,7 @@ const brochuresAndCerts = [
       "Comprehensive overview of Rewari manufacturing works, container product portfolio and Shivlakha platform.",
     type: "PDF Brochure",
     fileSize: "Corporate Profile",
-    url: "/documents/resources/Kalyani-Cast-Tech-Corporate-Brochure.pdf",
+    url: "/documents/corporate/Kalyani cast Brochure1.pdf",
     badge: "Company Overview",
   },
 ];

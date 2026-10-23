@@ -78,7 +78,6 @@ const certificates = [
     title: "ISO 9001:2015 Quality Management System Certificate",
     issuer: "Approved QMS Certification Body",
     scope: "Design, manufacture and supply of freight containers and ferrous castings.",
-    docUrl: "/documents/resources/ISO-9001-2015-Certificate.pdf",
     notes: "Covers established quality management processes at Rewari works.",
   },
   {
@@ -86,7 +85,6 @@ const certificates = [
     issuer: "Lloyd's Register (LR Rules for Materials)",
     scope:
       "Specifically scoped to manufacture of container corner fittings under LR Rules for Materials, Chapter 4, Section 9 — not the foundry as a whole.",
-    docUrl: "/documents/resources/Lloyds-Register-Corner-Casting-Approval.pdf",
     notes:
       "Specifically scoped to manufacture of container corner fittings under LR Rules for Materials, Chapter 4, Section 9 — not the foundry as a whole.",
   },
@@ -95,7 +93,6 @@ const certificates = [
     issuer: "Indian Register of Shipping",
     scope:
       "Annual production capacity of at least 1,000 ISO containers (Report No. DLH21X014 dated 24 June 2021).",
-    docUrl: "/documents/resources/IRS-Capacity-Certificate-DLH21X014.pdf",
     notes:
       "Assessed under ISO 1496:2013 and International Convention for Safe Containers (CSC 1972) for 20' HC End Open 34T.",
   },
@@ -103,14 +100,12 @@ const certificates = [
     title: "IRS Competent Manufacturer Certification",
     issuer: "Indian Register of Shipping",
     scope: "Competent manufacturer certification for container fabrication within assessed scope.",
-    docUrl: "/documents/resources/IRS-Competent-Manufacturer-Certificate.pdf",
     notes: "Applicable within its stated product scope and survey validity.",
   },
   {
     title: "IS 12117:1996 (Reaffirmed 2007) Class A Ferrous Foundry",
     issuer: "Bureau of Indian Standards / Industrial Assessment",
     scope: "Class A Ferrous Foundry compliance for steel, SG iron and graded iron castings.",
-    docUrl: "/documents/resources/IS-12117-Class-A-Foundry-Certificate.pdf",
     notes: "Supplying railway rolling stock, power, mining and cement sectors.",
   },
 ];

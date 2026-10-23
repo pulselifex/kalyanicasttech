@@ -94,7 +94,7 @@ export const PROCESS_STAGES_ASSETS = [
     tag: "ISO 1496 Series-1",
     caption:
       "Physical testing on our ISO 1496 Series-1 test rig: corner-post stacking load, 7,260 kg floor wheel load, and weather-tightness.",
-    src: "/assets/containers/salt_container_inspection_01.jpeg",
+    src: "/assets/manufacturing/Container Final After Logo Designing.jpg",
     aspect: "16/10",
   },
 ];
@@ -123,14 +123,14 @@ export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
   },
   4: {
     src: "/assets/containers/Spl 40'HC Cont for Cotton bale with 84Cu.m capacity.jpeg",
-    alt: "40 Feet High Cube Container",
-    caption: "40ft High Cube Volumetric Cargo Container (84 m³ capacity)",
+    alt: "40 Feet High Cube Cotton Bale Container (84 Cu.m)",
+    caption: "40ft High Cube Container engineered for cotton bales (84 m³ / 84 Cu.m capacity)",
     aspect: "16/10",
   },
   5: {
-    src: "/assets/containers/Dwarf Container.jpg",
+    src: "/assets/containers/SS Dwarf Container.jpeg",
     alt: "40 Feet Side Access Dwarf Container",
-    caption: "40' × 8.5' × 6.3' Wide-Body Dwarf Container with FRP Composite Flooring",
+    caption: "40' × 8.5' × 6.3' Stainless Steel & FRP Composite Dwarf Container",
     aspect: "16/10",
   },
   6: {
@@ -146,33 +146,33 @@ export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
     aspect: "16/10",
   },
   8: {
-    src: "/assets/containers/salt_container_inspection_03.jpeg",
+    src: "/assets/containers/Domestic Salt Containers.jpeg",
     alt: "40 Feet High Side Open Top Coiltainer",
-    caption: "40ft High Side Open Top Container with Steel Coil Cradle",
+    caption: "40ft High Side Open Top Container with Steel Coil Cradle & Bulk Salt Lining",
     aspect: "16/10",
   },
   9: {
-    src: "/assets/containers/40_spl_steel_drawing_detail_07.png",
+    src: "/assets/containers/40_spl_steel_drawing_elevation.png",
     alt: "40 Feet Universal Openable Top Container",
     caption: "40ft Universal Openable Top Container with Removable Roof Bows",
     aspect: "16/10",
   },
   10: {
-    src: "/assets/containers/salt_container_inspection_04.jpeg",
+    src: "/assets/containers/Spl Cont Salt n Steel cargoHD.jpeg",
     alt: "40 Feet Multi-Commodity Open Top Container",
     caption: "40ft Multi-Commodity Heavy Industrial Open Top Container",
     aspect: "16/10",
   },
   11: {
-    src: "/assets/containers/40' Dwarf Container Wooden log.png",
+    src: "/assets/containers/Yellow Timber Logistics Yard Montage.png",
     alt: "42 Feet Dwarf Open Top Container",
     caption: "42ft Low-Height Dwarf Open Top for Heavy Timber & Coil Logistics",
     aspect: "16/10",
   },
   12: {
-    src: "/assets/containers/salt_container_inspection_05.jpeg",
+    src: "/assets/containers/CJ DARCL42 feet contr.png",
     alt: "42 Feet HC Multi-Door Open Top Container",
-    caption: "42ft High Cube Multi-Door Open Top with 1,510 mm Side Access",
+    caption: "42ft High Cube Multi-Door Open Top with 1,510 mm Longitudinal Side Access",
     aspect: "16/10",
   },
   13: {
@@ -194,7 +194,7 @@ export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
     aspect: "16/10",
   },
   16: {
-    src: "/assets/containers/40HC Bike Carrying Container.jpeg",
+    src: "/assets/containers/Three-Tier Motorcycle Transport Container.png",
     alt: "CUBOID Parcel Container",
     caption: "CUBOID 12.5 m³ Modular Parcel Box for BLC Rail Wagons (5 MT Forklift Pockets)",
     aspect: "16/10",
