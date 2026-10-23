@@ -22,6 +22,7 @@ import {
   SheetDescription,
 } from "@/components/ui/sheet";
 import { SiteLink } from "./SiteLink";
+import { CONTAINER_MODEL_ASSETS } from "@/content/route-assets";
 
 export interface ContainerModelSpec {
   id: number;
@@ -675,6 +676,22 @@ export function ContainerCatalog() {
                   Nominal: {selectedModel.nominalSize}
                 </SheetDescription>
               </SheetHeader>
+
+              {/* Authentic Model Visual Story Image Banner */}
+              {CONTAINER_MODEL_ASSETS[selectedModel.id] && (
+                <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg border border-[#d9dfe6] bg-[#f1f4f8]">
+                  <img
+                    src={CONTAINER_MODEL_ASSETS[selectedModel.id].src}
+                    alt={CONTAINER_MODEL_ASSETS[selectedModel.id].alt}
+                    className="h-full w-full object-cover"
+                  />
+                  <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-3 text-xs text-white">
+                    <span className="font-bold">
+                      {CONTAINER_MODEL_ASSETS[selectedModel.id].caption}
+                    </span>
+                  </div>
+                </div>
+              )}
 
               {/* Exact Section 6.5 Spec Table */}
               <div>

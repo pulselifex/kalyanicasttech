@@ -67,16 +67,16 @@
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
 
-  /* Tilda-Inspired Industrial Design Tokens */
-  --color-tilda-navy-deep: #0e2a55;
-  --color-tilda-navy-medium: #143a75;
-  --color-tilda-blue-primary: #1b4b96;
-  --color-tilda-bg-soft: #f1f4f8;
-  --color-tilda-border: #d9dfe6;
-  --color-tilda-text-primary: #101820;
-  --color-tilda-text-secondary: #44505e;
-  --color-tilda-amber-text: #8a4b00;
-  --color-tilda-amber-bg: #fcf3e6;
+  /* KCT Corporate Industrial Design Tokens */
+  --color-kct-navy-deep: #0e2a55;
+  --color-kct-navy-medium: #143a75;
+  --color-kct-blue-primary: #1b4b96;
+  --color-kct-bg-soft: #f1f4f8;
+  --color-kct-border: #d9dfe6;
+  --color-kct-text-primary: #101820;
+  --color-kct-text-secondary: #44505e;
+  --color-kct-amber-text: #8a4b00;
+  --color-kct-amber-bg: #fcf3e6;
   --font-roboto: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
@@ -170,17 +170,17 @@
 }
 
 @utility hero-industrial {
-  background-color: var(--color-tilda-navy-deep);
+  background-color: var(--color-kct-navy-deep);
   color: #ffffff;
 }
 
 @utility section-soft {
-  background-color: var(--color-tilda-bg-soft);
+  background-color: var(--color-kct-bg-soft);
 }
 
 @utility card-industrial {
   background-color: #ffffff;
-  border: 1px solid var(--color-tilda-border);
+  border: 1px solid var(--color-kct-border);
   border-radius: 0.5rem;
   transition:
     border-color 0.15s ease,
@@ -188,8 +188,8 @@
 }
 
 @utility badge-amber {
-  background-color: var(--color-tilda-amber-bg);
-  color: var(--color-tilda-amber-text);
+  background-color: var(--color-kct-amber-bg);
+  color: var(--color-kct-amber-text);
   border: 1px solid rgba(138, 75, 0, 0.2);
 }
 

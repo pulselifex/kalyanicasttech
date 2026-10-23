@@ -31,7 +31,7 @@ const applicationCards = [
     copy: "20-foot and 40-foot general-purpose and high-cube dry containers built and tested to ISO 1496 Series-1 requirements.",
     link: "/products-applications/#standard-iso",
     linkText: "View Standard Containers",
-    img: "/assets/containers/DSC_1608.JPG.jpeg",
+    img: "/assets/containers/container-1.jpg",
   },
   {
     num: "02",
@@ -58,7 +58,7 @@ const applicationCards = [
     copy: "Container corner castings, locomotive bearing housings, adapters, brake blocks and coach buffer plungers cast in-house.",
     link: "/products-applications/#castings",
     linkText: "View Foundry & Castings",
-    img: "/assets/manufacturing/Container Boxing Process.jpg",
+    img: "/assets/castings/corner-castings-for-containers.png",
   },
 ];
 
@@ -69,34 +69,39 @@ const processSteps = [
   {
     num: 1,
     title: "CAD & Drawing Review",
+    tag: "3D CAD & FEA",
     caption:
       "3D structural modelling in AutoCAD and SolidWorks against cargo weight, loading method and rail clearances.",
-    src: "/assets/manufacturing/Container Boxing Process.jpg",
+    src: "/assets/containers/40_spl_steel_drawing_elevation.png",
   },
   {
     num: 2,
     title: "Foundry & Corner Castings",
+    tag: "IS 12117 Class A",
     caption:
-      "Induction melting at 2,000 kg and 1,000 kg, 10 TPH no-bake sand moulding, and 10-tonne heat treatment.",
-    src: "/assets/manufacturing/Container Welding Process after Boxing.jpg",
+      "Induction melting at 2,000 kg and 1,000 kg, 10 TPH no-bake sand moulding, and Lloyd's Register approved corner castings.",
+    src: "/assets/castings/corner-castings-for-containers.png",
   },
   {
     num: 3,
     title: "Sub-Assembly Jigs",
+    tag: "Precision Fit-Up",
     caption:
       "Dedicated fixtures for base underframes, side walls, end walls, roof panels and doors.",
-    src: "/assets/manufacturing/Container Production sed Internal View.jpg",
+    src: "/assets/manufacturing/Container Boxing Process.jpg",
   },
   {
     num: 4,
     title: "Automated & MIG Welding",
+    tag: "Certified MIG",
     caption:
       "Automatic panel seam welding and certified MIG welding across high-load container frames.",
-    src: "/assets/manufacturing/Container Internal Painting.jpg",
+    src: "/assets/manufacturing/Container Welding Process after Boxing.jpg",
   },
   {
     num: 5,
     title: "Shot Blasting & Painting",
+    tag: "Surface Protection",
     caption:
       "1,000 kg blasting facility and covered paint booth for surface preparation and protective coating.",
     src: "/assets/manufacturing/Contrs Coming Out from Paint Booth.jpg",
@@ -104,9 +109,10 @@ const processSteps = [
   {
     num: 6,
     title: "Load, Floor & Water Testing",
+    tag: "ISO 1496 Series-1",
     caption:
       "Physical testing on our ISO 1496 Series-1 rig for stacking loads, floor wheel loads and water tightness.",
-    src: "/assets/manufacturing/Container Final After Logo Designing.jpg",
+    src: "/assets/containers/salt_container_inspection_01.jpeg",
   },
 ];
 
@@ -337,13 +343,17 @@ export function HomePage() {
                 className="group flex flex-col overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-lg"
               >
                 {/* 16:10 photo */}
-                <div className="aspect-[16/10] w-full overflow-hidden bg-[#f1f4f8]">
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#f1f4f8]">
                   <img
                     src={card.img}
                     alt={card.title}
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
                   />
+                  <div className="absolute bottom-2 left-2 right-2 flex items-center justify-between rounded bg-black/65 px-2 py-1 text-[11px] font-semibold text-white backdrop-blur-xs">
+                    <span>KCT Class</span>
+                    <span className="text-white/80">{card.tag}</span>
+                  </div>
                 </div>
                 <div className="flex flex-1 flex-col justify-between p-5">
                   <div>
@@ -396,13 +406,19 @@ export function HomePage() {
                 key={step.num}
                 className="group relative overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm"
               >
-                <div className="aspect-[16/9] overflow-hidden">
+                <div className="relative aspect-[16/9] overflow-hidden bg-[#f1f4f8]">
                   <img
                     src={step.src}
                     alt={step.title}
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
                   />
+                  <div className="absolute top-2.5 left-2.5 rounded bg-[#0e2a55]/90 px-2 py-0.5 font-mono text-[10px] font-bold tracking-wider text-white backdrop-blur-sm">
+                    STAGE 0{step.num}
+                  </div>
+                  <div className="absolute bottom-2.5 right-2.5 rounded bg-black/70 px-2 py-0.5 text-[10px] font-medium text-white/90 backdrop-blur-xs">
+                    {step.tag}
+                  </div>
                 </div>
                 <div className="p-5">
                   <div className="flex items-center gap-2">
