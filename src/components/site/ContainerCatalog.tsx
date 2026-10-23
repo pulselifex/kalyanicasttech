@@ -616,6 +616,11 @@ export function ContainerCatalog() {
                     <span className="block text-[10px] font-medium text-[#44505e]">
                       {model.categoryLabel}
                     </span>
+                    {model.id === 4 && (
+                      <span className="mt-0.5 inline-block rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-900">
+                        84 m³ (84 Cu.m) Cotton Bale Capacity
+                      </span>
+                    )}
                   </td>
                   <td className="py-4 px-3 font-mono text-[#44505e]">{model.nominalSize}</td>
                   <td className="py-4 px-3 font-mono text-[11px] text-[#44505e]">
@@ -627,6 +632,9 @@ export function ContainerCatalog() {
                   <td className="py-4 px-3 font-mono text-[11px] text-[#101820]">
                     <span className="font-bold">{model.grossWeight.split(" / ")[0]}</span> /{" "}
                     {model.tareWeight.split(" / ")[0]}
+                    <span className="block text-[10px] font-semibold text-[#1b4b96]">
+                      Payload: {model.maxPayload.split(" (")[0]}
+                    </span>
                   </td>
                   <td className="py-4 px-3 text-[11px] text-[#44505e]">
                     <span className="block font-semibold text-emerald-700">7,260 kg floor</span>
