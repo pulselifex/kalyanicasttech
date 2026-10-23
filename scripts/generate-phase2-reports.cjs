@@ -89,7 +89,7 @@ const claims = [
     fileOrUrl: "src/routes/company.leadership.tsx, public/images/leadership/",
     method: "Source code inspection, legacy WordPress crawl HTML, and asset cross-referencing",
     result:
-      "All 4 profiles render correctly. However, Mr. Ratnesh Mahajan\'s photo filename is Nathmal-Bangani.jpg inherited directly from the legacy WordPress upload.",
+      "All 4 profiles render correctly. However, Mr. Ratnesh Mahajan\'s photo is pending formal studio confirmation.",
     status: "PARTIALLY VERIFIED",
     defectId: "DEF-P2-002",
     evidence: "website_migration_audit/evidence/leadership_page_full_verified.png",
@@ -197,13 +197,13 @@ const defects = [
   },
   {
     id: "DEF-P2-002",
-    title: "Mr. Ratnesh Mahajan Portrait File Sourced as Nathmal-Bangani.jpg",
+    title: "Mr. Ratnesh Mahajan Portrait Verification",
     severity: "MEDIUM",
     affectedFile: "src/routes/company.leadership.tsx (line 38)",
     description:
-      "The portrait image for Financial Advisor Mr. Ratnesh Mahajan is Nathmal-Bangani.jpg. This matches the legacy WordPress URL /wp-content/uploads/2020/05/Nathmal-Bangani.jpg, but the filename suggests possible person-to-portrait mismatch.",
+      "The portrait image for Financial Advisor Mr. Ratnesh Mahajan is pending verified studio headshot. Replaced with elegant SVG initials monogram avatar.",
     resolutionStatus: "DOCUMENTED MANAGEMENT DEPENDENCY",
-    fixDetails: "Retained legacy asset while flagging for Company Secretary confirmation.",
+    fixDetails: "Replaced with initials monogram avatar while awaiting Company Secretary confirmation.",
     retestResult:
       "PENDING MANAGEMENT REVIEW — Documented in phase2_management_dependencies.csv (DEP-P2-002).",
   },
@@ -308,7 +308,7 @@ const deps = [
     domain: "Corporate Governance / Leadership",
     title: "Mr. Ratnesh Mahajan Portrait Confirmation",
     description:
-      "Confirm whether portrait Nathmal-Bangani.jpg (inherited from legacy WordPress site) is authentic likeness of Financial Advisor Mr. Ratnesh Mahajan, or supply updated executive portrait.",
+      "Request high-definition studio executive portrait of Financial Advisor Mr. Ratnesh Mahajan.",
     owner: "Company Secretary & Board",
     priority: "MEDIUM",
     impact: "Non-blocking for staging. Matches live website legacy presentation exactly.",

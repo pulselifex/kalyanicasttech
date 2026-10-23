@@ -84,11 +84,16 @@ Key achievements locked in this release:
 | Subject / Entity | Required Role / Authority | Bound File Path | Resolution | File Size | Match Status |
 |---|---|---|---|---|---|
 | **Shri Naresh Kumar** | Chairman & Managing Director (CMD) | `public/images/leadership/Naresh-Kumar.jpg` | 1067 × 1600 | 102 KB | **Verified High Definition** (Bound to `Naresh Sir.jpeg`) |
-| **Shri Naresh Kumar with Hon. Minister** | National Launch with Ministry of Railways | `public/assets/leadership/NK & Rly Minister.jpg` | 5525 × 3907 | 386 KB | **Verified Ultra-HD** (Bound to `NK & Rly Minister.jpg`) |
+| **Mrs. Jayashree Kumar** | Whole-Time Director | *Initials Monogram Avatar (JK)* | Vector | N/A | *Interim Monogram* (Formal studio headshot requested in Table 4) |
 | **Mr. Devender Kumar Yadav** | Non-Executive Director & Legal Advisor | `public/images/leadership/Devender-Kumar.jpg` | 300 × 400 | 68 KB | **Verified Match** (Bound to `Devender-Kumar.jpg`) |
+| **Mr. Kumar Sharat Chandra** | Independent Director | *Initials Monogram Avatar (KC)* | Vector | N/A | *Interim Monogram* (Formal studio headshot requested in Table 4) |
+| **Mr. Sanjeev Negi** | Independent Director | *Initials Monogram Avatar (SN)* | Vector | N/A | *Interim Monogram* (Formal studio headshot requested in Table 4) |
+| **Mr. Amit Kumar** | Chief Financial Officer (CFO) | *Initials Monogram Avatar (AK)* | Vector | N/A | *Interim Monogram* (Formal studio headshot requested in Table 4) |
+| **Mr. Pankaj Kumar** | Company Secretary & Compliance Officer | *Initials Monogram Avatar (PK)* | Vector | N/A | *Interim Monogram* (Formal studio headshot requested in Table 4) |
 | **Mr. Javed Aslam** | Promoter & Infrastructure Advisor | `public/images/leadership/Javed-Aslam.jpg` | 992 × 1327 | 102 KB | **Verified High Definition** (Bound to `Javed Aslam.jpg`) |
+| **Mr. Ratnesh Mahajan** | Financial Advisor | *Initials Monogram Avatar (RM)* | Vector | N/A | *Interim Monogram* (Formal studio headshot requested in Table 4) |
+| **Shri Naresh Kumar with Hon. Minister** | National Launch with Ministry of Railways | `public/assets/leadership/NK & Rly Minister.jpg` | 5525 × 3907 | 386 KB | **Verified Ultra-HD** (Bound to `NK & Rly Minister.jpg`) |
 | **KCT Manufacturing Workforce** | Engineering & Fabrication Personnel | `public/assets/company/Kalyani Team.JPG` | 8192 × 5464 | 390 KB | **Verified Ultra-HD** (Bound to `Kalyani Team.JPG`) |
-| **Mr. Nathmal Bangani** | Director | `public/images/leadership/Nathmal-Bangani.jpg` | 200 × 200 | 15 KB | *Functional Match* (Existing corporate scan; HD studio portrait requested in Table 4) |
 | **IRS Certificate of Capacity** | Report DLH21X014 · 1,000 containers/yr capacity | `public/documents/approvals/Certificate-of-Capacity-1.jpg` | 1664 × 2342 | 215 KB | **Verified Authentic Scan** |
 | **IRS Competent Manufacturer** | ISO 1496:2013 & CSC 1972 container fabrication | `public/documents/approvals/Competent-Manufacturer-1.jpg` | 1664 × 2342 | 207 KB | **Verified Authentic Scan** |
 | **Lloyd's Register EMEA Approval** | Approval LR2489004WA for corner fittings | `public/documents/approvals/Foundry-Approval-from-LR-1.jpg` | 1654 × 2339 | 140 KB | **Verified Authentic Scan** |
@@ -105,7 +110,7 @@ Key achievements locked in this release:
 | **P2** | Quality Testing Laboratory (`/manufacturing/testing-quality`) | **Metallurgical & Chemical NDT Laboratory Bench**<br>Photograph of Rewari metallurgical laboratory bench showing optical emission spectrograph, 40-tonne UTM, or ultrasonic flaw detection testing. | `Metallurgical_Testing_Lab_UTM_Spectrograph.jpg` | Official Lloyd's Register EMEA Class A Foundry certificate scan: `Foundry-Approval-from-LR-1.jpg` |
 | **P3** | Container Catalogue (`Model 6` / `Model 7` / `Model 13`) | **Open-Top Coiltainer with Heavy Steel Coil Loaded**<br>Photograph of open-top coiltainer showing large hot-rolled steel coils seated securely in the internal contoured cradle on rail or chassis. | `Open_Top_Coiltainer_With_Steel_Coils.jpg` | Genuine exterior heavy coiltainer photograph: `Spl Cont Salt n Steel cargoHD.jpeg` (6048 × 4032) |
 | **P4** | Container Catalogue (`Model 16` — CUBOID) | **Physical CUBOID Parcel Unit on Forklift or BLC Wagon**<br>Actual photograph of physical manufactured CUBOID unit being hoisted by 5 MT forklift pockets or stacked 6-per-wagon on a BLC flat wagon. | `CUBOID_Physical_Unit_Forklift_Handling.jpg` | High-definition 3-tier automotive & parcel transport photograph: `Three-Tier Motorcycle Transport Container.png` (1983 × 793) |
-| **P5** | Board & Management (`/company/leadership`) | **Mr. Nathmal Bangani HD Portrait**<br>Professional executive studio headshot of Director Mr. Nathmal Bangani (min. 800 × 1000px, neutral or transparent background). | `Nathmal_Bangani_Executive_Portrait.jpg` | Existing verified corporate archive portrait (200 × 200px) |
+| **P5** | Board & Management (`/company/leadership`) | **Executive Studio Headshots for KCT Officers**<br>Professional executive studio headshots (min. 800 × 1000px, neutral or transparent background) for officers currently rendered via monogram avatars: Mrs. Jayashree Kumar, Mr. Kumar Sharat Chandra, Mr. Sanjeev Negi, Mr. Amit Kumar, Mr. Pankaj Kumar, and Mr. Ratnesh Mahajan. | `KCT_Leadership_[Officer_Name].jpg` | Premium SVG initials typography monogram cards with dark blue blueprint styling |
 
 ---
 **Verification Sign-Off:**

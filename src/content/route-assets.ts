@@ -230,12 +230,6 @@ export const LEADERSHIP_ASSETS = {
     caption: "Mr. Javed Aslam, Promoter & Infrastructure Advisory.",
     aspect: "4/5",
   },
-  nathmalBangani: {
-    src: "/images/leadership/Nathmal-Bangani.jpg",
-    alt: "Mr. Nathmal Bangani, Director",
-    caption: "Mr. Nathmal Bangani, Director.",
-    aspect: "4/5",
-  },
   team: {
     src: "/assets/company/Kalyani Team.JPG",
     alt: "Kalyani Cast Tech Engineering and Manufacturing Workforce",
