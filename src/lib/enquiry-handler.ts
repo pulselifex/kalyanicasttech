@@ -1,21 +1,25 @@
 import { SITE_CONFIG } from "@/content/site-config";
 
 export interface EnquiryPayload {
-  kind: "general" | "A" | "B";
+  kind?: "general" | "A" | "B" | "unified";
+  enquiryType?: string;
+  category?: string;
   company: string;
   contact: string;
   email: string;
   phone?: string;
-  category?: string;
   product?: string;
   cargo?: string;
   dims?: string;
   qty?: string;
   date?: string;
   route?: string;
+  originDestination?: string;
   volume?: string;
+  volumeFrequency?: string;
   mode?: string;
   details?: string;
+  notes?: string;
   consent: boolean;
   timestamp?: string;
 }
@@ -220,20 +224,23 @@ export async function handleEnquirySubmission(
 
   // 6. Normalization & Server-side Validation
   const errors: Record<string, string> = {};
-  const kind = payload.kind;
-  if (!kind || !["general", "A", "B"].includes(kind)) {
-    errors["kind"] = "Valid enquiry kind ('general', 'A', or 'B') is required.";
+  const kind = payload.kind ?? "unified";
+  if (!["general", "A", "B", "unified"].includes(kind)) {
+    errors["kind"] = "Valid enquiry kind ('general', 'A', 'B', or 'unified') is required.";
   }
 
+  const category = sanitizeHeaderString(payload.enquiryType || payload.category);
   const contact = sanitizeHeaderString(payload.contact).slice(0, 100);
   const company = sanitizeHeaderString(payload.company).slice(0, 150);
   const email = sanitizeHeaderString(payload.email).slice(0, 120);
   const phone = sanitizeHeaderString(payload.phone).slice(0, 50);
-  const details = String(payload.details ?? "")
+  const cargo = sanitizeHeaderString(payload.cargo || payload.product).slice(0, 200);
+  const route = sanitizeHeaderString(payload.originDestination || payload.route).slice(0, 300);
+  const details = String(payload.notes || payload.details || "")
     .trim()
     .slice(0, 5000);
 
-  if (!contact) errors["contact"] = "Contact person is required.";
+  if (!contact) errors["contact"] = "Contact person and designation is required.";
   if (!company) errors["company"] = "Company name is required.";
   if (!email) {
     errors["email"] = "Business email is required.";
@@ -241,26 +248,35 @@ export async function handleEnquirySubmission(
     errors["email"] = "Enter a valid email address.";
   }
 
-  if (kind === "general" && !details) {
-    errors["details"] = "Message text is required for general enquiries.";
-  }
-
-  if (kind === "A") {
-    if (!sanitizeHeaderString(payload.category))
-      errors["category"] = "Enquiry category is required.";
-    if (!sanitizeHeaderString(payload.product))
-      errors["product"] = "Product or model name is required.";
+  if (kind === "unified") {
+    // Section 11 10-Field Form Validation
+    if (!category) {
+      errors["enquiryType"] = "Enquiry type is required.";
+    }
+    if (!phone) {
+      errors["phone"] = "Telephone number with country code is required.";
+    }
+    if (!cargo) {
+      errors["cargo"] = "Cargo type, container model or casting part is required.";
+    }
+    // Dynamic requirement: Shivlakha Cargo Movement Evaluation requires Origin and destination
+    if (category === "Shivlakha Cargo Movement Evaluation" && !route) {
+      errors["originDestination"] = "Origin and destination is required for cargo movement evaluations.";
+    }
+  } else if (kind === "general") {
+    if (!details) {
+      errors["details"] = "Message text is required for general enquiries.";
+    }
+  } else if (kind === "A") {
+    if (!category) errors["category"] = "Enquiry category is required.";
+    if (!cargo) errors["product"] = "Product or model name is required.";
     if (!sanitizeHeaderString(payload.cargo)) errors["cargo"] = "Cargo type is required.";
     if (!sanitizeHeaderString(payload.qty)) errors["qty"] = "Quantity is required.";
     if (!phone) errors["phone"] = "Telephone is required for technical container enquiries.";
-  }
-
-  if (kind === "B") {
-    if (!sanitizeHeaderString(payload.category))
-      errors["category"] = "Enquiry category is required.";
-    if (!sanitizeHeaderString(payload.cargo)) errors["cargo"] = "Cargo type is required.";
-    if (!sanitizeHeaderString(payload.route))
-      errors["route"] = "Origin and destination are required.";
+  } else if (kind === "B") {
+    if (!category) errors["category"] = "Enquiry category is required.";
+    if (!cargo) errors["cargo"] = "Cargo type is required.";
+    if (!route) errors["route"] = "Origin and destination are required.";
     if (!sanitizeHeaderString(payload.volume))
       errors["volume"] = "Volume and frequency are required.";
     if (!phone) errors["phone"] = "Telephone is required for cargo logistics assessments.";
@@ -307,15 +323,18 @@ export async function handleEnquirySubmission(
         body: JSON.stringify({
           from: "Kalyani Cast Tech Enquiries <enquiries@kalyanicasttech.com>",
           to: recipientEmail,
-          subject: `[KCT Enquiry #${enquiryId}] ${kind === "A" ? "Container Enquiry" : kind === "B" ? "Logistics Enquiry" : "General Enquiry"} - ${company}`,
+          subject: `[KCT Enquiry #${enquiryId}] ${category || (kind === "A" ? "Container Enquiry" : kind === "B" ? "Logistics Enquiry" : "General Enquiry")} - ${company}`,
           text: `New enquiry received:
 Reference ID: ${enquiryId}
-Kind: ${kind}
+Enquiry Type / Category: ${category || kind}
 Company: ${company}
-Contact: ${contact}
+Contact & Designation: ${contact}
 Email: ${email}
 Phone: ${phone || "N/A"}
-Details: ${details || "N/A"}`,
+Cargo / Model: ${cargo || "N/A"}
+Origin & Destination: ${route || "N/A"}
+Volume & Frequency: ${sanitizeHeaderString(payload.volumeFrequency || payload.volume) || "N/A"}
+Technical Notes: ${details || "N/A"}`,
         }),
       });
 

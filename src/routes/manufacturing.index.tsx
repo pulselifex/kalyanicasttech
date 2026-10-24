@@ -2,19 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
 import { Button } from "@/components/ui/button";
-import {
-  Factory,
-  Wrench,
-  Flame,
-  Layers,
-  Paintbrush,
-  CheckCircle2,
-  ArrowRight,
-  ShieldCheck,
-  Cpu,
-  Cog,
-  FileCheck,
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export const Route = createFileRoute("/manufacturing/")({
   head: () => pageHead("/manufacturing"),
@@ -23,47 +11,54 @@ export const Route = createFileRoute("/manufacturing/")({
 
 const equipmentGroups = [
   {
-    title: "Automatic Welding & Sub-Assembly Jigs",
-    badge: "Container Fabrication Lines",
-    desc: "Automatic panel seam welding machines for side-wall, end-wall and roof corrugations; certified MIG welding stations across high-load container underframes; dedicated hydraulic jigs and fixtures for sub-assemblies and final boxing.",
-    icon: Wrench,
-    photo: "/assets/manufacturing/Container Welding Process after Boxing.jpg",
+    title: "Container Fabrication Jig Line",
+    badge: "Rewari Shed 2",
+    spec: "Rewari Works Shed 2 · Hydraulic Sub-Assembly Jig Line for Base Underframes & Walls",
+    desc: "Dedicated hydraulic fixtures for base underframes, side walls, end walls, roof panels and doors, ensuring millimetre fit-up tolerances (+0/-5 mm).",
+    photo: "/assets/manufacturing/Industrial Container Boxing Process.png",
   },
   {
-    title: "In-House Corner Castings & FRP Flooring",
-    badge: "In-House Components",
-    desc: "In-house production of standard ISO 1161 corner castings and modified 242 × 115 × 178 mm dwarf fittings; custom variable-thickness FRP composite flooring sheets saving ~400 kg tare weight versus timber.",
-    icon: Cog,
-    photo: "/assets/manufacturing/Container Boxing Process.jpg",
+    title: "Automatic Panel Seam & MIG Welding",
+    badge: "Rewari Shed 3",
+    spec: "Rewari Works Shed 3 · Automatic Corrugation Seam & Certified MIG Welding Stations",
+    desc: "Automatic panel seam welding machines for side-wall, end-wall and roof corrugations; certified MIG welding stations across high-load container underframes.",
+    photo: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
+  },
+  {
+    title: "2,000 kg & 1,000 kg Induction Furnaces",
+    badge: "Foundry Melting Shop",
+    spec: "Rewari Foundry Shed 1 · 2,000 kg & 1,000 kg Medium-Frequency Induction Furnaces",
+    desc: "Dual medium-frequency induction melting furnaces delivering high metallurgical purity for structural cast steel, SG iron, and graded grey cast iron from 20 kg to 2,000 kg single pours.",
+    photo: "/assets/manufacturing/Steel Fabrication Hall in Action.png",
+  },
+  {
+    title: "In-House Corner Castings & Pattern Shop",
+    badge: "Foundry Range",
+    spec: "Rewari Foundry · ISO 1161 & Dwarf Corner Castings (Lloyd's Register Approved)",
+    desc: "In-house casting of standard ISO 1161 container corner fittings and modified 242 × 115 × 178 mm dwarf fittings, certified by Lloyd's Register under LR Rules for Materials.",
+    photo: "/assets/castings/corner-castings-for-containers.png",
   },
   {
     title: "1,000 kg Shot Blasting & Covered Paint Booth",
     badge: "Surface Preparation",
+    spec: "Rewari Works Shed 4 · 1,000 kg Shot Blasting & Enclosed Spray Painting Booth",
     desc: "Full grit/shot blasting facility for SA 2.5 surface cleanliness; covered environmental paint booth for zinc-rich primer and polyurethane top coat applications with DFT verification.",
-    icon: Paintbrush,
     photo: "/assets/manufacturing/Contrs Coming Out from Paint Booth.jpg",
-  },
-  {
-    title: "2,000 kg & 1,000 kg Induction Furnaces",
-    badge: "Class A Ferrous Foundry",
-    desc: "Dual medium-frequency induction melting furnaces delivering high metallurgical purity for structural cast steel, SG iron (ductile iron), and graded grey cast iron from 20 kg to 2,000 kg single pours.",
-    icon: Flame,
-    photo: "/assets/manufacturing/Container Production sed Internal View.jpg",
-  },
-  {
-    title: "10 TPH No-Bake Sand Plant & Reclamation",
-    badge: "Moulding Lines",
-    desc: "Continuous 10 tonnes-per-hour resin-bonded sand mixer; jolt-squeeze and compaction moulding lines; mechanical knock-out, screening, fluidised bed cooling and sand reclamation plant.",
-    icon: Layers,
-    photo: "/assets/manufacturing/Container Internal Painting.jpg",
   },
   {
     title: "10-Tonne Heat Treatment Furnace",
     badge: "Metallurgical Quality",
+    spec: "Rewari Metallurgy Shop · 10-Tonne Computerized Annealing & Normalizing Furnace",
     desc: "Computerised 10-tonne annealing and normalising furnace with continuous multi-point temperature data logging and agitated water quenching for stress-relieving heavy rail castings.",
-    icon: Factory,
-    photo: "/assets/manufacturing/Container Final After Logo Designing.jpg",
+    photo: "/assets/manufacturing/Precision Metal Fabrication Machines.png",
   },
+];
+
+const rewariMetrics = [
+  { value: "5 Acres", label: "Land Area", sub: "Industrial manufacturing plant at Rewari" },
+  { value: ">6,000 sq.m", label: "Covered Workshop", sub: "Across 4 fabrication & painting sheds" },
+  { value: "6,000 / Year", label: "Installed Capacity", sub: "Containers per year annual capacity" },
+  { value: "20 kg – 2,000 kg", label: "Class A Castings", sub: "Single pour ferrous casting range" },
 ];
 
 const orderSteps = [
@@ -143,7 +138,7 @@ function ManufacturingPage() {
               variant="outline"
               className="h-11 rounded-md border-white/30 bg-white/10 px-6 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
             >
-              <SiteLink to="/manufacturing/testing-quality">Quality &amp; Testing Rig</SiteLink>
+              <SiteLink to="/engineering-quality">Quality &amp; Testing Rig</SiteLink>
             </Button>
           </div>
         </div>
@@ -151,7 +146,32 @@ function ManufacturingPage() {
 
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         {/* ============================================================ */}
-        {/* Shop-Floor Equipment Cards (Section 4.1 & 4.2)               */}
+        {/* Rewari Works Core Manufacturing Metrics Stat Strip           */}
+        {/* ============================================================ */}
+        <div className="mt-10 overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm">
+          <div className="border-b border-[#d9dfe6] bg-[#0e2a55] px-6 py-3 text-xs font-mono text-white/90 flex items-center justify-between">
+            <span>Rewari Works Production Scale &middot; Haryana Plant</span>
+            <span className="text-emerald-400 font-bold">Operational Baseline</span>
+          </div>
+          <div className="grid grid-cols-2 divide-x divide-y sm:divide-y-0 sm:grid-cols-4 divide-[#d9dfe6]">
+            {rewariMetrics.map((m) => (
+              <div key={m.label} className="p-5 flex flex-col justify-between">
+                <span className="font-display text-2xl font-extrabold text-[#0e2a55] sm:text-3xl">
+                  {m.value}
+                </span>
+                <div className="mt-1">
+                  <span className="block text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
+                    {m.label}
+                  </span>
+                  <span className="mt-0.5 block text-[11px] text-[#44505e]">{m.sub}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* ============================================================ */}
+        {/* Shop-Floor Equipment Cards (3:2 Large Feature Visuals)        */}
         {/* ============================================================ */}
         <div id="equipment" className="mt-14 scroll-mt-28">
           <div className="mb-8">
@@ -166,35 +186,35 @@ function ManufacturingPage() {
           </div>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {equipmentGroups.map((eq, idx) => {
-              const Icon = eq.icon;
-              return (
-                <div
-                  key={idx}
-                  className="flex flex-col justify-between overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-lg"
-                >
-                  <div>
-                    <div className="aspect-[16/10] overflow-hidden bg-slate-100">
-                      <img
-                        src={eq.photo}
-                        alt={eq.title}
-                        className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
-                        loading="lazy"
-                      />
-                    </div>
-                    <div className="p-6">
-                      <span className="rounded bg-[#f1f4f8] px-2.5 py-0.5 font-mono text-[10px] font-bold text-[#1b4b96]">
-                        {eq.badge}
-                      </span>
-                      <h3 className="mt-3 font-display text-base font-bold text-[#101820]">
-                        {eq.title}
-                      </h3>
-                      <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{eq.desc}</p>
-                    </div>
+            {equipmentGroups.map((eq, idx) => (
+              <div
+                key={idx}
+                className="flex flex-col justify-between overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-lg"
+              >
+                <div>
+                  <div className="aspect-[3/2] overflow-hidden bg-slate-100">
+                    <img
+                      src={eq.photo}
+                      alt={eq.title}
+                      className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-3.5 py-2 text-[10px] font-mono font-medium text-white/90">
+                    {eq.spec}
+                  </div>
+                  <div className="p-5">
+                    <span className="font-mono text-xs font-bold text-[#1b4b96]">
+                      {eq.badge}
+                    </span>
+                    <h3 className="mt-1 font-display text-base font-bold text-[#101820]">
+                      {eq.title}
+                    </h3>
+                    <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{eq.desc}</p>
                   </div>
                 </div>
-              );
-            })}
+              </div>
+            ))}
           </div>
         </div>
 
@@ -238,14 +258,14 @@ function ManufacturingPage() {
               asChild
               className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
             >
-              <SiteLink to="/business-enquiry">Submit Technical Requirements &rarr;</SiteLink>
+              <SiteLink to="/contact#enquiry-form">Submit Technical Requirements &rarr;</SiteLink>
             </Button>
             <Button
               asChild
               variant="outline"
               className="h-11 rounded-md border-[#d9dfe6] px-6 text-sm font-semibold text-[#101820]"
             >
-              <SiteLink to="/containers-solutions">View 16 Published Models</SiteLink>
+              <SiteLink to="/products-applications">View 16 Published Models</SiteLink>
             </Button>
           </div>
         </div>

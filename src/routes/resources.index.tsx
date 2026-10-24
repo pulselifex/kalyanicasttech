@@ -25,9 +25,9 @@ const brochuresAndCerts = [
   {
     title: "ISO 9001:2015 Quality Management System Certificate",
     scope: "Design, manufacture and supply of freight containers and ferrous castings.",
-    type: "PDF Document",
+    type: "Certificate Document",
     fileSize: "Official Quality Certificate",
-    url: "/resources/quality-certifications",
+    url: "/documents/approvals/7.1.jpg",
     badge: "Quality Management",
   },
   {
@@ -61,9 +61,9 @@ const brochuresAndCerts = [
     title: "IS 12117:1996 (Reaffirmed 2007) Class A Ferrous Foundry",
     scope:
       "Bureau of Indian Standards Class A Ferrous Foundry compliance for steel, SG iron and graded iron castings.",
-    type: "PDF Document",
+    type: "Certificate Document",
     fileSize: "Class A Foundry",
-    url: "/resources/quality-certifications",
+    url: "/documents/approvals/Picture1.jpg",
     badge: "BIS Foundry Standard",
   },
   {
@@ -135,7 +135,7 @@ export function ResourcesPage() {
           </div>
 
           <h1 className="mt-6 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Technical Documents &amp; Resources
+            Resources
           </h1>
 
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
@@ -153,7 +153,7 @@ export function ResourcesPage() {
         <div className="mt-12 flex flex-wrap gap-2 border-b border-[#d9dfe6] pb-4">
           <button
             onClick={() => setActiveTab("datasheets")}
-            className={`rounded-lg px-5 py-3 text-sm font-bold transition-all ${
+            className={`rounded-none px-5 py-3 text-sm font-bold transition-all ${
               activeTab === "datasheets"
                 ? "bg-[#0e2a55] text-white shadow"
                 : "bg-white text-[#44505e] border border-[#d9dfe6] hover:bg-[#f1f4f8]"
@@ -163,7 +163,7 @@ export function ResourcesPage() {
           </button>
           <button
             onClick={() => setActiveTab("certs")}
-            className={`rounded-lg px-5 py-3 text-sm font-bold transition-all ${
+            className={`rounded-none px-5 py-3 text-sm font-bold transition-all ${
               activeTab === "certs"
                 ? "bg-[#0e2a55] text-white shadow"
                 : "bg-white text-[#44505e] border border-[#d9dfe6] hover:bg-[#f1f4f8]"
@@ -173,7 +173,7 @@ export function ResourcesPage() {
           </button>
           <button
             onClick={() => setActiveTab("press")}
-            className={`rounded-lg px-5 py-3 text-sm font-bold transition-all ${
+            className={`rounded-none px-5 py-3 text-sm font-bold transition-all ${
               activeTab === "press"
                 ? "bg-[#0e2a55] text-white shadow"
                 : "bg-white text-[#44505e] border border-[#d9dfe6] hover:bg-[#f1f4f8]"
@@ -188,7 +188,7 @@ export function ResourcesPage() {
         {/* ============================================================ */}
         {activeTab === "datasheets" && (
           <div className="mt-8 space-y-6">
-            <div className="rounded-xl border border-[#d9dfe6] bg-white p-6 shadow-sm">
+            <div className="border border-[#d9dfe6] bg-white p-6">
               <p className="eyebrow text-[#1b4b96]">Section 9.1 &middot; Published Models</p>
               <h2 className="mt-1 font-display text-2xl font-bold text-[#101820]">
                 16 Published Container Engineering Data Sheets
@@ -204,14 +204,14 @@ export function ResourcesPage() {
               {CONTAINER_MODELS.map((model) => (
                 <div
                   key={model.id}
-                  className="flex flex-col justify-between rounded-xl border border-[#d9dfe6] bg-white p-5 shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md"
+                  className="flex flex-col justify-between border border-[#d9dfe6] bg-white p-5 transition-all hover:border-[#1b4b96]"
                 >
                   <div>
                     <div className="flex items-center justify-between">
                       <span className="font-mono text-xs font-bold text-[#1b4b96]">
                         Model #{model.id}
                       </span>
-                      <span className="rounded bg-[#f1f4f8] px-2 py-0.5 text-[10px] font-semibold text-[#44505e]">
+                      <span className="border border-border bg-[#f1f4f8] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#44505e]">
                         {model.categoryLabel}
                       </span>
                     </div>
@@ -231,9 +231,9 @@ export function ResourcesPage() {
                     <Button
                       asChild
                       size="sm"
-                      className="w-full rounded-md bg-[#1b4b96] text-xs font-semibold text-white hover:bg-[#143a75]"
+                      className="w-full rounded-none bg-[#1b4b96] text-xs font-semibold text-white hover:bg-[#143a75]"
                     >
-                      <SiteLink to={`/containers-solutions`}>Open Specification &rarr;</SiteLink>
+                      <SiteLink to="/products-applications">Open Specification &rarr;</SiteLink>
                     </Button>
                   </div>
                 </div>
@@ -247,7 +247,7 @@ export function ResourcesPage() {
         {/* ============================================================ */}
         {activeTab === "certs" && (
           <div className="mt-8 space-y-6">
-            <div className="rounded-xl border border-[#d9dfe6] bg-white p-6 shadow-sm">
+            <div className="border border-[#d9dfe6] bg-white p-6">
               <p className="eyebrow text-[#1b4b96]">
                 Section 9.2 &middot; Classification &amp; Standards
               </p>
@@ -264,11 +264,11 @@ export function ResourcesPage() {
               {brochuresAndCerts.map((doc, idx) => (
                 <div
                   key={idx}
-                  className="flex flex-col justify-between rounded-xl border border-[#d9dfe6] bg-white p-6 shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md"
+                  className="flex flex-col justify-between border border-[#d9dfe6] bg-white p-6 transition-all hover:border-[#1b4b96]"
                 >
                   <div>
                     <div className="flex items-center justify-between">
-                      <span className="rounded-full bg-[#ebf3fe] px-3 py-1 font-mono text-[10px] font-bold text-[#1b4b96]">
+                      <span className="border border-border bg-[#ebf3fe] px-3 py-1 font-mono text-[10px] font-bold text-[#1b4b96]">
                         {doc.badge}
                       </span>
                       <Award className="h-5 w-5 text-[#1b4b96]" />
@@ -287,7 +287,7 @@ export function ResourcesPage() {
                       asChild
                       size="sm"
                       variant="outline"
-                      className="rounded-md border-[#d9dfe6] text-xs font-semibold text-[#1b4b96] hover:border-[#1b4b96] hover:bg-[#1b4b96] hover:text-white"
+                      className="rounded-none border-[#d9dfe6] text-xs font-semibold text-[#1b4b96] hover:border-[#1b4b96] hover:bg-[#1b4b96] hover:text-white"
                     >
                       <SiteLink to="/resources/quality-certifications">
                         View Certificate &rarr;
@@ -305,7 +305,7 @@ export function ResourcesPage() {
         {/* ============================================================ */}
         {activeTab === "press" && (
           <div className="mt-8 space-y-6">
-            <div className="rounded-xl border border-[#d9dfe6] bg-white p-6 shadow-sm">
+            <div className="border border-[#d9dfe6] bg-white p-6">
               <p className="eyebrow text-[#1b4b96]">
                 Section 9.3 &middot; Published Media Reprints
               </p>
@@ -323,7 +323,7 @@ export function ResourcesPage() {
               {pressArticles.map((art, idx) => (
                 <div
                   key={idx}
-                  className="rounded-xl border border-[#d9dfe6] bg-white p-6 shadow-sm transition-all hover:border-[#1b4b96]"
+                  className="border border-[#d9dfe6] bg-white p-6 transition-all hover:border-[#1b4b96]"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="flex items-center gap-2">
@@ -331,7 +331,7 @@ export function ResourcesPage() {
                       <span className="font-bold text-xs text-[#101820]">{art.source}</span>
                     </div>
                     <div className="flex items-center gap-3">
-                      <span className="rounded bg-[#f1f4f8] px-2.5 py-0.5 text-[10px] font-semibold text-[#1b4b96]">
+                      <span className="border border-border bg-[#f1f4f8] px-2.5 py-0.5 font-mono text-[10px] font-semibold text-[#1b4b96]">
                         {art.focus}
                       </span>
                       <span className="font-mono text-xs text-[#44505e]">{art.date}</span>

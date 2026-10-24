@@ -2,7 +2,7 @@ import { SiteLink } from "./SiteLink";
 
 const components = [
   {
-    name: "Container Manufacturing (Shivlakha)",
+    name: "Container Manufacturing",
     status: "Operational",
     color: "emerald" as const,
     copy: "Container fabrication is active at Shivlakha alongside our Rewari works.",
@@ -17,14 +17,14 @@ const components = [
   },
   {
     name: "Railway Wagon Manufacturing",
-    status: "Under Development · Target Q4 FY 2026-27",
+    status: "Under Development — Target Q4 FY 2026-27",
     color: "amber" as const,
     copy: "Rolling-stock fabrication is under development and is not yet taking commercial production orders.",
     to: "/shivlakha-rail-logistics",
   },
   {
     name: "Inland Container Depot (ICD)",
-    status: "Under Development · Target Q1 FY 2027-28",
+    status: "Under Development — Target Q1 FY 2027-28",
     color: "amber" as const,
     copy: "The inland depot is under development. Customs and depot services open only after regulatory commissioning.",
     to: "/shivlakha-rail-logistics",
@@ -34,13 +34,13 @@ const components = [
 const statusColors = {
   emerald: {
     dot: "bg-emerald-500",
-    badge: "border-emerald-500/30 bg-emerald-50 text-emerald-800",
-    badgeDark: "border-emerald-400/30 bg-emerald-500/15 text-emerald-300",
+    badge: "border-emerald-600 bg-emerald-50 text-emerald-800 font-bold",
+    badgeDark: "border-emerald-400 bg-emerald-500/20 text-emerald-300 font-bold",
   },
   amber: {
     dot: "bg-amber-500",
-    badge: "border-amber-500/30 bg-amber-50 text-amber-800",
-    badgeDark: "border-amber-400/30 bg-amber-500/15 text-amber-300",
+    badge: "border-amber-600 bg-amber-50 text-amber-800 font-bold",
+    badgeDark: "border-amber-400 bg-amber-500/20 text-amber-300 font-bold",
   },
 };
 

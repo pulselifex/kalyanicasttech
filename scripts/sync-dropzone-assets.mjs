@@ -114,8 +114,12 @@ async function runSync() {
   const syncPlan = [
     // 01_Rewari
     {
-      src: '01_Rewari/Rewari Factory.jpg',
-      dests: ['public/assets/manufacturing/Rewari Factory.jpg'],
+      src: '01_Rewari/Rewari Kalyani Casttech.png',
+      dests: [
+        'public/assets/manufacturing/Rewari Kalyani Casttech.png',
+        'public/assets/manufacturing/hero_facade_kct.png',
+        'public/assets/manufacturing/Rewari Factory.jpg',
+      ],
       options: { maxEdge: 2560, targetMaxKB: 440, isHero: true },
     },
 
@@ -126,20 +130,27 @@ async function runSync() {
       options: { maxEdge: 1920, targetMaxKB: 350 },
     },
     {
-      src: '02_Products_Containers/DSC_1608.JPG.jpeg',
-      dests: ['public/assets/containers/DSC_1608.JPG.jpeg'],
+      src: '02_Products_Containers/SS Steel  Container.png',
+      dests: [
+        'public/assets/containers/SS Steel  Container.png',
+        'public/assets/containers/SS Dwarf Container.jpeg',
+        'public/assets/containers/Dwarf Container.png',
+        'public/assets/containers/Dwarf Container.jpg',
+      ],
       options: { maxEdge: 1920, targetMaxKB: 350 },
     },
     {
-      src: '02_Products_Containers/SS Dwarf Container.jpeg',
-      dests: ['public/assets/containers/SS Dwarf Container.jpeg'],
+      src: '02_Products_Containers/Salt  n multipurpose Containers.png',
+      dests: [
+        'public/assets/containers/Salt  n multipurpose Containers.png',
+        'public/assets/containers/Domestic Salt Containers.jpeg',
+      ],
       options: { maxEdge: 1920, targetMaxKB: 350 },
     },
     {
       src: '02_Products_Containers/Relink Logistics Cotton Loading Showcase.png',
       dests: [
         'public/assets/containers/Relink Logistics Cotton Loading Showcase.png',
-        // Also keep compatibility alias for 40 HC Spl Cotton
         'public/assets/containers/Spl 40\'HC Cont for Cotton bale with 84Cu.m capacity.jpeg',
       ],
       options: { maxEdge: 1920, targetMaxKB: 400 },
@@ -166,11 +177,6 @@ async function runSync() {
       options: { maxEdge: 1920, targetMaxKB: 350 },
     },
     {
-      src: '02_Products_Containers/Dwarf Container.png',
-      dests: ['public/assets/containers/Dwarf Container.png', 'public/assets/containers/Dwarf Container.jpg'],
-      options: { maxEdge: 1600, targetMaxKB: 350 },
-    },
-    {
       src: '02_Products_Containers/Pristine Double-Decker Green Freight Train.png',
       dests: ['public/assets/rail/Pristine Double-Decker Green Freight Train.png'],
       options: { maxEdge: 1920, targetMaxKB: 400 },
@@ -182,12 +188,10 @@ async function runSync() {
     },
     {
       src: '02_Products_Containers/Double-Stacked Eco Freight at Sunset.png',
-      dests: ['public/assets/rail/Double-Stacked Eco Freight at Sunset.png'],
-      options: { maxEdge: 1920, targetMaxKB: 400 },
-    },
-    {
-      src: '02_Products_Containers/Double-Stacked Freight at Sunset.png',
-      dests: ['public/assets/rail/Double-Stacked Freight at Sunset.png'],
+      dests: [
+        'public/assets/rail/Double-Stacked Eco Freight at Sunset.png',
+        'public/assets/rail/Double-Stacked Freight at Sunset.png',
+      ],
       options: { maxEdge: 1920, targetMaxKB: 400 },
     },
     {
@@ -196,60 +200,96 @@ async function runSync() {
       options: { maxEdge: 1920, targetMaxKB: 400 },
     },
     {
-      src: '02_Products_Containers/Car Carrier1.png',
-      dests: ['public/assets/containers/Car Carrier1.png'],
-      options: { maxEdge: 1600, targetMaxKB: 350 },
-    },
-    {
-      src: '02_Products_Containers/Car Carrier 2.png',
-      dests: ['public/assets/containers/Car Carrier 2.png'],
-      options: { maxEdge: 1600, targetMaxKB: 350 },
-    },
-    {
-      src: '02_Products_Containers/Car Container1.png',
-      dests: ['public/assets/containers/Car Container1.png'],
-      options: { maxEdge: 1200, targetMaxKB: 250 },
-    },
-    {
-      src: '02_Products_Containers/Special Wagon Design3.png',
-      dests: ['public/assets/containers/Special Wagon Design3.png', 'public/assets/shivlakha/Special Wagon Design3.png'],
-      options: { maxEdge: 1600, targetMaxKB: 350 },
+      src: '02_Products_Containers/Efficient Double-Decker Container Loading (1).png',
+      dests: ['public/assets/rail/Efficient Double-Decker Container Loading (1).png'],
+      options: { maxEdge: 1920, targetMaxKB: 400 },
     },
     {
       src: '02_Products_Containers/RORO Wagon Container.png',
-      dests: ['public/assets/containers/RORO Wagon Container.png', 'public/assets/shivlakha/RORO Wagon Container.png'],
+      dests: [
+        'public/assets/containers/RORO Wagon Container.png',
+        'public/assets/shivlakha/RORO Wagon Container.png',
+      ],
+      options: { maxEdge: 1600, targetMaxKB: 350 },
+    },
+    {
+      src: '02_Products_Containers/RoRo Wagon 1.png',
+      dests: [
+        'public/assets/containers/RoRo Wagon 1.png',
+        'public/assets/shivlakha/RoRo Wagon 1.png',
+      ],
+      options: { maxEdge: 1600, targetMaxKB: 350 },
+    },
+    {
+      src: '02_Products_Containers/Wagon/Car Carrier 9 Car.png',
+      dests: [
+        'public/assets/containers/Car Carrier 9 Car.png',
+        'public/assets/containers/Car Carrier 2.png',
+      ],
+      options: { maxEdge: 1600, targetMaxKB: 350 },
+    },
+    {
+      src: '02_Products_Containers/Wagon/Efficient Car Carrier Wagon Infographic.png',
+      dests: [
+        'public/assets/containers/Efficient Car Carrier Wagon Infographic.png',
+        'public/assets/containers/Car Carrier1.png',
+      ],
+      options: { maxEdge: 1600, targetMaxKB: 350 },
+    },
+    {
+      src: '02_Products_Containers/Wagon/New Container Wagon.png',
+      dests: [
+        'public/assets/containers/New Container Wagon.png',
+        'public/assets/containers/Special Wagon Design3.png',
+        'public/assets/shivlakha/Special Wagon Design3.png',
+      ],
+      options: { maxEdge: 1600, targetMaxKB: 350 },
+    },
+    {
+      src: '02_Products_Containers/Wagon/Next-Generation Container Wagon Design.png',
+      dests: [
+        'public/assets/containers/Next-Generation Container Wagon Design.png',
+        'public/assets/containers/Car Container1.png',
+      ],
       options: { maxEdge: 1600, targetMaxKB: 350 },
     },
 
     // 03_Shivlakha_Logistics
     {
-      src: '03_Shivlakha_Logistics/Ktech Shivlakha GCT.jpeg',
+      src: '03_Shivlakha_Logistics/Shivlakha GCT Rail Terminal.png',
       dests: [
+        'public/assets/shivlakha/Shivlakha GCT Rail Terminal.png',
         'public/assets/shivlakha/Ktech Shivlakha GCT.jpeg',
         'public/assets/shivlakha/Ktech Rail Siding Siding n Plant access via rail.jpg',
       ],
       options: { maxEdge: 2560, targetMaxKB: 440, isHero: true },
     },
     {
-      src: '03_Shivlakha_Logistics/Ktech GCT2.jpg',
+      src: '03_Shivlakha_Logistics/Shivlakha GCT Rail Terminal1.png',
       dests: [
+        'public/assets/shivlakha/Shivlakha GCT Rail Terminal1.png',
         'public/assets/shivlakha/Ktech GCT2.jpg',
         'public/assets/shivlakha/Ktech Rail Siding2.jpg',
       ],
       options: { maxEdge: 1920, targetMaxKB: 380 },
     },
     {
-      src: '03_Shivlakha_Logistics/Ktech GCT4.jpg',
+      src: '03_Shivlakha_Logistics/Shivlakha GCT Rail Terminal2.png',
       dests: [
+        'public/assets/shivlakha/Shivlakha GCT Rail Terminal2.png',
         'public/assets/shivlakha/Ktech GCT4.jpg',
+        'public/assets/shivlakha/Ktech Rail Siding3.jpg',
         'public/assets/shivlakha/Ktech Rail Siding4.jpg',
       ],
       options: { maxEdge: 1920, targetMaxKB: 380 },
     },
     {
-      src: '03_Shivlakha_Logistics/DSC_1613.JPG.jpeg',
-      dests: ['public/assets/shivlakha/DSC_1613.JPG.jpeg'],
-      options: { maxEdge: 1920, targetMaxKB: 380 },
+      src: '03_Shivlakha_Logistics/Admin Shivlakha.png',
+      dests: [
+        'public/assets/shivlakha/Admin Shivlakha.png',
+        'public/assets/shivlakha/admin.jpeg',
+      ],
+      options: { maxEdge: 1600, targetMaxKB: 250 },
     },
     {
       src: '03_Shivlakha_Logistics/Detailed Diagram of KTech Shivlakha Project.jpeg',
@@ -257,59 +297,45 @@ async function runSync() {
       options: { maxEdge: 1600, targetMaxKB: 350 },
     },
     {
-      src: '03_Shivlakha_Logistics/admin.jpeg',
-      dests: ['public/assets/shivlakha/admin.jpeg'],
-      options: { maxEdge: 1600, targetMaxKB: 250 },
-    },
-    {
-      src: '03_Shivlakha_Logistics/Container Boxing Process.jpg',
-      dests: ['public/assets/manufacturing/Container Boxing Process.jpg'],
+      src: '03_Shivlakha_Logistics/Industrial Container Fabrication Workshop.png',
+      dests: [
+        'public/assets/manufacturing/Industrial Container Fabrication Workshop.png',
+        'public/assets/shivlakha/Industrial Container Fabrication Workshop.png',
+      ],
       options: { maxEdge: 1920, targetMaxKB: 380 },
     },
     {
-      src: '03_Shivlakha_Logistics/Container Welding Process after Boxing.jpg',
-      dests: ['public/assets/manufacturing/Container Welding Process after Boxing.jpg'],
+      src: '03_Shivlakha_Logistics/Steel Fabrication Hall in Action.png',
+      dests: [
+        'public/assets/manufacturing/Steel Fabrication Hall in Action.png',
+        'public/assets/manufacturing/Container Welding Process after Boxing.jpg',
+        'public/assets/shivlakha/Steel Fabrication Hall in Action.png',
+      ],
       options: { maxEdge: 1920, targetMaxKB: 380 },
     },
     {
-      src: '03_Shivlakha_Logistics/Container Paint Process.jpg',
-      dests: ['public/assets/manufacturing/Container Paint Process.jpg'],
+      src: '03_Shivlakha_Logistics/Industrial Container Boxing Process.png',
+      dests: [
+        'public/assets/manufacturing/Industrial Container Boxing Process.png',
+        'public/assets/manufacturing/Container Boxing Process.jpg',
+      ],
       options: { maxEdge: 1920, targetMaxKB: 380 },
     },
     {
-      src: '03_Shivlakha_Logistics/Contrs Coming Out from Paint Booth.jpg',
-      dests: ['public/assets/manufacturing/Contrs Coming Out from Paint Booth.jpg'],
+      src: '03_Shivlakha_Logistics/Precision Metal Fabrication Machines.png',
+      dests: [
+        'public/assets/manufacturing/Precision Metal Fabrication Machines.png',
+        'public/assets/manufacturing/Container Final After Logo Designing.jpg',
+      ],
       options: { maxEdge: 1920, targetMaxKB: 380 },
     },
     {
-      src: '03_Shivlakha_Logistics/Container Internal Painting.jpg',
-      dests: ['public/assets/manufacturing/Container Internal Painting.jpg'],
-      options: { maxEdge: 1920, targetMaxKB: 350 },
-    },
-    {
-      src: '03_Shivlakha_Logistics/Container Production sed Internal View.jpg',
-      dests: ['public/assets/manufacturing/Container Production sed Internal View.jpg'],
-      options: { maxEdge: 1920, targetMaxKB: 350 },
-    },
-    {
-      src: '03_Shivlakha_Logistics/Container Customer Logo Design Process.jpg',
-      dests: ['public/assets/manufacturing/Container Customer Logo Design Process.jpg'],
-      options: { maxEdge: 1920, targetMaxKB: 350 },
-    },
-    {
-      src: '03_Shivlakha_Logistics/Container Final After Logo Designing.jpg',
-      dests: ['public/assets/manufacturing/Container Final After Logo Designing.jpg'],
+      src: '03_Shivlakha_Logistics/Container Painting Process Infographic.png',
+      dests: [
+        'public/assets/manufacturing/Container Painting Process Infographic.png',
+        'public/assets/manufacturing/Contrs Coming Out from Paint Booth.jpg',
+      ],
       options: { maxEdge: 1920, targetMaxKB: 380 },
-    },
-    {
-      src: '03_Shivlakha_Logistics/IMG20260922112714.jpg',
-      dests: ['public/assets/shivlakha/IMG20260922112714.jpg'],
-      options: { maxEdge: 1600, targetMaxKB: 350 },
-    },
-    {
-      src: '03_Shivlakha_Logistics/IMG20260922112730.jpg',
-      dests: ['public/assets/shivlakha/IMG20260922112730.jpg'],
-      options: { maxEdge: 1600, targetMaxKB: 350 },
     },
 
     // 04_Company_Team
@@ -376,6 +402,16 @@ async function runSync() {
       src: '07_Certificates/Kalyani Cast Tech Logo.jpeg',
       dests: ['public/assets/company/Kalyani Cast Tech Logo.jpeg'],
       options: { maxEdge: 600, targetMaxKB: 100 },
+    },
+    {
+      src: '07_Certificates/7.1.jpg',
+      dests: ['public/documents/approvals/7.1.jpg'],
+      options: { maxEdge: 1200, targetMaxKB: 200 },
+    },
+    {
+      src: '07_Certificates/Picture1.jpg',
+      dests: ['public/documents/approvals/Picture1.jpg'],
+      options: { maxEdge: 1200, targetMaxKB: 200 },
     },
   ];
 

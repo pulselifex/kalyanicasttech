@@ -1,12 +1,8 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { ContentPage } from "@/components/site/ContentPage";
-import { pageHead } from "@/content/site";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/business-enquiry")({
-  head: () => pageHead("/business-enquiry"),
-  component: Page,
+  beforeLoad: () => {
+    throw redirect({ to: "/contact", statusCode: 301 });
+  },
+  component: () => null,
 });
-
-function Page() {
-  return <ContentPage url="/business-enquiry" />;
-}

@@ -169,11 +169,11 @@ function ContactPage() {
               return (
                 <div
                   key={idx}
-                  className="flex flex-col justify-between rounded-xl border border-[#d9dfe6] bg-white p-6 shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md"
+                  className="flex flex-col justify-between border border-[#d9dfe6] bg-white p-6 transition-all hover:border-[#1b4b96]"
                 >
                   <div>
                     <div className="flex items-center gap-3">
-                      <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#0e2a55] text-white">
+                      <div className="flex h-10 w-10 items-center justify-center bg-[#0e2a55] text-white">
                         <Icon className="h-5 w-5" />
                       </div>
                       <h3 className="font-display text-base font-bold text-[#101820]">
@@ -181,7 +181,7 @@ function ContactPage() {
                       </h3>
                     </div>
                     <p className="mt-3 text-xs leading-relaxed text-[#44505e]">{rg.desc}</p>
-                    <div className="mt-4 rounded-lg bg-[#f8fafc] border border-[#e2e8f0] p-3 text-xs">
+                    <div className="mt-4 bg-[#f8fafc] border border-[#e2e8f0] p-3 text-xs">
                       <span className="font-semibold text-[#101820] block">
                         Requirements needed:
                       </span>
@@ -203,7 +203,7 @@ function ContactPage() {
         {/* ============================================================ */}
         <div
           id="enquiry-form"
-          className="mt-16 scroll-mt-28 lg:scroll-mt-36 rounded-xl border border-[#d9dfe6] bg-white p-8 shadow-sm"
+          className="mt-16 scroll-mt-28 lg:scroll-mt-36 border border-[#d9dfe6] bg-white p-6 sm:p-8"
         >
           <div className="border-b border-[#d9dfe6] pb-5">
             <p className="eyebrow text-[#1b4b96]">Section 11.3 &middot; Direct Commercial Review</p>
@@ -221,7 +221,7 @@ function ContactPage() {
             <EnquiryForm initialKind="A" />
           </div>
 
-          <div className="mt-8 rounded-lg bg-[#ebf3fe] border border-[#b8c9e5] p-4 text-xs text-[#101820] leading-relaxed flex items-start gap-3">
+          <div className="mt-8 bg-[#ebf3fe] border border-[#b8c9e5] p-4 text-xs text-[#101820] leading-relaxed flex items-start gap-3">
             <Info className="h-4 w-4 shrink-0 text-[#1b4b96] mt-0.5" />
             <div>
               <strong>Form Routing Protocols:</strong> Submissions are classified and routed to our
@@ -253,11 +253,11 @@ function ContactPage() {
               return (
                 <div
                   key={loc.num}
-                  className="flex flex-col justify-between rounded-xl border border-[#d9dfe6] bg-white p-6 shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md"
+                  className="flex flex-col justify-between border border-[#d9dfe6] bg-white p-6 transition-all hover:border-[#1b4b96]"
                 >
                   <div>
                     <div className="flex items-center justify-between">
-                      <span className="rounded-full bg-[#f1f4f8] px-2.5 py-0.5 font-mono text-[10px] font-bold text-[#1b4b96]">
+                      <span className="border border-border bg-[#f1f4f8] px-2.5 py-0.5 font-mono text-[10px] font-bold text-[#1b4b96]">
                         {loc.badge}
                       </span>
                       <Icon className="h-4 w-4 text-[#44505e]" />

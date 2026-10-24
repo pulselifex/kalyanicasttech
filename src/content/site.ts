@@ -57,29 +57,74 @@ const group = (label: string, to: string, prefix: string): NavGroup => ({
 });
 
 export const navGroups: NavGroup[] = [
-  group("Company", "/company", "/company"),
-  group("Containers & Castings", "/containers-solutions", "/containers-solutions"),
-  group("Manufacturing & Quality", "/manufacturing", "/manufacturing"),
-  group("Shivlakha Platform", "/shivlakha-rail-logistics", "/shivlakha-rail-logistics"),
-  group("Resources", "/resources", "/resources"),
+  {
+    label: "Company",
+    to: "/about-us",
+    children: [
+      { label: "About Us", to: "/about-us" },
+      { label: "Board & Management", to: "/leadership" },
+      { label: "Facilities & Locations", to: "/facilities" },
+    ],
+  },
+  {
+    label: "Containers & Castings",
+    to: "/products-applications",
+    children: [
+      { label: "Products & Applications", to: "/products-applications" },
+      { label: "Standard ISO Containers", to: "/products-applications#standard-iso" },
+      { label: "Dwarf & Wide-Body Containers", to: "/products-applications#dwarf" },
+      { label: "Open-Top Coiltainers", to: "/products-applications#coiltainers" },
+      { label: "Tank & Hopper Containers", to: "/products-applications#tank-hopper" },
+      { label: "Parcel & Two-Wheeler Boxes — CUBOID", to: "/products-applications#cuboid" },
+      { label: "Foundry & Railway Castings", to: "/products-applications#castings" },
+    ],
+  },
+  {
+    label: "Manufacturing & Quality",
+    to: "/manufacturing",
+    children: [
+      { label: "Manufacturing Process", to: "/manufacturing" },
+      { label: "Engineering, Testing & Quality", to: "/engineering-quality" },
+    ],
+  },
+  {
+    label: "Shivlakha Platform",
+    to: "/shivlakha-rail-logistics",
+    children: [
+      { label: "Shivlakha Overview", to: "/shivlakha-rail-logistics" },
+      { label: "Component Status", to: "/shivlakha-rail-logistics#status" },
+      { label: "Cargo Evaluation", to: "/shivlakha-rail-logistics#cargo-evaluation" },
+    ],
+  },
+  {
+    label: "Resources",
+    to: "/resources",
+    children: [
+      { label: "Data Sheets, Brochures & Certificates", to: "/resources" },
+    ],
+  },
 ];
 
-export const investorGroup = group("Investor Relations", "/investors", "/investors");
+export const investorGroup: NavGroup = {
+  label: "Investor Relations",
+  to: "/investor-relations",
+  children: [
+    { label: "Statutory Filings & Governance", to: "/investor-relations" },
+  ],
+};
 
 /** Maps a CTA label to the most relevant page. */
 export function ctaTarget(label: string, page: PageContent): string {
   const l = label.toLowerCase();
   if (/enquir|discuss|talk|requirement|contact|request a/.test(l) && !/data sheet/.test(l))
-    return /investor|grievance/.test(l)
-      ? "/investors/investor-grievance-contact"
-      : "/business-enquiry";
-  if (/data sheet/.test(l)) return "/containers-solutions/technical-data-sheets";
+    return "/contact#enquiry-form";
+  if (/data sheet/.test(l)) return "/resources";
   const match = pages.find((p) => l.includes(p.name.toLowerCase()));
   if (match) return match.url;
-  if (/container/.test(l)) return "/containers-solutions";
+  if (/container|product/.test(l)) return "/products-applications";
   if (/shivlakha/.test(l)) return "/shivlakha-rail-logistics";
   if (/manufactur/.test(l)) return "/manufacturing";
-  if (/investor/.test(l)) return "/investors";
+  if (/investor/.test(l)) return "/investor-relations";
   return page.links[0]?.to ?? "/contact";
 }
 

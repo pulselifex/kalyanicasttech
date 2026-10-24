@@ -207,5 +207,74 @@ describe("Enquiry Submission Security & Validation Engine", () => {
       expect(body.enquiryId).toMatch(/^KCT-[A-Z0-9]+$/);
       expect(body.mode).toBe("preview");
     });
+
+    it("validates unified 10-field Business Enquiry Form per Section 11", async () => {
+      const req = new Request("http://localhost/api/enquiries", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          kind: "unified",
+          enquiryType: "Container Purchase / Custom Build",
+          company: "Container Fleet Solutions",
+          contact: "Anil Verma, Head of Fleet Procurement",
+          email: "anil.verma@fleet.com",
+          phone: "+91 98111 22334",
+          cargo: "Model 05 40ft Side Access Dwarf Container",
+          volumeFrequency: "100 Units over 6 months",
+          notes: "Requires FRP composite floor with modified 242x115x178mm corner castings",
+          consent: true,
+        }),
+      });
+      const res = await handleEnquirySubmission(req, "192.168.1.14");
+      expect(res.status).toBe(200);
+      const body = await res.json();
+      expect(body.success).toBe(true);
+      expect(body.enquiryId).toMatch(/^KCT-[A-Z0-9]+$/);
+      expect(body.mode).toBe("preview");
+    });
+
+    it("enforces dynamic requirement of origin and destination for Shivlakha Cargo Movement Evaluation", async () => {
+      // Missing originDestination -> should fail with 422
+      const invalidReq = new Request("http://localhost/api/enquiries", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          kind: "unified",
+          enquiryType: "Shivlakha Cargo Movement Evaluation",
+          company: "Kachchh Minerals Corp",
+          contact: "Vikram Dave",
+          email: "vdave@kachchhminerals.com",
+          phone: "+91 94260 11223",
+          cargo: "Bauxite and Silica Sand",
+          originDestination: "", // Empty originDestination
+          consent: true,
+        }),
+      });
+      const failRes = await handleEnquirySubmission(invalidReq, "192.168.1.15");
+      expect(failRes.status).toBe(422);
+      const failBody = await failRes.json();
+      expect(failBody.errors.originDestination).toBeDefined();
+
+      // Provided originDestination -> should succeed with 200
+      const validReq = new Request("http://localhost/api/enquiries", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          kind: "unified",
+          enquiryType: "Shivlakha Cargo Movement Evaluation",
+          company: "Kachchh Minerals Corp",
+          contact: "Vikram Dave",
+          email: "vdave@kachchhminerals.com",
+          phone: "+91 94260 11223",
+          cargo: "Bauxite and Silica Sand",
+          originDestination: "Shivlakha GCT Platform to Mundra Port",
+          consent: true,
+        }),
+      });
+      const passRes = await handleEnquirySubmission(validReq, "192.168.1.16");
+      expect(passRes.status).toBe(200);
+      const passBody = await passRes.json();
+      expect(passBody.success).toBe(true);
+    });
   });
 });

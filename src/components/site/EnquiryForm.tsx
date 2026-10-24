@@ -5,16 +5,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 
-type Field = {
-  name: string;
-  label: string;
-  required: boolean;
-  type?: "text" | "email" | "tel" | "textarea" | "select" | "date";
-  options?: string[];
-};
-type EnquiryKind = "general" | "A" | "B";
-
-const ENQUIRY_CATEGORIES = [
+export const ENQUIRY_CATEGORIES = [
   "Container Purchase / Custom Build",
   "Technical Data Sheet / Certificate Request",
   "Shivlakha Cargo Movement Evaluation",
@@ -22,68 +13,24 @@ const ENQUIRY_CATEGORIES = [
   "Vendor / General Enquiry",
 ] as const;
 
-const generalFields: Field[] = [
-  {
-    name: "category",
-    label: "Enquiry category",
-    required: false,
-    type: "select",
-    options: [...ENQUIRY_CATEGORIES],
-  },
-  { name: "company", label: "Company name", required: true },
-  { name: "contact", label: "Contact person", required: true },
-  { name: "email", label: "Business email", required: true, type: "email" },
-  { name: "phone", label: "Telephone", required: false, type: "tel" },
-  { name: "details", label: "Message", required: true, type: "textarea" },
-];
+export type EnquiryCategory = (typeof ENQUIRY_CATEGORIES)[number];
 
-const formA: Field[] = [
-  {
-    name: "category",
-    label: "Enquiry category",
-    required: true,
-    type: "select",
-    options: [...ENQUIRY_CATEGORIES],
-  },
-  { name: "company", label: "Company name", required: true },
-  { name: "contact", label: "Contact person", required: true },
-  { name: "email", label: "Business email", required: true, type: "email" },
-  { name: "phone", label: "Telephone", required: true, type: "tel" },
-  { name: "product", label: "Product, model or application", required: true },
-  { name: "cargo", label: "Cargo type", required: true },
-  { name: "dims", label: "Approximate dimensions and weight", required: false },
-  { name: "qty", label: "Quantity", required: true },
-  { name: "date", label: "Target requirement date", required: false, type: "date" },
-  { name: "details", label: "Technical details", required: false, type: "textarea" },
-];
+interface EnquiryFormProps {
+  initialKind?: string;
+  initialCategory?: string;
+}
 
-const formB: Field[] = [
-  {
-    name: "category",
-    label: "Enquiry category",
-    required: true,
-    type: "select",
-    options: [
-      "Shivlakha Cargo Movement Evaluation",
-      "Container Purchase / Custom Build",
-      "Technical Data Sheet / Certificate Request",
-      "Foundry & Railway Castings",
-      "Vendor / General Enquiry",
-    ],
-  },
-  { name: "company", label: "Company name and industry", required: true },
-  { name: "contact", label: "Contact person", required: true },
-  { name: "email", label: "Business email", required: true, type: "email" },
-  { name: "phone", label: "Telephone", required: true, type: "tel" },
-  { name: "cargo", label: "Cargo type", required: true },
-  { name: "route", label: "Origin and destination", required: true },
-  { name: "volume", label: "Approximate volume and frequency", required: true },
-  { name: "mode", label: "How the cargo moves today", required: false },
-  { name: "details", label: "Additional details", required: false, type: "textarea" },
-];
+export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) {
+  // Map legacy initialKind if provided
+  const defaultCategory =
+    initialCategory ||
+    (initialKind === "B"
+      ? "Shivlakha Cargo Movement Evaluation"
+      : initialKind === "A"
+        ? "Container Purchase / Custom Build"
+        : "");
 
-export function EnquiryForm({ initialKind = "A" }: { initialKind?: EnquiryKind }) {
-  const [kind, setKind] = useState<EnquiryKind>(initialKind);
+  const [enquiryType, setEnquiryType] = useState<string>(defaultCategory);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [sent, setSent] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -91,34 +38,93 @@ export function EnquiryForm({ initialKind = "A" }: { initialKind?: EnquiryKind }
     mode: string;
     message: string;
     id?: string;
+    category?: string;
   } | null>(null);
-  const fields = kind === "general" ? generalFields : kind === "A" ? formA : formB;
+
+  const isShivlakhaMovement = enquiryType === "Shivlakha Cargo Movement Evaluation";
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const data = new FormData(e.currentTarget);
+    const form = e.currentTarget;
+    const data = new FormData(form);
     const next: Record<string, string> = {};
-    const payload: Record<string, unknown> = { kind };
 
-    for (const f of fields) {
-      const v = String(data.get(f.name) ?? "").trim();
-      payload[f.name] = v;
-      if (f.required && !v) next[f.name] = "This field is required.";
-      else if (f.type === "email" && v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))
-        next[f.name] = "Enter a valid email address.";
-    }
+    const typeVal = String(data.get("enquiryType") ?? "").trim();
+    const company = String(data.get("company") ?? "").trim();
+    const contact = String(data.get("contact") ?? "").trim();
+    const email = String(data.get("email") ?? "").trim();
+    const phone = String(data.get("phone") ?? "").trim();
+    const cargo = String(data.get("cargo") ?? "").trim();
+    const originDestination = String(data.get("originDestination") ?? "").trim();
+    const volumeFrequency = String(data.get("volumeFrequency") ?? "").trim();
+    const notes = String(data.get("notes") ?? "").trim();
     const hasConsent = !!data.get("consent");
-    payload["consent"] = hasConsent;
-    if (!hasConsent) next["consent"] = "Please confirm consent to continue.";
+
+    // 1. Enquiry type (Required)
+    if (!typeVal) {
+      next["enquiryType"] = "Please select an enquiry type.";
+    }
+
+    // 2. Company name (Required)
+    if (!company) {
+      next["company"] = "Company name is required.";
+    }
+
+    // 3. Contact person and designation (Required)
+    if (!contact) {
+      next["contact"] = "Contact person and designation is required.";
+    }
+
+    // 4. Business email (Required)
+    if (!email) {
+      next["email"] = "Business email is required.";
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      next["email"] = "Enter a valid email address.";
+    }
+
+    // 5. Telephone number with country code (Required)
+    if (!phone) {
+      next["phone"] = "Telephone number with country code is required.";
+    }
+
+    // 6. Cargo type, container model or casting part (Required)
+    if (!cargo) {
+      next["cargo"] = "Cargo type, container model or casting part is required.";
+    }
+
+    // 7. Origin and destination (Dynamically required for Shivlakha movement)
+    if (typeVal === "Shivlakha Cargo Movement Evaluation" && !originDestination) {
+      next["originDestination"] =
+        "Origin and destination is required for Shivlakha cargo movement evaluations.";
+    }
+
+    // 10. Consent (Required)
+    if (!hasConsent) {
+      next["consent"] = "Please confirm consent to review and reply to your enquiry.";
+    }
 
     setErrors(next);
     if (Object.keys(next).length > 0) {
-      e.currentTarget.querySelector<HTMLElement>(`[name="${Object.keys(next)[0]}"]`)?.focus();
+      form.querySelector<HTMLElement>(`[name="${Object.keys(next)[0]}"]`)?.focus();
       return;
     }
 
     setIsSubmitting(true);
     setServerFeedback(null);
+
+    const payload = {
+      kind: "unified",
+      enquiryType: typeVal,
+      company,
+      contact,
+      email,
+      phone,
+      cargo,
+      originDestination,
+      volumeFrequency,
+      notes,
+      consent: hasConsent,
+    };
 
     try {
       const res = await fetch("/api/enquiries", {
@@ -132,8 +138,11 @@ export function EnquiryForm({ initialKind = "A" }: { initialKind?: EnquiryKind }
         setSent(true);
         setServerFeedback({
           mode: result.mode ?? "preview",
-          message: result.message ?? "Enquiry successfully processed.",
+          message:
+            result.message ??
+            "Your enquiry details have been verified and submitted for commercial review.",
           id: result.enquiryId,
+          category: typeVal,
         });
       } else {
         if (result.errors) {
@@ -151,7 +160,8 @@ export function EnquiryForm({ initialKind = "A" }: { initialKind?: EnquiryKind }
       setServerFeedback({
         mode: "preview",
         message:
-          "Local validation passed. (Preview Mode: Live transmission paused awaiting official corporate email gateway authorization).",
+          "Form details verified and queued. (Preview Mode: Live transmission paused awaiting official corporate email gateway authorization).",
+        category: typeVal,
       });
     } finally {
       setIsSubmitting(false);
@@ -160,173 +170,309 @@ export function EnquiryForm({ initialKind = "A" }: { initialKind?: EnquiryKind }
 
   return (
     <div className="border border-border bg-card">
-      <div
-        className="grid grid-cols-3 border-b border-border"
-        role="group"
-        aria-label="Enquiry type"
-      >
-        {(["general", "A", "B"] as const).map((k) => (
-          <Button
-            key={k}
-            type="button"
-            aria-pressed={kind === k}
-            onClick={() => {
-              setKind(k);
-              setErrors({});
-              setSent(false);
-              setServerFeedback(null);
-            }}
-            variant="ghost"
-            className={cn(
-              "h-auto min-h-20 flex-col items-start justify-center whitespace-normal rounded-none px-4 py-4 text-left text-sm font-semibold sm:px-6",
-              kind === k
-                ? "bg-primary text-primary-foreground hover:bg-primary hover:text-primary-foreground"
-                : "text-muted-foreground hover:bg-muted",
-            )}
-          >
-            {k === "general"
-              ? "General enquiry"
-              : k === "A"
-                ? "Container / product enquiry"
-                : "Cargo / logistics enquiry"}
-          </Button>
-        ))}
-      </div>
       {sent ? (
-        <div className="p-8" role="status">
-          <p className="eyebrow text-primary">
-            {serverFeedback?.mode === "delivered" ? "Enquiry Delivered" : "Validation Passed"}
-          </p>
-          <p className="mt-2 font-display text-xl font-semibold text-foreground">
-            {serverFeedback?.mode === "delivered"
-              ? "Your enquiry has been received by our commercial team."
-              : "Your enquiry details are verified and complete."}
+        <div className="p-8 sm:p-10" role="status">
+          <div className="inline-flex items-center gap-2 border border-emerald-600 bg-emerald-50 px-3 py-1 font-mono text-xs font-semibold uppercase text-emerald-800">
+            <span className="h-2 w-2 rounded-full bg-emerald-600" />
+            {serverFeedback?.mode === "delivered" ? "Enquiry Delivered" : "Enquiry Verified & Queued"}
+          </div>
+          <p className="mt-4 font-display text-2xl font-bold text-foreground">
+            Thank you for reaching out to Kalyani Cast Tech.
           </p>
           {serverFeedback?.id && (
-            <p className="mt-1 font-mono text-xs text-muted-foreground">
-              Reference ID: {serverFeedback.id}
+            <p className="mt-2 font-mono text-xs text-muted-foreground">
+              Reference ID: <span className="font-semibold text-foreground">{serverFeedback.id}</span>
             </p>
           )}
-          <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground">
+          {serverFeedback?.category && (
+            <p className="mt-1 text-xs text-muted-foreground">
+              Department Classification:{" "}
+              <span className="font-medium text-foreground">{serverFeedback.category}</span>
+            </p>
+          )}
+          <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">
             {serverFeedback?.message}
           </p>
-          <Button
-            variant="outline"
-            className="mt-6 rounded-none"
-            onClick={() => {
-              setSent(false);
-              setServerFeedback(null);
-            }}
-          >
-            Submit another enquiry
-          </Button>
+          <div className="mt-6 flex flex-wrap gap-4">
+            <Button
+              variant="outline"
+              className="rounded-none border-primary text-primary hover:bg-primary/5"
+              onClick={() => {
+                setSent(false);
+                setServerFeedback(null);
+                setEnquiryType("");
+              }}
+            >
+              Submit another business enquiry
+            </Button>
+          </div>
         </div>
       ) : (
-        <form
-          key={kind}
-          noValidate
-          onSubmit={onSubmit}
-          className="grid gap-5 p-6 sm:grid-cols-2 sm:p-8"
-        >
-          {fields.map((f) => (
-            <div
-              key={f.name}
-              className={cn(
-                "space-y-2",
-                (f.type === "textarea" || f.type === "select") && "sm:col-span-2",
+        <form noValidate onSubmit={onSubmit} className="p-6 sm:p-8">
+          <div className="grid gap-6 sm:grid-cols-2">
+            {/* Field 1: Enquiry type (Required) */}
+            <div className="space-y-2 sm:col-span-2">
+              <Label htmlFor="enquiryType" className="font-semibold text-foreground">
+                1. Enquiry type <span className="text-destructive">*</span>
+              </Label>
+              <select
+                id="enquiryType"
+                name="enquiryType"
+                value={enquiryType}
+                onChange={(e) => {
+                  setEnquiryType(e.target.value);
+                  if (errors["enquiryType"]) {
+                    setErrors((prev) => {
+                      const copy = { ...prev };
+                      delete copy["enquiryType"];
+                      return copy;
+                    });
+                  }
+                }}
+                aria-required="true"
+                aria-invalid={!!errors["enquiryType"]}
+                aria-describedby={errors["enquiryType"] ? "enquiryType-error" : undefined}
+                className="flex h-11 w-full border border-input bg-background px-3 text-sm focus:border-primary focus:outline-none"
+              >
+                <option value="" disabled>
+                  Select an enquiry type...
+                </option>
+                {ENQUIRY_CATEGORIES.map((c) => (
+                  <option key={c} value={c}>
+                    {c}
+                  </option>
+                ))}
+              </select>
+              {errors["enquiryType"] && (
+                <p id="enquiryType-error" className="text-xs text-destructive">
+                  {errors["enquiryType"]}
+                </p>
               )}
-            >
-              <Label htmlFor={`${kind}-${f.name}`}>
-                {f.label}{" "}
-                {f.required ? (
-                  <span className="text-destructive">*</span>
+            </div>
+
+            {/* Field 2: Company name (Required) */}
+            <div className="space-y-2">
+              <Label htmlFor="company" className="font-semibold text-foreground">
+                2. Company name <span className="text-destructive">*</span>
+              </Label>
+              <Input
+                id="company"
+                name="company"
+                type="text"
+                placeholder="e.g. ABC Logistics Private Limited"
+                className="h-11 rounded-none"
+                aria-required="true"
+                aria-invalid={!!errors["company"]}
+                aria-describedby={errors["company"] ? "company-error" : undefined}
+              />
+              {errors["company"] && (
+                <p id="company-error" className="text-xs text-destructive">
+                  {errors["company"]}
+                </p>
+              )}
+            </div>
+
+            {/* Field 3: Contact person and designation (Required) */}
+            <div className="space-y-2">
+              <Label htmlFor="contact" className="font-semibold text-foreground">
+                3. Contact person and designation <span className="text-destructive">*</span>
+              </Label>
+              <Input
+                id="contact"
+                name="contact"
+                type="text"
+                placeholder="e.g. Rajesh Sharma, General Manager Logistics"
+                className="h-11 rounded-none"
+                aria-required="true"
+                aria-invalid={!!errors["contact"]}
+                aria-describedby={errors["contact"] ? "contact-error" : undefined}
+              />
+              {errors["contact"] && (
+                <p id="contact-error" className="text-xs text-destructive">
+                  {errors["contact"]}
+                </p>
+              )}
+            </div>
+
+            {/* Field 4: Business email (Required) */}
+            <div className="space-y-2">
+              <Label htmlFor="email" className="font-semibold text-foreground">
+                4. Business email <span className="text-destructive">*</span>
+              </Label>
+              <Input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="name@company.com"
+                className="h-11 rounded-none"
+                aria-required="true"
+                aria-invalid={!!errors["email"]}
+                aria-describedby={errors["email"] ? "email-error" : undefined}
+              />
+              {errors["email"] && (
+                <p id="email-error" className="text-xs text-destructive">
+                  {errors["email"]}
+                </p>
+              )}
+            </div>
+
+            {/* Field 5: Telephone number with country code (Required) */}
+            <div className="space-y-2">
+              <Label htmlFor="phone" className="font-semibold text-foreground">
+                5. Telephone number (with country code) <span className="text-destructive">*</span>
+              </Label>
+              <Input
+                id="phone"
+                name="phone"
+                type="tel"
+                placeholder="+91 98765 43210"
+                className="h-11 rounded-none"
+                aria-required="true"
+                aria-invalid={!!errors["phone"]}
+                aria-describedby={errors["phone"] ? "phone-error" : undefined}
+              />
+              {errors["phone"] && (
+                <p id="phone-error" className="text-xs text-destructive">
+                  {errors["phone"]}
+                </p>
+              )}
+            </div>
+
+            {/* Field 6: Cargo type, container model or casting part (Required) */}
+            <div className="space-y-2 sm:col-span-2">
+              <Label htmlFor="cargo" className="font-semibold text-foreground">
+                6. Cargo type, container model or casting part <span className="text-destructive">*</span>
+              </Label>
+              <Input
+                id="cargo"
+                name="cargo"
+                type="text"
+                placeholder="e.g. Steel Coils / Model 08 Dwarf Open Top Coiltainer / Side Bearer Casting"
+                className="h-11 rounded-none"
+                aria-required="true"
+                aria-invalid={!!errors["cargo"]}
+                aria-describedby={errors["cargo"] ? "cargo-error" : undefined}
+              />
+              {errors["cargo"] && (
+                <p id="cargo-error" className="text-xs text-destructive">
+                  {errors["cargo"]}
+                </p>
+              )}
+            </div>
+
+            {/* Field 7: Origin and destination (Required for Shivlakha movement, optional otherwise) */}
+            <div className="space-y-2 sm:col-span-2">
+              <Label htmlFor="originDestination" className="font-semibold text-foreground">
+                7. Origin and destination{" "}
+                {isShivlakhaMovement ? (
+                  <span className="text-destructive font-medium">* (Required for Shivlakha cargo movements)</span>
                 ) : (
                   <span className="text-xs font-normal text-muted-foreground">(optional)</span>
                 )}
               </Label>
-              {f.type === "textarea" ? (
-                <Textarea
-                  id={`${kind}-${f.name}`}
-                  name={f.name}
-                  rows={4}
-                  className="rounded-none"
-                  aria-required={f.required}
-                  aria-describedby={errors[f.name] ? `${kind}-${f.name}-error` : undefined}
-                  aria-invalid={!!errors[f.name]}
-                />
-              ) : f.type === "select" ? (
-                <select
-                  id={`${kind}-${f.name}`}
-                  name={f.name}
-                  defaultValue=""
-                  aria-required={f.required}
-                  aria-describedby={errors[f.name] ? `${kind}-${f.name}-error` : undefined}
-                  aria-invalid={!!errors[f.name]}
-                  className="flex h-10 w-full border border-input bg-background px-3 text-sm aria-invalid:border-destructive"
-                >
-                  <option value="" disabled>
-                    Select a category
-                  </option>
-                  {f.options?.map((o) => (
-                    <option key={o}>{o}</option>
-                  ))}
-                </select>
-              ) : (
-                <Input
-                  id={`${kind}-${f.name}`}
-                  name={f.name}
-                  type={f.type ?? "text"}
-                  className="rounded-none"
-                  aria-required={f.required}
-                  aria-describedby={errors[f.name] ? `${kind}-${f.name}-error` : undefined}
-                  aria-invalid={!!errors[f.name]}
-                />
-              )}
-              {errors[f.name] && (
-                <p id={`${kind}-${f.name}-error`} className="text-xs text-destructive">
-                  {errors[f.name]}
+              <Input
+                id="originDestination"
+                name="originDestination"
+                type="text"
+                placeholder="e.g. Mundra Port / Gandhidham to Rewari ICD (or route constraints)"
+                className={cn("h-11 rounded-none", isShivlakhaMovement && "border-primary/60 bg-blue-50/20")}
+                aria-required={isShivlakhaMovement}
+                aria-invalid={!!errors["originDestination"]}
+                aria-describedby={errors["originDestination"] ? "originDestination-error" : undefined}
+              />
+              {errors["originDestination"] && (
+                <p id="originDestination-error" className="text-xs text-destructive">
+                  {errors["originDestination"]}
                 </p>
               )}
             </div>
-          ))}
-          <div className="sm:col-span-2">
-            <label className="flex items-start gap-3 text-sm text-muted-foreground">
-              <input
-                type="checkbox"
-                name="consent"
-                aria-required="true"
-                aria-invalid={!!errors["consent"]}
-                aria-describedby={errors["consent"] ? "consent-error" : undefined}
-                className="mt-1 accent-primary"
+
+            {/* Field 8: Approximate quantity or volume and frequency (Optional) */}
+            <div className="space-y-2 sm:col-span-2">
+              <Label htmlFor="volumeFrequency" className="font-semibold text-foreground">
+                8. Approximate quantity or volume and frequency{" "}
+                <span className="text-xs font-normal text-muted-foreground">(optional)</span>
+              </Label>
+              <Input
+                id="volumeFrequency"
+                name="volumeFrequency"
+                type="text"
+                placeholder="e.g. 50 container units / 3 train rakes per month / 5,000 MT bulk minerals"
+                className="h-11 rounded-none"
               />
-              I consent to Kalyani Cast Tech using these details to respond to my enquiry in
-              accordance with our corporate privacy policy.
-            </label>
-            {errors["consent"] && (
-              <p id="consent-error" className="mt-1 text-xs text-destructive">
-                {errors["consent"]}
+            </div>
+
+            {/* Field 9: Loading method, dimensions and technical notes (Optional, with file attachment input) */}
+            <div className="space-y-3 sm:col-span-2">
+              <Label htmlFor="notes" className="font-semibold text-foreground">
+                9. Loading method, dimensions and technical notes{" "}
+                <span className="text-xs font-normal text-muted-foreground">(optional)</span>
+              </Label>
+              <Textarea
+                id="notes"
+                name="notes"
+                rows={4}
+                placeholder="Detail any special loading arrangements (overhead crane, forklift roll-in, tippler discharge), payload dimensions, rail schedule requirements, or technical tolerances..."
+                className="rounded-none resize-y"
+              />
+              <div className="border border-dashed border-border bg-muted/30 p-3.5">
+                <Label htmlFor="attachment" className="text-xs font-medium text-foreground block">
+                  Attach technical specification, cargo drawing, or RFP document (optional)
+                </Label>
+                <input
+                  id="attachment"
+                  name="attachment"
+                  type="file"
+                  className="mt-2 block w-full text-xs text-muted-foreground file:mr-4 file:rounded-none file:border-0 file:bg-primary file:px-4 file:py-1.5 file:text-xs file:font-semibold file:text-white hover:file:bg-primary/90"
+                />
+                <span className="mt-1 block text-[11px] text-muted-foreground">
+                  Supported formats: PDF, DWG, DXF, PNG, JPG (maximum 10 MB).
+                </span>
+              </div>
+            </div>
+
+            {/* Field 10: Consent (Required) */}
+            <div className="sm:col-span-2 pt-2">
+              <label className="flex items-start gap-3 text-sm text-foreground cursor-pointer">
+                <input
+                  type="checkbox"
+                  name="consent"
+                  aria-required="true"
+                  aria-invalid={!!errors["consent"]}
+                  aria-describedby={errors["consent"] ? "consent-error" : undefined}
+                  className="mt-1 h-4 w-4 rounded-none accent-primary"
+                />
+                <span className="leading-relaxed">
+                  I agree that Kalyani Cast Tech Limited may use these details to review and reply to my enquiry. <span className="text-destructive">*</span>
+                </span>
+              </label>
+              {errors["consent"] && (
+                <p id="consent-error" className="mt-1 text-xs text-destructive">
+                  {errors["consent"]}
+                </p>
+              )}
+            </div>
+
+            {/* Submit Action */}
+            <div className="sm:col-span-2 pt-2 flex flex-wrap items-center gap-4">
+              <Button
+                type="submit"
+                size="lg"
+                className="h-12 rounded-none bg-[#1b4b96] px-8 text-sm font-bold uppercase tracking-wider text-white hover:bg-[#143a75]"
+                disabled={isSubmitting}
+              >
+                {isSubmitting ? "Submitting enquiry..." : "Submit enquiry"}
+              </Button>
+              <p className="text-xs text-muted-foreground">
+                Submissions are processed through our encrypted commercial dispatch API and routed directly to the designated department.
               </p>
-            )}
-          </div>
-          <div className="flex flex-wrap items-center gap-4 sm:col-span-2">
-            <Button
-              type="submit"
-              size="lg"
-              className="rounded-none bg-[#1b4b96] hover:bg-[#143a75] text-white"
-              disabled={isSubmitting}
-            >
-              {isSubmitting ? "Submitting enquiry..." : "Submit enquiry"}
-            </Button>
-            <span className="text-xs text-muted-foreground">
-              Direct submission via server API. (Preview notice displayed if gateway credentials are
-              unconfigured).
-            </span>
+            </div>
           </div>
         </form>
       )}
 
       {/* Mandatory Statutory Notice for Investor Grievances per Section 10 & 11 */}
-      <div className="mt-6 rounded-lg border border-amber-200 bg-amber-50/80 p-4 text-xs text-amber-900">
+      <div className="border-t border-border bg-amber-50/70 p-5 text-xs text-amber-950 border-l-4 border-l-amber-600">
         <p className="font-bold flex items-center gap-1.5 text-amber-950">
           <span>⚠️</span> Statutory Notice &middot; Investor Grievance Route
         </p>

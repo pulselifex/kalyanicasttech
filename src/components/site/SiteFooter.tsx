@@ -87,18 +87,18 @@ export function SiteFooter() {
               </p>
               <ul className="mt-3 space-y-2 text-xs">
                 <li>
-                  <SiteLink to="/company" className="text-white/75 hover:text-white">
+                  <SiteLink to="/about-us" className="text-white/75 hover:text-white">
                     About Kalyani Cast Tech
                   </SiteLink>
                 </li>
                 <li>
-                  <SiteLink to="/company/leadership" className="text-white/75 hover:text-white">
+                  <SiteLink to="/leadership" className="text-white/75 hover:text-white">
                     Board &amp; Leadership
                   </SiteLink>
                 </li>
                 <li>
-                  <SiteLink to="/company/our-journey" className="text-white/75 hover:text-white">
-                    Milestones &amp; Journey
+                  <SiteLink to="/facilities" className="text-white/75 hover:text-white">
+                    Facilities &amp; Locations
                   </SiteLink>
                 </li>
                 <li>
@@ -108,18 +108,10 @@ export function SiteFooter() {
                 </li>
                 <li>
                   <SiteLink
-                    to="/manufacturing/testing-quality"
+                    to="/engineering-quality"
                     className="text-white/75 hover:text-white"
                   >
                     Quality &amp; Testing Rig
-                  </SiteLink>
-                </li>
-                <li>
-                  <SiteLink
-                    to="/manufacturing/facilities-locations"
-                    className="text-white/75 hover:text-white"
-                  >
-                    Facilities &amp; Locations
                   </SiteLink>
                 </li>
               </ul>
@@ -132,13 +124,13 @@ export function SiteFooter() {
               </p>
               <ul className="mt-3 space-y-2 text-xs">
                 <li>
-                  <SiteLink to="/containers-solutions" className="text-white/75 hover:text-white">
+                  <SiteLink to="/products-applications" className="text-white/75 hover:text-white">
                     All Container Models
                   </SiteLink>
                 </li>
                 <li>
                   <SiteLink
-                    to="/containers-solutions/standard-containers"
+                    to="/products-applications#standard-iso"
                     className="text-white/75 hover:text-white"
                   >
                     Standard ISO Series
@@ -146,7 +138,7 @@ export function SiteFooter() {
                 </li>
                 <li>
                   <SiteLink
-                    to="/containers-solutions/specialised-containers"
+                    to="/products-applications#dwarf"
                     className="text-white/75 hover:text-white"
                   >
                     Dwarf &amp; Coiltainers
@@ -154,10 +146,18 @@ export function SiteFooter() {
                 </li>
                 <li>
                   <SiteLink
-                    to="/containers-solutions/rail-parcel-vehicle"
+                    to="/products-applications#cuboid"
                     className="text-white/75 hover:text-white"
                   >
                     CUBOID Parcel Boxes
+                  </SiteLink>
+                </li>
+                <li>
+                  <SiteLink
+                    to="/products-applications#castings"
+                    className="text-white/75 hover:text-white"
+                  >
+                    Foundry &amp; Castings
                   </SiteLink>
                 </li>
                 <li>
@@ -170,10 +170,10 @@ export function SiteFooter() {
                 </li>
                 <li>
                   <SiteLink
-                    to="/shivlakha-rail-logistics/gati-shakti-terminal"
+                    to="/shivlakha-rail-logistics#status"
                     className="text-white/75 hover:text-white"
                   >
-                    Gati Shakti Terminal (GCT)
+                    Component Readiness Status
                   </SiteLink>
                 </li>
               </ul>
@@ -186,45 +186,34 @@ export function SiteFooter() {
               </p>
               <ul className="mt-3 space-y-2 text-xs">
                 <li>
-                  <SiteLink to="/investors" className="text-white/75 hover:text-white">
+                  <SiteLink to="/investor-relations" className="text-white/75 hover:text-white">
                     Investor Overview
                   </SiteLink>
                 </li>
                 <li>
                   <SiteLink
-                    to="/investors/corporate-governance"
+                    to="/investor-relations"
                     className="text-white/75 hover:text-white"
                   >
-                    Committees &amp; Policies
+                    Statutory Filings &amp; Governance
                   </SiteLink>
                 </li>
                 <li>
                   <SiteLink
-                    to="/investors/financial-information"
+                    to="/resources"
                     className="text-white/75 hover:text-white"
                   >
-                    Financial Results
-                  </SiteLink>
-                </li>
-                <li>
-                  <SiteLink
-                    to="/investors/stock-exchange-disclosures"
-                    className="text-white/75 hover:text-white"
-                  >
-                    BSE Filings &amp; Reg 46
-                  </SiteLink>
-                </li>
-                <li>
-                  <SiteLink
-                    to="/resources/quality-certifications"
-                    className="text-white/75 hover:text-white"
-                  >
-                    Certifications &amp; Approvals
+                    Resources &amp; Certificates
                   </SiteLink>
                 </li>
                 <li>
                   <SiteLink to="/contact" className="text-white/75 hover:text-white">
-                    Contact &amp; Enquiry
+                    Contact &amp; Directory
+                  </SiteLink>
+                </li>
+                <li>
+                  <SiteLink to="/contact#enquiry-form" className="text-white/75 hover:text-white">
+                    Business Enquiry Form
                   </SiteLink>
                 </li>
               </ul>
@@ -368,16 +357,16 @@ export function SiteFooter() {
             <SiteLink to="/contact" className="hover:text-white">
               Contact
             </SiteLink>
-            <SiteLink to="/business-enquiry" className="hover:text-white">
+            <SiteLink to="/contact#enquiry-form" className="hover:text-white">
               Business Enquiry
             </SiteLink>
-            <SiteLink to="/investors" className="hover:text-white">
+            <SiteLink to="/investor-relations" className="hover:text-white">
               Investor Relations
             </SiteLink>
-            <SiteLink to="/resources/quality-certifications" className="hover:text-white">
-              Certifications
+            <SiteLink to="/resources" className="hover:text-white">
+              Certifications &amp; Resources
             </SiteLink>
-            <SiteLink to="/investors/corporate-governance" className="hover:text-white">
+            <SiteLink to="/investor-relations" className="hover:text-white">
               Statutory Governance
             </SiteLink>
           </span>

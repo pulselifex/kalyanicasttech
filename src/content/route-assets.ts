@@ -20,7 +20,7 @@ export interface PageDocumentConfig {
  */
 export const HERO_ASSETS = {
   rewariFabricationShed: {
-    src: "/assets/manufacturing/Container Welding Process after Boxing.jpg",
+    src: "/assets/manufacturing/Steel Fabrication Hall in Action.png",
     alt: "Wide-angle container assembly and welding inside the Rewari fabrication shed",
     caption: "Rewari Works — Container fabrication shed with certified MIG seam welding lines.",
     aspect: "21/9",
@@ -45,7 +45,7 @@ export const PROCESS_STAGES_ASSETS = [
     caption:
       "3D structural modeling in AutoCAD & SolidWorks against cargo weight, load distribution, and rail clearances.",
     src: "/assets/containers/40_spl_steel_drawing_elevation.png",
-    aspect: "16/10",
+    aspect: "16/9",
   },
   {
     num: 2,
@@ -55,7 +55,7 @@ export const PROCESS_STAGES_ASSETS = [
     caption:
       "Induction melting at 2,000 kg and 1,000 kg, 10 TPH no-bake sand moulding, and Lloyd's Register approved corner castings.",
     src: "/assets/castings/corner-castings-for-containers.png",
-    aspect: "16/10",
+    aspect: "16/9",
   },
   {
     num: 3,
@@ -64,8 +64,8 @@ export const PROCESS_STAGES_ASSETS = [
     tag: "Precision Fit-Up",
     caption:
       "Dedicated alignment fixtures for base underframes, corrugated side walls, end frames, and door assemblies.",
-    src: "/assets/manufacturing/Container Boxing Process.jpg",
-    aspect: "16/10",
+    src: "/assets/manufacturing/Industrial Container Boxing Process.png",
+    aspect: "16/9",
   },
   {
     num: 4,
@@ -74,8 +74,8 @@ export const PROCESS_STAGES_ASSETS = [
     tag: "Certified MIG",
     caption:
       "Automatic panel seam welding and certified MIG welding across structural corten steel container shells.",
-    src: "/assets/manufacturing/Container Welding Process after Boxing.jpg",
-    aspect: "16/10",
+    src: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
+    aspect: "16/9",
   },
   {
     num: 5,
@@ -84,8 +84,8 @@ export const PROCESS_STAGES_ASSETS = [
     tag: "Surface Protection",
     caption:
       "1,000 kg blasting facility and covered paint booth for high-build marine epoxy coatings and oven curing.",
-    src: "/assets/manufacturing/Contrs Coming Out from Paint Booth.jpg",
-    aspect: "16/10",
+    src: "/assets/manufacturing/Container Painting Process Infographic.png",
+    aspect: "16/9",
   },
   {
     num: 6,
@@ -93,9 +93,9 @@ export const PROCESS_STAGES_ASSETS = [
     title: "Load, Floor & Water Testing",
     tag: "ISO 1496 Series-1",
     caption:
-      "Physical testing on our ISO 1496 Series-1 test rig: corner-post stacking load, 7,260 kg floor wheel load, and weather-tightness.",
-    src: "/assets/manufacturing/Container Final After Logo Designing.jpg",
-    aspect: "16/10",
+      "Shopfloor structural assembly, dimensional quality inspection, and full-scale ISO 1496 Series-1 testing verification.",
+    src: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
+    aspect: "16/9",
   },
 ];
 
@@ -106,98 +106,98 @@ export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
   1: {
     src: "/assets/containers/container-1.jpg",
     alt: "20 Feet GP Standard ISO Container",
-    caption: "20ft General Purpose Dry Freight Container (30.5T Gross)",
-    aspect: "16/10",
+    caption: "Model 01 · 20ft General Purpose Dry Freight Container (30.5T Gross)",
+    aspect: "3/2",
   },
   2: {
     src: "/assets/containers/DSC_1608.JPG.jpeg",
     alt: "20 Feet HC End Open Container",
-    caption: "20ft High Cube Container · IRS Certificate Report No. DLH21X014 (36.5T Gross)",
-    aspect: "16/10",
+    caption: "Model 02 · 20ft High Cube Container · IRS Certificate Report No. DLH21X014 (36.5T Gross)",
+    aspect: "3/2",
   },
   3: {
     src: "/assets/containers/container-2.jpg",
     alt: "20 Feet HC Side Access Container",
-    caption: "20ft High Cube with 1,510 mm Longitudinal Side Access Doors",
-    aspect: "16/10",
+    caption: "Model 03 · 20ft High Cube with 1,510 mm Longitudinal Side Access Doors",
+    aspect: "3/2",
   },
   4: {
-    src: "/assets/containers/Spl 40'HC Cont for Cotton bale with 84Cu.m capacity.jpeg",
+    src: "/assets/containers/Relink Logistics Cotton Loading Showcase.png",
     alt: "40 Feet High Cube Cotton Bale Container (84 Cu.m)",
-    caption: "40ft High Cube Container engineered for cotton bales (84 m³ / 84 Cu.m capacity)",
-    aspect: "16/10",
+    caption: "Model 04 · 40ft High Cube Container engineered for cotton bales (84 m³ / 84 Cu.m capacity)",
+    aspect: "3/2",
   },
   5: {
-    src: "/assets/containers/SS Dwarf Container.jpeg",
+    src: "/assets/containers/SS Steel  Container.png",
     alt: "40 Feet Side Access Dwarf Container",
-    caption: "40' × 8.5' × 6.3' Stainless Steel & FRP Composite Dwarf Container",
-    aspect: "16/10",
+    caption: "Model 05 · 40' × 8.5' × 6.3' Stainless Steel & FRP Composite Dwarf Container",
+    aspect: "3/2",
   },
   6: {
     src: "/assets/containers/Spl Cont Salt n Steel cargoHD.jpeg",
     alt: "40 Feet Open Top Coiltainer",
-    caption: "40ft Heavy Coiltainer (75T Payload, 88,888 kg Stacking Load per post)",
-    aspect: "16/10",
+    caption: "Model 06 · 40ft Heavy Coiltainer (75T Payload, 88,888 kg Stacking Load per post)",
+    aspect: "3/2",
   },
   7: {
-    src: "/assets/containers/40_spl_steel_drawing_cross_section.png",
+    src: "/assets/containers/model-07-hc-open-top-coiltainer.jpg",
     alt: "40 Feet HC Open Top Coiltainer",
-    caption: "40ft High Cube Open Top Coiltainer Engineering Cross-Section",
-    aspect: "16/10",
+    caption: "Model 07 · 40ft High Cube Open Top Coiltainer in Industrial Service",
+    aspect: "3/2",
   },
   8: {
-    src: "/assets/containers/Domestic Salt Containers.jpeg",
-    alt: "40 Feet High Side Open Top Coiltainer",
-    caption: "40ft High Side Open Top Container with Steel Coil Cradle & Bulk Salt Lining",
-    aspect: "16/10",
+    src: "/assets/containers/Salt  n multipurpose Containers.png",
+    alt: "40 Feet Dwarf Open Top Coiltainer",
+    caption: "Model 08 · 40ft Dwarf Open Top Coiltainer with Roof Bow & Tarpaulin (73T Gross)",
+    aspect: "3/2",
   },
   9: {
-    src: "/assets/containers/40_spl_steel_drawing_elevation.png",
-    alt: "40 Feet Universal Openable Top Container",
-    caption: "40ft Universal Openable Top Container with Removable Roof Bows",
-    aspect: "16/10",
+    src: "/assets/containers/model-09-universal-openable-top.png",
+    alt: "40 Feet Universal Container, Openable Top",
+    caption: "Model 09 · 40ft Universal Container, Openable Top with Removable Roof Bows (72T Gross)",
+    aspect: "3/2",
   },
   10: {
-    src: "/assets/containers/Spl Cont Salt n Steel cargoHD.jpeg",
-    alt: "40 Feet Multi-Commodity Open Top Container",
-    caption: "40ft Multi-Commodity Heavy Industrial Open Top Container",
-    aspect: "16/10",
+    src: "/assets/containers/model-10-42ft-hc-open-coiltainer-8-5w.jpg",
+    alt: "42 Feet HC Open Coiltainer (8.5' Wide)",
+    caption: "Model 10 · 42ft HC Open Coiltainer (8.5' Wide) (70T Gross, 62,100 kg Payload)",
+    aspect: "3/2",
   },
   11: {
     src: "/assets/containers/Yellow Timber Logistics Yard Montage.png",
     alt: "42 Feet Dwarf Open Top Container",
-    caption: "42ft Low-Height Dwarf Open Top for Heavy Timber & Coil Logistics",
-    aspect: "16/10",
+    caption: "Model 11 · 42ft Low-Height Dwarf Open Top for Heavy Timber & Coil Logistics",
+    aspect: "3/2",
   },
   12: {
     src: "/assets/containers/CJ DARCL42 feet contr.png",
-    alt: "42 Feet HC Multi-Door Open Top Container",
-    caption: "42ft High Cube Multi-Door Open Top with 1,510 mm Longitudinal Side Access",
-    aspect: "16/10",
+    alt: "42 Feet HC Open Top Coiltainer (8' Wide)",
+    caption: "Model 12 · 42ft HC Open Top Coiltainer (8' Wide) with 1,510 mm Longitudinal Side Access",
+    aspect: "3/2",
   },
   13: {
-    src: "/assets/containers/Spl Cont Salt n Steel cargoHD.jpeg",
+    src: "/assets/containers/model-13-42ft-hc-coil-tmt.jpg",
     alt: "42 Feet HC for Coil and TMT Bars",
-    caption: "42ft HC Heavy Coiltainer (71 MT Chassis Handling Rating, 91,440 kg Stacking)",
-    aspect: "16/10",
+    caption: "Model 13 · 42ft HC Heavy Coiltainer for Hot-Rolled Coils & TMT Bars",
+    aspect: "3/2",
   },
   14: {
-    src: "/assets/containers/container-4.jpg",
+    src: "/assets/containers/model-14-20ft-tank-container.jpg",
     alt: "20 Feet Tank Container",
-    caption: "20ft ISO Cylindrical Tank Container (31.00 m³ liquid cargo vessel)",
-    aspect: "16/10",
+    caption: "Model 14 · 20ft ISO Cylindrical Tank Container (31.00 m³ liquid cargo vessel, 36.6T Gross)",
+    aspect: "3/2",
   },
   15: {
-    src: "/assets/containers/container-3.jpg",
+    src: "/assets/containers/model-15-20ft-hopper-container.jpg",
     alt: "20 Feet Hopper Container",
-    caption: "20ft Bulk Hopper Container with Bottom Discharge Chutes (37.00 m³)",
-    aspect: "16/10",
+    caption: "Model 15 · 20ft Bulk Hopper Container with Discharge Hatch (37.00 m³, 36.5T Gross)",
+    aspect: "3/2",
   },
   16: {
     src: "/assets/containers/Three-Tier Motorcycle Transport Container.png",
-    alt: "CUBOID Parcel Container",
-    caption: "CUBOID 12.5 m³ Modular Parcel Box for BLC Rail Wagons (5 MT Forklift Pockets)",
-    aspect: "16/10",
+    alt: "CUBOID Container (Parcel, Two-Wheeler & Three-Wheeler Box)",
+    caption: "Model 16 · CUBOID 12.5 m³ Modular Parcel Box for BLC Rail Wagons (10 motorbikes / 4 three-wheelers)",
+    aspect: "3/2",
   },
 };
 
@@ -243,16 +243,28 @@ export const LEADERSHIP_ASSETS = {
  */
 export const FACILITY_ASSETS = {
   rewariWorks: {
-    src: "/assets/manufacturing/Rewari Factory.jpg",
-    alt: "Rewari Manufacturing Plant, Haryana",
+    src: "/assets/manufacturing/Rewari Kalyani Casttech.png",
+    alt: "Rewari Manufacturing Plant Facade, Haryana",
     caption: "Rewari Works: 5 acres, >6,000 sq.m across 4 sheds, 6,000 containers/year.",
-    aspect: "16/10",
+    aspect: "2/1",
+  },
+  rewariInterior: {
+    src: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
+    alt: "Rewari Container Fabrication Workshop Shed",
+    caption: "Rewari Works: Heavy container assembly, precision jigs and seam welding.",
+    aspect: "2/1",
   },
   shivlakhaGct: {
-    src: "/assets/shivlakha/Ktech Rail Siding Siding n Plant access via rail.jpg",
+    src: "/assets/shivlakha/Shivlakha GCT Rail Terminal.png",
     alt: "Shivlakha Rail Siding and Terminal, Kachchh",
     caption: "Shivlakha Platform: Operational Gati Shakti Cargo Terminal (GCT) rail siding.",
-    aspect: "16/10",
+    aspect: "2/1",
+  },
+  shivlakhaAdmin: {
+    src: "/assets/shivlakha/Admin Shivlakha.png",
+    alt: "Shivlakha Operations Administration Building",
+    caption: "Shivlakha Site: Operational administration and terminal dispatch office.",
+    aspect: "2/1",
   },
   shivlakhaMasterplan: {
     src: "/assets/shivlakha/Detailed Diagram of KTech Shivlakha Project.jpeg",
@@ -266,6 +278,42 @@ export const FACILITY_ASSETS = {
  * Page-Level Canonical Route Bindings
  */
 export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
+  "/about-us": {
+    src: "/assets/company/Kalyani Team.JPG",
+    alt: "Kalyani Cast Tech manufacturing engineering and operations workforce",
+    caption: "Kalyani Cast Tech engineering, fabrication and operations team.",
+    aspect: "16/9",
+  },
+  "/leadership": {
+    src: "/assets/company/Kalyani Team.JPG",
+    alt: "Kalyani Cast Tech executive leadership and engineering workforce",
+    caption: "Executive directors and engineering leadership at Kalyani Cast Tech Limited.",
+    aspect: "16/9",
+  },
+  "/facilities": {
+    src: "/assets/manufacturing/Rewari Kalyani Casttech.png",
+    alt: "Rewari Manufacturing Plant Facade, Haryana",
+    caption: "Rewari Works: 5 acres, >6,000 sq.m across 4 sheds, 6,000 containers/year.",
+    aspect: "16/10",
+  },
+  "/products-applications": {
+    src: "/assets/containers/Salt  n multipurpose Containers.png",
+    alt: "Specialised Freight Container fleet for bulk salt, minerals and steel cargo",
+    caption: "Specialised container designs engineered for bulk salt, steel and multimodal cargo.",
+    aspect: "16/10",
+  },
+  "/engineering-quality": {
+    src: "/assets/manufacturing/Container Welding Process after Boxing.jpg",
+    alt: "Container structural welding inspection and ISO 1496 verification protocol at Rewari Works",
+    caption: "CONTAINER WELDING & STRUCTURAL INSPECTION: Certified MIG welding, seam inspection & ISO 1496 verification protocol · Rewari Works.",
+    aspect: "16/10",
+  },
+  "/investor-relations": {
+    src: "/assets/company/2016-Indian-Railways-Plan-to-Introduce-Dwarf-ContainersDesigned-and-Developed-by-Shri-Naresh-Kumar-Director-Kalyani-Cast-Tech.jpg",
+    alt: "Kalyani Cast Tech Limited BSE SME Listed Company",
+    caption: "BSE SME: 544023 · Statutory filings, financial results and corporate governance.",
+    aspect: "16/9",
+  },
   "/company": {
     src: "/assets/company/Kalyani Team.JPG",
     alt: "Kalyani Cast Tech manufacturing engineering and operations workforce",
@@ -280,7 +328,7 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
     aspect: "16/9",
   },
   "/containers-solutions": {
-    src: "/assets/containers/Spl Cont Salt n Steel cargoHD.jpeg",
+    src: "/assets/containers/Salt  n multipurpose Containers.png",
     alt: "Specialised Container engineered for bulk salt and steel cargo",
     caption: "Specialised container design engineered for bulk salt and steel transportation.",
     aspect: "16/10",
@@ -292,10 +340,10 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
     aspect: "16/10",
   },
   "/containers-solutions/specialised-containers": {
-    src: "/assets/containers/Spl Cont Salt n Steel cargoHD.jpeg",
-    alt: "Specialised Freight Container engineered for heavy industrial cargo",
+    src: "/assets/containers/model-10-42ft-hc-open-coiltainer-8-5w.jpg",
+    alt: "42 Feet HC Open Coiltainer (8.5' Wide)",
     caption:
-      "Specialised freight container design engineered for bulk mineral, salt and steel cargo movement.",
+      "42 Feet HC Open Coiltainer (8.5' Wide) engineered for heavy industrial cargo and steel coils.",
     aspect: "16/10",
   },
   "/containers-solutions/rail-parcel-vehicle-cargo": {
@@ -306,9 +354,9 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
     aspect: "16/10",
   },
   "/containers-solutions/application-specific-designs": {
-    src: "/assets/containers/40_spl_steel_drawing_elevation.png",
-    alt: "Structural CAD elevation drawing for specialised 40ft steel freight container",
-    caption: "Structural engineering CAD elevation drawing for bespoke cargo configurations.",
+    src: "/assets/containers/model-09-universal-openable-top.png",
+    alt: "40ft Universal Openable Top Container built for high-density and top-loaded cargo",
+    caption: "Bespoke container engineering configured for specialized industrial cargo.",
     aspect: "16/10",
   },
   "/manufacturing": {
@@ -325,9 +373,9 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
     aspect: "16/10",
   },
   "/manufacturing/design-engineering": {
-    src: "/assets/containers/40_spl_steel_drawing_elevation.png",
-    alt: "Structural CAD elevation drawing and FEA model",
-    caption: "Finite Element Analysis (FEA) and 3D CAD modeling for cargo load distribution.",
+    src: "/assets/manufacturing/Precision Metal Fabrication Machines.png",
+    alt: "Shopfloor machining and fabrication engineering at Rewari Works",
+    caption: "In-house design engineering, CNC tooling, and structural validation.",
     aspect: "16/10",
   },
   "/manufacturing/testing-quality": {
@@ -454,9 +502,8 @@ export const ROUTE_DOCUMENTS: Record<string, PageDocumentConfig[]> = {
   "/investors/meetings-presentations": [
     {
       title: "Institutional Investor Corporate Presentation",
-      filename:
-        "Kalyani_Cast_Tech_Institutional_Investor_Presentation_September_2026_MASTER_FINAL_TEXT_LOCKED.pptx",
-      url: "/documents/investors/Kalyani_Cast_Tech_Institutional_Investor_Presentation_September_2026_MASTER_FINAL_TEXT_LOCKED.pptx",
+      filename: "Kalyani-Cast-Tech-Investor-Presentation.pptx",
+      url: "/documents/investors/Kalyani-Cast-Tech-Investor-Presentation.pptx",
       fileSize: "11.17 MB",
       type: "Executive Presentation",
       scope:

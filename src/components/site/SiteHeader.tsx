@@ -52,7 +52,7 @@ export function SiteHeader() {
             </span>
           </div>
           <div className="flex items-center gap-4 text-xs font-sans">
-            <SiteLink to="/manufacturing" className="text-[#44505e] hover:text-[#1b4b96]">
+            <SiteLink to="/facilities" className="text-[#44505e] hover:text-[#1b4b96]">
               Rewari Works (Haryana)
             </SiteLink>
             <span className="text-gray-300">&middot;</span>
@@ -63,7 +63,7 @@ export function SiteHeader() {
               Shivlakha Site (Kachchh, Gujarat)
             </SiteLink>
             <span className="text-gray-300">&middot;</span>
-            <SiteLink to="/investors" className="font-semibold text-[#1b4b96] hover:underline">
+            <SiteLink to="/investor-relations" className="font-semibold text-[#1b4b96] hover:underline">
               Investor Relations &rarr;
             </SiteLink>
           </div>
@@ -89,7 +89,7 @@ export function SiteHeader() {
         <div className="flex shrink-0 items-center gap-2 sm:gap-4">
           <SiteSearch />
           <SiteLink
-            to="/investors"
+            to="/investor-relations"
             className="hidden items-center gap-1 text-sm font-semibold text-primary lg:inline-flex"
             onClick={() => setOpen(false)}
           >
@@ -165,7 +165,7 @@ export function SiteHeader() {
         {/* Small screen quick bar */}
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-2.5 sm:hidden border-t border-border bg-slate-50">
           <SiteLink
-            to="/investors"
+            to="/investor-relations"
             className="text-xs font-semibold text-primary"
             onClick={() => setOpen(false)}
           >

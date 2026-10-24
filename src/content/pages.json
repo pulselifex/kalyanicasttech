@@ -47,8 +47,12 @@
     ],
     "links": [
       {
-        "label": "Containers & Solutions",
-        "to": "/containers-solutions"
+        "label": "Products & Applications",
+        "to": "/products-applications"
+      },
+      {
+        "label": "Leadership",
+        "to": "/leadership"
       },
       {
         "label": "Manufacturing",
@@ -59,15 +63,15 @@
         "to": "/shivlakha-rail-logistics"
       },
       {
-        "label": "Business Enquiry",
-        "to": "/business-enquiry"
+        "label": "Investor Relations",
+        "to": "/investor-relations"
       }
     ],
     "url": "/",
-    "seoTitle": "Freight Containers & Cargo Solutions | Kalyani Cast Tech",
-    "meta": "Kalyani Cast Tech manufactures freight containers and develops specialised cargo solutions, with a rail and logistics platform under development at Shivlakha, Kachchh.",
+    "seoTitle": "Freight Containers & Rail Logistics | Kalyani Cast Tech",
+    "meta": "Manufacturer of ISO and special-application freight containers and railway castings at Rewari, Haryana, with container manufacturing and a rail terminal at Shivlakha, Kachchh.",
     "h1": "Engineering Solutions for Cargo Movement",
-    "hero": "Container manufacturing, specialised cargo applications and an evolving rail and logistics platform.",
+    "hero": "We manufacture standard and special-application freight containers, produce ferrous castings for rail and industry, and are building a rail-linked cargo platform at Shivlakha in Kachchh, Gujarat.",
     "primaryCta": "Submit a Business Enquiry",
     "secondaryCta": "Explore Containers & Solutions",
     "visual": "Hero image of a finished container or container shell under fabrication. Use an approved company photograph only; do not use an illustrative image where an unbuilt facility is implied."
@@ -294,9 +298,9 @@
       }
     ],
     "url": "/contact",
-    "seoTitle": "Contact Kalyani Cast Tech | Containers & Cargo",
-    "meta": "Find the right contact at Kalyani Cast Tech for container products, specialised cargo, manufacturing information, Shivlakha cargo enquiries and investor queries.",
-    "h1": "Contact the right team",
+    "seoTitle": "Contact & Business Enquiry | Kalyani Cast Tech",
+    "meta": "Registered office in New Delhi, Rewari works in Haryana, Shivlakha platform in Kachchh, Kolkata office and the investor grievance desk.",
+    "h1": "Contact & Business Enquiry",
     "hero": "Tell us whether you are looking for a container, a cargo solution, project information or investor support.",
     "primaryCta": "Send an Enquiry",
     "secondaryCta": "View Investor Relations",
@@ -901,9 +905,9 @@
       }
     ],
     "url": "/manufacturing",
-    "seoTitle": "Container Manufacturing & Engineering | Kalyani Cast Tech",
-    "meta": "Kalyani Cast Tech's container manufacturing, application-led engineering and production capability, with current scope confirmed on enquiry.",
-    "h1": "Container manufacturing backed by engineering experience",
+    "seoTitle": "Container & Foundry Manufacturing | Kalyani Cast Tech",
+    "meta": "Container fabrication lines, a Class A ferrous foundry to IS 12117:1996 and an ISO 1496 Series-1 test rig at Rewari, Haryana.",
+    "h1": "Container & Foundry Manufacturing",
     "hero": "Container products, specialised cargo applications and the technical work that sits behind both.",
     "primaryCta": "Explore Container Products",
     "secondaryCta": "Request Manufacturing Information",
@@ -1195,8 +1199,8 @@
     ],
     "url": "/shivlakha-rail-logistics",
     "seoTitle": "Shivlakha Rail & Logistics, Kachchh | Kalyani Cast Tech",
-    "meta": "The Shivlakha rail and logistics platform under development in Kachchh, Gujarat, including the Gati Shakti Cargo Terminal and the inland container depot.",
-    "h1": "Shivlakha: a platform for rail-linked cargo movement, under development",
+    "meta": "The Shivlakha platform in Taluka Bhachau, Kachchh: operational container manufacturing and Gati Shakti Cargo Terminal, with wagon manufacturing and an ICD in development.",
+    "h1": "Shivlakha Rail & Logistics",
     "hero": "Manufacturing, cargo handling and rail-linked logistics, brought into one regional conversation.",
     "primaryCta": "Discuss a Cargo Opportunity",
     "secondaryCta": "Learn About the Gati Shakti Cargo Terminal",
@@ -1444,9 +1448,9 @@
       }
     ],
     "url": "/resources",
-    "seoTitle": "Brochures, Data Sheets & Documents | Kalyani Cast Tech",
-    "meta": "Approved company brochures, current container data sheets, quality documents and company updates, each identified by issue date and scope.",
-    "h1": "Resources and technical information",
+    "seoTitle": "Data Sheets, Brochures & Certificates | Kalyani Cast Tech",
+    "meta": "Controlled container data sheets, company brochures, Indian Register of Shipping and Lloyd's Register certificates, and published rail-logistics press coverage.",
+    "h1": "Resources",
     "hero": "Find the approved document for the product, facility or company information you need.",
     "primaryCta": "Browse Corporate Brochures",
     "secondaryCta": "Browse Product Data Sheets",
@@ -2421,7 +2425,7 @@
             "p": "Approved corporate presentations, institutional briefings and conference call transcripts:"
           },
           {
-            "p": "📊 Institutional Presentation — Master Institutional Investor Presentation (September 2026): [Download PPTX](/documents/investors/Kalyani_Cast_Tech_Institutional_Investor_Presentation_September_2026_MASTER_FINAL_TEXT_LOCKED.pptx) (11,438 KB)"
+            "p": "📊 Institutional Presentation — Master Institutional Investor Presentation (September 2026): [Download PPTX](/documents/investors/Kalyani-Cast-Tech-Investor-Presentation.pptx) (11,438 KB)"
           },
           {
             "p": "📊 Corporate Presentation — Business Model, Container Engineering & Growth: [Download PDF](/documents/investors/Investor-Presentation-KALYANI-CAST-TECH-LTD.pdf) (2,940 KB)"
@@ -2465,5 +2469,370 @@
     "primaryCta": "View Investor Presentations",
     "secondaryCta": "View Financial Information",
     "visual": "Presentation archive list with date and period columns."
+  },
+  {
+    "area": "Company",
+    "name": "About Us",
+    "url": "/about-us",
+    "seoTitle": "About Kalyani Cast Tech | Containers & Castings",
+    "meta": "Kalyani Cast Tech Limited (BSE SME: 544023), incorporated 2012, manufactures freight containers and railway castings at Rewari, Haryana.",
+    "h1": "About Kalyani Cast Tech Limited",
+    "hero": "From a ferrous foundry and container plant at Rewari to a rail-linked manufacturing and terminal platform at Shivlakha.",
+    "primaryCta": "Explore Containers & Castings",
+    "secondaryCta": "Business Enquiry",
+    "links": [
+      {
+        "label": "Leadership",
+        "to": "/leadership"
+      },
+      {
+        "label": "Manufacturing",
+        "to": "/manufacturing"
+      },
+      {
+        "label": "Facilities & Locations",
+        "to": "/facilities"
+      },
+      {
+        "label": "Investor Relations",
+        "to": "/investor-relations"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Who we are",
+        "body": [
+          {
+            "p": "Kalyani Cast Tech Limited is an engineering and manufacturing company. Our work centres on freight containers, specialised cargo equipment and railway-related applications, with an established container manufacturing base at Rewari, Haryana."
+          },
+          {
+            "p": "At Shivlakha in Kachchh, Gujarat, we are developing a rail and logistics platform intended to connect manufacturing with cargo handling and rail-linked movement."
+          }
+        ]
+      },
+      {
+        "heading": "What we focus on",
+        "body": [
+          {
+            "p": "Three things occupy most of our attention: the containers we manufacture and the cargo they are built for; the engineering and manufacturing behind them; and the infrastructure we are developing to support rail-linked cargo movement."
+          },
+          {
+            "p": "We keep the scope and status of each activity clear, so customers can tell an established capability from a project still under development."
+          }
+        ]
+      },
+      {
+        "heading": "How we approach a requirement",
+        "body": [
+          {
+            "p": "A workable cargo solution starts with the application. We look at the cargo, its dimensions, how it is loaded and unloaded, the handling constraints, the route, how often it moves and any operating requirement attached to it."
+          },
+          {
+            "p": "Only then do we confirm which configuration fits. One design does not suit every movement, and we would rather say so early than adjust later."
+          }
+        ]
+      },
+      {
+        "heading": "Where we operate",
+        "body": [
+          {
+            "p": "Rewari, Haryana is our established container manufacturing location. Shivlakha, Kachchh, Gujarat is where our rail and logistics platform is being developed. We describe the two separately because their functions and status are different."
+          }
+        ]
+      },
+      {
+        "heading": "Information you can rely on",
+        "body": [
+          {
+            "p": "Product information, technical documentation and a direct route to the right team. Where a specification, approval, service or project milestone still needs confirmation, we confirm it before we commit to it."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "area": "Company",
+    "name": "Board & Management",
+    "url": "/leadership",
+    "seoTitle": "Board of Directors & Management | Kalyani Cast Tech",
+    "meta": "Board of Directors, key managerial personnel and advisors of Kalyani Cast Tech Limited, with committee roles and operational backgrounds.",
+    "h1": "Board & Management",
+    "hero": "Experience across Indian Railways rolling-stock operations, container terminal engineering, foundry production and corporate governance.",
+    "primaryCta": "Investor Relations",
+    "secondaryCta": "Contact Board Desk",
+    "links": [
+      {
+        "label": "Investor Relations",
+        "to": "/investor-relations"
+      },
+      {
+        "label": "About Us",
+        "to": "/about-us"
+      },
+      {
+        "label": "Contact",
+        "to": "/contact"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Board & Executive Leadership",
+        "body": [
+          {
+            "p": "Kalyani Cast Tech Limited is led by experienced engineering leaders, railway rolling stock specialists, and corporate governance advisors."
+          }
+        ]
+      },
+      {
+        "heading": "Executive Profiles",
+        "body": [
+          {
+            "p": "Mr. Naresh Kumar (Chairman & Managing Director) - Pioneer of the Double Stack Dwarf Container (DSDC) and former technical lead at CONCOR and PRCL."
+          },
+          {
+            "p": "Mr. Devender Kumar (Director & Legal Advisor) - Providing corporate legal counsel and Board oversight."
+          },
+          {
+            "p": "Mr. Ratnesh Mahajan (Financial Advisor) - Chartered Accountant advising on financial strategy, taxation, and statutory audit compliance."
+          },
+          {
+            "p": "Mr. Javed Aslam (Promoter & Strategic Advisor) - Guiding strategic corporate growth, partnerships, and logistics infrastructure development."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "area": "Company",
+    "name": "Facilities & Locations",
+    "url": "/facilities",
+    "seoTitle": "Facilities & Locations | Rewari & Shivlakha",
+    "meta": "Kalyani Cast Tech's Rewari works in Haryana and the Shivlakha platform in Kachchh, with the status of each component stated separately.",
+    "h1": "Facilities & Locations",
+    "hero": "Rewari, Haryana for foundry and container production. Shivlakha, Kachchh for container manufacturing and a developing rail platform.",
+    "primaryCta": "Shivlakha Platform",
+    "secondaryCta": "Contact Desk",
+    "links": [
+      {
+        "label": "Shivlakha Rail & Logistics",
+        "to": "/shivlakha-rail-logistics"
+      },
+      {
+        "label": "Manufacturing",
+        "to": "/manufacturing"
+      },
+      {
+        "label": "Contact",
+        "to": "/contact"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Rewari, Haryana",
+        "body": [
+          {
+            "p": "Our established container manufacturing base. Facility descriptions, equipment lists, area figures and production capacity are published once they have been reconciled with current plant records and approved for disclosure."
+          },
+          {
+            "p": "We would rather publish a smaller accurate figure than a larger unverified one."
+          }
+        ]
+      },
+      {
+        "heading": "Shivlakha, Kachchh, Gujarat",
+        "body": [
+          {
+            "p": "The location of our developing platform, which covers container and railway wagon manufacturing, a Gati Shakti Cargo Terminal and an inland container depot under development. Each component has its own scope and status."
+          }
+        ]
+      },
+      {
+        "heading": "Visits and discussions",
+        "body": [
+          {
+            "p": "Visits and technical discussions are arranged through the appropriate company contact. Please get in touch in advance so the request can be routed and any site requirement confirmed."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "area": "Containers & Castings",
+    "name": "Products & Applications",
+    "url": "/products-applications",
+    "seoTitle": "Freight Containers, Dwarf & Coiltainers | Kalyani Cast Tech",
+    "meta": "16 container models from 20 ft to 42 ft: ISO dry, dwarf, open-top coiltainer, tank, hopper and CUBOID, plus railway and container castings.",
+    "h1": "Products & Applications",
+    "hero": "Container configurations matched to cargo weight, volume, loading method and route restrictions.",
+    "primaryCta": "Manufacturing Process",
+    "secondaryCta": "Request Datasheet",
+    "links": [
+      {
+        "label": "Container & Foundry Manufacturing",
+        "to": "/manufacturing"
+      },
+      {
+        "label": "Engineering, Testing & Quality",
+        "to": "/engineering-quality"
+      },
+      {
+        "label": "Resources",
+        "to": "/resources"
+      },
+      {
+        "label": "Contact",
+        "to": "/contact"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Choose by application, not by name alone",
+        "body": [
+          {
+            "p": "The right container depends on the cargo, its dimensions, how it is loaded and unloaded, the handling available and how it will be transported. We organise our range around those questions so you can find a sensible starting point."
+          },
+          {
+            "p": "A model name tells you very little until you know what it is being asked to carry."
+          }
+        ]
+      },
+      {
+        "heading": "Standard freight containers",
+        "body": [
+          {
+            "p": "General-purpose and high-cube options cover the majority of dry freight movements. Dimensions, tare weight, payload, gross weight, construction and applicable standards are taken from the current approved data sheet for the model you are considering."
+          }
+        ]
+      },
+      {
+        "heading": "Specialised containers",
+        "body": [
+          {
+            "p": "Our material covers configurations such as dwarf and wider-dwarf containers, open-top, tank, hopper, stainless-steel and other special-cargo designs. The live catalogue identifies which models we currently offer and which remain historical or developmental."
+          }
+        ]
+      },
+      {
+        "heading": "Rail, parcel and vehicle cargo",
+        "body": [
+          {
+            "p": "Some configurations are designed around parcel, two-wheeler, three-wheeler and similar application-specific cargo. Suitability depends on the cargo itself, the equipment design, the loading process and the wagon or operating conditions that apply."
+          }
+        ]
+      },
+      {
+        "heading": "Specifications you can work from",
+        "body": [
+          {
+            "p": "Each approved model has a controlled data sheet. If you cannot find a specification for what you need, send us the cargo and application details instead of relying on an older brochure."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "area": "Manufacturing & Quality",
+    "name": "Engineering, Testing & Quality",
+    "url": "/engineering-quality",
+    "seoTitle": "Testing, Quality & NDT Laboratory | Kalyani Cast Tech",
+    "meta": "ISO 1496 Series-1 container testing, floor-strength testing, a 40-tonne UTM, sub-zero impact testing at minus 45 C, and in-house USFD, MPI, DP and radiography.",
+    "h1": "Engineering, Testing & Quality",
+    "hero": "In-house 3D CAD design, metallurgical testing, non-destructive inspection and full-scale ISO 1496 Series-1 load validation.",
+    "primaryCta": "Manufacturing Process",
+    "secondaryCta": "View Certifications",
+    "links": [
+      {
+        "label": "Container & Foundry Manufacturing",
+        "to": "/manufacturing"
+      },
+      {
+        "label": "Products & Applications",
+        "to": "/products-applications"
+      },
+      {
+        "label": "Resources",
+        "to": "/resources"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Product-specific quality",
+        "body": [
+          {
+            "p": "Quality requirements depend on the product, its intended use and the applicable specification. We provide technical and quality information within the scope verified for the relevant model or process."
+          }
+        ]
+      },
+      {
+        "heading": "Testing is not certification",
+        "body": [
+          {
+            "p": "Testing equipment, inspection methods, test results and formal certification are different things. We identify the evidence that applies and its scope, rather than implying that a test facility establishes certification for every product."
+          },
+          {
+            "p": "The distinction matters when a buyer is relying on the documentation."
+          }
+        ]
+      },
+      {
+        "heading": "Request documentation",
+        "body": [
+          {
+            "p": "If you need a test report, certificate or approval reference, identify the product and its intended application. We will confirm what current documentation exists and whether it applies to your case."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "area": "Investor Relations",
+    "name": "Investor Relations",
+    "url": "/investor-relations",
+    "seoTitle": "Investor Relations | Kalyani Cast Tech Limited",
+    "meta": "Official filings of Kalyani Cast Tech Limited (CIN L26990DL2012PLC242760, BSE SME 544023): financial results, annual reports, LODR disclosures and governance policies.",
+    "h1": "Investor Relations",
+    "hero": "Official financial documents, stock-exchange disclosures, corporate governance policies and shareholder contacts.",
+    "primaryCta": "Financial Results",
+    "secondaryCta": "Contact Secretary",
+    "links": [
+      {
+        "label": "Board & Management",
+        "to": "/leadership"
+      },
+      {
+        "label": "Resources",
+        "to": "/resources"
+      },
+      {
+        "label": "Contact",
+        "to": "/contact"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Official information",
+        "body": [
+          {
+            "p": "This section provides access to company information, financial documents, stock exchange disclosures, corporate governance material and shareholder-related resources, according to official issue dates and publication status."
+          }
+        ]
+      },
+      {
+        "heading": "Use the official disclosure",
+        "body": [
+          {
+            "p": "For financial results, material announcements and statutory disclosures, refer to the relevant official company or stock exchange document. A summary on this website does not replace the underlying filing."
+          }
+        ]
+      },
+      {
+        "heading": "Investor support",
+        "body": [
+          {
+            "p": "For shareholder queries and investor grievances, use the designated contact information and process published in this section."
+          }
+        ]
+      }
+    ]
   }
 ]

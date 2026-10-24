@@ -60,15 +60,15 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     nominalSize: "20' x 8' x 8.5'",
     category: "standard-iso",
     categoryLabel: "Standard ISO",
-    externalDim: "Length 6058 +0/-6 · Width 2438 +0/-5 · Height 2590 +0/-5 mm",
-    internalDim: "Length 5900 +0/-5 · Width 2346 +0/-5 · Height 2389 +0/-5 mm",
-    doorOpening: "Width 2338 +0/-5 · Height 2281 +0/-5 mm",
+    externalDim: "6058 +0/-6 × 2438 +0/-5 × 2590 +0/-5 mm",
+    internalDim: "5900 +0/-5 × 2346 +0/-5 × 2389 +0/-5 mm",
+    doorOpening: "2338 +0/-5 × 2281 +0/-5 mm",
     grossWeight: "30,500 kg / 67,240 lb",
     tareWeight: "2,250 kg / 4,960 lb (±2%)",
     maxPayload: "28,250 kg / 62,875 lb",
     cubicCapacity: "33.07 m³ / 1,168 cu.ft",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    stackingTestLoad: "96,012 kg / 211,670 lb per post",
+    floorStrength: "7,260 kg / 16,006 lb",
+    stackingTestLoad: "96,012 kg / 211,670 lb",
     sourceRef: "Section 6.5.1",
   },
   {
@@ -77,15 +77,15 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     nominalSize: "20' x 8' x 9.6'",
     category: "standard-iso",
     categoryLabel: "Standard ISO",
-    externalDim: "Length 6058 +0/-6 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
-    internalDim: "Length 5900 +0/-5 · Width 2346 +0/-5 · Height 2695 +0/-5 mm",
-    doorOpening: "Width 2338 +0/-5 · Height 2587 +0/-5 mm",
+    externalDim: "6058 +0/-6 × 2438 +0/-5 × 2896 +0/-5 mm",
+    internalDim: "5900 +0/-5 × 2346 +0/-5 × 2695 +0/-5 mm",
+    doorOpening: "2338 +0/-5 × 2587 +0/-5 mm",
     grossWeight: "36,500 kg / 80,468 lb",
-    tareWeight: "2,450 kg / 5,401 lb",
-    maxPayload: "34,050 kg / 75,067 lb (28,500 kg at 30,950 kg gross)",
+    tareWeight: "2,450 kg / 5,401 lb (±2%)",
+    maxPayload: "34,050 kg / 75,067 lb (at 36,500 kg gross; 28,500 kg at 30,950 kg gross)",
     cubicCapacity: "37.30 m³ / 1,317 cu.ft",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    stackingTestLoad: "96,012 kg / 211,670 lb per post",
+    floorStrength: "7,260 kg / 16,006 lb",
+    stackingTestLoad: "96,012 kg / 211,670 lb",
     sourceRef: "Section 6.5.2",
   },
   {
@@ -94,16 +94,16 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     nominalSize: "20' x 8' x 9.5'",
     category: "standard-iso",
     categoryLabel: "Standard ISO",
-    externalDim: "Length 6058 +0/-6 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
-    internalDim: "Length 5897 +0/-5 · Width 2350 +0/-5 · Height 2697 +0/-5 mm",
-    doorOpening: "Width 2338 +0/-5 · Height 2592 +0/-5 mm (Rear)",
-    sideDoorOpening: "Width 1510 +0/-5 · Height 2480 +0/-5 mm (Side)",
+    externalDim: "6058 +0/-6 × 2438 +0/-5 × 2896 +0/-5 mm",
+    internalDim: "5897 +0/-5 × 2350 +0/-5 × 2697 +0/-5 mm",
+    doorOpening: "2338 × 2592 mm (Rear door)",
+    sideDoorOpening: "1510 × 2480 mm (Side door)",
     grossWeight: "36,500 kg / 80,468 lb",
     tareWeight: "3,100 kg / 6,834 lb (±2%)",
     maxPayload: "33,400 kg / 73,634 lb",
     cubicCapacity: "37.37 m³ / 1,320 cu.ft",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    stackingTestLoad: "96,000 kg / 211,644 lb per post",
+    floorStrength: "7,260 kg / 16,006 lb",
+    stackingTestLoad: "96,000 kg / 211,644 lb",
     sourceRef: "Section 6.5.3",
   },
   {
@@ -112,17 +112,15 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     nominalSize: "40' x 8' x 9.5'",
     category: "standard-iso",
     categoryLabel: "Standard ISO",
-    externalDim: "Length 12192 +0/-10 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
-    internalDim: "Length 12027 +0/-10 · Width 2350 +0/-5 · Height 2692 +0/-5 mm",
-    doorOpening: "Width 2338 +0/-5 · Height 2594 +0/-5 mm",
+    externalDim: "12192 +0/-10 × 2438 +0/-5 × 2896 +0/-5 mm",
+    internalDim: "12027 +0/-10 × 2350 +0/-5 × 2692 +0/-5 mm",
+    doorOpening: "2338 +0/-5 × 2594 +0/-5 mm",
     grossWeight: "40,000 kg / 88,185 lb",
     tareWeight: "4,700 kg / 10,362 lb (±2%)",
     maxPayload: "35,300 kg / 77,823 lb",
-    cubicCapacity: "84.00 m³ / 2,966 cu.ft (84 Cu.m for Cotton Bales)",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    stackingTestLoad: "96,000 kg / 211,644 lb per post",
-    tolerancesNote:
-      "Engineered with verified 84 m³ (84 Cu.m) volumetric capacity specifically optimised for cotton bale cargo.",
+    cubicCapacity: "84.00 m³ (84 Cu.m) / 2,966 cu.ft (verified for Cotton Bale cargo; Standard ISO 76.09 m³)",
+    floorStrength: "7,260 kg / 16,006 lb",
+    stackingTestLoad: "96,000 kg / 211,644 lb",
     sourceRef: "Section 6.5.4",
   },
   {
@@ -131,18 +129,17 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     nominalSize: "40' x 8.5' x 6.3'",
     category: "dwarf",
     categoryLabel: "Dwarf Containers",
-    externalDim: "Length 12192 +0/-10 · Width 2600 +0/-5 · Height 1930 +0/-5 mm",
-    internalDim: "Length 12038 +0/-5 · Width 2508 +0/-5 · Height 1792 +0/-5 mm",
-    doorOpening: "Width 2500 +0/-5 · Height 1719.5 +0/-5 mm (End)",
-    sideDoorOpening: "Width 764 +0/-5 · Height 1482 +0/-5 mm (Side)",
+    externalDim: "12192 +0/-10 × 2600 +0/-5 × 1930 +0/-5 mm",
+    internalDim: "12038 +0/-5 × 2508 +0/-5 × 1792 +0/-5 mm (Alt Rear-Door Dwarf: 12050 × 2550 × 1812 mm, 55.00 m³ / 1,943 cu.ft)",
+    doorOpening: "2500 × 1719.5 mm (Door)",
+    sideDoorOpening: "764 × 1482 mm (Side door)",
     grossWeight: "36,000 kg / 79,366 lb",
-    tareWeight: "4,300 kg / 9,479 lb (±2%)",
+    tareWeight: "4,300 kg / 9,479 lb",
     maxPayload: "31,700 kg / 69,886 lb",
-    cubicCapacity: "54.10 m³ / 1,911 cu.ft (Alt rear-door: 55.00 m³)",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    stackingTestLoad: "41,148 kg / 90,715 lb per post",
-    tolerancesNote:
-      "Fitted with in-house FRP composite flooring and 242 × 115 × 178 mm corner castings.",
+    cubicCapacity: "54.10 m³ / 1,911 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb",
+    stackingTestLoad: "41,148 kg / 90,715 lb",
+    tolerancesNote: "In-House Developed · FRP Composite Floor · Modified 242×115×178 mm Corner Castings",
     sourceRef: "Section 6.5.5",
     featured: true,
   },
@@ -152,18 +149,17 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     nominalSize: "40' x 8' x 8.5'",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
-    externalDim: "Length 12192 +0/-10 · Width 2438 +0/-5 · Height 2591 +0/-5 mm",
-    internalDim: "Length 12084 +0/-10 · Width 2347 +0/-5 · Height 2152 +0/-5 mm",
-    doorOpening: "Mid-side: 1510 +0/-5 × 1860 +0/-5 mm",
-    sideDoorOpening: "Side: 764 +0/-5 × 1860 +0/-5 mm",
+    externalDim: "12192 × 2438 × 2591 mm",
+    internalDim: "12084 × 2347 × 2152 mm",
+    doorOpening: "1510 × 1860 mm (Mid-side door)",
+    sideDoorOpening: "764 × 1860 mm (Side door)",
     grossWeight: "80,000 kg / 176,369 lb",
-    tareWeight: "5,000 kg / 11,023 lb (±2%)",
+    tareWeight: "5,000 kg / 11,023 lb",
     maxPayload: "75,000 kg / 165,347 lb",
     cubicCapacity: "61.03 m³ / 2,155 cu.ft",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    handlingRating:
-      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
-    stackingTestLoad: "88,888 kg / 195,964 lb per post",
+    floorStrength: "7,260 kg / 16,006 lb",
+    handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
+    stackingTestLoad: "88,888 kg / 195,964 lb",
     sourceRef: "Section 6.5.6",
   },
   {
@@ -172,193 +168,186 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     nominalSize: "40' x 8' x 9.5'",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
-    externalDim: "Length 12192 +0/-10 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
-    internalDim: "Length 12084 +0/-10 · Width 2330 +0/-5 · Height 2470 +0/-5 mm",
-    doorOpening: "Mid-side: 1510 +0/-5 × 2077 +0/-5 mm",
-    sideDoorOpening: "Side: 764 +0/-5 × 2077 +0/-5 mm",
+    externalDim: "12192 × 2438 × 2896 mm",
+    internalDim: "12084 × 2330 × 2470 mm",
+    doorOpening: "1510 × 2077 mm (Mid-side door)",
+    sideDoorOpening: "764 × 2077 mm (Side door)",
     grossWeight: "80,000 kg / 176,369 lb",
-    tareWeight: "5,500 kg / 12,125 lb (±2%)",
+    tareWeight: "5,500 kg / 12,125 lb",
     maxPayload: "74,500 kg / 164,244 lb",
     cubicCapacity: "69.54 m³ / 2,456 cu.ft",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    handlingRating:
-      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
+    floorStrength: "7,260 kg / 16,006 lb",
+    handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "Per approved model datasheet",
     sourceRef: "Section 6.5.7",
   },
   {
     id: 8,
     name: "40 Feet Dwarf Open Top Coiltainer",
-    nominalSize: "40' x 8.5' x 6.3'",
+    nominalSize: "40'×8.5'×6.3'",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
-    externalDim: "Length 12192 +0/-10 · Width 2600 +0/-5 · Height 1930 +0/-5 mm",
-    internalDim: "Length 12086 +0/-10 · Width 2461 +0/-5 · Height 1584 +0/-5 mm",
-    doorOpening: "Mid-side: 764 +0/-5 × 1296 +0/-5 mm",
-    sideDoorOpening: "Side: 764 +0/-5 × 1296 +0/-5 mm",
+    externalDim: "12192 × 2600 × 1930 mm",
+    internalDim: "12086 × 2461 × 1584 mm",
+    doorOpening: "764 × 1296 mm (Mid-side door)",
+    sideDoorOpening: "764 × 1296 mm (Side door)",
     grossWeight: "73,000 kg / 160,937 lb",
-    tareWeight: "5,000 kg / 11,023 lb (±2% with roof bow & tarpaulin)",
+    tareWeight: "5,000 kg / 11,023 lb (with roof bow and tarpaulin)",
     maxPayload: "68,000 kg / 149,914 lb",
     cubicCapacity: "47.11 m³ / 1,664 cu.ft",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    handlingRating:
-      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
-    stackingTestLoad: "41,148 kg / 90,715 lb per post",
+    floorStrength: "7,260 kg / 16,006 lb",
+    handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
+    stackingTestLoad: "41,148 kg / 90,715 lb",
     sourceRef: "Section 6.5.8",
   },
   {
     id: 9,
-    name: "40 Feet Universal Openable Top Container",
+    name: "40 Feet Universal Container, Openable Top",
     nominalSize: "40' x 8' x 9.5'",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
-    externalDim: "Length 12192 +0/-10 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
-    internalDim: "Length 12033 +0/-10 · Width 2338 +0/-5 · Height 2439 +0/-5 mm",
-    doorOpening: "Rear: 2338 +0/-5 × 2340 +0/-5 mm",
-    sideDoorOpening: "Side: 764 +0/-5 × 2038 +0/-5 mm",
+    externalDim: "12192 × 2438 × 2896 mm",
+    internalDim: "12033 × 2338 × 2439 mm",
+    doorOpening: "2338 × 2340 mm (Rear door)",
+    sideDoorOpening: "764 × 2038 mm (Side door)",
     grossWeight: "72,000 kg / 158,732 lb",
-    tareWeight: "5,500 kg / 12,125 lb (±2%)",
+    tareWeight: "5,500 kg / 12,125 lb",
     maxPayload: "66,500 kg / 146,607 lb",
     cubicCapacity: "68.62 m³ / 2,423 cu.ft",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    handlingRating:
-      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
+    floorStrength: "7,260 kg / 16,006 lb",
+    handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "Per approved model datasheet",
     sourceRef: "Section 6.5.9",
   },
   {
     id: 10,
     name: "42 Feet HC Open Coiltainer (8.5' Wide)",
-    nominalSize: "42' x 8.5' x 9.5'",
+    nominalSize: "42'×8.5'×9.5'",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
-    externalDim: "Length 12802 +0/-10 · Width 2600 +0/-5 · Height 2896 +0/-5 mm",
-    internalDim: "Length 12704 +0/-10 · Width 2513 +0/-5 · Height 2549 +0/-5 mm",
-    doorOpening: "Mid-side: 1176 +0/-5 × 2262 +0/-5 mm",
-    sideDoorOpening: "Side: 764 +0/-5 × 2262 +0/-5 mm",
+    externalDim: "12802 × 2600 × 2896 mm",
+    internalDim: "12704 × 2513 × 2549 mm",
+    doorOpening: "1176 × 2262 mm (Mid-side door)",
+    sideDoorOpening: "764 × 2262 mm (Side door)",
     grossWeight: "70,000 kg / 154,323 lb",
-    tareWeight: "7,900 kg / 17,416 lb (±2%)",
+    tareWeight: "7,900 kg / 17,416 lb",
     maxPayload: "62,100 kg / 136,907 lb",
     cubicCapacity: "81.38 m³ / 2,874 cu.ft",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    handlingRating:
-      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
-    stackingTestLoad: "91,440 kg / 201,590 lb per post",
+    floorStrength: "7,260 kg / 16,006 lb",
+    handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
+    stackingTestLoad: "91,440 kg / 201,590 lb",
     sourceRef: "Section 6.5.10",
   },
   {
     id: 11,
     name: "42 Feet Dwarf Open Top Container",
-    nominalSize: "42' x 8.5' x 6.3'",
+    nominalSize: "42'×8.5'×6.3'",
     category: "dwarf",
     categoryLabel: "Dwarf Containers",
-    externalDim: "Length 12802 +0/-10 · Width 2600 +0/-5 · Height 1930 +0/-5 mm",
-    internalDim: "Length 12704 +0/-10 · Width 2476 +0/-5 · Height 1756 +0/-5 mm",
-    doorOpening: "Mid-side: 764 +0/-5 × 1468 +0/-5 mm",
-    sideDoorOpening: "Side: 764 +0/-5 × 1468 +0/-5 mm",
+    externalDim: "12802 × 2600 × 1930 mm",
+    internalDim: "12704 × 2476 × 1756 mm",
+    doorOpening: "764 × 1468 mm (Mid-side door)",
+    sideDoorOpening: "764 × 1468 mm (Side door)",
     grossWeight: "68,000 kg / 149,914 lb",
-    tareWeight: "6,000 kg / 13,228 lb (±2%)",
+    tareWeight: "6,000 kg / 13,228 lb",
     maxPayload: "62,000 kg / 136,686 lb",
     cubicCapacity: "55.24 m³ / 1,951 cu.ft",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    handlingRating:
-      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
-    stackingTestLoad: "91,440 kg / 201,590 lb (Allowable stacking load 1.8*G)",
+    floorStrength: "7,260 kg / 16,006 lb",
+    handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
+    stackingTestLoad: "91,440 kg / 201,590 lb",
     sourceRef: "Section 6.5.11",
   },
   {
     id: 12,
     name: "42 Feet HC Open Top Coiltainer (8' Wide)",
-    nominalSize: "42' x 8' x 9.5'",
+    nominalSize: "42'×8'×9.5'",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
-    externalDim: "Length 12802 +0/-10 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
-    internalDim: "Length 12688 +0/-10 · Width 2331 +0/-5 · Height 2352 +0/-5 mm",
-    doorOpening: "Mid-side: 1510 +0/-5 × 2046 +0/-5 mm",
-    sideDoorOpening: "Side: 764 +0/-5 × 2046 +0/-5 mm",
+    externalDim: "12802 × 2438 × 2896 mm",
+    internalDim: "12688 × 2331 × 2352 mm",
+    doorOpening: "1510 × 2046 mm (Mid-side door)",
+    sideDoorOpening: "764 × 2046 mm (Side door)",
     grossWeight: "67,320 kg / 148,415 lb",
-    tareWeight: "7,100 kg / 15,653 lb (±2%)",
+    tareWeight: "7,100 kg / 15,653 lb",
     maxPayload: "60,220 kg / 132,762 lb",
     cubicCapacity: "69.56 m³ / 2,457 cu.ft",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    handlingRating:
-      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
-    stackingTestLoad: "91,440 kg / 201,590 lb per post",
+    floorStrength: "7,260 kg / 16,006 lb",
+    handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
+    stackingTestLoad: "91,440 kg / 201,590 lb",
     sourceRef: "Section 6.5.12",
   },
   {
     id: 13,
     name: "42 Feet HC for Coil and TMT Bars",
-    nominalSize: "42' x 8' x 9.5'",
+    nominalSize: "42'×8'×9.5'",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
-    externalDim: "Length 12802 +0/-10 · Width 2438 +0/-5 · Height 2896 +0/-5 mm",
-    internalDim: "Length 12694 +0/-10 · Width 2351 +0/-5 · Height 2550 +0/-5 mm",
-    doorOpening: "Mid-side: 1176 +0/-5 × 2262 +0/-5 mm",
-    sideDoorOpening: "Side: 764 +0/-5 × 2262 +0/-5 mm",
+    externalDim: "12802 × 2438 × 2896 mm",
+    internalDim: "12694 × 2351 × 2550 mm",
+    doorOpening: "1176 × 2262 mm (Mid-side door)",
+    sideDoorOpening: "764 × 2262 mm (Side door)",
     grossWeight: "70,000 kg / 154,323 lb",
-    tareWeight: "7,200 kg / 15,873 lb (±2%)",
+    tareWeight: "7,200 kg / 15,873 lb",
     maxPayload: "62,800 kg / 138,450 lb",
     cubicCapacity: "76.10 m³ / 2,687 cu.ft",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    handlingRating:
-      "Operational handling rating: Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
-    stackingTestLoad: "91,440 kg / 201,590 lb per post",
+    floorStrength: "7,260 kg / 16,006 lb",
+    handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
+    stackingTestLoad: "91,440 kg / 201,590 lb",
     sourceRef: "Section 6.5.13",
   },
   {
     id: 14,
     name: "20 Feet Tank Container",
-    nominalSize: "20' x 8.5' x 9.5'",
+    nominalSize: "20'×8.5'×9.5'",
     category: "tank-hopper",
     categoryLabel: "Tank & Hopper",
-    externalDim: "Length 6058 +0/-6 · Width 2600 +0/-5 · Height 2896 +0/-5 mm",
-    internalDim: "Standard Tank Vessel internal volume (bulk liquids)",
+    externalDim: "6058 +0/-6 × 2600 +0/-5 × 2896 +0/-5 mm",
+    internalDim: "Tank vessel",
     grossWeight: "36,600 kg / 80,689 lb",
     tareWeight: "3,600 kg / 7,936 lb (±2%)",
     maxPayload: "33,000 kg / 72,752 lb",
     cubicCapacity: "31.00 m³ / 1,094 cu.ft",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    stackingTestLoad: "96,000 kg / 211,644 lb per post",
+    floorStrength: "7,260 kg / 16,006 lb",
+    stackingTestLoad: "96,000 kg / 211,644 lb",
     sourceRef: "Section 6.5.14",
   },
   {
     id: 15,
     name: "20 Feet Hopper Container",
-    nominalSize: "20' x 8.5' x 9.6'",
+    nominalSize: "20'×8.5'×9.6'",
     category: "tank-hopper",
     categoryLabel: "Tank & Hopper",
-    externalDim: "Length 6058 +0/-6 · Width 2600 +0/-5 · Height 2956 +0/-5 mm",
-    internalDim: "Length 5946 +0/-5 · Width 2504 +0/-5 · Height 1987 +0/-5 mm",
-    topHatchOpening: "Width 473 +0/-5 · Height 2730 +0/-5 mm (Discharge/Top Hatch)",
+    externalDim: "6058 +0/-6 × 2600 +0/-5 × 2956 +0/-5 mm",
+    internalDim: "5946 +0/-5 × 2504 +0/-5 × 1987 +0/-5 mm",
+    topHatchOpening: "Width 473 +0/-5 × Height 2730 +0/-5 mm",
     grossWeight: "36,500 kg / 80,468 lb",
     tareWeight: "3,800 kg / 8,377 lb (±2%)",
     maxPayload: "32,700 kg / 72,091 lb",
-    cubicCapacity: "37.00 m³ / 1,306 cu.ft (flyash, cement, grain)",
-    floorStrength: "7,260 kg / 16,006 lb (fork-lift wheel load)",
-    stackingTestLoad: "96,000 kg / 211,643 lb per post",
+    cubicCapacity: "37.00 m³ / 1,306 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb",
+    stackingTestLoad: "96,000 kg / 211,643 lb",
     sourceRef: "Section 6.5.15",
   },
   {
     id: 16,
-    name: "CUBOID Container (Parcel & Auto Box)",
-    nominalSize: "2.55 x 2.00 x 2.73 m",
+    name: "CUBOID Container (Parcel, Two-Wheeler & Three-Wheeler Box)",
+    nominalSize: "2.55 × 2.00 × 2.73 m",
     category: "cuboid",
     categoryLabel: "CUBOID & Rail Boxes",
-    externalDim: "Length 2550 · Width 2000 · Height 2730 mm",
-    internalDim: "12.5 m³ internal usable volume",
+    externalDim: "2550 × 2000 × 2730 mm",
+    internalDim: "12.5 m³",
     grossWeight: "3,300 kg / 7,275 lb",
     tareWeight: "800 kg / 1,764 lb",
     maxPayload: "2,500 kg / 5,512 lb",
     cubicCapacity: "12.50 m³ / 441 cu.ft",
-    floorStrength: "Internal racking & floor support",
+    floorStrength: "Internal multi-tier support",
     stackingTestLoad: "Multi-tier rail and yard stacking",
     handlingMethod: "5 MT forklift with load centre at 1.225 m",
     unitVehicleCapacity: "10 motorbikes per CUBOID · 4 three-wheelers per CUBOID",
     railWagonLoading: "6 CUBOIDs per BLC flat wagon · 45 wagons per rake · 270 CUBOIDs per rake",
-    parcelCargoPerRake: "15 MT per wagon · 675 MT parcel cargo per rake",
-    twoWheelerPerRake: "48 motorbikes per wagon · 2,160 motorbikes per rake",
-    threeWheelerPerRake: "18 three-wheelers per wagon · 810 three-wheelers per rake",
+    parcelCargoPerRake: "Parcel: 15 MT/wagon (675 MT/rake)",
+    twoWheelerPerRake: "Two-wheelers: 48/wagon (2,160/rake)",
+    threeWheelerPerRake: "Three-wheelers: 18/wagon (810/rake)",
     sourceRef: "Section 6.5.16",
     featured: true,
   },
@@ -451,7 +440,7 @@ export function ContainerCatalog() {
           <div>
             <div className="inline-flex items-center gap-2 rounded-full bg-[#1b4b96] px-3 py-1 text-xs font-bold text-white">
               <ShieldCheck className="h-3.5 w-3.5" />
-              Proprietary Patent Design &middot; Model 05
+              In-House Developed &middot; FRP Composite Floor &middot; Modified 242&times;115&times;178 mm Corner Castings
             </div>
             <h3 className="mt-4 font-display text-2xl font-bold text-[#101820]">
               Double-Stack Dwarf Container
@@ -564,6 +553,11 @@ export function ContainerCatalog() {
           </div>
         </div>
       </div>
+
+      {/* Category Anchors for direct deep-linking */}
+      <div id="standard-iso" className="scroll-mt-28" />
+      <div id="coiltainers" className="scroll-mt-28" />
+      <div id="tank-hopper" className="scroll-mt-28" />
 
       {/* ============================================================ */}
       {/* Layer 3: Interactive 16-Model Master Table (§6.2)            */}
@@ -700,6 +694,46 @@ export function ContainerCatalog() {
                       {CONTAINER_MODEL_ASSETS[selectedModel.id].caption}
                     </span>
                   </div>
+                </div>
+              )}
+
+              {/* Technical General Arrangement Drawing (Dedicated Engineering CAD Section) */}
+              {(selectedModel.id === 7 || selectedModel.id === 9) && (
+                <div className="rounded-lg border border-[#b8c9e5] bg-[#ebf3fe]/50 p-4">
+                  <div className="flex items-center justify-between mb-2">
+                    <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
+                      Technical General Arrangement Drawing
+                    </span>
+                    <span className="rounded bg-[#1b4b96] px-2 py-0.5 font-mono text-[10px] font-bold text-white">
+                      AutoCAD CAD Archive
+                    </span>
+                  </div>
+                  <div className="overflow-hidden rounded border border-[#d9dfe6] bg-white p-3">
+                    <img
+                      src={
+                        selectedModel.id === 7
+                          ? "/assets/containers/40_spl_steel_drawing_cross_section.png"
+                          : "/assets/containers/40_spl_steel_drawing_elevation.png"
+                      }
+                      alt={
+                        selectedModel.id === 7
+                          ? "40ft High Cube Open Top Coiltainer Technical Cross-Section Drawing"
+                          : "40ft Universal Openable Top Engineering Elevation Drawing"
+                      }
+                      className="w-full object-contain max-h-64 mx-auto"
+                      loading="lazy"
+                    />
+                  </div>
+                  <p className="mt-2 text-xs font-semibold text-[#101820]">
+                    {selectedModel.id === 7
+                      ? "40' HC Open Top Coiltainer Engineering Cross-Section"
+                      : "40' Universal Openable Top Engineering Elevation"}
+                  </p>
+                  <p className="mt-1 text-[11px] text-[#44505e] leading-relaxed">
+                    {selectedModel.id === 7
+                      ? "Engineering drawing cross-section detailing internal coil cradle contours, reinforced floor underframe and removable roof bow clearances."
+                      : "Structural engineering CAD elevation drawing illustrating side wall corrugations, corner post connections and top openable door clearance."}
+                  </p>
                 </div>
               )}
 

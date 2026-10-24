@@ -29,7 +29,7 @@ const applicationCards = [
     title: "Standard ISO Containers",
     tag: "Controlled Data Sheets",
     copy: "20-foot and 40-foot general-purpose and high-cube dry containers built and tested to ISO 1496 Series-1 requirements.",
-    link: "/products-applications/#standard-iso",
+    link: "/products-applications#standard-iso",
     linkText: "View Standard Containers",
     img: "/assets/containers/container-1.jpg",
   },
@@ -38,16 +38,16 @@ const applicationCards = [
     title: "Specialised Cargo Containers",
     tag: "Application-Assessed",
     copy: "Dwarf, open-top, side-access, tank and hopper configurations, specified against the cargo rather than a catalogue.",
-    link: "/products-applications/#dwarf",
+    link: "/products-applications#coiltainers",
     linkText: "View Specialised Range",
-    img: "/assets/containers/Spl Cont Salt n Steel cargoHD.jpeg",
+    img: "/assets/containers/Salt  n multipurpose Containers.png",
   },
   {
     num: "03",
     title: "Rail, Parcel & Vehicle Boxes",
     tag: "Route & Wagon Checked",
     copy: "CUBOID boxes at 12.5 m³ and double-stack rail containers designed for parcels, two-wheelers and three-wheelers.",
-    link: "/products-applications/#cuboid",
+    link: "/products-applications#cuboid",
     linkText: "View Rail Cargo Boxes",
     img: "/assets/containers/40HC Bike Carrying Container.jpeg",
   },
@@ -56,7 +56,7 @@ const applicationCards = [
     title: "Foundry & Railway Castings",
     tag: "IS 12117 Class A Foundry",
     copy: "Container corner castings, locomotive bearing housings, adapters, brake blocks and coach buffer plungers cast in-house.",
-    link: "/products-applications/#castings",
+    link: "/products-applications#castings",
     linkText: "View Foundry & Castings",
     img: "/assets/castings/corner-castings-for-containers.png",
   },
@@ -73,6 +73,7 @@ const processSteps = [
     caption:
       "3D structural modelling in AutoCAD and SolidWorks against cargo weight, loading method and rail clearances.",
     src: "/assets/containers/40_spl_steel_drawing_elevation.png",
+    machineInfo: "Rewari Engineering Centre · AutoCAD & SolidWorks 3D Modeling",
   },
   {
     num: 2,
@@ -81,6 +82,7 @@ const processSteps = [
     caption:
       "Induction melting at 2,000 kg and 1,000 kg, 10 TPH no-bake sand moulding, and Lloyd's Register approved corner castings.",
     src: "/assets/castings/corner-castings-for-containers.png",
+    machineInfo: "Rewari Foundry · 2,000 kg Induction Furnace & No-Bake Line",
   },
   {
     num: 3,
@@ -88,7 +90,8 @@ const processSteps = [
     tag: "Precision Fit-Up",
     caption:
       "Dedicated fixtures for base underframes, side walls, end walls, roof panels and doors.",
-    src: "/assets/manufacturing/Container Boxing Process.jpg",
+    src: "/assets/manufacturing/Industrial Container Boxing Process.png",
+    machineInfo: "Rewari Shed 2 · Hydraulic Sub-Assembly Jig Line",
   },
   {
     num: 4,
@@ -96,7 +99,8 @@ const processSteps = [
     tag: "Certified MIG",
     caption:
       "Automatic panel seam welding and certified MIG welding across high-load container frames.",
-    src: "/assets/manufacturing/Container Welding Process after Boxing.jpg",
+    src: "/assets/manufacturing/Steel Fabrication Hall in Action.png",
+    machineInfo: "Rewari Shed 3 · Automatic Corrugation Seam & MIG Stations",
   },
   {
     num: 5,
@@ -105,6 +109,7 @@ const processSteps = [
     caption:
       "1,000 kg blasting facility and covered paint booth for surface preparation and protective coating.",
     src: "/assets/manufacturing/Contrs Coming Out from Paint Booth.jpg",
+    machineInfo: "Rewari Shed 4 · 1,000 kg Blasting & Covered Paint Booth",
   },
   {
     num: 6,
@@ -112,7 +117,8 @@ const processSteps = [
     tag: "ISO 1496 Series-1",
     caption:
       "Physical testing on our ISO 1496 Series-1 rig for stacking loads, floor wheel loads and water tightness.",
-    src: "/assets/manufacturing/Container Final After Logo Designing.jpg",
+    src: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
+    machineInfo: "Rewari Testing Yard · ISO 1496 Series-1 Structural Test Rig",
   },
 ];
 
@@ -159,11 +165,11 @@ export function HomePage() {
       <section className="relative overflow-hidden bg-[#0e2a55] text-white">
         <div className="pointer-events-none absolute inset-0">
           <img
-            src="/assets/manufacturing/Container Welding Process after Boxing.jpg"
-            alt="Wide-angle container assembly and welding inside the Rewari fabrication shed"
+            src="/assets/manufacturing/Steel Fabrication Hall in Action.png"
+            alt="Wide-angle (21:9) interior photograph of container assembly and welding inside the Rewari fabrication shed"
             aria-hidden="true"
             className="h-full w-full object-cover object-center"
-            style={{ filter: "brightness(0.28) saturate(0.6)" }}
+            style={{ filter: "brightness(0.28) saturate(0.65)" }}
           />
           <div
             className="absolute inset-0"
@@ -190,8 +196,8 @@ export function HomePage() {
             </div>
 
             <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Engineering Solutions
-              <br />
+              Engineering Solutions{" "}
+              <br className="hidden sm:inline" />
               <span className="text-[#5b8def]">for Cargo Movement</span>
             </h1>
 
@@ -250,7 +256,7 @@ export function HomePage() {
         <div className="relative border-t border-white/15 bg-[#0a1f3d]/80 backdrop-blur-sm">
           <div className="mx-auto grid max-w-7xl grid-cols-2 divide-x divide-white/10 sm:grid-cols-4">
             <SiteLink
-              to="/containers-solutions"
+              to="/products-applications"
               className="flex items-center gap-3 px-5 py-4 text-xs font-semibold text-white/85 hover:bg-white/6 hover:text-white"
             >
               <Package className="h-4 w-4 text-[#5b8def]" />
@@ -271,7 +277,7 @@ export function HomePage() {
               <span>Shivlakha Platform</span>
             </SiteLink>
             <SiteLink
-              to="/investors"
+              to="/investor-relations"
               className="flex items-center gap-3 px-5 py-4 text-xs font-semibold text-white/85 hover:bg-white/6 hover:text-white"
             >
               <ShieldCheck className="h-4 w-4 text-[#5b8def]" />
@@ -323,7 +329,7 @@ export function HomePage() {
               variant="outline"
               className="h-10 shrink-0 border-[#d9dfe6] bg-white text-[#101820] hover:border-[#1b4b96]"
             >
-              <SiteLink to="/containers-solutions">
+              <SiteLink to="/products-applications">
                 View All Products <ArrowRight className="ml-1.5 h-4 w-4" />
               </SiteLink>
             </Button>
@@ -342,7 +348,7 @@ export function HomePage() {
                 to={card.link}
                 className="group flex flex-col overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-lg"
               >
-                {/* 16:10 photo */}
+                {/* 16:10 photo with high-contrast technical caption bar */}
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#f1f4f8]">
                   <img
                     src={card.img}
@@ -350,10 +356,10 @@ export function HomePage() {
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
                   />
-                  <div className="absolute bottom-2 left-2 right-2 flex items-center justify-between rounded bg-black/65 px-2 py-1 text-[11px] font-semibold text-white backdrop-blur-xs">
-                    <span>KCT Class</span>
-                    <span className="text-white/80">{card.tag}</span>
-                  </div>
+                </div>
+                <div className="flex items-center justify-between border-t border-[#d9dfe6] bg-[#0e2a55] px-3.5 py-1.5 text-[10px] font-mono text-white/90">
+                  <span className="font-bold text-emerald-400">CLASS {card.num}</span>
+                  <span className="text-white/80">{card.tag}</span>
                 </div>
                 <div className="flex flex-1 flex-col justify-between p-5">
                   <div>
@@ -361,11 +367,8 @@ export function HomePage() {
                       <span className="font-mono text-[10px] font-medium uppercase tracking-wider text-[#44505e]/70">
                         {card.num}
                       </span>
-                      <span className="inline-flex items-center rounded-full bg-[#f1f4f8] px-2 py-0.5 text-[10px] font-semibold text-[#1b4b96]">
-                        {card.tag}
-                      </span>
                     </div>
-                    <h3 className="mt-3 font-display text-base font-bold text-[#101820] group-hover:text-[#1b4b96]">
+                    <h3 className="mt-2 font-display text-base font-bold text-[#101820] group-hover:text-[#1b4b96]">
                       {card.title}
                     </h3>
                     {/* Full copy — no truncation */}
@@ -404,7 +407,7 @@ export function HomePage() {
             {processSteps.map((step) => (
               <div
                 key={step.num}
-                className="group relative overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm"
+                className="group relative flex flex-col overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm"
               >
                 <div className="relative aspect-[16/9] overflow-hidden bg-[#f1f4f8]">
                   <img
@@ -420,14 +423,19 @@ export function HomePage() {
                     {step.tag}
                   </div>
                 </div>
-                <div className="p-5">
-                  <div className="flex items-center gap-2">
-                    <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#0e2a55] font-mono text-xs font-bold text-white">
-                      {step.num}
-                    </span>
-                    <h3 className="font-display text-sm font-bold text-[#101820]">{step.title}</h3>
+                <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-3.5 py-1.5 text-[10px] font-mono font-medium text-white/90">
+                  {step.machineInfo}
+                </div>
+                <div className="p-5 flex-1 flex flex-col justify-between">
+                  <div>
+                    <div className="flex items-center gap-2">
+                      <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#0e2a55] font-mono text-xs font-bold text-white">
+                        {step.num}
+                      </span>
+                      <h3 className="font-display text-sm font-bold text-[#101820]">{step.title}</h3>
+                    </div>
+                    <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{step.caption}</p>
                   </div>
-                  <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{step.caption}</p>
                 </div>
               </div>
             ))}
@@ -469,27 +477,42 @@ export function HomePage() {
         />
 
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-12 overflow-hidden rounded-xl shadow-2xl">
-            <div className="grid grid-cols-3 gap-1">
+          <div className="mb-12 overflow-hidden rounded-xl border border-white/15 bg-white/5 shadow-2xl">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-1">
               {[
-                "/assets/shivlakha/Ktech Rail Siding Siding n Plant access via rail.jpg",
-                "/assets/shivlakha/Ktech Rail Siding2.jpg",
-                "/assets/shivlakha/Ktech Rail Siding3.jpg",
-              ].map((src, i) => (
-                <div key={i} className="overflow-hidden">
-                  <img
-                    src={src}
-                    alt="Shivlakha rail siding site"
-                    className="h-44 w-full object-cover brightness-75 transition-all duration-500 hover:brightness-100 hover:scale-105 sm:h-56"
-                    loading="lazy"
-                  />
+                {
+                  src: "/assets/shivlakha/Shivlakha GCT Rail Terminal.png",
+                  caption: "Gati Shakti Cargo Terminal (GCT) Rail Siding at Village Shivlakha",
+                },
+                {
+                  src: "/assets/shivlakha/Shivlakha GCT Rail Terminal1.png",
+                  caption: "Private broad-gauge rail siding tracks connecting to IR mainline",
+                },
+                {
+                  src: "/assets/shivlakha/Shivlakha GCT Rail Terminal2.png",
+                  caption: "Wharf and container handling staging area at Shivlakha platform",
+                },
+              ].map((item, i) => (
+                <div key={i} className="flex flex-col overflow-hidden">
+                  <div className="aspect-[16/10] overflow-hidden bg-slate-900">
+                    <img
+                      src={item.src}
+                      alt={item.caption}
+                      className="h-full w-full object-cover brightness-90 transition-all duration-500 hover:brightness-100 hover:scale-105"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="bg-[#0a1f3d] border-t border-white/10 px-3 py-2 text-[11px] font-mono text-white/80">
+                    {item.caption}
+                  </div>
                 </div>
               ))}
             </div>
-            <div className="bg-[#0a1f3d] px-5 py-3 text-xs text-white/60">
-              <strong className="text-white/90">Live site photography —</strong> Shivlakha, Taluka
-              Bhachau, District Kachchh, Gujarat &middot; Existing rail siding and plant access via
-              rail
+            <div className="bg-[#07162c] px-5 py-3 text-xs text-white/70 border-t border-white/10 flex items-center justify-between flex-wrap gap-2">
+              <div>
+                <strong className="text-white">Live site photography:</strong> Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145
+              </div>
+              <span className="font-mono text-emerald-400 font-semibold">Broad-Gauge Siding Active</span>
             </div>
           </div>
 
@@ -513,8 +536,8 @@ export function HomePage() {
                   asChild
                   className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-semibold text-white hover:bg-[#143a75]"
                 >
-                  <SiteLink to="/shivlakha-rail-logistics">
-                    Explore Shivlakha Platform <ArrowRight className="ml-2 h-4 w-4" />
+                  <SiteLink to="/shivlakha-rail-logistics#masterplan-explorer">
+                    Explore 3D Master Plan <ArrowRight className="ml-2 h-4 w-4" />
                   </SiteLink>
                 </Button>
                 <Button
@@ -522,31 +545,43 @@ export function HomePage() {
                   variant="outline"
                   className="h-11 rounded-md border-white/25 bg-transparent px-6 text-sm font-semibold text-white hover:bg-white/10"
                 >
-                  <SiteLink to="/business-enquiry">Submit Cargo Enquiry</SiteLink>
+                  <SiteLink to="/contact">Submit Cargo Enquiry</SiteLink>
                 </Button>
               </div>
             </div>
 
             <div className="lg:col-span-6">
-              <div className="overflow-hidden rounded-xl border border-white/15 bg-white/5 shadow-2xl backdrop-blur-sm">
-                <div className="p-1">
+              <SiteLink
+                to="/shivlakha-rail-logistics#masterplan-explorer"
+                className="group block overflow-hidden rounded-xl border border-white/15 bg-white/5 shadow-2xl backdrop-blur-sm transition-all hover:border-emerald-400/60 hover:shadow-emerald-900/20"
+              >
+                <div className="p-1 relative overflow-hidden">
                   <img
-                    src="/assets/shivlakha/Detailed Diagram of KTech Shivlakha Project.jpeg"
-                    alt="Detailed Diagram of Shivlakha Project Terminal"
-                    className="w-full rounded object-contain"
+                    src="/assets/shivlakha/shivlakha-isometric-masterplan.jpg"
+                    alt="Shivlakha Multi-Modal Logistic Park Key Plan Isometric View"
+                    className="w-full rounded object-contain transition-transform duration-500 group-hover:scale-105"
                     style={{
                       maxHeight: "380px",
                       background: "rgba(0,0,0,0.3)",
                     }}
                     loading="lazy"
                   />
+                  <div className="absolute inset-0 bg-[#0e2a55]/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <span className="rounded bg-emerald-500 px-4 py-2 font-mono text-xs font-bold uppercase text-white shadow-xl">
+                      Launch Interactive 3D Digital Twin &rarr;
+                    </span>
+                  </div>
                 </div>
-                <div className="border-t border-white/10 p-4 text-xs text-white/65">
-                  <strong className="text-white/90">Master Site Plan:</strong> Integrated rail
-                  siding, Gati Shakti Cargo Terminal (GCT), and Inland Container Depot (ICD)
-                  alignment at Village Shivlakha.
+                <div className="border-t border-white/10 p-4 text-xs text-white/75 flex items-center justify-between">
+                  <div>
+                    <strong className="text-white">3D Master Plan &middot; 12 Zones:</strong>{" "}
+                    Platforms, rail sidings, container plant &amp; ICD.
+                  </div>
+                  <span className="font-mono text-emerald-400 font-bold ml-2 shrink-0">
+                    Explore &rarr;
+                  </span>
                 </div>
-              </div>
+              </SiteLink>
             </div>
           </div>
 
@@ -581,9 +616,14 @@ export function HomePage() {
                 patterns, and financial accounts.
               </p>
               <div className="mt-6 divide-y divide-[#d9dfe6] border-y border-[#d9dfe6]">
-                {investorGroup.children.slice(1, 5).map((c) => (
+                {[
+                  { label: "Financial Results", to: "/investor-relations" },
+                  { label: "BSE Announcements & LODR Reg 46", to: "/investor-relations" },
+                  { label: "Board of Directors & Committees", to: "/leadership" },
+                  { label: "Shareholder Contacts & Compliance", to: "/investor-relations" },
+                ].map((c) => (
                   <SiteLink
-                    key={c.to}
+                    key={c.label}
                     to={c.to}
                     className="flex items-center justify-between py-3.5 text-sm font-semibold text-[#101820] hover:text-[#1b4b96]"
                   >
@@ -594,7 +634,7 @@ export function HomePage() {
               </div>
               <div className="mt-6 flex items-center justify-between pt-2">
                 <SiteLink
-                  to="/investors"
+                  to="/investor-relations"
                   className="inline-flex items-center gap-2 text-sm font-bold text-[#1b4b96] hover:underline"
                 >
                   Visit Complete Investor Portal <ArrowRight className="h-4 w-4" />
@@ -630,8 +670,8 @@ export function HomePage() {
                     label: "IRS Certificate of Capacity (Verification Doc)",
                   },
                   {
-                    href: "/documents/investors/Kalyani_Cast_Tech_Institutional_Investor_Presentation_September_2026_MASTER_FINAL_TEXT_LOCKED.pptx",
-                    label: "Institutional Investor Presentation September 2026",
+                    href: "/documents/investors/Kalyani-Cast-Tech-Investor-Presentation.pptx",
+                    label: "Institutional Investor Corporate Presentation",
                   },
                 ].map((doc) => (
                   <a
@@ -688,7 +728,7 @@ export function HomePage() {
               size="lg"
               className="h-12 rounded-md bg-[#1b4b96] px-6 text-sm font-semibold text-white shadow-md transition-all hover:bg-[#143a75] hover:-translate-y-0.5 hover:shadow-lg"
             >
-              <SiteLink to="/business-enquiry">
+              <SiteLink to="/contact#enquiry-form">
                 Submit Commercial Enquiry <ArrowRight className="ml-2 h-4 w-4" />
               </SiteLink>
             </Button>

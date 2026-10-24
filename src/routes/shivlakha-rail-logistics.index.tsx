@@ -2,21 +2,9 @@ import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
 import { ShivlakhaStatus } from "@/components/site/ShivlakhaStatus";
+import { ShivlakhaInteractiveMasterplan } from "@/components/site/ShivlakhaInteractiveMasterplan";
 import { Button } from "@/components/ui/button";
-import {
-  Train,
-  MapPin,
-  Clock,
-  ArrowRight,
-  ShieldCheck,
-  CheckCircle2,
-  Box,
-  Truck,
-  Building2,
-  Factory,
-  Layers,
-  Fuel,
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export const Route = createFileRoute("/shivlakha-rail-logistics/")({
   head: () => pageHead("/shivlakha-rail-logistics"),
@@ -25,34 +13,34 @@ export const Route = createFileRoute("/shivlakha-rail-logistics/")({
 
 const catchmentIndustries = [
   {
+    num: "01",
     name: "Bulk Minerals",
     desc: "Bauxite, bentonite, silica sand and china clay movements across Kachchh corridors.",
-    icon: Layers,
   },
   {
+    num: "02",
     name: "Industrial Salt & Marine Chemicals",
     desc: "Large-scale salt works and bromine chemical extraction units along the coastal belt.",
-    icon: Factory,
   },
   {
+    num: "03",
     name: "Steel & Ferro-Alloys",
     desc: "Coil, slab, billet and heavy structural steel shipments moving inland.",
-    icon: Building2,
   },
   {
+    num: "04",
     name: "Ceramics & Wall Tiles",
     desc: "Morbi-Kachchh ceramics cluster dispatching finished floor and wall tiles.",
-    icon: Box,
   },
   {
+    num: "05",
     name: "Cement & Fertiliser",
     desc: "Clinker, bulk cement and bagged agricultural fertiliser distributions.",
-    icon: Fuel,
   },
   {
+    num: "06",
     name: "Containerised EXIM Flows",
     desc: "Export-import container rakes feeding Kandla, Mundra and Tuna ports.",
-    icon: Train,
   },
 ];
 
@@ -87,17 +75,26 @@ function ShivlakhaPage() {
   return (
     <div className="min-h-screen bg-[#f8f9fa] pb-24">
       {/* ============================================================ */}
-      {/* Hero Banner                                                  */}
+      {/* Hero Banner (16:9 Visual Showcase with Dark Gradient)        */}
       {/* ============================================================ */}
-      <div className="relative overflow-hidden bg-[#0e2a55] px-5 py-16 text-white sm:py-20 lg:px-8">
-        <div
-          className="pointer-events-none absolute inset-0 opacity-[0.05]"
-          style={{
-            backgroundImage: "radial-gradient(circle, #ffffff 1px, transparent 1px)",
-            backgroundSize: "28px 28px",
-          }}
-        />
-        <div className="relative mx-auto max-w-7xl">
+      <div className="relative overflow-hidden bg-[#0e2a55] text-white">
+        <div className="pointer-events-none absolute inset-0">
+          <img
+            src="/assets/shivlakha/Shivlakha GCT Rail Terminal.png"
+            alt="Shivlakha Rail Siding and Terminal Site"
+            className="h-full w-full object-cover object-center"
+            style={{ filter: "brightness(0.3) saturate(0.7)" }}
+          />
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "radial-gradient(ellipse at 35% 50%, rgba(14,42,85,0.92) 0%, rgba(10,31,61,0.85) 100%)",
+            }}
+          />
+        </div>
+
+        <div className="relative mx-auto max-w-7xl px-5 py-16 sm:py-20 lg:px-8">
           <nav
             aria-label="Breadcrumb"
             className="mb-4 flex flex-wrap items-center gap-2 text-xs font-mono text-white/70"
@@ -111,11 +108,11 @@ function ShivlakhaPage() {
 
           <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
             <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-            Taluka Bhachau, Kachchh, Gujarat &middot; Private Rail Siding
+            Taluka Bhachau, Kachchh, Gujarat &middot; Private Broad-Gauge Rail Siding
           </div>
 
           <h1 className="mt-6 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Shivlakha Rail &amp; Logistics Platform
+            Shivlakha Rail &amp; Logistics
           </h1>
 
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
@@ -128,8 +125,8 @@ function ShivlakhaPage() {
               asChild
               className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
             >
-              <a href="#status-grid">
-                Check 4-Component Status <ArrowRight className="ml-2 h-4 w-4" />
+              <a href="#masterplan-explorer">
+                Interactive Master Plan <ArrowRight className="ml-2 h-4 w-4" />
               </a>
             </Button>
             <Button
@@ -137,60 +134,113 @@ function ShivlakhaPage() {
               variant="outline"
               className="h-11 rounded-md border-white/30 bg-white/10 px-6 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
             >
-              <SiteLink to="/business-enquiry">Submit Cargo Movement Enquiry</SiteLink>
+              <a href="#status">Check 4-Component Status</a>
             </Button>
+            <Button
+              asChild
+              variant="ghost"
+              className="h-11 rounded-md text-sm font-semibold text-white/90 hover:bg-white/10 hover:text-white"
+            >
+              <SiteLink to="/contact">Evaluate Cargo Movement</SiteLink>
+            </Button>
+          </div>
+        </div>
+
+        {/* Technical Caption Bar for Hero */}
+        <div className="relative border-t border-white/15 bg-[#0a1f3d]/90 px-5 py-2.5 text-xs text-white/75 backdrop-blur-sm">
+          <div className="mx-auto flex max-w-7xl items-center justify-between flex-wrap gap-2">
+            <span>
+              <strong className="text-white">Facility View:</strong> Gati Shakti Multi-Modal Cargo Terminal (GCT) &amp; Private Rail Siding
+            </span>
+            <span className="font-mono text-emerald-400 font-semibold">
+              Location: Khasra No. 438, Village Shivlakha, Taluka Bhachau, Kachchh – 370145
+            </span>
           </div>
         </div>
       </div>
 
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         {/* ============================================================ */}
-        {/* Live Site Photography & Master Layout Diagram                */}
+        {/* Large 3:2 Feature Bands: Shop-Floor & Terminal Showcase      */}
         {/* ============================================================ */}
-        <div className="mt-12 overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm">
-          <div className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-[#d9dfe6]">
-            {[
-              {
-                src: "/assets/shivlakha/Ktech Rail Siding Siding n Plant access via rail.jpg",
-                caption: "Private broad-gauge railway track connecting to Indian Railways mainline",
-              },
-              {
-                src: "/assets/shivlakha/Ktech Rail Siding2.jpg",
-                caption: "Rail siding track and container staging ground at Shivlakha",
-              },
-              {
-                src: "/assets/shivlakha/Detailed Diagram of KTech Shivlakha Project.jpeg",
-                caption: "Master site engineering diagram: terminal siding and ICD yard alignment",
-              },
-            ].map((item, idx) => (
-              <div key={idx} className="flex flex-col">
-                <div className="aspect-[16/10] overflow-hidden bg-slate-100">
-                  <img
-                    src={item.src}
-                    alt={item.caption}
-                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
-                    loading="lazy"
-                  />
-                </div>
-                <div className="p-3 text-[11px] leading-tight text-[#44505e] bg-[#f8fafc] border-t border-[#d9dfe6]">
-                  {item.caption}
+        <div className="mt-14 space-y-8">
+          {/* Feature Band 1: Rail Siding & Terminal Operations */}
+          <div className="grid gap-6 md:grid-cols-2">
+            <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm">
+              <div className="aspect-[3/2] overflow-hidden bg-slate-100">
+                <img
+                  src="/assets/shivlakha/Shivlakha GCT Rail Terminal1.png"
+                  alt="Private broad-gauge railway track at Shivlakha"
+                  className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                  loading="lazy"
+                />
+              </div>
+              <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-4 py-2.5 text-xs font-mono text-white/90">
+                Broad-Gauge Rail Siding Connecting Directly to Indian Railways Mainline
+              </div>
+            </div>
+
+            <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm">
+              <div className="aspect-[3/2] overflow-hidden bg-slate-100">
+                <img
+                  src="/assets/shivlakha/Admin Shivlakha.png"
+                  alt="Shivlakha Terminal Yard and Administration Building"
+                  className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                  loading="lazy"
+                />
+              </div>
+              <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-4 py-2.5 text-xs font-mono text-white/90">
+                Shivlakha Terminal Operations Yard &amp; Administration Building
+              </div>
+            </div>
+          </div>
+
+          {/* Feature Band 2: Container Workshop & Master Site Diagram */}
+          <div className="grid gap-6 md:grid-cols-2">
+            <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm">
+              <div className="aspect-[3/2] overflow-hidden bg-slate-100">
+                <img
+                  src="/assets/shivlakha/Industrial Container Fabrication Workshop.png"
+                  alt="Active Container Fabrication Workshop at Shivlakha"
+                  className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                  loading="lazy"
+                />
+              </div>
+              <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-4 py-2.5 text-xs font-mono text-white/90">
+                Active Freight Container Fabrication Workshop at Shivlakha
+              </div>
+            </div>
+
+            <a
+              href="#masterplan-explorer"
+              className="group overflow-hidden rounded-xl border border-[#b8c9e5] bg-slate-950 shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md block"
+            >
+              <div className="aspect-[3/2] overflow-hidden bg-slate-950 flex items-center justify-center p-2 relative">
+                <img
+                  src="/assets/shivlakha/shivlakha-isometric-masterplan.jpg"
+                  alt="Approved Master Site Plan for Shivlakha Project"
+                  className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-[#0e2a55]/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <span className="rounded bg-[#1b4b96] px-4 py-2 font-mono text-xs font-bold uppercase text-white shadow-lg">
+                    Launch Interactive 3D Explorer &darr;
+                  </span>
                 </div>
               </div>
-            ))}
-          </div>
-          <div className="bg-[#0e2a55] px-6 py-3 text-xs text-white/80 flex items-center justify-between">
-            <span className="font-mono">
-              Location: Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat
-              – 370145
-            </span>
-            <span className="font-semibold text-emerald-400">Broad-Gauge Siding Active</span>
+              <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-4 py-2.5 text-xs font-mono text-white/90 flex items-center justify-between">
+                <span>3D Isometric Master Plan &amp; Digital Twin (12 Zones)</span>
+                <span className="text-emerald-400 font-bold">&darr; Launch</span>
+              </div>
+            </a>
           </div>
         </div>
 
         {/* ============================================================ */}
-        {/* 4-Component Status Grid (#status-grid)                       */}
+        {/* 4-Component Status Grid (#status & #status-grid)             */}
         {/* ============================================================ */}
-        <div id="status-grid" className="mt-16 scroll-mt-28">
+        <div id="status" className="mt-16 scroll-mt-28">
+          <div id="status-grid" className="scroll-mt-28" />
           <div className="mb-6">
             <p className="eyebrow text-[#1b4b96]">Section 8.2 &middot; Infrastructure Readiness</p>
             <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
@@ -207,7 +257,14 @@ function ShivlakhaPage() {
         </div>
 
         {/* ============================================================ */}
-        {/* Kachchh Catchment Industry Tags (Section 8.1)                */}
+        {/* Interactive 3D Master Plan & Digital Twin Explorer           */}
+        {/* ============================================================ */}
+        <div className="mt-20">
+          <ShivlakhaInteractiveMasterplan />
+        </div>
+
+        {/* ============================================================ */}
+        {/* Kachchh Catchment Industry Tags (Section 8.1 - Decluttered)   */}
         {/* ============================================================ */}
         <div className="mt-20">
           <div className="mb-8">
@@ -225,23 +282,20 @@ function ShivlakhaPage() {
           </div>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {catchmentIndustries.map((ind, idx) => {
-              const Icon = ind.icon;
-              return (
-                <div
-                  key={idx}
-                  className="rounded-xl border border-[#d9dfe6] bg-white p-6 shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md"
-                >
-                  <div className="flex items-center gap-3">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#0e2a55] text-white">
-                      <Icon className="h-5 w-5" />
-                    </div>
-                    <h3 className="font-display text-base font-bold text-[#101820]">{ind.name}</h3>
-                  </div>
-                  <p className="mt-3 text-xs leading-relaxed text-[#44505e]">{ind.desc}</p>
+            {catchmentIndustries.map((ind) => (
+              <div
+                key={ind.num}
+                className="flex flex-col justify-between rounded-xl border border-[#d9dfe6] bg-white p-6 shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md"
+              >
+                <div>
+                  <span className="font-mono text-xs font-bold text-[#1b4b96]">
+                    CATEGORY {ind.num}
+                  </span>
+                  <h3 className="mt-2 font-display text-base font-bold text-[#101820]">{ind.name}</h3>
+                  <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{ind.desc}</p>
                 </div>
-              );
-            })}
+              </div>
+            ))}
           </div>
         </div>
 

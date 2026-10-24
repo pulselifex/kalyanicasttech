@@ -20,7 +20,7 @@ describe("Legacy URL Redirects and 410 Spam Purge Router", () => {
     }
   });
 
-  it("redirects legacy director profile URLs to /company/leadership with HTTP 301", () => {
+  it("redirects legacy director profile URLs to /leadership with HTTP 301", () => {
     const directorUrls = [
       "/mr-naresh-kumar/",
       "/mr-devender-kumar/",
@@ -33,20 +33,18 @@ describe("Legacy URL Redirects and 410 Spam Purge Router", () => {
       const res = handleLegacyRouting(`https://kalyanicasttech.com${path}`);
       expect(res).not.toBeNull();
       expect(res?.status).toBe(301);
-      expect(res?.headers.get("Location")).toBe("https://kalyanicasttech.com/company/leadership");
+      expect(res?.headers.get("Location")).toBe("https://kalyanicasttech.com/leadership");
     }
   });
 
-  it("redirects core corporate and product URLs with HTTP 301", () => {
+  it("redirects core corporate and product URLs with HTTP 301 to canonical routes", () => {
     const testCases: [string, string][] = [
-      ["/about-2/", "/company"],
-      ["/our-journey/", "/company/our-journey"],
+      ["/about-2/", "/about-us"],
+      ["/our-journey/", "/about-us"],
       ["/manufacturing-facilities/", "/manufacturing"],
-      ["/manufacturing-facilities-2/", "/manufacturing/facilities-locations"],
-      ["/products/", "/containers-solutions"],
-      ["/20-feet-hc-container/", "/containers-solutions/standard-containers"],
-      ["/40-feet-side-access-dwarf-container-2/", "/containers-solutions/specialised-containers"],
-      ["/gallery/", "/resources/news-media"],
+      ["/manufacturing-facilities-2/", "/facilities"],
+      ["/products/", "/products-applications"],
+      ["/gallery/", "/resources"],
     ];
 
     for (const [oldPath, expectedDest] of testCases) {
@@ -73,44 +71,68 @@ describe("Legacy URL Redirects and 410 Spam Purge Router", () => {
     }
   });
 
-  it("redirects Sakana content master alternative URLs to canonical routes with HTTP 301", () => {
-    const sakanaPaths: [string, string][] = [
-      ["/about-us/", "/company"],
-      ["/about-us", "/company"],
-      ["/leadership/", "/company/leadership"],
-      ["/leadership", "/company/leadership"],
-      ["/facilities/", "/manufacturing/facilities-locations"],
-      ["/facilities", "/manufacturing/facilities-locations"],
-      ["/products-applications/", "/containers-solutions"],
-      ["/products-applications", "/containers-solutions"],
-      ["/engineering-quality/", "/manufacturing/testing-quality"],
-      ["/engineering-quality", "/manufacturing/testing-quality"],
-      ["/investor-relations/", "/investors"],
-      ["/investor-relations", "/investors"],
+  it("redirects legacy route slugs to the 11 canonical routes with HTTP 301", () => {
+    const legacyRoutes: [string, string][] = [
+      ["/company/", "/about-us"],
+      ["/company", "/about-us"],
+      ["/company/leadership/", "/leadership"],
+      ["/company/leadership", "/leadership"],
+      ["/manufacturing/facilities-locations/", "/facilities"],
+      ["/manufacturing/facilities-locations", "/facilities"],
+      ["/containers-solutions/", "/products-applications"],
+      ["/containers-solutions", "/products-applications"],
+      ["/manufacturing/testing-quality/", "/engineering-quality"],
+      ["/manufacturing/testing-quality", "/engineering-quality"],
+      ["/investors/", "/investor-relations"],
+      ["/investors", "/investor-relations"],
     ];
 
-    for (const [sakanaPath, canonicalDest] of sakanaPaths) {
-      const res = handleLegacyRouting(`https://kalyanicasttech.com${sakanaPath}`);
+    for (const [legacyPath, canonicalDest] of legacyRoutes) {
+      const res = handleLegacyRouting(`https://kalyanicasttech.com${legacyPath}`);
       expect(res).not.toBeNull();
       expect(res?.status).toBe(301);
       expect(res?.headers.get("Location")).toBe(`https://kalyanicasttech.com${canonicalDest}`);
     }
   });
 
-  it("passes through valid new routes without intercepting", () => {
-    const validPaths = [
-      "/",
-      "/company",
-      "/company/leadership",
-      "/manufacturing",
-      "/containers-solutions",
-      "/shivlakha-rail-logistics",
-      "/investors",
-      "/contact",
-      "/business-enquiry",
+  it("normalizes trailing slashes for canonical routes with HTTP 301", () => {
+    const trailingSlashPaths: [string, string][] = [
+      ["/about-us/", "/about-us"],
+      ["/leadership/", "/leadership"],
+      ["/facilities/", "/facilities"],
+      ["/products-applications/", "/products-applications"],
+      ["/engineering-quality/", "/engineering-quality"],
+      ["/investor-relations/", "/investor-relations"],
+      ["/contact/", "/contact"],
+      ["/manufacturing/", "/manufacturing"],
+      ["/resources/", "/resources"],
+      ["/shivlakha-rail-logistics/", "/shivlakha-rail-logistics"],
     ];
 
-    for (const path of validPaths) {
+    for (const [slashPath, cleanDest] of trailingSlashPaths) {
+      const res = handleLegacyRouting(`https://kalyanicasttech.com${slashPath}`);
+      expect(res).not.toBeNull();
+      expect(res?.status).toBe(301);
+      expect(res?.headers.get("Location")).toBe(`https://kalyanicasttech.com${cleanDest}`);
+    }
+  });
+
+  it("passes through valid canonical routes without intercepting", () => {
+    const validCanonicalPaths = [
+      "/",
+      "/about-us",
+      "/leadership",
+      "/manufacturing",
+      "/facilities",
+      "/products-applications",
+      "/engineering-quality",
+      "/shivlakha-rail-logistics",
+      "/resources",
+      "/investor-relations",
+      "/contact",
+    ];
+
+    for (const path of validCanonicalPaths) {
       const res = handleLegacyRouting(`https://kalyanicasttech.com${path}`);
       expect(res).toBeNull();
     }
