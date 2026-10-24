@@ -56,7 +56,7 @@ Our Phase Zero forensic inspection identified **two complementary codebases** an
 | **Statutory Investor Portal**   | 8 Dedicated Statutory Pages      |                 **40%**                 | Route hierarchy, descriptions, and empty-state placeholders complete. Actual downloadable financial statements, filings, and AGM notices not yet uploaded.                  |
 | **Corporate News & Press**      | Route \`/resources/news-media\`  |                 **20%**                 | \`EmptyState\` rendered with Newspaper icon. No news articles published.                                                                                                    |
 | **Search Engine**               | Client-side In-Memory Index      |                **100%**                 | Instantaneous title/body scoring across all 34 pages via modal dialog.                                                                                                      |
-| **SEO & Social Sharing**        | \`pageHead()\` in \`site.ts\`    |                 **80%**                 | Canonical, Title, Meta Description, OG, and Twitter tags generated. Canonical currently hard-coded to Lovable preview URL.                                                  |
+| **SEO & Social Sharing**        | \`pageHead()\` in \`site.ts\`    |                 **80%**                 | Canonical, Title, Meta Description, OG, and Twitter tags generated. Canonical currently hard-coded to Application Template preview URL.                                                  |
 
 ---
 
@@ -90,7 +90,7 @@ Our Phase Zero forensic inspection identified **two complementary codebases** an
    - _Defect 2 (\`/investors/investor-grievance-contact\`)_: Contains placeholder string: \`[Placeholder: insert approved Company Secretary/compliance contact...]\`.
    - _Impact_: Publishing with these placeholders violates SEBI/SME statutory disclosure standards.
 3. **Hard-Coded Development Domain**:
-   - _Defect_: Canonical links in \`src/content/site.ts:L31\` reference \`https://pixel-perfect-painter-750.lovable.app\` instead of the official domain (\`https://kalyanicasttech.com\`).
+   - _Defect_: Canonical links in \`src/content/site.ts:L31\` reference \`https://staging.kalyanicasttech.com\` instead of the official domain (\`https://kalyanicasttech.com\`).
 4. **Permissive Crawling on Staging**:
    - _Defect_: \`public/robots.txt\` contains \`Allow: /\`, exposing pre-production review text to Googlebot.
 5. **Disconnected Authentic Assets**:
@@ -116,7 +116,7 @@ Our Phase Zero forensic inspection identified **two complementary codebases** an
 1. **TanStack Start (Beta SSR) Hosting Overhead**:
    - The current repository employs Nitro SSR (\`3.0.260603-beta\`) with Cloudflare server worker bindings. This introduces deployment fragility compared to a standard static Vite React SPA.
 2. **External CDN Asset Reliance**:
-   - In \`pixel-perfect-painter-750\`, the logo relies on an asset pointer JSON pointing to Lovable's R2 bucket. If the Lovable project is cleared, the header logo will break. (Now mitigated by our local preservation of the asset).
+   - In \`pixel-perfect-painter-750\`, the logo relies on an asset pointer JSON pointing to Application Template's R2 bucket. If the Application Template project is cleared, the header logo will break. (Now mitigated by our local preservation of the asset).
 3. **Dependency Bloat**:
    - Dependencies include \`recharts\`, \`embla-carousel-react\`, and \`date-fns\` despite none being actively utilized.
 

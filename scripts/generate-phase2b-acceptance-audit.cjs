@@ -268,7 +268,7 @@ const routeMappings = [
     proposedUrl: "/",
     actualRoute: "/",
     navStatus: "Header & Footer Active",
-    version: "Phase 2B Harmonized (Sakana V1 + Tilda Layout + Controlled Shivlakha)",
+    version: "Phase 2B Harmonized (Sakana V1 + Industrial Design Layout + Controlled Shivlakha)",
     seoStatus: "Title, Meta, Canonical Verified",
     ctaStatus: "Primary & Secondary CTAs Verified",
     mobileStatus: "Pass (Responsive Grid)",
@@ -354,7 +354,7 @@ const routeMappings = [
     actualRoute:
       "/shivlakha-rail-logistics (Sub-routes: gati-shakti-cargo-terminal, inland-container-depot, cargo-opportunities)",
     navStatus: "Header Dropdown Active",
-    version: "Phase 2B Harmonized (Tilda Amber Pill Badge + Strict Under Development Disclosures)",
+    version: "Phase 2B Harmonized (Industrial Design Amber Pill Badge + Strict Under Development Disclosures)",
     seoStatus: "Distinct SEO Profiles",
     ctaStatus:
       "Primary: Submit Cargo Details -> /shivlakha-rail-logistics/cargo-opportunities; Secondary: Learn About GCT -> /shivlakha-rail-logistics/gati-shakti-cargo-terminal",

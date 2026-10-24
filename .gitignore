@@ -7,26 +7,33 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-.output
-.vinxi
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+.output/
+.nitro/
+.vinxi/
 .tanstack/**
-.nitro
+.cache/
 *.local
 
 # Wrangler / Cloudflare
 .wrangler/
 .dev.vars
 
+# OS Metadata & Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
 .idea
-.DS_Store
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+

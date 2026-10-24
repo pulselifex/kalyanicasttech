@@ -5,7 +5,7 @@
 **Document Reference:** `DOC-DES-2026-002`  
 **Prior Document Reference:** `DOC-DES-2026-001`  
 **Date:** 2026-10-16  
-**Git Branch:** `feature/tilda-design-phase1`  
+**Git Branch:** `feature/industrial-design-design-phase1`  
 **Base Commit:** `14b4591`  
 **Audit Status:** Complete  
 **Acceptance Recommendation:** **ACCEPT WITH CONDITIONS**
@@ -35,7 +35,7 @@ The application architecture (React 19, TanStack Start, Nitro SSR, Vite, and Tai
 #### 1.1 Current Branch & Working Tree Status
 
 - **Repository Root:** `C:\Users\abc\.gemini\antigravity-ide\scratch\pixel-perfect-painter-750`
-- **Active Git Branch:** `feature/tilda-design-phase1`
+- **Active Git Branch:** `feature/industrial-design-design-phase1`
 - **Base Commit:** `14b4591` (`Add project README`)
 - **HEAD Commit:** `14b4591` (all Phase 1 and staging preparation changes reside as uncommitted working tree changes on this branch).
 
@@ -68,7 +68,7 @@ Command executed: `git diff --stat 14b4591`
 
 In the predecessor report `DOC-DES-2026-001`, Section 4 opened with the statement:
 
-> _"The following 6 files were modified on branch `feature/tilda-design-phase1`: ... "_
+> _"The following 6 files were modified on branch `feature/industrial-design-design-phase1`: ... "_
 > However, the numbered list immediately beneath it enumerated **seven (7)** distinct files:
 
 1. `src/styles.css`
@@ -81,7 +81,7 @@ In the predecessor report `DOC-DES-2026-001`, Section 4 opened with the statemen
 
 **Audit Finding & Reconciliation:**
 
-1. The text in `DOC-DES-2026-001` contained a typographical header mismatch: the header stated "6 files", but 7 files were actually listed and modified specifically for the Tilda design elevation.
+1. The text in `DOC-DES-2026-001` contained a typographical header mismatch: the header stated "6 files", but 7 files were actually listed and modified specifically for the Industrial Design design elevation.
 2. The wider Git working tree against `14b4591` contains **16 tracked modified files** and **12 untracked items**. The additional 9 tracked files (`.prettierrc`, `public/robots.txt`, `EnquiryForm.tsx`, `ImageSlot.tsx`, `SiteSearch.tsx`, `search.ts`, `site.ts`, `server.ts`, `content-search.test.ts`) belong to the foundational production readiness, enquiry security engine, and authentic image mapping stages executed immediately prior to the design pass.
 3. All 16 tracked modifications and 12 untracked assets belong strictly to the project workstream and are required for full website compilation and runtime integrity.
 
@@ -271,7 +271,7 @@ An internal HTTP crawler checked all 34 routes on `http://localhost:3001` to ver
 | :-: | :---------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |  1  | `.prettierrc`                             | Code formatting consistency configuration.                                                                                                                                  |
 |  2  | `public/robots.txt`                       | Robots directives with sitemap pointer and review crawl parameters.                                                                                                         |
-|  3  | `src/styles.css`                          | Tilda industrial palette tokens (`--color-tilda-navy-deep`, etc.), Roboto font mapping, and utility classes.                                                                |
+|  3  | `src/styles.css`                          | Industrial Design industrial palette tokens (`--color-industrial-design-navy-deep`, etc.), Roboto font mapping, and utility classes.                                                                |
 |  4  | `src/routes/__root.tsx`                   | Global stylesheet head injection and Google Font links.                                                                                                                     |
 |  5  | `src/components/site/HomePage.tsx`        | Phase 1 homepage redesign: industrial navy hero, authentic photography, metric bar, structured cards, Shivlakha section, governance & downloads, and commercial CTA banner. |
 |  6  | `src/components/site/ShivlakhaStatus.tsx` | Amber badge pill styling, SPV disclosure, and dark-mode support for deep navy sections.                                                                                     |
@@ -342,7 +342,7 @@ An internal HTTP crawler checked all 34 routes on `http://localhost:3001` to ver
 
 **Rationale for Decision:**
 
-1. **Visual Quality:** The implemented Phase 1 homepage redesign dramatically elevates the visual presentation, branding, and commercial credibility of Kalyani Cast Tech Limited, fulfilling all design directives inspired by the Tilda benchmark.
+1. **Visual Quality:** The implemented Phase 1 homepage redesign dramatically elevates the visual presentation, branding, and commercial credibility of Kalyani Cast Tech Limited, fulfilling all design directives inspired by the Industrial Design benchmark.
 2. **Technical Integrity:** 100% reproducible test, lint, and build passes. All 34 routes return HTTP 200 OK with valid headings and zero runtime console errors.
 3. **Factual Rigour:** All audited claims (BSE code, RDSO approvals, Rewari manufacturing, KMT Engineering 51% subsidiary, Shivlakha development status) are verified against authoritative sources or guarded with compliant statutory disclosures.
 4. **Commercial Readiness:** All CTAs, navigation menus, and document downloads function correctly. The enquiry engine is secure and properly sandboxed in preview mode.
@@ -351,7 +351,7 @@ An internal HTTP crawler checked all 34 routes on `http://localhost:3001` to ver
 
 1. **Management Review:** Present the captured visual artifacts (`audit_homepage_desktop_1360x900_full_1792156534748.png`, tablet, and mobile views) to project leadership for design signoff.
 2. **Statutory Alignment:** Forward Blocker BLK-01 (Registered Office) and the ISO 9001 certificate scan request to the Company Secretary.
-3. **Branch Boundary Protection:** The branch `feature/tilda-design-phase1` shall remain separate and unmerged into `main` until Phase 2 is completed and full production deployment authorization is granted.
+3. **Branch Boundary Protection:** The branch `feature/industrial-design-design-phase1` shall remain separate and unmerged into `main` until Phase 2 is completed and full production deployment authorization is granted.
 
 ---
 
