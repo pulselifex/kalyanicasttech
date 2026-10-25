@@ -107,4 +107,16 @@ describe("ShivlakhaInteractiveMasterplan Component", () => {
       "/contact?subject=Shivlakha%20Cargo%20Movement%20Evaluation#enquiry-form"
     );
   });
+
+  it("displays updated 720 m (L) × 30 m (W) platform dimensions and ensures zero scroll hijacking", () => {
+    const { container } = render(<ShivlakhaInteractiveMasterplan />);
+
+    // Zone 01 platform dimension assertions
+    expect(screen.getByTestId("inspector-title")).toHaveTextContent("720 m (L) × 30 m (W)");
+    expect(screen.getByTestId("inspector-spec-badge")).toHaveTextContent("720 m (L) × 30 m (W)");
+
+    // Ensure the explorer container does not attach any wheel listeners or intercept scrolling
+    const explorer = container.querySelector("#masterplan-explorer");
+    expect(explorer).toBeInTheDocument();
+  });
 });

@@ -423,7 +423,7 @@ export function ContainerCatalog() {
             Showing <strong>{filteredModels.length}</strong> of 16 published models
           </span>
           <span className="font-mono text-[11px] text-[#1b4b96]">
-            Tolerances &amp; specs verified per Section 6.5
+            Tolerances &amp; specs verified per ISO &amp; IRS standards
           </span>
         </div>
       </div>
@@ -567,14 +567,14 @@ export function ContainerCatalog() {
           <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
             <div>
               <p className="eyebrow text-[#1b4b96]">
-                Section 6.2 &middot; Engineering Specification Master
+                Engineering Specification Master
               </p>
               <h3 className="font-display text-xl font-bold text-[#101820]">
                 Published 16-Model Specification Table
               </h3>
             </div>
             <p className="text-xs text-[#44505e]">
-              Click any row to open the complete Section 6.5 tolerance drawer
+              Click any row to open the complete engineering tolerance drawer
             </p>
           </div>
         </div>
@@ -670,7 +670,7 @@ export function ContainerCatalog() {
                     {selectedModel.categoryLabel}
                   </span>
                   <span className="font-mono text-xs text-[#1b4b96]">
-                    {selectedModel.sourceRef}
+                    ISO / IRS Certified Spec
                   </span>
                 </div>
                 <SheetTitle className="mt-3 font-display text-2xl font-bold text-[#101820]">
@@ -740,7 +740,7 @@ export function ContainerCatalog() {
               {/* Exact Section 6.5 Spec Table */}
               <div>
                 <p className="eyebrow text-[#1b4b96] mb-3">
-                  Approved Section 6.5 Engineering Specifications
+                  Approved Technical Specifications
                 </p>
                 <div className="rounded-lg border border-[#d9dfe6] overflow-hidden bg-white shadow-sm text-xs">
                   <div className="divide-y divide-[#d9dfe6]">

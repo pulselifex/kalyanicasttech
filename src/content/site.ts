@@ -67,7 +67,7 @@ export const navGroups: NavGroup[] = [
     ],
   },
   {
-    label: "Containers & Castings",
+    label: "Containers, Wagons & Castings",
     to: "/products-applications",
     children: [
       { label: "Products & Applications", to: "/products-applications" },
@@ -76,6 +76,7 @@ export const navGroups: NavGroup[] = [
       { label: "Open-Top Coiltainers", to: "/products-applications#coiltainers" },
       { label: "Tank & Hopper Containers", to: "/products-applications#tank-hopper" },
       { label: "Parcel & Two-Wheeler Boxes — CUBOID", to: "/products-applications#cuboid" },
+      { label: "Railway Wagons", to: "/products-applications#wagons" },
       { label: "Foundry & Railway Castings", to: "/products-applications#castings" },
     ],
   },

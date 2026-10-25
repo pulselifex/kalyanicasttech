@@ -330,7 +330,7 @@ export function FacilitiesPage() {
         <div className="mt-16 rounded-xl border border-[#d9dfe6] bg-white p-8 shadow-sm">
           <div className="sm:flex sm:items-center sm:justify-between">
             <div className="max-w-2xl">
-              <p className="eyebrow text-[#1b4b96]">Site Audits &middot; Section 5.3</p>
+              <p className="eyebrow text-[#1b4b96]">Technical Audits &amp; Inspections</p>
               <h3 className="mt-2 font-display text-xl font-bold text-[#101820]">
                 Customer Technical Audits &amp; Site Visits
               </h3>

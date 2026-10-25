@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
 import { ContainerCatalog } from "@/components/site/ContainerCatalog";
+import { WagonCatalog } from "@/components/site/WagonCatalog";
 import { Button } from "@/components/ui/button";
 import {
   Package,
@@ -83,9 +84,9 @@ export function ProductsApplicationsPage() {
 
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         {/* ============================================================ */}
-        {/* Category Jump Cards (6 Anchors per Section 6)                */}
+        {/* Category Jump Cards (7 Anchors across Portfolio)            */}
         {/* ============================================================ */}
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {[
             {
               title: "Standard ISO Containers",
@@ -118,6 +119,12 @@ export function ProductsApplicationsPage() {
               count: "1 Model",
             },
             {
+              title: "Railway Wagons (Rolling Stock)",
+              desc: "Bi-Level auto car carriers, container flat wagons, and heavy steel wagons.",
+              anchor: "wagons",
+              count: "4 Configurations",
+            },
+            {
               title: "Foundry & Railway Castings",
               desc: "ISO 1161 corner castings and machined railway rolling-stock components.",
               anchor: "castings",
@@ -147,19 +154,44 @@ export function ProductsApplicationsPage() {
         <div id="catalogue" className="mt-16 scroll-mt-28">
           <div className="mb-8">
             <p className="eyebrow text-[#1b4b96]">
-              Section 6 &middot; Interactive Engineering Master
+              Interactive Engineering Master
             </p>
             <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
               Complete 16-Model Container Range
             </h2>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
               Filter by container category, search by dimensional parameters, or click any model to
-              view the complete approved Section 6.5 engineering specification drawer with
+              view the complete approved engineering specification drawer with
               millimetre tolerances and structural load limits.
             </p>
           </div>
 
           <ContainerCatalog />
+        </div>
+
+        {/* ============================================================ */}
+        {/* Railway Wagons & Rolling Stock Section (#wagons)             */}
+        {/* ============================================================ */}
+        <div id="wagons" className="mt-20 scroll-mt-28">
+          <div className="mb-8">
+            <div className="flex items-center gap-2">
+              <span className="flex h-2 w-2 rounded-full bg-amber-500 animate-pulse" />
+              <p className="eyebrow text-[#1b4b96]">
+                Railway Rolling Stock &amp; Wagons
+              </p>
+            </div>
+            <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
+              Railway Wagons &amp; Special Freight Rolling Stock
+            </h2>
+            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
+              Engineered rolling stock for container transport, automotive distribution, heavy steel coil logistics,
+              and multimodal road-to-rail operations. Fabrication and rolling stock maintenance scheduled for
+              commissioning at Shivlakha Works (Target Q4 FY 2026-27), integrated directly with our operational 720 m
+              broad-gauge sidings.
+            </p>
+          </div>
+
+          <WagonCatalog />
         </div>
 
         {/* ============================================================ */}
@@ -171,7 +203,7 @@ export function ProductsApplicationsPage() {
         >
           <div className="border-b border-[#d9dfe6] pb-6">
             <p className="eyebrow text-[#1b4b96]">
-              Section 6.3 &middot; Foundry &amp; Railway Castings
+              Foundry &amp; Railway Castings
             </p>
             <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl">
               Precision Ferrous Castings for Rail &amp; Core Industry
@@ -302,7 +334,7 @@ export function ProductsApplicationsPage() {
         <div className="mt-16 rounded-xl border border-[#b8c9e5] bg-gradient-to-r from-[#ebf3fe] via-white to-white p-8 shadow-sm">
           <div className="max-w-3xl">
             <p className="eyebrow text-[#1b4b96]">
-              Section 6.4 &middot; Engineering Specification Protocol
+              Engineering Specification &amp; Verification
             </p>
             <h3 className="mt-2 font-display text-2xl font-bold text-[#101820]">
               What We Need to Confirm a Configuration

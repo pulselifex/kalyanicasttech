@@ -280,7 +280,7 @@ export function InvestorRelationsPage() {
         {/* Section 3: Statutory Board Committees */}
         <section id="committees" aria-labelledby="committees-heading" className="scroll-mt-24">
           <div className="border-b border-border pb-2">
-            <div className="text-xs font-mono uppercase tracking-wider text-primary">Section 10.3</div>
+            <div className="text-xs font-mono uppercase tracking-wider text-primary">Board Governance</div>
             <h2 id="committees-heading" className="font-display text-lg font-bold text-foreground">
               Statutory Board Committees
             </h2>
@@ -328,7 +328,7 @@ export function InvestorRelationsPage() {
         {/* Section 4: Regulation 46 SEBI LODR Filing Directory */}
         <section id="filings-register" aria-labelledby="filings-heading" className="scroll-mt-24">
           <div className="border-b border-border pb-2">
-            <div className="text-xs font-mono uppercase tracking-wider text-primary">Section 10.4</div>
+            <div className="text-xs font-mono uppercase tracking-wider text-primary">SEBI LODR Filings</div>
             <h2 id="filings-heading" className="font-display text-lg font-bold text-foreground">
               Statutory Filings &amp; Document Categories (SEBI LODR Regulation 46)
             </h2>
@@ -377,7 +377,7 @@ export function InvestorRelationsPage() {
         {/* Section 5: 19 Governance Policies Register */}
         <section aria-labelledby="policies-heading">
           <div className="border-b border-border pb-2">
-            <div className="text-xs font-mono uppercase tracking-wider text-primary">Section 10.5</div>
+            <div className="text-xs font-mono uppercase tracking-wider text-primary">Governance Register</div>
             <h2 id="policies-heading" className="font-display text-lg font-bold text-foreground">
               19 Governance Policies &amp; Statutory Codes Register
             </h2>

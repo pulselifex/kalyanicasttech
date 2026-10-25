@@ -157,7 +157,7 @@ function ContactPage() {
         {/* ============================================================ */}
         <div className="mt-12">
           <div className="mb-6">
-            <p className="eyebrow text-[#1b4b96]">Section 11.2 &middot; Routing Guidance</p>
+            <p className="eyebrow text-[#1b4b96]">Routing Guidance</p>
             <h2 className="mt-1 font-display text-2xl font-bold text-[#101820]">
               Which Route to Use
             </h2>
@@ -206,7 +206,7 @@ function ContactPage() {
           className="mt-16 scroll-mt-28 lg:scroll-mt-36 border border-[#d9dfe6] bg-white p-6 sm:p-8"
         >
           <div className="border-b border-[#d9dfe6] pb-5">
-            <p className="eyebrow text-[#1b4b96]">Section 11.3 &middot; Direct Commercial Review</p>
+            <p className="eyebrow text-[#1b4b96]">Commercial Review &amp; Enquiry Desk</p>
             <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl">
               Commercial &amp; Technical Enquiry Form
             </h2>
@@ -237,7 +237,7 @@ function ContactPage() {
         {/* ============================================================ */}
         <div className="mt-20">
           <div className="mb-8">
-            <p className="eyebrow text-[#1b4b96]">Section 11.1 &middot; Verified Locations</p>
+            <p className="eyebrow text-[#1b4b96]">Verified Operational Locations</p>
             <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
               Official Operating &amp; Registered Addresses
             </h2>

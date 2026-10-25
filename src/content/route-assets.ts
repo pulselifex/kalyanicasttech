@@ -511,3 +511,59 @@ export const ROUTE_DOCUMENTS: Record<string, PageDocumentConfig[]> = {
     },
   ],
 };
+
+/**
+ * Chapter 6 — Railway Rolling Stock & Wagons Portfolio Assets
+ */
+export const WAGON_ASSETS = {
+  carCarrier: {
+    src: "/assets/wagons/Car Carrier 9 Car.png",
+    alt: "Bi-Level Multi-Deck Auto Car Carrier Railway Wagon (9 Car Capacity)",
+    caption: "Bi-Level Auto Car Carrier Wagon — High-capacity multi-deck automotive movement with automated roll-on roll-off tie-downs.",
+    aspect: "16/9",
+    tag: "Automotive Logistics",
+  },
+  carCarrierInfographic: {
+    src: "/assets/wagons/Efficient Car Carrier Wagon Infographic.png",
+    alt: "Efficient Car Carrier Wagon Technical Layout and Aerodynamics Infographic",
+    caption: "Car Carrier Wagon Engineering Layout — Optimized internal height envelope, twin-deck ramp linkages, and high-speed bogie integration.",
+    aspect: "16/9",
+    tag: "Engineering Diagram",
+  },
+  containerWagon: {
+    src: "/assets/wagons/New Container Wagon.png",
+    alt: "New Generation Low-Platform Container Flat Wagon",
+    caption: "High-Speed Container Flat Wagon (BLC/BLCS) — Low deck height for double-stack container transport under 25kV OHE wires.",
+    aspect: "16/9",
+    tag: "Intermodal Rail",
+  },
+  containerWagonDesign: {
+    src: "/assets/wagons/Next-Generation Container Wagon Design.png",
+    alt: "Next-Generation Heavy Freight Container Wagon 3D Render",
+    caption: "Next-Generation High Axle-Load Container Flat Wagon — Fabricated high-tensile underframe rated for 25T axle load operations.",
+    aspect: "16/9",
+    tag: "25T Axle Load",
+  },
+  roroWagon: {
+    src: "/assets/wagons/RORO Wagon Container.png",
+    alt: "Roll-On Roll-Off (Ro-Ro) Intermodal Rail Wagon",
+    caption: "Ro-Ro Freight Wagon — Direct roll-on loading for heavy commercial trucks and loaded intermodal road trailers.",
+    aspect: "16/9",
+    tag: "Ro-Ro Transport",
+  },
+  roroWagonPlatform: {
+    src: "/assets/wagons/RoRo Wagon 1.png",
+    alt: "Low Bed Ro-Ro Rail Platform Design",
+    caption: "Low-Bed Ro-Ro Carrier Platform — Ultra-low clearance floor structure for highway tractor-trailer combinations on rail.",
+    aspect: "16/9",
+    tag: "Ultra-Low Deck",
+  },
+  specialWagon: {
+    src: "/assets/wagons/Special Wagon Design3.png",
+    alt: "Special Application Heavy Coil & Heavy Steel Freight Wagon",
+    caption: "Special-Application Freight Wagon — Tailored cradles and floor reinforcements for concentrated steel coil and slab loads.",
+    aspect: "16/9",
+    tag: "Heavy Freight",
+  },
+};
+

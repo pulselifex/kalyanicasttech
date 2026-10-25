@@ -19,43 +19,46 @@ import { Button } from "@/components/ui/button";
 import { SiteLink } from "./SiteLink";
 import { ShivlakhaStatus } from "./ShivlakhaStatus";
 import { SectionBody } from "./ContentPage";
+import { HomeIntegratedHero } from "./HomeIntegratedHero";
+import { GrowthMatrix } from "./GrowthMatrix";
+import { StakeholderSolutions } from "./StakeholderSolutions";
 
 /* ------------------------------------------------------------------ */
 /* 4 Visual Application Cards — Content Master §1                      */
 /* ------------------------------------------------------------------ */
 const applicationCards = [
   {
-    num: "01",
     title: "Standard ISO Containers",
-    tag: "Controlled Data Sheets",
-    copy: "20-foot and 40-foot general-purpose and high-cube dry containers built and tested to ISO 1496 Series-1 requirements.",
+    tag: "ISO 1496 Series-1",
+    specs: "36,500 kg M.G.W. · 84.1 m³ High-Cube · DLH21X014 Approved",
+    copy: "20-foot and 40-foot standard dry freight and high-cube containers built and tested to ISO 1496 Series-1 requirements.",
     link: "/products-applications#standard-iso",
     linkText: "View Standard Containers",
     img: "/assets/containers/container-1.jpg",
   },
   {
-    num: "02",
     title: "Specialised Cargo Containers",
-    tag: "Application-Assessed",
-    copy: "Dwarf, open-top, side-access, tank and hopper configurations, specified against the cargo rather than a catalogue.",
+    tag: "80,000 kg Gross Weight",
+    specs: "40' & 42' Dwarf (2,600 × 1,930 mm) · 71,000 kg Payload on 80T Rake",
+    copy: "Double-stack dwarf, heavy open-top coiltainers with integral saddles, and 20' tank/hopper configurations specified against physical cargo.",
     link: "/products-applications#coiltainers",
     linkText: "View Specialised Range",
     img: "/assets/containers/Salt  n multipurpose Containers.png",
   },
   {
-    num: "03",
     title: "Rail, Parcel & Vehicle Boxes",
-    tag: "Route & Wagon Checked",
-    copy: "CUBOID boxes at 12.5 m³ and double-stack rail containers designed for parcels, two-wheelers and three-wheelers.",
+    tag: "High-Cube Auto Transit",
+    specs: "12.5 m³ CUBOID Boxes (270 per rake) · Two- & Three-Wheeler Multi-Tier",
+    copy: "CUBOID boxes at 12.5 m³ and specialized multi-tier vehicle transport containers engineered for parcel and two-wheeler rail logistics.",
     link: "/products-applications#cuboid",
     linkText: "View Rail Cargo Boxes",
     img: "/assets/containers/40HC Bike Carrying Container.jpeg",
   },
   {
-    num: "04",
     title: "Foundry & Railway Castings",
     tag: "IS 12117 Class A Foundry",
-    copy: "Container corner castings, locomotive bearing housings, adapters, brake blocks and coach buffer plungers cast in-house.",
+    specs: "ISO 1161 Corner Castings · 20 kg to 2,000 kg Single Pour · WDG4/WAP7 Parts",
+    copy: "Container corner castings, locomotive bearing housings, adapters, brake blocks and coach buffer plungers cast and machined in-house.",
     link: "/products-applications#castings",
     linkText: "View Foundry & Castings",
     img: "/assets/castings/corner-castings-for-containers.png",
@@ -160,132 +163,9 @@ export function HomePage() {
   return (
     <div className="flex flex-col">
       {/* ============================================================ */}
-      {/* HERO — Full-Width Industrial (DEF-01 flush, DEF-02 updated)  */}
+      {/* HERO — Integrated Capability Showcase (DEF-01 flush)         */}
       {/* ============================================================ */}
-      <section className="relative overflow-hidden bg-[#0e2a55] text-white">
-        <div className="pointer-events-none absolute inset-0">
-          <img
-            src="/assets/manufacturing/Steel Fabrication Hall in Action.png"
-            alt="Wide-angle (21:9) interior photograph of container assembly and welding inside the Rewari fabrication shed"
-            aria-hidden="true"
-            className="h-full w-full object-cover object-center"
-            style={{ filter: "brightness(0.28) saturate(0.65)" }}
-          />
-          <div
-            className="absolute inset-0"
-            style={{
-              background:
-                "radial-gradient(ellipse at 30% 50%, rgba(14,42,85,0.92) 0%, rgba(30,41,59,0.75) 100%)",
-            }}
-          />
-          <div
-            className="absolute inset-0 opacity-[0.06]"
-            style={{
-              backgroundImage: "radial-gradient(circle, #ffffff 1px, transparent 1px)",
-              backgroundSize: "28px 28px",
-            }}
-          />
-        </div>
-
-        <div className="relative mx-auto max-w-7xl px-5 pt-16 pb-24 sm:pt-20 sm:pb-28 lg:px-8 lg:pt-28 lg:pb-32">
-          <div className="max-w-3xl">
-            {/* Top badge — Content Master §1 */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
-              <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-              BSE SME: 544023 · Incorporated 2012 · Rewari (Haryana) &amp; Shivlakha (Kachchh)
-            </div>
-
-            <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Engineering Solutions{" "}
-              <br className="hidden sm:inline" />
-              <span className="text-[#5b8def]">for Cargo Movement</span>
-            </h1>
-
-            <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/75 sm:text-lg lg:text-xl">
-              We manufacture standard and special-application freight containers, produce ferrous
-              castings for rail and industry, and are building a rail-linked cargo platform at
-              Shivlakha in Kachchh, Gujarat.
-            </p>
-
-            {/* 3 CTAs — Content Master §1 */}
-            <div className="mt-10 flex flex-wrap items-center gap-4">
-              <Button
-                asChild
-                size="lg"
-                className="h-13 rounded-md bg-[#1b4b96] px-7 text-sm font-bold text-white shadow-lg transition-all hover:bg-[#143a75] hover:shadow-xl hover:-translate-y-0.5"
-              >
-                <SiteLink to="/containers-solutions">
-                  Explore Containers & Castings <ArrowRight className="ml-2 h-4 w-4" />
-                </SiteLink>
-              </Button>
-              <Button
-                asChild
-                variant="outline"
-                size="lg"
-                className="h-13 rounded-md border-white/30 bg-white/8 px-7 text-sm font-bold text-white backdrop-blur-sm transition-all hover:bg-white hover:text-[#0e2a55]"
-              >
-                <SiteLink to="/business-enquiry">Send a Business Enquiry</SiteLink>
-              </Button>
-              <SiteLink
-                to="/shivlakha-rail-logistics"
-                className="inline-flex items-center gap-2 py-2 text-sm font-semibold text-white/85 underline-offset-4 hover:text-white hover:underline"
-              >
-                Check Shivlakha Platform Status →
-              </SiteLink>
-            </div>
-
-            {/* Trust badges — no RDSO (DEF-02) */}
-            <div className="mt-10 flex flex-wrap items-center gap-6 border-t border-white/15 pt-6 text-xs text-white/65">
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-emerald-400" /> Rewari Works, Haryana
-              </span>
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-emerald-400" /> Shivlakha Site, Kachchh
-              </span>
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-emerald-400" /> Indian Register of Shipping
-              </span>
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-emerald-400" /> Lloyd&apos;s Register Approved
-              </span>
-            </div>
-          </div>
-        </div>
-
-        {/* Quick-link bar beneath hero */}
-        <div className="relative border-t border-white/15 bg-[#0a1f3d]/80 backdrop-blur-sm">
-          <div className="mx-auto grid max-w-7xl grid-cols-2 divide-x divide-white/10 sm:grid-cols-4">
-            <SiteLink
-              to="/products-applications"
-              className="flex items-center gap-3 px-5 py-4 text-xs font-semibold text-white/85 hover:bg-white/6 hover:text-white"
-            >
-              <Package className="h-4 w-4 text-[#5b8def]" />
-              <span>Containers & Castings</span>
-            </SiteLink>
-            <SiteLink
-              to="/manufacturing"
-              className="flex items-center gap-3 px-5 py-4 text-xs font-semibold text-white/85 hover:bg-white/6 hover:text-white"
-            >
-              <Award className="h-4 w-4 text-[#5b8def]" />
-              <span>Rewari Plant Works</span>
-            </SiteLink>
-            <SiteLink
-              to="/shivlakha-rail-logistics"
-              className="flex items-center gap-3 px-5 py-4 text-xs font-semibold text-white/85 hover:bg-white/6 hover:text-white"
-            >
-              <Train className="h-4 w-4 text-amber-400" />
-              <span>Shivlakha Platform</span>
-            </SiteLink>
-            <SiteLink
-              to="/investor-relations"
-              className="flex items-center gap-3 px-5 py-4 text-xs font-semibold text-white/85 hover:bg-white/6 hover:text-white"
-            >
-              <ShieldCheck className="h-4 w-4 text-[#5b8def]" />
-              <span>BSE Disclosures</span>
-            </SiteLink>
-          </div>
-        </div>
-      </section>
+      <HomeIntegratedHero />
 
       {/* ============================================================ */}
       {/* 4-POINT FACT STRIP — Content Master §1                       */}
@@ -316,7 +196,7 @@ export function HomePage() {
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <div>
               <p className="eyebrow text-[#1b4b96]">
-                01 &middot; Containers Built Around the Cargo
+                Containers Built Around the Cargo
               </p>
               <h2 className="mt-2 font-display text-3xl font-extrabold text-[#101820] sm:text-4xl lg:text-5xl">
                 The right container depends on
@@ -342,9 +222,9 @@ export function HomePage() {
 
           {/* 4-card grid — no line-clamp, no truncation */}
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {applicationCards.map((card) => (
+            {applicationCards.map((card, idx) => (
               <SiteLink
-                key={card.num}
+                key={idx}
                 to={card.link}
                 className="group flex flex-col overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-lg"
               >
@@ -358,21 +238,19 @@ export function HomePage() {
                   />
                 </div>
                 <div className="flex items-center justify-between border-t border-[#d9dfe6] bg-[#0e2a55] px-3.5 py-1.5 text-[10px] font-mono text-white/90">
-                  <span className="font-bold text-emerald-400">CLASS {card.num}</span>
-                  <span className="text-white/80">{card.tag}</span>
+                  <span className="font-bold text-emerald-400">{card.tag}</span>
+                  <span className="text-white/80 font-mono text-[9px] uppercase tracking-wider">Specifications</span>
                 </div>
                 <div className="flex flex-1 flex-col justify-between p-5">
                   <div>
-                    <div className="flex items-center justify-between">
-                      <span className="font-mono text-[10px] font-medium uppercase tracking-wider text-[#44505e]/70">
-                        {card.num}
-                      </span>
-                    </div>
-                    <h3 className="mt-2 font-display text-base font-bold text-[#101820] group-hover:text-[#1b4b96]">
+                    <h3 className="font-display text-base font-bold text-[#101820] group-hover:text-[#1b4b96]">
                       {card.title}
                     </h3>
+                    <div className="mt-2 rounded bg-[#f8fafc] border border-[#e2e8f0] px-2.5 py-1.5 font-mono text-[11px] font-semibold text-[#1b4b96] leading-tight">
+                      {card.specs}
+                    </div>
                     {/* Full copy — no truncation */}
-                    <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{card.copy}</p>
+                    <p className="mt-3 text-xs leading-relaxed text-[#44505e]">{card.copy}</p>
                   </div>
                   <div className="mt-4 flex items-center gap-2 border-t border-[#d9dfe6] pt-3 text-xs font-semibold text-[#1b4b96]">
                     {card.linkText}{" "}
@@ -392,7 +270,7 @@ export function HomePage() {
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="mb-10">
             <p className="eyebrow text-[#1b4b96]">
-              02 &middot; Manufacturing &amp; Testing at Rewari
+              Manufacturing &amp; Testing at Rewari
             </p>
             <h2 className="mt-2 font-display text-3xl font-extrabold text-[#101820] sm:text-4xl">
               From CAD to Controlled Data Sheet
@@ -592,12 +470,26 @@ export function HomePage() {
       </section>
 
       {/* ============================================================ */}
+      {/* 3-HORIZON CAPABILITY & GROWTH MATRIX                          */}
+      {/* ============================================================ */}
+      <section className="bg-white py-16 lg:py-24 border-b border-[#d9dfe6]">
+        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+          <GrowthMatrix />
+        </div>
+      </section>
+
+      {/* ============================================================ */}
+      {/* SOLUTIONS BY STAKEHOLDER GATEWAY STRIP                        */}
+      {/* ============================================================ */}
+      <StakeholderSolutions />
+
+      {/* ============================================================ */}
       {/* INVESTOR & RESOURCES SPLIT BANNER — Content Master §1        */}
       {/* ============================================================ */}
       <section className="bg-[#f1f4f8] py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="mb-10">
-            <p className="eyebrow text-[#1b4b96]">04 &middot; Investor Relations &amp; Resources</p>
+            <p className="eyebrow text-[#1b4b96]">Investor Relations &amp; Corporate Resources</p>
             <h2 className="mt-2 font-display text-3xl font-extrabold text-[#101820] sm:text-4xl">
               Transparent governance, open disclosure
             </h2>

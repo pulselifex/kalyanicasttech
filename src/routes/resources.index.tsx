@@ -189,13 +189,13 @@ export function ResourcesPage() {
         {activeTab === "datasheets" && (
           <div className="mt-8 space-y-6">
             <div className="border border-[#d9dfe6] bg-white p-6">
-              <p className="eyebrow text-[#1b4b96]">Section 9.1 &middot; Published Models</p>
+              <p className="eyebrow text-[#1b4b96]">Published Container Models</p>
               <h2 className="mt-1 font-display text-2xl font-bold text-[#101820]">
                 16 Published Container Engineering Data Sheets
               </h2>
               <p className="mt-2 text-xs sm:text-sm text-[#44505e] leading-relaxed">
-                Sixteen documented models carry approved engineering specification tables in Section
-                6.5. Each data sheet outlines exact millimeter tolerances (+0/-6, +0/-5, +0/-10),
+                Sixteen documented models carry approved engineering specification tables.
+                Each data sheet outlines exact millimeter tolerances (+0/-6, +0/-5, +0/-10),
                 cubic capacities, tare/gross ratings, and certified 7,260 kg floor strengths.
               </p>
             </div>
@@ -249,7 +249,7 @@ export function ResourcesPage() {
           <div className="mt-8 space-y-6">
             <div className="border border-[#d9dfe6] bg-white p-6">
               <p className="eyebrow text-[#1b4b96]">
-                Section 9.2 &middot; Classification &amp; Standards
+                Classification &amp; Statutory Standards
               </p>
               <h2 className="mt-1 font-display text-2xl font-bold text-[#101820]">
                 Approvals, Capacity Certificates &amp; Corporate Profile
@@ -307,7 +307,7 @@ export function ResourcesPage() {
           <div className="mt-8 space-y-6">
             <div className="border border-[#d9dfe6] bg-white p-6">
               <p className="eyebrow text-[#1b4b96]">
-                Section 9.3 &middot; Published Media Reprints
+                Published Media Reprints
               </p>
               <h2 className="mt-1 font-display text-2xl font-bold text-[#101820]">
                 National Financial &amp; Logistics Press Coverage

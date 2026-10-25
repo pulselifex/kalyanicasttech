@@ -193,7 +193,7 @@ export function EngineeringQualityPage() {
         {/* ============================================================ */}
         <div id="lab-grid" className="mt-14 scroll-mt-28">
           <div className="mb-8">
-            <p className="eyebrow text-[#1b4b96]">Section 7.1 &middot; Structural &amp; Metallurgy</p>
+            <p className="eyebrow text-[#1b4b96]">Structural &amp; Metallurgy</p>
             <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
               In-House Testing Infrastructure &amp; Quality Pillars
             </h2>
@@ -385,7 +385,7 @@ export function EngineeringQualityPage() {
         <div id="certificates" className="mt-16 scroll-mt-28">
           <div className="mb-8">
             <p className="eyebrow text-[#1b4b96]">
-              Section 7.3 &middot; Third-Party Certifications
+              Third-Party Certifications &amp; Approvals
             </p>
             <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
               Approvals &amp; Classification Certificates

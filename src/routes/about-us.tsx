@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
 import { Button } from "@/components/ui/button";
+import { GrowthMatrix } from "@/components/site/GrowthMatrix";
 import {
   Package,
   Layers,
@@ -122,7 +123,7 @@ export function AboutUsPage() {
         <div className="mt-12 border border-[#d9dfe6] bg-white p-6 sm:p-8">
           <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7">
-              <p className="eyebrow text-[#1b4b96]">Section 2.1 &middot; Who We Are</p>
+              <p className="eyebrow text-[#1b4b96]">Company Background &amp; Heritage</p>
               <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl">
                 Engineering Solutions for Industrial Freight
               </h2>
@@ -176,7 +177,7 @@ export function AboutUsPage() {
         {/* ============================================================ */}
         <div className="mt-14">
           <div className="mb-8">
-            <p className="eyebrow text-[#1b4b96]">Section 2.3 &middot; Core Operations</p>
+            <p className="eyebrow text-[#1b4b96]">Core Operations &amp; Capabilities</p>
             <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
               Three Pillars of Our Business
             </h2>
@@ -194,7 +195,7 @@ export function AboutUsPage() {
                   <Package className="h-6 w-6" />
                 </div>
                 <span className="mt-4 inline-block font-mono text-xs font-bold text-[#1b4b96]">
-                  Pillar 01 &middot; Established
+                  Container Fabrication &middot; Operational
                 </span>
                 <h3 className="mt-2 font-display text-xl font-bold text-[#101820]">
                   Freight Containers
@@ -222,7 +223,7 @@ export function AboutUsPage() {
                   <Layers className="h-6 w-6" />
                 </div>
                 <span className="mt-4 inline-block font-mono text-xs font-bold text-[#1b4b96]">
-                  Pillar 02 &middot; Established
+                  Ferrous Foundry &middot; Operational
                 </span>
                 <h3 className="mt-2 font-display text-xl font-bold text-[#101820]">
                   Foundry &amp; Railway Castings
@@ -250,7 +251,7 @@ export function AboutUsPage() {
                   <Train className="h-6 w-6" />
                 </div>
                 <span className="mt-4 inline-block font-mono text-xs font-bold text-amber-600">
-                  Pillar 03 &middot; Phased Hub
+                  Integrated Rail Hub &middot; Phased Development
                 </span>
                 <h3 className="mt-2 font-display text-xl font-bold text-[#101820]">
                   Shivlakha Platform
@@ -274,11 +275,16 @@ export function AboutUsPage() {
         </div>
 
         {/* ============================================================ */}
-        {/* Visual Milestone Timeline Strip per Section 2.2              */}
+        {/* 3-Horizon Capability & Growth Matrix                         */}
+        {/* ============================================================ */}
+        <GrowthMatrix className="mt-20 border-t border-[#d9dfe6] pt-16" />
+
+        {/* ============================================================ */}
+        {/* Visual Milestone Timeline Strip                              */}
         {/* ============================================================ */}
         <div className="mt-20">
           <div className="mb-8">
-            <p className="eyebrow text-[#1b4b96]">Section 2.2 &middot; Sourced Heritage</p>
+            <p className="eyebrow text-[#1b4b96]">Operational Heritage &amp; Milestone Timeline</p>
             <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
               How the Business Developed
             </h2>

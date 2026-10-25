@@ -192,7 +192,7 @@ export function LeadershipPage() {
         <div className="mt-14">
           <div className="flex flex-col justify-between gap-2 border-b border-[#d9dfe6] pb-4 sm:flex-row sm:items-end">
             <div>
-              <p className="eyebrow text-[#1b4b96]">Section 3.1 &middot; Governance</p>
+              <p className="eyebrow text-[#1b4b96]">Corporate Governance</p>
               <h2 className="font-display text-2xl font-bold text-[#101820] sm:text-3xl">
                 Board of Directors
               </h2>
@@ -251,13 +251,13 @@ export function LeadershipPage() {
         </div>
 
         {/* ============================================================ */}
-        {/* Section 3.2 Key Managerial Personnel & Advisors (4 Profiles)  */}
+        {/* Key Managerial Personnel & Advisors (4 Profiles)             */}
         {/* ============================================================ */}
         <div className="mt-16">
           <div className="flex flex-col justify-between gap-2 border-b border-[#d9dfe6] pb-4 sm:flex-row sm:items-end">
             <div>
               <p className="eyebrow text-[#1b4b96]">
-                Section 3.2 &middot; Operations &amp; Advisory
+                Operations &amp; Strategic Advisory
               </p>
               <h2 className="font-display text-2xl font-bold text-[#101820] sm:text-3xl">
                 Key Managerial Personnel &amp; Advisors

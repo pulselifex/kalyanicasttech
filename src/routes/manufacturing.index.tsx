@@ -175,7 +175,7 @@ function ManufacturingPage() {
         {/* ============================================================ */}
         <div id="equipment" className="mt-14 scroll-mt-28">
           <div className="mb-8">
-            <p className="eyebrow text-[#1b4b96]">Section 4.1 &middot; Production Infrastructure</p>
+            <p className="eyebrow text-[#1b4b96]">Production Infrastructure</p>
             <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
               Shop-Floor Equipment &amp; Fabrication Lines
             </h2>
@@ -219,11 +219,11 @@ function ManufacturingPage() {
         </div>
 
         {/* ============================================================ */}
-        {/* 4-Step Order Confirmation Stepper (Section 4.3)              */}
+        {/* 4-Step Order Confirmation Stepper                            */}
         {/* ============================================================ */}
         <div className="mt-20 rounded-xl border border-[#d9dfe6] bg-white p-8 shadow-sm">
           <div className="border-b border-[#d9dfe6] pb-5">
-            <p className="eyebrow text-[#1b4b96]">Section 4.3 &middot; Engineering Workflow</p>
+            <p className="eyebrow text-[#1b4b96]">Engineering Workflow</p>
             <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl">
               How a Container Order is Confirmed
             </h2>

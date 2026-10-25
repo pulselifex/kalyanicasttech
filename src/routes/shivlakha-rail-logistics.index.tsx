@@ -242,7 +242,7 @@ function ShivlakhaPage() {
         <div id="status" className="mt-16 scroll-mt-28">
           <div id="status-grid" className="scroll-mt-28" />
           <div className="mb-6">
-            <p className="eyebrow text-[#1b4b96]">Section 8.2 &middot; Infrastructure Readiness</p>
+            <p className="eyebrow text-[#1b4b96]">Infrastructure Readiness</p>
             <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
               Component Status, Separated by Readiness
             </h2>
@@ -264,12 +264,12 @@ function ShivlakhaPage() {
         </div>
 
         {/* ============================================================ */}
-        {/* Kachchh Catchment Industry Tags (Section 8.1 - Decluttered)   */}
+        {/* Kachchh Catchment Industry Tags                              */}
         {/* ============================================================ */}
         <div className="mt-20">
           <div className="mb-8">
             <p className="eyebrow text-[#1b4b96]">
-              Section 8.1 &middot; Regional Industrial Catchment
+              Regional Industrial Catchment
             </p>
             <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
               Cargo Streams We Evaluate
@@ -284,12 +284,12 @@ function ShivlakhaPage() {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {catchmentIndustries.map((ind) => (
               <div
-                key={ind.num}
+                key={ind.name}
                 className="flex flex-col justify-between rounded-xl border border-[#d9dfe6] bg-white p-6 shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md"
               >
                 <div>
                   <span className="font-mono text-xs font-bold text-[#1b4b96]">
-                    CATEGORY {ind.num}
+                    Cargo Stream
                   </span>
                   <h3 className="mt-2 font-display text-base font-bold text-[#101820]">{ind.name}</h3>
                   <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{ind.desc}</p>
@@ -300,7 +300,7 @@ function ShivlakhaPage() {
         </div>
 
         {/* ============================================================ */}
-        {/* 4-Stage Cargo Evaluation Stepper (Section 8.4)               */}
+        {/* 4-Stage Cargo Evaluation Stepper                             */}
         {/* ============================================================ */}
         <div
           id="cargo-evaluation"
@@ -308,7 +308,7 @@ function ShivlakhaPage() {
         >
           <div className="border-b border-[#d9dfe6] pb-5">
             <p className="eyebrow text-[#1b4b96]">
-              Section 8.4 &middot; Technical &amp; Commercial Review
+              Technical &amp; Commercial Review
             </p>
             <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl">
               How We Assess a Cargo Opportunity

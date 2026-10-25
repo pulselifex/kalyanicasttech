@@ -8,7 +8,6 @@ import {
   Maximize2,
   CheckCircle2,
   Clock,
-  Compass,
   Train,
   Truck,
   ArrowRight,
@@ -47,45 +46,45 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
   {
     id: "zone-01",
     num: "01",
-    name: "North Platform: 700 m (L) × 30 m (W)",
+    name: "North Platform: 720 m (L) × 30 m (W)",
     filterCategory: "operational",
     statusBadge: "Operational · Gati Shakti Cargo Terminal (GCT)",
     readiness: "operational",
-    dimBadge: "700 m (L) × 30 m (W)",
+    dimBadge: "720 m (L) × 30 m (W)",
     headline: "Heavy-Duty Paved Rail Wharf for Full-Rake Staging",
     description:
-      "Northern reinforced concrete platform running 700 meters parallel to the railway sidings. Designed for full-length 45-wagon BLC train rakes with heavy reach stacker floor loading and continuous container handling.",
+      "Northern reinforced concrete platform running 720 meters parallel to the railway sidings. Designed for full-length 45-wagon BLC train rakes with heavy reach stacker floor loading and continuous container handling.",
     specs: [
-      { label: "Platform Dimensions", value: "700 m (L) × 30 m (W)" },
+      { label: "Platform Dimensions", value: "720 m (L) × 30 m (W)" },
       { label: "Rake Capacity", value: "Full 45-Wagon Train Rake" },
       { label: "Pavement Rating", value: "Heavy-Duty Reinforced Concrete Wharf" },
       { label: "Terminal Status", value: "Operational Gati Shakti Cargo Terminal (GCT)" },
     ],
-    hotspot: { x: 450, y: 245 },
+    hotspot: { x: 164, y: 245 },
     groundPhoto: {
       src: "/assets/shivlakha/Shivlakha GCT Rail Terminal.png",
-      caption: "Operational 700m GCT concrete platform and rail siding at Shivlakha platform",
-      alt: "North Platform 700m at Shivlakha",
+      caption: "Operational 720m GCT concrete platform and rail siding at Shivlakha platform",
+      alt: "North Platform 720m at Shivlakha",
     },
   },
   {
     id: "zone-02",
     num: "02",
-    name: "South Platform: 700 m (L) × 20 m (W)",
+    name: "South Platform: 720 m (L) × 20 m (W)",
     filterCategory: "operational",
     statusBadge: "Operational · Gati Shakti Cargo Terminal (GCT)",
     readiness: "operational",
-    dimBadge: "700 m (L) × 20 m (W)",
+    dimBadge: "720 m (L) × 20 m (W)",
     headline: "Simultaneous Rake Loading & Cross-Docking Terminal",
     description:
       "Southern platform dedicated to simultaneous train rake handling, cross-dock transshipment, and direct vehicle-to-rail loading interfacing with the internal 10.0m arterial road network.",
     specs: [
-      { label: "Platform Dimensions", value: "700 m (L) × 20 m (W)" },
+      { label: "Platform Dimensions", value: "720 m (L) × 20 m (W)" },
       { label: "Operating Profile", value: "Simultaneous Dual-Rake Dispatch" },
       { label: "Road Interface", value: "Direct Interface to 10.0m Road Spine" },
       { label: "Handling Equipment", value: "Reach Stackers, Heavy Forklifts & Cranes" },
     ],
-    hotspot: { x: 605, y: 245 },
+    hotspot: { x: 319, y: 245 },
     groundPhoto: {
       src: "/assets/shivlakha/Shivlakha GCT Rail Terminal1.png",
       caption: "GCT rail platform and track assembly at Shivlakha platform",
@@ -109,7 +108,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
       { label: "Turnout Connectivity", value: "Direct Turnout to Mundra–Kandla Line" },
       { label: "Wagon Compatibility", value: "BLC Flat Wagons, BOXN & Open Wagons" },
     ],
-    hotspot: { x: 525, y: 290 },
+    hotspot: { x: 239, y: 290 },
     groundPhoto: {
       src: "/assets/shivlakha/Ktech Rail Siding Siding n Plant access via rail.jpg",
       caption: "Dual private rail siding running through the terminal platforms",
@@ -133,7 +132,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
       { label: "Maintenance Scope", value: "BLC Wagons, Special Cargo Wagons & Bogies" },
       { label: "Testing Equipment", value: "Underfloor Jacks, Wheel Gauging & NDT Rigs" },
     ],
-    hotspot: { x: 285, y: 305 },
+    hotspot: { x: 35, y: 305 },
     groundPhoto: {
       src: "/assets/shivlakha/Special Wagon Design3.png",
       caption: "Railway wagon fabrication and maintenance engineering drawings",
@@ -157,7 +156,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
       { label: "Customs Facilities", value: "Bonded Warehouse & EDI Clearance Desk" },
       { label: "Stacking Profile", value: "Multi-Tier Heavy Reach Stacker Layout" },
     ],
-    hotspot: { x: 800, y: 275 },
+    hotspot: { x: 514, y: 275 },
     groundPhoto: {
       src: "/assets/shivlakha/Shivlakha GCT Rail Terminal2.png",
       caption: "Container staging and terminal development area",
@@ -181,7 +180,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
       { label: "Target Annual Capacity", value: "1,00,000 Containers / Year (Phased)" },
       { label: "Product Lines", value: "Standard ISO, Dwarf, Coiltainer & Tank Boxes" },
     ],
-    hotspot: { x: 780, y: 635 },
+    hotspot: { x: 494, y: 635 },
     groundPhoto: {
       src: "/assets/shivlakha/Steel Fabrication Hall in Action.png",
       caption: "Heavy structural fabrication hall and container production lines",
@@ -205,7 +204,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
       { label: "Active Foundry Base", value: "Rewari Works, Haryana (Operational Class A)" },
       { label: "Statutory Approval", value: "IS 12117:1996 Class A / Lloyd's Register" },
     ],
-    hotspot: { x: 320, y: 840 },
+    hotspot: { x: 40, y: 840 },
     groundPhoto: {
       src: "/assets/manufacturing/Rewari Factory.jpg",
       caption: "Operational Class A Ferrous Foundry at Rewari Works, Haryana",
@@ -231,7 +230,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
       { label: "Support Amenities", value: "Admin Center, Dining Hall & Health Post" },
       { label: "Operational Role", value: "Continuous 24/7 Dispatch & Yard Security" },
     ],
-    hotspot: { x: 525, y: 715 },
+    hotspot: { x: 239, y: 715 },
     groundPhoto: {
       src: "/assets/shivlakha/Admin Shivlakha.png",
       caption: "On-site operations and administration facilities at Shivlakha",
@@ -255,7 +254,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
       { label: "Grid Integration", value: "Dedicated High-Tension Industrial Feeder" },
       { label: "Redundancy Role", value: "Heavy Industrial Loads & Electric Rail Yard" },
     ],
-    hotspot: { x: 510, y: 840 },
+    hotspot: { x: 224, y: 840 },
     groundPhoto: {
       src: "/assets/shivlakha/IMG20260922112714.jpg",
       caption: "High-voltage transmission infrastructure corridor adjacent to site",
@@ -279,7 +278,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
       { label: "Road Interface", value: "10.0m Wide Main Ingress/Egress Spine" },
       { label: "Automation", value: "RFID Gate & Automated Rake Manifest Sync" },
     ],
-    hotspot: { x: 515, y: 585 },
+    hotspot: { x: 229, y: 585 },
     groundPhoto: {
       src: "/assets/shivlakha/admin.jpeg",
       caption: "Shivlakha ingress road and vehicle control gateway",
@@ -303,7 +302,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
       { label: "Welding Lines", value: "Automated Panel Seam & Certified MIG Welding" },
       { label: "Cranage", value: "Multiple Overhead EOT Gantry Cranes" },
     ],
-    hotspot: { x: 395, y: 420 },
+    hotspot: { x: 109, y: 420 },
     groundPhoto: {
       src: "/assets/manufacturing/Container Welding Process after Boxing.jpg",
       caption: "Automated panel welding and certified MIG welding bay inside the fabrication shed",
@@ -327,7 +326,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
       { label: "Zoning", value: "Industrial Multi-Modal Logistics (GCT Catchment)" },
       { label: "Development Status", value: "Reserved for Custom Logistics Infrastructure" },
     ],
-    hotspot: { x: 500, y: 110 },
+    hotspot: { x: 214, y: 110 },
     groundPhoto: {
       src: "/assets/shivlakha/Ktech GCT2.jpg",
       caption: "Terminal open storage and future multimodal development area",
@@ -351,7 +350,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
       { label: "Axle Load Clearance", value: "25T Axle Load / Double Stack Clearance" },
       { label: "Traction", value: "25 kV AC Electrified Line" },
     ],
-    hotspot: { x: 335, y: 130 },
+    hotspot: { x: 49, y: 130 },
     groundPhoto: {
       src: "/assets/rail/Double-Stacked Freight at Sunset.jpeg",
       caption: "Double-stacked freight train on the Mundra–Kandla rail corridor",
@@ -375,7 +374,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
       { label: "Pavement Rating", value: "IRC Class 70R Multi-Axle Vehicle Ready" },
       { label: "Turning Radius", value: "Optimised for 40' / 42' Trailer Combinations" },
     ],
-    hotspot: { x: 840, y: 880 },
+    hotspot: { x: 554, y: 880 },
     groundPhoto: {
       src: "/assets/shivlakha/Admin Shivlakha.png",
       caption: "Internal 10m logistics road and administration complex",
@@ -393,8 +392,6 @@ export function ShivlakhaInteractiveMasterplan() {
   const [tourIndex, setTourIndex] = useState(0);
   const [tourProgress, setTourProgress] = useState(0);
   const [zoomLevel, setZoomLevel] = useState(1);
-  const [is3DTiltActive, setIs3DTiltActive] = useState(false);
-  const [tiltStyle, setTiltStyle] = useState<React.CSSProperties>({});
 
   const canvasRef = useRef<HTMLDivElement>(null);
   const tourTimerRef = useRef<NodeJS.Timeout | null>(null);
@@ -453,31 +450,6 @@ export function ShivlakhaInteractiveMasterplan() {
   function handleZoneSelect(id: string) {
     stopTour();
     setSelectedId(id);
-  }
-
-  // 3D Tilt mouse handler
-  function handleMouseMove(e: React.MouseEvent<HTMLDivElement>) {
-    if (!is3DTiltActive || !canvasRef.current) return;
-    const rect = canvasRef.current.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
-    const xPct = (x / rect.width - 0.5) * 2; // -1 to 1
-    const yPct = (y / rect.height - 0.5) * 2; // -1 to 1
-    const rotateY = xPct * 8; // max 8 deg
-    const rotateX = -yPct * 8; // max 8 deg
-    setTiltStyle({
-      transform: `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale(${zoomLevel})`,
-      transition: "transform 0.1s ease-out",
-    });
-  }
-
-  function handleMouseLeave() {
-    if (is3DTiltActive) {
-      setTiltStyle({
-        transform: `perspective(1000px) rotateX(0deg) rotateY(0deg) scale(${zoomLevel})`,
-        transition: "transform 0.4s ease-out",
-      });
-    }
   }
 
   return (
@@ -556,30 +528,10 @@ export function ShivlakhaInteractiveMasterplan() {
                 type="button"
                 title="Reset View"
                 aria-label="Reset View"
-                onClick={() => {
-                  setZoomLevel(1);
-                  setTiltStyle({ transform: "perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1)" });
-                }}
+                onClick={() => setZoomLevel(1)}
                 className="p-1.5 hover:text-amber-300"
               >
                 <RotateCcw className="h-4 w-4" />
-              </button>
-              <button
-                type="button"
-                title="Toggle 3D Perspective Tilt"
-                aria-label="Toggle 3D Perspective Tilt"
-                onClick={() => {
-                  setIs3DTiltActive((v) => !v);
-                  if (is3DTiltActive) {
-                    setTiltStyle({ transform: `scale(${zoomLevel})` });
-                  }
-                }}
-                className={cn(
-                  "p-1.5 transition-colors",
-                  is3DTiltActive ? "text-emerald-400 bg-white/20 rounded" : "hover:text-amber-300",
-                )}
-              >
-                <Compass className="h-4 w-4" />
               </button>
             </div>
           </div>
@@ -676,16 +628,13 @@ export function ShivlakhaInteractiveMasterplan() {
           <div className="relative overflow-hidden rounded-xl border border-slate-700 bg-slate-950">
             <div
               ref={canvasRef}
-              onMouseMove={handleMouseMove}
-              onMouseLeave={handleMouseLeave}
               style={{
-                ...tiltStyle,
-                transform: tiltStyle.transform || `scale(${zoomLevel})`,
+                transform: `scale(${zoomLevel})`,
                 transformOrigin: "center center",
               }}
-              className="relative aspect-[1086/1448] w-full select-none cursor-crosshair transition-transform duration-200"
+              className="relative aspect-[800/1448] w-full select-none transition-transform duration-200"
             >
-              {/* High-Resolution Isometric Master Plan Image */}
+              {/* High-Resolution Isometric Master Plan Image (Cropped 3D Terrain) */}
               <img
                 src="/assets/shivlakha/shivlakha-isometric-masterplan.jpg"
                 alt="Shivlakha Multi-Modal Logistic Park Key Plan Isometric View"
@@ -695,7 +644,7 @@ export function ShivlakhaInteractiveMasterplan() {
 
               {/* Interactive SVG Overlay with Precise Coordinate Hotspots */}
               <svg
-                viewBox="0 0 1086 1448"
+                viewBox="0 0 800 1448"
                 className="absolute inset-0 h-full w-full pointer-events-auto"
                 aria-label="Shivlakha Masterplan Hotspot Overlay"
               >
@@ -718,7 +667,7 @@ export function ShivlakhaInteractiveMasterplan() {
                 {/* Animated Rail Corridor Line (Corridor A) */}
                 <path
                   data-testid="hotspot-corridor-rail"
-                  d="M 230 300 L 360 170 L 480 50 L 530 25"
+                  d="M 0 240 L 74 170 L 194 50 L 244 25"
                   fill="none"
                   stroke="#10b981"
                   strokeWidth="5"
@@ -742,7 +691,7 @@ export function ShivlakhaInteractiveMasterplan() {
                 {/* Animated Highway Corridor Line (Corridor B) */}
                 <path
                   data-testid="hotspot-corridor-highway"
-                  d="M 640 1000 L 780 840 L 940 680 L 1050 540"
+                  d="M 354 1000 L 494 840 L 654 680 L 764 540"
                   fill="none"
                   stroke="#f59e0b"
                   strokeWidth="6"
