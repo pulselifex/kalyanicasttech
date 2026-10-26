@@ -104,7 +104,7 @@ export const PROCESS_STAGES_ASSETS = [
  */
 export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
   1: {
-    src: "/assets/containers/container-1.jpg",
+    src: "/assets/containers/ISO Container.png",
     alt: "20 Feet GP Standard ISO Container",
     caption: "Model 01 · 20ft General Purpose Dry Freight Container (30.5T Gross)",
     aspect: "3/2",

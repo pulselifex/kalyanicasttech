@@ -34,7 +34,7 @@ const applicationCards = [
     copy: "20-foot and 40-foot standard dry freight and high-cube containers built and tested to ISO 1496 Series-1 requirements.",
     link: "/products-applications#standard-iso",
     linkText: "View Standard Containers",
-    img: "/assets/containers/container-1.jpg",
+    img: "/assets/containers/ISO Container.png",
   },
   {
     title: "Specialised Cargo Containers",

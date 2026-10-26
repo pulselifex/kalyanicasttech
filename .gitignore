@@ -33,7 +33,10 @@ desktop.ini
 .idea
 *.suo
 *.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# Netlify
+.netlify/
 
+# Local Audit Artifacts
+audit_crawler.cjs
+crawl_audit_result.json
+tab_audit_results.json
