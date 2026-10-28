@@ -85,6 +85,8 @@ describe("Legacy URL Redirects and 410 Spam Purge Router", () => {
       ["/manufacturing/testing-quality", "/engineering-quality"],
       ["/investors/", "/investor-relations"],
       ["/investors", "/investor-relations"],
+      ["/business-enquiry/", "/contact"],
+      ["/business-enquiry", "/contact"],
     ];
 
     for (const [legacyPath, canonicalDest] of legacyRoutes) {

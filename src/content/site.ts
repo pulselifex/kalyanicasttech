@@ -71,6 +71,7 @@ export const navGroups: NavGroup[] = [
     to: "/products-applications",
     children: [
       { label: "Products & Applications", to: "/products-applications" },
+      { label: "Cargo & Industry Solutions", to: "/products-applications#cargo-solutions" },
       { label: "Standard ISO Containers", to: "/products-applications#standard-iso" },
       { label: "Dwarf & Wide-Body Containers", to: "/products-applications#dwarf" },
       { label: "Open-Top Coiltainers", to: "/products-applications#coiltainers" },

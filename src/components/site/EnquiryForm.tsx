@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useState, useEffect, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -40,6 +40,25 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
     id?: string;
     category?: string;
   } | null>(null);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const queryType = params.get("type")?.toLowerCase();
+    if (!queryType) return;
+
+    if (queryType === "cargo" || queryType === "b") {
+      setEnquiryType("Shivlakha Cargo Movement Evaluation");
+    } else if (queryType === "container" || queryType === "a") {
+      setEnquiryType("Container Purchase / Custom Build");
+    } else if (queryType === "foundry" || queryType === "casting") {
+      setEnquiryType("Foundry & Railway Castings");
+    } else if (queryType === "tds" || queryType === "certificate") {
+      setEnquiryType("Technical Data Sheet / Certificate Request");
+    } else if (queryType === "vendor" || queryType === "general") {
+      setEnquiryType("Vendor / General Enquiry");
+    }
+  }, []);
 
   const isShivlakhaMovement = enquiryType === "Shivlakha Cargo Movement Evaluation";
 

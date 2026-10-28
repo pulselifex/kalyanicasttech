@@ -146,15 +146,15 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     filterCategory: "development",
     statusBadge: "Under Development · Target Q1 FY 2027-28",
     readiness: "development",
-    dimBadge: "30 Acres Paved Container Yard",
+    dimBadge: "30 Acres Paved Container Yard · Target April 2027",
     headline: "Customs-Bonded Inland Container Depot & Container Freight Station",
     description:
-      "30-acre planned multi-modal container depot featuring bonded customs warehousing, Electronic Data Interchange (EDI) customs clearance desk, and multi-tier container stacking yards.",
+      "30-acre planned customs-bonded container depot backed by CBIC Letter of Intent (LoI) issued on 10 September 2026. Target Operational Date: April 2027 / Q1 FY 2027-28 (Statutory operationalization window up to 10 September 2027). Customs and EXIM depot services open after regulatory commissioning.",
     specs: [
       { label: "Total Yard Area", value: "30 Acres Paved Surface" },
-      { label: "Target Readiness", value: "Q1 FY 2027-28" },
+      { label: "Target Operational Date", value: "April 2027 / Q1 FY 2027-28" },
+      { label: "Statutory Approval", value: "CBIC LoI dated 10 Sept 2026 (Backstop: 10 Sept 2027)" },
       { label: "Customs Facilities", value: "Bonded Warehouse & EDI Clearance Desk" },
-      { label: "Stacking Profile", value: "Multi-Tier Heavy Reach Stacker Layout" },
     ],
     hotspot: { x: 514, y: 275 },
     groundPhoto: {
@@ -170,15 +170,15 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     filterCategory: "operational",
     statusBadge: "Container Manufacturing: Operational · Phased Master Plan Expansion",
     readiness: "operational",
-    dimBadge: "60 Acres · 1 Lac Units/Year Target Capacity",
+    dimBadge: "60-Acre Master Plan Envelope · Container Manufacturing Operational + Phased Capacity Expansion",
     headline: "Large-Scale Freight Container Manufacturing & Assembly Plant",
     description:
-      "60-acre integrated manufacturing and assembly base. Current freight container production is operational; master layout provides planned expansion for standard ISO, dwarf, open-top coiltainer, and liquid tank boxes up to 100,000 units per year.",
+      "60-acre master plan envelope with active container fabrication line (220 m × 45 m workshop) operating alongside Rewari Works. Provides zoned capacity expansion for standard ISO dry boxes, dwarf containers, heavy coiltainers, and bulk hoppers.",
     specs: [
-      { label: "Overall Footprint", value: "60 Acres Total Allocated Land" },
+      { label: "Master Plan Envelope", value: "60 Acres Total Allocated Footprint" },
       { label: "Current Status", value: "Active Container Production (Operational)" },
-      { label: "Target Annual Capacity", value: "1,00,000 Containers / Year (Phased)" },
-      { label: "Product Lines", value: "Standard ISO, Dwarf, Coiltainer & Tank Boxes" },
+      { label: "Fabrication Shed", value: "220 m × 45 m Workshop" },
+      { label: "Product Portfolio", value: "Standard ISO, Dwarf, Coiltainer & Tank Boxes" },
     ],
     hotspot: { x: 494, y: 635 },
     groundPhoto: {
@@ -345,10 +345,10 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     description:
       "Direct junction turnout connecting Shivlakha private siding with the Western Railway Mundra–Kandla–Palanpur trunk route. Electrified heavy-haul corridor built for double-stack freight container trains.",
     specs: [
-      { label: "Track Gauge", value: "1,676 mm Broad Gauge" },
-      { label: "Junction Distance", value: "7.33 km to Chitrod Junction" },
+      { label: "Rail Mainline Junction", value: "7.33 km from Chitrod Junction on the Mundra–Kandla–Palanpur Broad-Gauge Rail Corridor" },
+      { label: "Deendayal (Kandla) Port", value: "Approx. 68 km by road/rail corridor" },
+      { label: "Mundra Port", value: "Approx. 132 km by road/rail corridor" },
       { label: "Axle Load Clearance", value: "25T Axle Load / Double Stack Clearance" },
-      { label: "Traction", value: "25 kV AC Electrified Line" },
     ],
     hotspot: { x: 49, y: 130 },
     groundPhoto: {
@@ -360,19 +360,19 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
   {
     id: "corridor-b",
     num: "ROAD",
-    name: "National Highway (Kandla to Delhi) & 10.0m Internal Road Network",
+    name: "National Highway 27 (Kandla–Delhi) & 10.0m Internal Road Network",
     filterCategory: "operational",
     statusBadge: "Operational · Multi-Lane Highway Access",
     readiness: "operational",
     dimBadge: "10.0 m Reinforced Internal Circulation Spine",
-    headline: "Direct National Highway & 10.0m Reinforced Internal Road Network",
+    headline: "Direct National Highway 27 & 10.0m Reinforced Internal Road Network",
     description:
-      "Direct arterial road access to National Highway connecting Kandla Port to Delhi and Northern India. Paired with 10.0-meter-wide internal reinforced concrete roads engineered for heavy multi-axle trailers and container trucks.",
+      "Direct access to National Highway 27 (Kandla–Delhi corridor) via 10.0 m wide internal industrial road engineered for heavy multi-axle trailers and container trucks.",
     specs: [
-      { label: "Highway Interface", value: "National Highway (Kandla to Delhi)" },
-      { label: "Internal Road Width", value: "10.0 m Heavy-Duty Circulation Spine" },
+      { label: "Highway Access", value: "Direct access to National Highway 27 (Kandla–Delhi corridor) via 10.0 m wide internal industrial road" },
+      { label: "Deendayal (Kandla) Port", value: "Approx. 68 km by road/rail corridor" },
+      { label: "Mundra Port", value: "Approx. 132 km by road/rail corridor" },
       { label: "Pavement Rating", value: "IRC Class 70R Multi-Axle Vehicle Ready" },
-      { label: "Turning Radius", value: "Optimised for 40' / 42' Trailer Combinations" },
     ],
     hotspot: { x: 554, y: 880 },
     groundPhoto: {
@@ -580,7 +580,7 @@ export function ShivlakhaInteractiveMasterplan() {
             )}
           >
             <span className="h-2 w-2 rounded-full bg-emerald-400" />
-            Operational Today (Container Mfg &amp; GCT)
+            🟢 Operational Today (Container Mfg &amp; GCT)
           </button>
           <button
             type="button"
@@ -597,7 +597,7 @@ export function ShivlakhaInteractiveMasterplan() {
             )}
           >
             <span className="h-2 w-2 rounded-full bg-amber-400" />
-            Under Development (Wagon Mfg &amp; ICD)
+            🟡 Under Development (Wagon Mfg &amp; ICD)
           </button>
           <button
             type="button"
@@ -614,7 +614,7 @@ export function ShivlakhaInteractiveMasterplan() {
             )}
           >
             <span className="h-2 w-2 rounded-full bg-slate-300" />
-            Utilities &amp; Master Plan Phases
+            🔵 Master Plan &amp; Utility Infrastructure
           </button>
         </div>
       </div>
@@ -637,7 +637,7 @@ export function ShivlakhaInteractiveMasterplan() {
               {/* High-Resolution Isometric Master Plan Image (Cropped 3D Terrain) */}
               <img
                 src="/assets/shivlakha/shivlakha-isometric-masterplan.jpg"
-                alt="Shivlakha Multi-Modal Logistic Park Key Plan Isometric View"
+                alt="Shivlakha Rail &amp; Logistics Platform Key Plan Isometric View"
                 className="h-full w-full object-contain pointer-events-none"
                 loading="eager"
               />
@@ -663,6 +663,29 @@ export function ShivlakhaInteractiveMasterplan() {
                     <stop offset="100%" stopColor="#d97706" stopOpacity="0.8" />
                   </linearGradient>
                 </defs>
+
+                {/* Baked-In Label Callout Masks (Covering legacy 700m and 1 Lac labels on JPEG) */}
+                <g className="canvas-callout-masks pointer-events-none">
+                  {/* Mask 1: North Platform 720 m × 30 m */}
+                  <rect x="65" y="190" width="180" height="36" rx="5" fill="#0f172a" fillOpacity="0.97" stroke="#38bdf8" strokeWidth="1.5" />
+                  <text x="155" y="206" textAnchor="middle" fill="#38bdf8" fontSize="10.5" fontWeight="700" fontFamily="system-ui, sans-serif">North Platform: 720 m × 30 m</text>
+                  <text x="155" y="219" textAnchor="middle" fill="#94a3b8" fontSize="8.5" fontWeight="600" fontFamily="system-ui, sans-serif">🟢 Operational GCT Rail Wharf</text>
+
+                  {/* Mask 2: South Platform 720 m × 20 m */}
+                  <rect x="235" y="190" width="180" height="36" rx="5" fill="#0f172a" fillOpacity="0.97" stroke="#38bdf8" strokeWidth="1.5" />
+                  <text x="325" y="206" textAnchor="middle" fill="#38bdf8" fontSize="10.5" fontWeight="700" fontFamily="system-ui, sans-serif">South Platform: 720 m × 20 m</text>
+                  <text x="325" y="219" textAnchor="middle" fill="#94a3b8" fontSize="8.5" fontWeight="600" fontFamily="system-ui, sans-serif">🟢 Operational Transshipment</text>
+
+                  {/* Mask 3: Inland Container Depot: 30 Acres · Target April 2027 */}
+                  <rect x="415" y="216" width="230" height="42" rx="5" fill="#0f172a" fillOpacity="0.97" stroke="#f59e0b" strokeWidth="1.5" />
+                  <text x="530" y="233" textAnchor="middle" fill="#fde68a" fontSize="10.5" fontWeight="700" fontFamily="system-ui, sans-serif">Inland Container Depot: 30 Acres</text>
+                  <text x="530" y="248" textAnchor="middle" fill="#f59e0b" fontSize="8.5" fontWeight="600" fontFamily="system-ui, sans-serif">🟡 Target April 2027 · CBIC LoI 10 Sept 2026</text>
+
+                  {/* Mask 4: Container Factory & Phased Expansion: 60 Acres (Covering old 1 LAC text) */}
+                  <rect x="340" y="570" width="320" height="46" rx="5" fill="#0f172a" fillOpacity="0.97" stroke="#10b981" strokeWidth="1.5" />
+                  <text x="500" y="589" textAnchor="middle" fill="#6ee7b7" fontSize="11" fontWeight="700" fontFamily="system-ui, sans-serif">Container Factory &amp; Phased Expansion: 60 Acres</text>
+                  <text x="500" y="605" textAnchor="middle" fill="#a7f3d0" fontSize="8.5" fontWeight="600" fontFamily="system-ui, sans-serif">🟢 Operational · 220 m × 45 m Fabrication Workshop</text>
+                </g>
 
                 {/* Animated Rail Corridor Line (Corridor A) */}
                 <path
@@ -952,9 +975,9 @@ export function ShivlakhaInteractiveMasterplan() {
         </p>
         <p className="mt-1.5 leading-relaxed text-amber-900">
           The isometric key plan illustrates the overall master layout and phased development plan at
-          Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat. Today, Container
+          Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India. Today, Container
           Manufacturing and the Gati Shakti Cargo Terminal (GCT) are operational; Railway Wagon
-          Manufacturing (Target Q4 FY 2026-27), the Inland Container Depot (Target Q1 FY 2027-28), and
+          Manufacturing (Target Q4 FY 2026-27), the Inland Container Depot (Target Q1 FY 2027-28 · CBIC LoI dated 10 September 2026; Target Operational Date April 2027), and
           proposed expansion zones are under phased development. Specific rail cargo movements are
           evaluated individually against commodity permissions, route availability, and commercial
           agreement.

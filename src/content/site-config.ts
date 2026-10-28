@@ -111,7 +111,7 @@ export const SITE_CONFIG: CorporateConfig = {
   logisticsHub: {
     name: "Shivlakha Rail & Logistics Platform",
     location:
-      "Khasra no. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat 370145, India",
+      "Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India",
     emails: ["terminal.head@kalyanicasttech.com", "business.development@kalyanicasttech.com"],
     status: "phased_operations",
   },

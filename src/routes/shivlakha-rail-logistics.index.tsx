@@ -3,6 +3,9 @@ import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
 import { ShivlakhaStatus } from "@/components/site/ShivlakhaStatus";
 import { ShivlakhaInteractiveMasterplan } from "@/components/site/ShivlakhaInteractiveMasterplan";
+import { WhyShivlakhaCoLocation } from "@/components/site/WhyShivlakhaCoLocation";
+import { MilestonesLedger2026 } from "@/components/site/MilestonesLedger2026";
+import { QuickCommercialCapture } from "@/components/site/QuickCommercialCapture";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 
@@ -153,7 +156,7 @@ function ShivlakhaPage() {
               <strong className="text-white">Facility View:</strong> Gati Shakti Multi-Modal Cargo Terminal (GCT) &amp; Private Rail Siding
             </span>
             <span className="font-mono text-emerald-400 font-semibold">
-              Location: Khasra No. 438, Village Shivlakha, Taluka Bhachau, Kachchh – 370145
+              Location: Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India
             </span>
           </div>
         </div>
@@ -257,6 +260,20 @@ function ShivlakhaPage() {
         </div>
 
         {/* ============================================================ */}
+        {/* Why Shivlakha? Co-Located Manufacturing & Rail Economics    */}
+        {/* ============================================================ */}
+        <div className="mt-20">
+          <WhyShivlakhaCoLocation />
+        </div>
+
+        {/* ============================================================ */}
+        {/* 2026 Project & Regulatory Milestones                         */}
+        {/* ============================================================ */}
+        <div className="mt-20">
+          <MilestonesLedger2026 />
+        </div>
+
+        {/* ============================================================ */}
         {/* Interactive 3D Master Plan & Digital Twin Explorer           */}
         {/* ============================================================ */}
         <div className="mt-20">
@@ -267,18 +284,28 @@ function ShivlakhaPage() {
         {/* Kachchh Catchment Industry Tags                              */}
         {/* ============================================================ */}
         <div className="mt-20">
-          <div className="mb-8">
-            <p className="eyebrow text-[#1b4b96]">
-              Regional Industrial Catchment
-            </p>
-            <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
-              Cargo Streams We Evaluate
-            </h2>
-            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
-              The Kachchh catchment has one of India&apos;s densest concentrations of bulk and
-              process industries. These cargo classes move in volume at low value density and are
-              sensitive to handling cost, which is the profile that rail linkage directly addresses:
-            </p>
+          <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+            <div>
+              <p className="eyebrow text-[#1b4b96]">
+                Regional Industrial Catchment
+              </p>
+              <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
+                Cargo Streams We Evaluate
+              </h2>
+              <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
+                The Kachchh catchment has one of India&apos;s densest concentrations of bulk and
+                process industries. These cargo classes move in volume at low value density and are
+                sensitive to handling cost, which is the profile that rail linkage directly addresses:
+              </p>
+            </div>
+            <div className="shrink-0">
+              <SiteLink
+                to="/products-applications#cargo-solutions"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4b96] hover:underline"
+              >
+                View 6-Sector Cargo Solutions &rarr;
+              </SiteLink>
+            </div>
           </div>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -361,6 +388,13 @@ function ShivlakhaPage() {
               <SiteLink to="/contact">Contact Terminal Operations</SiteLink>
             </Button>
           </div>
+        </div>
+
+        {/* ============================================================ */}
+        {/* Quick Commercial Qualification Bar                           */}
+        {/* ============================================================ */}
+        <div className="mt-16">
+          <QuickCommercialCapture initialMode="cargo" />
         </div>
       </div>
     </div>

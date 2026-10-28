@@ -22,6 +22,9 @@ import { SectionBody } from "./ContentPage";
 import { HomeIntegratedHero } from "./HomeIntegratedHero";
 import { GrowthMatrix } from "./GrowthMatrix";
 import { StakeholderSolutions } from "./StakeholderSolutions";
+import { WhyShivlakhaCoLocation } from "./WhyShivlakhaCoLocation";
+import { MilestonesLedger2026 } from "./MilestonesLedger2026";
+import { QuickCommercialCapture } from "./QuickCommercialCapture";
 
 /* ------------------------------------------------------------------ */
 /* 4 Visual Application Cards — Content Master §1                      */
@@ -436,7 +439,7 @@ export function HomePage() {
                 <div className="p-1 relative overflow-hidden">
                   <img
                     src="/assets/shivlakha/shivlakha-isometric-masterplan.jpg"
-                    alt="Shivlakha Multi-Modal Logistic Park Key Plan Isometric View"
+                    alt="Shivlakha Rail & Logistics Platform Key Plan Isometric View"
                     className="w-full rounded object-contain transition-transform duration-500 group-hover:scale-105"
                     style={{
                       maxHeight: "380px",
@@ -466,6 +469,10 @@ export function HomePage() {
           <div className="mt-12">
             <ShivlakhaStatus dark />
           </div>
+
+          <div className="mt-12">
+            <WhyShivlakhaCoLocation summaryOnly />
+          </div>
         </div>
       </section>
 
@@ -473,8 +480,9 @@ export function HomePage() {
       {/* 3-HORIZON CAPABILITY & GROWTH MATRIX                          */}
       {/* ============================================================ */}
       <section className="bg-white py-16 lg:py-24 border-b border-[#d9dfe6]">
-        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+        <div className="mx-auto max-w-7xl px-5 lg:px-8 space-y-16">
           <GrowthMatrix />
+          <MilestonesLedger2026 />
         </div>
       </section>
 
@@ -591,6 +599,15 @@ export function HomePage() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* ============================================================ */}
+      {/* QUICK COMMERCIAL CAPTURE BAR                                 */}
+      {/* ============================================================ */}
+      <section className="bg-[#f8f9fa] py-12 border-t border-[#d9dfe6]">
+        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+          <QuickCommercialCapture initialMode="cargo" />
         </div>
       </section>
 

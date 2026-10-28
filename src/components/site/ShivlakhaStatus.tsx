@@ -2,31 +2,31 @@ import { SiteLink } from "./SiteLink";
 
 const components = [
   {
-    name: "Container Manufacturing",
-    status: "Operational",
+    name: "Container Manufacturing (Shivlakha)",
+    status: "🟢 Operational",
     color: "emerald" as const,
-    copy: "Container fabrication is active at Shivlakha alongside our Rewari works.",
+    copy: "Active fabrication line in the 220 m × 45 m workshop alongside Rewari Works.",
     to: "/manufacturing",
   },
   {
     name: "Gati Shakti Cargo Terminal (GCT)",
-    status: "Operational",
+    status: "🟢 Operational",
     color: "emerald" as const,
-    copy: "Terminal infrastructure is operational. Specific cargo movements are evaluated by commodity, volume, route and railway permissions.",
+    copy: "Commissioned Aug/Sept 2026 · 720 m (L) × 30 m (W) North Platform, 720 m (L) × 20 m (W) South Platform & dual broad-gauge rail handling lines.",
     to: "/shivlakha-rail-logistics",
   },
   {
     name: "Railway Wagon Manufacturing",
-    status: "Under Development — Target Q4 FY 2026-27",
+    status: "🟡 Under Development — Target Readiness: Q4 FY 2026-27",
     color: "amber" as const,
-    copy: "Rolling-stock fabrication is under development and is not yet taking commercial production orders.",
+    copy: "Rolling-stock fabrication and 5-acre maintenance facility under development; not yet taking commercial production orders.",
     to: "/shivlakha-rail-logistics",
   },
   {
-    name: "Inland Container Depot (ICD)",
-    status: "Under Development — Target Q1 FY 2027-28",
+    name: "Inland Container Depot (ICD — 30 Acres)",
+    status: "🟡 Under Development — Target Operational Date: April 2027 / Q1 FY 2027-28",
     color: "amber" as const,
-    copy: "The inland depot is under development. Customs and depot services open only after regulatory commissioning.",
+    copy: "CBIC Letter of Intent (LoI) issued on 10 September 2026 (Statutory operationalization window up to 10 September 2027; customs and EXIM depot services open after regulatory commissioning).",
     to: "/shivlakha-rail-logistics",
   },
 ];
@@ -59,7 +59,7 @@ export function ShivlakhaStatus({ dark }: { dark?: boolean }) {
           <p
             className={`mt-2 font-mono text-xs uppercase tracking-wider ${dark ? "text-white/70" : "text-[#44505e]"}`}
           >
-            Village Shivlakha · Taluka Bhachau · District Kachchh, Gujarat – 370145
+            Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India
           </p>
         </div>
       </div>

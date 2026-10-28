@@ -38,6 +38,8 @@
 /manufacturing/testing-quality/                                        /engineering-quality 301!
 /investors                                                             /investor-relations 301!
 /investors/                                                            /investor-relations 301!
+/business-enquiry                                                      /contact 301!
+/business-enquiry/                                                     /contact 301!
 
 # 4. Legacy Corporate & Profile Redirects
 /about-2                                                               /about-us 301!
@@ -130,3 +132,6 @@
 /dwarf-boxes-to-move-additional-2-mt-of-annual-cargo-for-railways/     /products-applications 301!
 /freight-on-the-front-foot                                             / 301!
 /freight-on-the-front-foot/                                            / 301!
+
+# 6. Netlify SPA Rewrite Rule for Direct Deep-Linking & Refresh
+/*                                                                     /index.html 200

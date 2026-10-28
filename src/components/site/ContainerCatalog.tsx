@@ -51,6 +51,7 @@ export interface ContainerModelSpec {
   tolerancesNote?: string;
   sourceRef: string;
   featured?: boolean;
+  commercialAdvantage?: string;
 }
 
 export const CONTAINER_MODELS: ContainerModelSpec[] = [
@@ -70,6 +71,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,012 kg / 211,670 lb",
     sourceRef: "Section 6.5.1",
+    commercialAdvantage:
+      "Built and tested on our in-house ISO 1496 Series-1 test rig with IRS Capacity Certification (DLH21X014); delivers 28,250 kg max payload at 30,500 kg gross.",
   },
   {
     id: 2,
@@ -87,6 +90,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,012 kg / 211,670 lb",
     sourceRef: "Section 6.5.2",
+    commercialAdvantage:
+      "Built and tested on our in-house ISO 1496 Series-1 test rig with IRS Capacity Certification (DLH21X014); delivers 34,050 kg max payload at 36,500 kg gross (37.30 m³ volume).",
   },
   {
     id: 3,
@@ -105,6 +110,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,000 kg / 211,644 lb",
     sourceRef: "Section 6.5.3",
+    commercialAdvantage:
+      "Built and tested on our in-house ISO 1496 Series-1 test rig with IRS Capacity Certification (DLH21X014); adds a 1,510 × 2,480 mm side door for mechanised pallet loading in tight factory bays at 33,400 kg payload.",
   },
   {
     id: 4,
@@ -122,6 +129,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,000 kg / 211,644 lb",
     sourceRef: "Section 6.5.4",
+    commercialAdvantage:
+      "Verified 84.00 m³ internal capacity provides +10.4% more cargo volume per container compared to a standard 76.09 m³ ISO 40' HC container, maximizing bale count per wagon for cotton, textiles, and high-cube domestic cargo at 35,300 kg payload.",
   },
   {
     id: 5,
@@ -142,6 +151,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     tolerancesNote: "In-House Developed · FRP Composite Floor · Modified 242×115×178 mm Corner Castings",
     sourceRef: "Section 6.5.5",
     featured: true,
+    commercialAdvantage:
+      "1,930 mm low-profile height allows double-stack container movement beneath electrified Indian Railways overhead wires (OHE), while the wider 2,600 mm body and in-house variable-thickness FRP composite floor reduce tare weight by ~400 kg vs. wood and support 7,260 kg forklift wheel loads.",
   },
   {
     id: 6,
@@ -161,6 +172,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "88,888 kg / 195,964 lb",
     sourceRef: "Section 6.5.6",
+    commercialAdvantage:
+      "Engineered for extreme payload density (75,000 kg max payload; 80.0T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. Open-top design enables overhead EOT crane loading of heavy coils without end-door damage.",
   },
   {
     id: 7,
@@ -180,6 +193,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "Per approved model datasheet",
     sourceRef: "Section 6.5.7",
+    commercialAdvantage:
+      "Engineered for extreme payload density (74,500 kg max payload; 80.0T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. High-cube open-top with 1,510 mm mid-side doors enables overhead crane loading of heavy coils and 12-meter TMT bar bundles.",
   },
   {
     id: 8,
@@ -199,6 +214,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "41,148 kg / 90,715 lb",
     sourceRef: "Section 6.5.8",
+    commercialAdvantage:
+      "Combines 1,930 mm low-profile double-stack electrified rail clearance with 68,000 kg max payload (73T gross rating) with 71 MT chassis operation and 36 MT lift rating for heavy bulk and coil movements under OHE wires.",
   },
   {
     id: 9,
@@ -218,6 +235,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "Per approved model datasheet",
     sourceRef: "Section 6.5.9",
+    commercialAdvantage:
+      "Engineered for extreme payload density (66,500 kg max payload; 72.0T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. Universal openable top and side doors enable overhead crane loading of steel coils and structural profiles.",
   },
   {
     id: 10,
@@ -237,6 +256,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "91,440 kg / 201,590 lb",
     sourceRef: "Section 6.5.10",
+    commercialAdvantage:
+      "Engineered for extreme payload density (62,100 kg max payload; 70.0T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. 42' length and 2,600 mm width accommodate 12-meter TMT bar bundles and heavy coils.",
   },
   {
     id: 11,
@@ -256,6 +277,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "91,440 kg / 201,590 lb",
     sourceRef: "Section 6.5.11",
+    commercialAdvantage:
+      "42' double-stack dwarf profile (1,930 mm height, 2,600 mm width) rated at 68,000 kg gross / 62,000 kg max payload with 71 MT chassis rating, enabling double-stack rail dispatch of heavy freight under electrified OHE wires.",
   },
   {
     id: 12,
@@ -275,6 +298,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "91,440 kg / 201,590 lb",
     sourceRef: "Section 6.5.12",
+    commercialAdvantage:
+      "Engineered for extreme payload density (60,220 kg max payload; 67.3T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. 42' open-top profile allows direct overhead crane loading of 12-meter TMT bars.",
   },
   {
     id: 13,
@@ -294,6 +319,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "91,440 kg / 201,590 lb",
     sourceRef: "Section 6.5.13",
+    commercialAdvantage:
+      "Engineered for extreme payload density (62,800 kg max payload; 70.0T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. Purpose-designed for 12-meter TMT rebar bundles and heavy hot-rolled steel coils.",
   },
   {
     id: 14,
@@ -310,6 +337,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,000 kg / 211,644 lb",
     sourceRef: "Section 6.5.14",
+    commercialAdvantage:
+      "Eliminates spillage and handling losses for liquid cargo with 31.00 m³ volume and 33,000 kg max payload on an ISO-compatible 20' footprint rated for 96,000 kg stacking.",
   },
   {
     id: 15,
@@ -327,6 +356,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,000 kg / 211,643 lb",
     sourceRef: "Section 6.5.15",
+    commercialAdvantage:
+      "Eliminates manual bagging and spillage for bulk commodities—uses a 473 × 2,730 mm top hatch and bottom discharge (37.00 m³ Hopper, 32,700 kg payload) for rapid silo-to-rail transfer of cement, flyash, clinker, salt, and grains.",
   },
   {
     id: 16,
@@ -350,6 +381,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     threeWheelerPerRake: "Three-wheelers: 18/wagon (810/rake)",
     sourceRef: "Section 6.5.16",
     featured: true,
+    commercialAdvantage:
+      "Six CUBOID units lock onto a single standard BLC flat wagon (270 boxes per 45-wagon rake), enabling a single train rake to carry 2,160 motorbikes, 810 three-wheelers, or 675 MT of LTL parcels/FMCG with rapid 5 MT forklift side-loading.",
   },
 ];
 
@@ -476,6 +509,15 @@ export function ContainerCatalog() {
                 <p className="font-mono font-bold text-emerald-700">FRP Composite (-400 kg)</p>
               </div>
             </div>
+
+            <div className="mt-4 rounded-lg bg-emerald-50/80 border border-emerald-300/80 p-3 text-xs">
+              <span className="font-mono text-[10px] font-bold uppercase text-emerald-900 block">
+                Commercial &amp; Operational Advantage:
+              </span>
+              <p className="mt-1 text-[11px] text-emerald-950 leading-relaxed font-medium">
+                1,930 mm low-profile height allows double-stack container movement beneath electrified Indian Railways overhead wires (OHE), while the wider 2,600 mm body and in-house variable-thickness FRP composite floor reduce tare weight by ~400 kg vs. wood and support 7,260 kg forklift wheel loads.
+              </p>
+            </div>
           </div>
 
           <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[#d9dfe6] pt-4">
@@ -534,6 +576,15 @@ export function ContainerCatalog() {
                 <span className="text-[11px] text-[#44505e]">Handling Mode:</span>
                 <p className="font-mono font-bold text-amber-700">5 MT Forklift Handling</p>
               </div>
+            </div>
+
+            <div className="mt-4 rounded-lg bg-amber-100/70 border border-amber-300 p-3 text-xs">
+              <span className="font-mono text-[10px] font-bold uppercase text-amber-900 block">
+                Commercial &amp; Operational Advantage:
+              </span>
+              <p className="mt-1 text-[11px] text-amber-950 leading-relaxed font-medium">
+                Six CUBOID units lock onto a single standard BLC flat wagon (270 boxes per 45-wagon rake), enabling a single train rake to carry 2,160 motorbikes, 810 three-wheelers, or 675 MT of LTL parcels/FMCG with rapid 5 MT forklift side-loading.
+              </p>
             </div>
           </div>
 
@@ -615,6 +666,11 @@ export function ContainerCatalog() {
                         84 m³ (84 Cu.m) Cotton Bale Capacity
                       </span>
                     )}
+                    {model.commercialAdvantage && (
+                      <span className="mt-1 block max-w-xs text-[10px] text-[#556579] line-clamp-2">
+                        <strong className="text-[#1b4b96]">Advantage:</strong> {model.commercialAdvantage}
+                      </span>
+                    )}
                   </td>
                   <td className="py-4 px-3 font-mono text-[#44505e]">{model.nominalSize}</td>
                   <td className="py-4 px-3 font-mono text-[11px] text-[#44505e]">
@@ -680,6 +736,19 @@ export function ContainerCatalog() {
                   Nominal: {selectedModel.nominalSize}
                 </SheetDescription>
               </SheetHeader>
+
+              {/* Commercial & Operational Advantage Highlight Box */}
+              {selectedModel.commercialAdvantage && (
+                <div className="rounded-lg border border-[#b8c9e5] bg-gradient-to-r from-[#ebf3fe] via-white to-white p-4 shadow-sm text-xs">
+                  <div className="flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-wider text-[#1b4b96]">
+                    <CheckCircle2 className="h-4 w-4 text-emerald-600 shrink-0" />
+                    Commercial &amp; Operational Advantage
+                  </div>
+                  <p className="mt-2 text-xs leading-relaxed text-[#101820] font-medium">
+                    {selectedModel.commercialAdvantage}
+                  </p>
+                </div>
+              )}
 
               {/* Authentic Model Visual Story Image Banner */}
               {CONTAINER_MODEL_ASSETS[selectedModel.id] && (

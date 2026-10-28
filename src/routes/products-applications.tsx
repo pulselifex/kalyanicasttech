@@ -3,6 +3,8 @@ import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
 import { ContainerCatalog } from "@/components/site/ContainerCatalog";
 import { WagonCatalog } from "@/components/site/WagonCatalog";
+import { CargoSolutionsGrid } from "@/components/site/CargoSolutionsGrid";
+import { QuickCommercialCapture } from "@/components/site/QuickCommercialCapture";
 import { Button } from "@/components/ui/button";
 import {
   Package,
@@ -67,14 +69,21 @@ export function ProductsApplicationsPage() {
               asChild
               className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
             >
-              <a href="#catalogue">
-                Browse 16-Model Catalogue <ArrowRight className="ml-2 h-4 w-4" />
+              <a href="#cargo-solutions">
+                Solutions by Cargo <ArrowRight className="ml-2 h-4 w-4" />
               </a>
             </Button>
             <Button
               asChild
               variant="outline"
               className="h-11 rounded-md border-white/30 bg-white/10 px-6 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
+            >
+              <a href="#catalogue">Browse 16-Model Catalogue</a>
+            </Button>
+            <Button
+              asChild
+              variant="ghost"
+              className="h-11 rounded-md text-sm font-semibold text-white/90 hover:bg-white/10 hover:text-white"
             >
               <SiteLink to="/contact#enquiry-form">Request Controlled Datasheet</SiteLink>
             </Button>
@@ -84,10 +93,16 @@ export function ProductsApplicationsPage() {
 
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         {/* ============================================================ */}
-        {/* Category Jump Cards (7 Anchors across Portfolio)            */}
+        {/* Category Jump Cards (8 Anchors across Portfolio)            */}
         {/* ============================================================ */}
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {[
+            {
+              title: "Cargo & Industry Solutions",
+              desc: "6-Sector commodity matrix matching freight with container & terminal solutions.",
+              anchor: "cargo-solutions",
+              count: "6 Sectors",
+            },
             {
               title: "Standard ISO Containers",
               desc: "20' and 40' GP and High Cube containers tested to ISO 1496.",
@@ -146,6 +161,13 @@ export function ProductsApplicationsPage() {
               <p className="mt-1.5 text-xs leading-relaxed text-[#44505e]">{card.desc}</p>
             </a>
           ))}
+        </div>
+
+        {/* ============================================================ */}
+        {/* 6-Sector Cargo & Industry Solutions Grid                     */}
+        {/* ============================================================ */}
+        <div className="mt-16">
+          <CargoSolutionsGrid />
         </div>
 
         {/* ============================================================ */}
@@ -384,6 +406,13 @@ export function ProductsApplicationsPage() {
               </Button>
             </div>
           </div>
+        </div>
+
+        {/* ============================================================ */}
+        {/* Quick Commercial Qualification Bar                           */}
+        {/* ============================================================ */}
+        <div className="mt-16">
+          <QuickCommercialCapture initialMode="quote" />
         </div>
       </div>
     </div>

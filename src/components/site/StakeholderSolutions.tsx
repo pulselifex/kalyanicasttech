@@ -36,8 +36,8 @@ const stakeholders: StakeholderGroup[] = [
       "Floor tie-downs and drop-in saddles engineered for steel coils",
       "Pneumatic discharge ports for cement and dry bulk minerals",
     ],
-    ctaText: "Review Cargo Containers",
-    ctaLink: "/products-applications",
+    ctaText: "Review Cargo Solutions",
+    ctaLink: "/products-applications#cargo-solutions",
   },
   {
     id: "ctos",
@@ -50,7 +50,7 @@ const stakeholders: StakeholderGroup[] = [
       "Active Gati Shakti Cargo Terminal (GCT) at Shivlakha with dual 720 m broad-gauge sidings, full-rake handling, and 720 m × 30 m cargo staging wharves.",
     features: [
       "Direct broad-gauge mainline connectivity (Western Railway)",
-      "110 km to Kandla Port and 135 km to Mundra Port",
+      "Approx. 68 km to Deendayal (Kandla) Port and approx. 132 km to Mundra Port",
       "Full 45-wagon rake placement without splitting rake segments",
     ],
     ctaText: "Check Terminal Capacity",

@@ -71,7 +71,7 @@ const locations = [
     num: "3",
     name: "Shivlakha Rail & Logistics Platform",
     address:
-      "Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat - 370145, India",
+      "Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India",
     phone: "Terminal Liaison Desk",
     email: "terminal.head@kalyanicasttech.com",
     badge: "GCT & Private Siding",
@@ -190,7 +190,12 @@ function ContactPage() {
                   </div>
 
                   <div className="mt-5 border-t border-[#f1f4f8] pt-3 text-xs">
-                    <span className="font-mono text-[#1b4b96] font-semibold">{rg.channel}</span>
+                    <a
+                      href={`mailto:${rg.channel}`}
+                      className="font-mono text-[#1b4b96] font-semibold hover:underline"
+                    >
+                      {rg.channel}
+                    </a>
                   </div>
                 </div>
               );
@@ -270,7 +275,22 @@ function ContactPage() {
 
                   <div className="mt-6 border-t border-[#f1f4f8] pt-3 text-xs space-y-1">
                     <p className="text-[#44505e]">
-                      <span className="font-semibold text-[#101820]">Tel:</span> {loc.phone}
+                      <span className="font-semibold text-[#101820]">Tel:</span>{" "}
+                      {loc.phone.includes("+91") ? (
+                        loc.phone.split(" / ").map((p, i) => (
+                          <span key={i}>
+                            {i > 0 && " / "}
+                            <a
+                              href={`tel:${p.replace(/[^0-9+]/g, "")}`}
+                              className="text-[#1b4b96] hover:underline"
+                            >
+                              {p}
+                            </a>
+                          </span>
+                        ))
+                      ) : (
+                        <span>{loc.phone}</span>
+                      )}
                     </p>
                     <p className="text-[#44505e]">
                       <span className="font-semibold text-[#101820]">Email:</span>{" "}

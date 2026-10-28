@@ -216,7 +216,14 @@ export function FacilitiesPage() {
 
             <div className="p-7 pt-0 border-t border-[#d9dfe6] mt-4 flex items-center justify-between">
               <span className="text-xs font-mono text-[#44505e]">
-                Tel: +91-9650891119 / +91-8076389093
+                Tel:{" "}
+                <a href="tel:+919650891119" className="text-[#1b4b96] hover:underline">
+                  +91-9650891119
+                </a>{" "}
+                /{" "}
+                <a href="tel:+918076389093" className="text-[#1b4b96] hover:underline">
+                  +91-8076389093
+                </a>
               </span>
               <Button
                 asChild
@@ -245,17 +252,17 @@ export function FacilitiesPage() {
                 </div>
               </div>
               <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-4 py-2 text-xs font-mono text-white/90">
-                Shivlakha Terminal &middot; Khasra No. 438, Village Shivlakha, Taluka Bhachau, Kachchh
+                Shivlakha Rail &amp; Logistics Platform &middot; Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India
               </div>
 
               <div className="p-7">
                 <div className="flex items-center gap-2 text-xs font-mono text-[#1b4b96]">
                   <MapPin className="h-4 w-4" />
-                  <span>Khasra No. 438, Village Shivlakha, Taluka Bhachau, Kachchh – 370145</span>
+                  <span>Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India</span>
                 </div>
 
                 <h2 className="mt-3 font-display text-2xl font-bold text-[#101820]">
-                  Shivlakha Platform
+                  Shivlakha Rail &amp; Logistics Platform
                 </h2>
                 <p className="mt-2 text-xs font-semibold text-[#44505e]">
                   Integrated Container Fabrication, Rail Siding, GCT &amp; Inland Depot
@@ -310,9 +317,12 @@ export function FacilitiesPage() {
             </div>
 
             <div className="p-7 pt-0 border-t border-[#d9dfe6] mt-4 flex items-center justify-between">
-              <span className="text-xs font-mono text-[#44505e]">
+              <a
+                href="mailto:terminal.head@kalyanicasttech.com"
+                className="text-xs font-mono text-[#1b4b96] hover:underline"
+              >
                 terminal.head@kalyanicasttech.com
-              </span>
+              </a>
               <Button
                 asChild
                 size="sm"

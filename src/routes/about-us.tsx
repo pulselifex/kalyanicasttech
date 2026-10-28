@@ -3,6 +3,7 @@ import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
 import { Button } from "@/components/ui/button";
 import { GrowthMatrix } from "@/components/site/GrowthMatrix";
+import { MilestonesLedger2026 } from "@/components/site/MilestonesLedger2026";
 import {
   Package,
   Layers,
@@ -314,6 +315,8 @@ export function AboutUsPage() {
               </div>
             ))}
           </div>
+
+          <MilestonesLedger2026 className="mt-8" />
         </div>
 
         {/* ============================================================ */}

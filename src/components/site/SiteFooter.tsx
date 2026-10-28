@@ -236,7 +236,14 @@ export function SiteFooter() {
               </div>
               <p className="mt-2 text-white/95">{SITE_CONFIG.registeredOffice.address}</p>
               <p className="mt-2 text-white/70">
-                <span className="text-white/90">Tel:</span> {SITE_CONFIG.registeredOffice.telephone}
+                <span className="text-white/90">Tel:</span>{" "}
+                <a href="tel:+919650891119" className="underline hover:text-white">
+                  +91-9650891119
+                </a>{" "}
+                /{" "}
+                <a href="tel:+918076389093" className="underline hover:text-white">
+                  +91-8076389093
+                </a>
               </p>
               <p className="text-white/70">
                 <span className="text-white/90">Email:</span>{" "}
@@ -258,7 +265,13 @@ export function SiteFooter() {
               <p className="mt-2 text-white/95">{SITE_CONFIG.manufacturingWorks.location}</p>
               <p className="mt-2 text-white/70">
                 <span className="text-white/90">Tel:</span>{" "}
-                {SITE_CONFIG.manufacturingWorks.telephone}
+                <a href="tel:+919650891119" className="underline hover:text-white">
+                  +91-9650891119
+                </a>{" "}
+                /{" "}
+                <a href="tel:+918076389093" className="underline hover:text-white">
+                  +91-8076389093
+                </a>
               </p>
               <p className="text-white/70">
                 <span className="text-white/90">Facility:</span> 5 Acres &middot; Class A Foundry
@@ -270,7 +283,7 @@ export function SiteFooter() {
             <div className="rounded-lg border border-white/15 bg-white/5 p-4 text-xs leading-relaxed text-white/80">
               <div className="flex items-center gap-2 font-bold text-emerald-400">
                 <MapPin className="h-4 w-4 shrink-0" />
-                <span>3. Shivlakha Site (Kachchh)</span>
+                <span>3. Shivlakha Rail &amp; Logistics Platform (Kachchh)</span>
               </div>
               <p className="mt-2 text-white/95">{SITE_CONFIG.logisticsHub.location}</p>
               <p className="mt-2 text-white/70">
@@ -301,6 +314,16 @@ export function SiteFooter() {
               </div>
               <p className="mt-2 text-white/95">{SITE_CONFIG.regionalOffices?.kolkata}</p>
               <p className="mt-2 text-white/70">
+                <span className="text-white/90">Tel:</span>{" "}
+                <a href="tel:+919650891119" className="underline hover:text-white">
+                  +91-9650891119
+                </a>{" "}
+                | <span className="text-white/90">Email:</span>{" "}
+                <a href="mailto:info@kalyanicasttech.com" className="underline hover:text-white">
+                  info@kalyanicasttech.com
+                </a>
+              </p>
+              <p className="mt-1 text-white/60 text-[11px]">
                 Regional commercial and eastern railway liaison representation.
               </p>
             </div>
@@ -313,6 +336,12 @@ export function SiteFooter() {
               </div>
               <p className="mt-2 text-white/95">{SITE_CONFIG.regionalOffices?.canadaAssociate}</p>
               <p className="mt-2 text-white/70">
+                <span className="text-white/90">Liaison Email:</span>{" "}
+                <a href="mailto:info@kalyanicasttech.com" className="underline hover:text-white">
+                  info@kalyanicasttech.com
+                </a>
+              </p>
+              <p className="mt-1 text-white/60 text-[11px]">
                 International business development and overseas marketing liaison.
               </p>
             </div>
@@ -329,7 +358,13 @@ export function SiteFooter() {
               <p className="text-white/80">{SITE_CONFIG.investorRelations.address}</p>
               <p className="mt-1 text-white/70">
                 <span className="text-white/90">Tel:</span>{" "}
-                {SITE_CONFIG.investorRelations.telephone} |{" "}
+                <a
+                  href="tel:+919711735302"
+                  className="underline hover:text-white"
+                >
+                  +91-9711735302
+                </a>{" "}
+                |{" "}
                 <span className="text-white/90">Email:</span>{" "}
                 <a
                   href={`mailto:${SITE_CONFIG.investorRelations.email}`}
@@ -338,12 +373,30 @@ export function SiteFooter() {
                   {SITE_CONFIG.investorRelations.email}
                 </a>
               </p>
-              <p className="text-[11px] text-white/60 mt-1">
-                RTA: {SITE_CONFIG.registrarAndTransferAgent?.name} (Tel:{" "}
-                {SITE_CONFIG.registrarAndTransferAgent?.telephone})
+              <p className="text-[11px] text-white/70 mt-1.5 pt-1.5 border-t border-white/10">
+                <span className="font-semibold text-white/90">Registrar &amp; Transfer Agent (RTA):</span>{" "}
+                {SITE_CONFIG.registrarAndTransferAgent?.name} &middot; SEBI Reg. No.{" "}
+                {SITE_CONFIG.registrarAndTransferAgent?.sebiRegNo} (Tel:{" "}
+                <a
+                  href="tel:+912262638200"
+                  className="underline hover:text-white"
+                >
+                  {SITE_CONFIG.registrarAndTransferAgent?.telephone}
+                </a>
+                )
               </p>
             </div>
           </div>
+        </div>
+      </div>
+
+      {/* Mandatory SEBI Safe Harbor & Forward-Looking Statements Disclaimer Bar */}
+      <div className="border-t border-white/10 bg-[#07162c] px-5 py-5 text-[11px] leading-relaxed text-white/70">
+        <div className="mx-auto max-w-7xl lg:px-8">
+          <p>
+            <strong className="text-amber-300">Statutory &amp; Safe Harbor Disclaimer (BSE SME Scrip Code: 544023 &middot; CIN: L26990DL2012PLC242760):</strong>{" "}
+            <em>Container dimensions, weights, and load ratings depend on the current approved engineering data sheet for the specific model and revision. Certain statements on this website regarding phased infrastructure development at Shivlakha—including target readiness timelines for Railway Wagon Manufacturing (Target Q4 FY 2026-27) and the Inland Container Depot (CBIC LoI dated 10 September 2026; Target Operational Date April 2027 / Q1 FY 2027-28, subject to customs notifications and regulatory approvals)—constitute forward-looking statements. Actual operational dates and commercial availability depend on statutory clearances, railway permissions, and commercial agreements. Historical financial data and corporate disclosures should be read solely from the company&apos;s official filings with BSE Limited.</em>
+          </p>
         </div>
       </div>
 
@@ -363,11 +416,14 @@ export function SiteFooter() {
             <SiteLink to="/investor-relations" className="hover:text-white">
               Investor Relations
             </SiteLink>
+            <SiteLink to="/investor-relations" className="hover:text-white">
+              BSE Filings
+            </SiteLink>
+            <SiteLink to="/leadership" className="hover:text-white">
+              Committees &amp; Board
+            </SiteLink>
             <SiteLink to="/resources" className="hover:text-white">
               Certifications &amp; Resources
-            </SiteLink>
-            <SiteLink to="/investor-relations" className="hover:text-white">
-              Statutory Governance
             </SiteLink>
           </span>
         </div>

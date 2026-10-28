@@ -38,6 +38,8 @@ export const LEGACY_REDIRECT_MAP: Record<string, string> = {
   "/manufacturing/testing-quality/": "/engineering-quality",
   "/investors": "/investor-relations",
   "/investors/": "/investor-relations",
+  "/business-enquiry": "/contact",
+  "/business-enquiry/": "/contact",
 
   // Corporate & About
   "/about-2": "/about-us",
