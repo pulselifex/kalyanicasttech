@@ -183,7 +183,7 @@ export function QuickCommercialCapture({
             }`}
           >
             <Train className="h-3.5 w-3.5" />
-            Mode A: Shivlakha Cargo
+            1. Evaluate Shivlakha Cargo Movement
           </button>
           <button
             type="button"
@@ -198,7 +198,7 @@ export function QuickCommercialCapture({
             }`}
           >
             <Boxes className="h-3.5 w-3.5" />
-            Mode B: Request Quote
+            2. Request Container / Wagon / Casting Quote
           </button>
           <button
             type="button"
@@ -213,7 +213,7 @@ export function QuickCommercialCapture({
             }`}
           >
             <CalendarCheck2 className="h-3.5 w-3.5" />
-            Mode C: Schedule Visit
+            3. Schedule Plant or Terminal Visit (Rewari / Shivlakha)
           </button>
         </div>
       </div>

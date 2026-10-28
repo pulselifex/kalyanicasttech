@@ -99,22 +99,17 @@ export function WhyShivlakhaCoLocation({
             >
               <div>
                 <div className="flex items-center justify-between border-b border-[#f1f4f8] pb-3">
-                  <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#0e2a55] font-mono text-xs font-bold text-white">
-                    {item.num}
+                  <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#ebf3fe] text-[#1b4b96]">
+                    <Icon className="h-4 w-4" />
                   </span>
-                  <span className="rounded bg-slate-100 px-2 py-0.5 font-mono text-[10px] font-semibold text-[#1b4b96]">
+                  <span className="rounded bg-slate-100 px-2.5 py-1 font-mono text-[10px] font-semibold text-[#1b4b96]">
                     {item.tag}
                   </span>
                 </div>
 
-                <div className="mt-4 flex items-center gap-2.5">
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded bg-[#ebf3fe] text-[#1b4b96]">
-                    <Icon className="h-4 w-4" />
-                  </div>
-                  <h3 className="font-display text-sm font-bold leading-snug text-[#101820]">
-                    {item.title}
-                  </h3>
-                </div>
+                <h3 className="mt-4 font-display text-sm font-bold leading-snug text-[#101820]">
+                  {item.title}
+                </h3>
 
                 <p className="mt-3 text-xs leading-relaxed text-[#2c3847] font-medium">
                   {item.summary}

@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
+import { CertificatesGallery } from "@/components/site/CertificatesGallery";
 import { Button } from "@/components/ui/button";
 import {
   ArrowRight,
@@ -68,58 +69,6 @@ const testingLabs = [
     name: "Water-Tightness & Paint DFT Testing",
     badge: "Weather Proofing",
     desc: "High-pressure multi-nozzle water spray curtain testing (ISO 1496) and electromagnetic digital dry film thickness (DFT) gauges verifying paint longevity.",
-  },
-];
-
-const certificates = [
-  {
-    title: "IRS Certificate of Capacity (Report No. DLH21X014)",
-    issuer: "Indian Register of Shipping",
-    scope:
-      "Annual production capacity of at least 1,000 ISO containers (Report No. DLH21X014 dated 24 June 2021).",
-    notes:
-      "Assessed under ISO 1496:2013 and International Convention for Safe Containers (CSC 1972) for 20' HC End Open 34T.",
-    preview: "/documents/approvals/Certificate-of-Capacity-1.jpg",
-    docLink: "/documents/approvals/Certificate-of-Capacity.pdf",
-    caption: "IRS Report No. DLH21X014 · ≥1,000 ISO Containers/Year Assessed Capacity",
-  },
-  {
-    title: "IRS Competent Manufacturer Certification",
-    issuer: "Indian Register of Shipping",
-    scope: "Competent manufacturer certification for container fabrication within assessed scope.",
-    notes: "Applicable within its stated product scope and survey validity.",
-    preview: "/documents/approvals/Competent-Manufacturer-1.jpg",
-    docLink: "/documents/approvals/Competent-Manufacturer.pdf",
-    caption: "Indian Register of Shipping · Competent Manufacturer Certification",
-  },
-  {
-    title: "Lloyd's Register Approval for Corner Fittings",
-    issuer: "Lloyd's Register (LR Rules for Materials)",
-    scope:
-      "Specifically scoped to manufacture of container corner fittings under LR Rules for Materials, Chapter 4, Section 9 — not the foundry as a whole.",
-    notes:
-      "Specifically scoped to manufacture of container corner fittings under LR Rules for Materials, Chapter 4, Section 9.",
-    preview: "/documents/approvals/Foundry-Approval-from-LR-1.jpg",
-    docLink: "/documents/approvals/Foundry-Approval-from-LR.pdf",
-    caption: "Lloyd's Register Approval · Container Corner Fittings (LR Rules Ch 4 Sec 9)",
-  },
-  {
-    title: "ISO 9001:2015 Quality Management System Certificate",
-    issuer: "Approved QMS Certification Body",
-    scope: "Design, manufacture and supply of freight containers and ferrous castings.",
-    notes: "Covers established quality management processes at Rewari works.",
-    preview: "/documents/approvals/7.1.jpg",
-    docLink: "/documents/approvals/7.1.jpg",
-    caption: "ISO 9001:2015 QMS Certificate · Rewari Container & Foundry Works",
-  },
-  {
-    title: "IS 12117:1996 (Reaffirmed 2007) Class A Ferrous Foundry",
-    issuer: "Bureau of Indian Standards / Industrial Assessment",
-    scope: "Class A Ferrous Foundry compliance for steel, SG iron and graded iron castings.",
-    notes: "Supplying railway rolling stock, power, mining and cement sectors.",
-    preview: "/documents/approvals/Picture1.jpg",
-    docLink: "/documents/approvals/Picture1.jpg",
-    caption: "IS 12117:1996 Class A Foundry · Steel, SG Iron & Graded Castings",
   },
 ];
 
@@ -344,14 +293,14 @@ export function EngineeringQualityPage() {
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {testingLabs.map((lab) => (
               <div
-                key={lab.num}
+                key={lab.name}
                 className="flex flex-col justify-between rounded-xl border border-[#d9dfe6] bg-white p-5 shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md"
               >
                 <div>
                   <div className="flex items-center justify-between">
-                    <span className="font-mono text-xs font-bold text-[#1b4b96]">LAB {lab.num}</span>
+                    <span className="font-mono text-xs font-bold text-[#1b4b96]">{lab.badge}</span>
                     <span className="rounded bg-[#f1f4f8] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#44505e]">
-                      {lab.badge}
+                      Rewari Works
                     </span>
                   </div>
                   <h3 className="mt-3 font-display text-sm font-bold text-[#101820]">
@@ -365,7 +314,7 @@ export function EngineeringQualityPage() {
         </div>
 
         {/* ============================================================ */}
-        {/* Testing is Not Certification (Section 7.4)                   */}
+        {/* Testing is Not Certification                                 */}
         {/* ============================================================ */}
         <div className="mt-16 rounded-xl border border-[#b8c9e5] bg-[#ebf3fe] p-6 shadow-sm flex items-start gap-4">
           <AlertTriangle className="h-6 w-6 text-[#1b4b96] shrink-0 mt-0.5" />
@@ -380,68 +329,10 @@ export function EngineeringQualityPage() {
         </div>
 
         {/* ============================================================ */}
-        {/* Approvals & Certificate Cards (3:4 Previews)                 */}
+        {/* Approvals & Certificate Cards (Interactive Gallery)          */}
         {/* ============================================================ */}
         <div id="certificates" className="mt-16 scroll-mt-28">
-          <div className="mb-8">
-            <p className="eyebrow text-[#1b4b96]">
-              Third-Party Certifications &amp; Approvals
-            </p>
-            <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
-              Approvals &amp; Classification Certificates
-            </h2>
-            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
-              Official third-party certifications from the Indian Register of Shipping, Lloyd&apos;s
-              Register, Bureau of Indian Standards, and ISO 9001:2015 registries:
-            </p>
-          </div>
-
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {certificates.map((cert, idx) => (
-              <div
-                key={idx}
-                className="flex flex-col justify-between overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md"
-              >
-                <div>
-                  {/* Clean 3:4 Preview Container */}
-                  <div className="aspect-[3/4] w-full overflow-hidden bg-slate-100 flex items-center justify-center p-3 border-b border-[#d9dfe6]">
-                    <img
-                      src={cert.preview}
-                      alt={cert.title}
-                      className="h-full w-full object-contain rounded transition-transform duration-500 hover:scale-105"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div className="border-b border-[#d9dfe6] bg-[#0a1f3d] px-3.5 py-2 text-[10px] font-mono font-medium text-white/90">
-                    {cert.caption}
-                  </div>
-                  <div className="p-5">
-                    <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#1b4b96]">
-                      {cert.issuer}
-                    </span>
-                    <h3 className="mt-1 font-display text-sm font-bold text-[#101820]">
-                      {cert.title}
-                    </h3>
-                    <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{cert.scope}</p>
-                    <p className="mt-2 text-[11px] text-[#44505e] italic">
-                      Note: {cert.notes}
-                    </p>
-                  </div>
-                </div>
-
-                <div className="p-5 pt-0">
-                  <a
-                    href={cert.docLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-md border border-[#d9dfe6] bg-white py-2 text-xs font-semibold text-[#1b4b96] hover:border-[#1b4b96] hover:bg-[#1b4b96] hover:text-white transition-all"
-                  >
-                    View Official Document &rarr;
-                  </a>
-                </div>
-              </div>
-            ))}
-          </div>
+          <CertificatesGallery />
         </div>
       </div>
     </div>

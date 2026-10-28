@@ -11,6 +11,10 @@ import {
   Truck,
   CheckCircle2,
   SlidersHorizontal,
+  CheckSquare,
+  Square,
+  X,
+  ExternalLink,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -49,7 +53,7 @@ export interface ContainerModelSpec {
   twoWheelerPerRake?: string;
   threeWheelerPerRake?: string;
   tolerancesNote?: string;
-  sourceRef: string;
+  standardRef: string;
   featured?: boolean;
   commercialAdvantage?: string;
 }
@@ -70,7 +74,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     cubicCapacity: "33.07 m³ / 1,168 cu.ft",
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,012 kg / 211,670 lb",
-    sourceRef: "Section 6.5.1",
+    standardRef: "ISO 1496-1 Series-1 Freight Container · IRS Certified",
     commercialAdvantage:
       "Built and tested on our in-house ISO 1496 Series-1 test rig with IRS Capacity Certification (DLH21X014); delivers 28,250 kg max payload at 30,500 kg gross.",
   },
@@ -89,7 +93,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     cubicCapacity: "37.30 m³ / 1,317 cu.ft",
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,012 kg / 211,670 lb",
-    sourceRef: "Section 6.5.2",
+    standardRef: "ISO 1496-1 High-Cube · IRS Report DLH21X014",
     commercialAdvantage:
       "Built and tested on our in-house ISO 1496 Series-1 test rig with IRS Capacity Certification (DLH21X014); delivers 34,050 kg max payload at 36,500 kg gross (37.30 m³ volume).",
   },
@@ -109,7 +113,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     cubicCapacity: "37.37 m³ / 1,320 cu.ft",
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,000 kg / 211,644 lb",
-    sourceRef: "Section 6.5.3",
+    standardRef: "ISO 1496-1 High-Cube with Side Access Doors",
     commercialAdvantage:
       "Built and tested on our in-house ISO 1496 Series-1 test rig with IRS Capacity Certification (DLH21X014); adds a 1,510 × 2,480 mm side door for mechanised pallet loading in tight factory bays at 33,400 kg payload.",
   },
@@ -128,7 +132,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     cubicCapacity: "84.00 m³ (84 Cu.m) / 2,966 cu.ft (verified for Cotton Bale cargo; Standard ISO 76.09 m³)",
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,000 kg / 211,644 lb",
-    sourceRef: "Section 6.5.4",
+    standardRef: "High-Cube 84 m³ Volumetric Standard · ISO 1496 Series-1",
     commercialAdvantage:
       "Verified 84.00 m³ internal capacity provides +10.4% more cargo volume per container compared to a standard 76.09 m³ ISO 40' HC container, maximizing bale count per wagon for cotton, textiles, and high-cube domestic cargo at 35,300 kg payload.",
   },
@@ -149,7 +153,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "41,148 kg / 90,715 lb",
     tolerancesNote: "In-House Developed · FRP Composite Floor · Modified 242×115×178 mm Corner Castings",
-    sourceRef: "Section 6.5.5",
+    standardRef: "Indian Railways OHE Double-Stack Clearance Standard · FRP Composite Floor",
     featured: true,
     commercialAdvantage:
       "1,930 mm low-profile height allows double-stack container movement beneath electrified Indian Railways overhead wires (OHE), while the wider 2,600 mm body and in-house variable-thickness FRP composite floor reduce tare weight by ~400 kg vs. wood and support 7,260 kg forklift wheel loads.",
@@ -171,7 +175,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "88,888 kg / 195,964 lb",
-    sourceRef: "Section 6.5.6",
+    standardRef: "Heavy Metallurgy Open-Top Coiltainer · 71 MT Chassis Protocol",
     commercialAdvantage:
       "Engineered for extreme payload density (75,000 kg max payload; 80.0T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. Open-top design enables overhead EOT crane loading of heavy coils without end-door damage.",
   },
@@ -192,7 +196,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "Per approved model datasheet",
-    sourceRef: "Section 6.5.7",
+    standardRef: "High-Cube Open-Top Coiltainer · 71 MT Chassis Protocol",
     commercialAdvantage:
       "Engineered for extreme payload density (74,500 kg max payload; 80.0T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. High-cube open-top with 1,510 mm mid-side doors enables overhead crane loading of heavy coils and 12-meter TMT bar bundles.",
   },
@@ -213,7 +217,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "41,148 kg / 90,715 lb",
-    sourceRef: "Section 6.5.8",
+    standardRef: "Double-Stack Dwarf Open-Top · Electrified Rail Corridor Standard",
     commercialAdvantage:
       "Combines 1,930 mm low-profile double-stack electrified rail clearance with 68,000 kg max payload (73T gross rating) with 71 MT chassis operation and 36 MT lift rating for heavy bulk and coil movements under OHE wires.",
   },
@@ -234,7 +238,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "Per approved model datasheet",
-    sourceRef: "Section 6.5.9",
+    standardRef: "Universal Openable Top · Removable Roof Bow Clearances",
     commercialAdvantage:
       "Engineered for extreme payload density (66,500 kg max payload; 72.0T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. Universal openable top and side doors enable overhead crane loading of steel coils and structural profiles.",
   },
@@ -255,7 +259,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "91,440 kg / 201,590 lb",
-    sourceRef: "Section 6.5.10",
+    standardRef: "42ft High-Cube Wide-Body Coiltainer · 71 MT Chassis Protocol",
     commercialAdvantage:
       "Engineered for extreme payload density (62,100 kg max payload; 70.0T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. 42' length and 2,600 mm width accommodate 12-meter TMT bar bundles and heavy coils.",
   },
@@ -276,7 +280,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "91,440 kg / 201,590 lb",
-    sourceRef: "Section 6.5.11",
+    standardRef: "42ft Double-Stack Dwarf Open-Top · Low-Clearance Rail Standard",
     commercialAdvantage:
       "42' double-stack dwarf profile (1,930 mm height, 2,600 mm width) rated at 68,000 kg gross / 62,000 kg max payload with 71 MT chassis rating, enabling double-stack rail dispatch of heavy freight under electrified OHE wires.",
   },
@@ -297,7 +301,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "91,440 kg / 201,590 lb",
-    sourceRef: "Section 6.5.12",
+    standardRef: "42ft High-Cube Heavy Coiltainer · 71 MT Chassis Rating",
     commercialAdvantage:
       "Engineered for extreme payload density (60,220 kg max payload; 67.3T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. 42' open-top profile allows direct overhead crane loading of 12-meter TMT bars.",
   },
@@ -318,7 +322,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     floorStrength: "7,260 kg / 16,006 lb",
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
     stackingTestLoad: "91,440 kg / 201,590 lb",
-    sourceRef: "Section 6.5.13",
+    standardRef: "42ft High-Cube Coil & TMT Heavy Freight Specification",
     commercialAdvantage:
       "Engineered for extreme payload density (62,800 kg max payload; 70.0T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. Purpose-designed for 12-meter TMT rebar bundles and heavy hot-rolled steel coils.",
   },
@@ -336,7 +340,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     cubicCapacity: "31.00 m³ / 1,094 cu.ft",
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,000 kg / 211,644 lb",
-    sourceRef: "Section 6.5.14",
+    standardRef: "ISO 1496-3 Cylindrical Tank Container · IMDG & ADR Compliant",
     commercialAdvantage:
       "Eliminates spillage and handling losses for liquid cargo with 31.00 m³ volume and 33,000 kg max payload on an ISO-compatible 20' footprint rated for 96,000 kg stacking.",
   },
@@ -355,7 +359,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     cubicCapacity: "37.00 m³ / 1,306 cu.ft",
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,000 kg / 211,643 lb",
-    sourceRef: "Section 6.5.15",
+    standardRef: "ISO 1496 Gravity Discharge Bulk Hopper Specification",
     commercialAdvantage:
       "Eliminates manual bagging and spillage for bulk commodities—uses a 473 × 2,730 mm top hatch and bottom discharge (37.00 m³ Hopper, 32,700 kg payload) for rapid silo-to-rail transfer of cement, flyash, clinker, salt, and grains.",
   },
@@ -379,7 +383,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     parcelCargoPerRake: "Parcel: 15 MT/wagon (675 MT/rake)",
     twoWheelerPerRake: "Two-wheelers: 48/wagon (2,160/rake)",
     threeWheelerPerRake: "Three-wheelers: 18/wagon (810/rake)",
-    sourceRef: "Section 6.5.16",
+    standardRef: "Modular Parcel & Automotive Rail Box Specification for BLC Wagons",
     featured: true,
     commercialAdvantage:
       "Six CUBOID units lock onto a single standard BLC flat wagon (270 boxes per 45-wagon rake), enabling a single train rake to carry 2,160 motorbikes, 810 three-wheelers, or 675 MT of LTL parcels/FMCG with rapid 5 MT forklift side-loading.",
@@ -390,6 +394,25 @@ export function ContainerCatalog() {
   const [selectedModel, setSelectedModel] = useState<ContainerModelSpec | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState<string>("all");
+  const [comparedIds, setComparedIds] = useState<number[]>([]);
+  const [isCompareOpen, setIsCompareOpen] = useState(false);
+
+  function toggleCompare(id: number, e?: React.MouseEvent) {
+    if (e) e.stopPropagation();
+    setComparedIds((prev) => {
+      if (prev.includes(id)) {
+        return prev.filter((item) => item !== id);
+      }
+      if (prev.length >= 3) {
+        return [...prev.slice(1), id];
+      }
+      return [...prev, id];
+    });
+  }
+
+  const comparedModels = useMemo(() => {
+    return CONTAINER_MODELS.filter((m) => comparedIds.includes(m.id));
+  }, [comparedIds]);
 
   const categories = [
     { id: "all", label: "All 16 Models" },
@@ -634,7 +657,10 @@ export function ContainerCatalog() {
           <table className="w-full text-left text-xs">
             <thead className="border-b border-[#d9dfe6] bg-[#f1f4f8] text-[#44505e]">
               <tr>
-                <th className="py-3.5 pl-6 pr-3 font-mono font-bold uppercase">#</th>
+                <th className="py-3.5 pl-4 pr-1 font-mono font-bold uppercase text-center w-12" title="Select up to 3 models to compare">
+                  Compare
+                </th>
+                <th className="py-3.5 pl-3 pr-3 font-mono font-bold uppercase">#</th>
                 <th className="py-3.5 px-3 font-bold uppercase">Model Name</th>
                 <th className="py-3.5 px-3 font-bold uppercase">Nominal Size</th>
                 <th className="py-3.5 px-3 font-bold uppercase">External L&times;W&times;H</th>
@@ -649,9 +675,32 @@ export function ContainerCatalog() {
                 <tr
                   key={model.id}
                   onClick={() => setSelectedModel(model)}
-                  className="group cursor-pointer transition-colors hover:bg-[#f8fafc]"
+                  className={`group cursor-pointer transition-colors ${
+                    comparedIds.includes(model.id) ? "bg-blue-50/60" : "hover:bg-[#f8fafc]"
+                  }`}
                 >
-                  <td className="py-4 pl-6 pr-3 font-mono font-bold text-[#1b4b96]">
+                  <td
+                    className="py-4 pl-4 pr-1 text-center"
+                    onClick={(e) => toggleCompare(model.id, e)}
+                  >
+                    <button
+                      type="button"
+                      aria-label={`Compare ${model.name}`}
+                      data-testid={`compare-chk-${model.id}`}
+                      className={`inline-flex items-center justify-center p-1 rounded transition-colors ${
+                        comparedIds.includes(model.id)
+                          ? "text-[#1b4b96]"
+                          : "text-slate-400 hover:text-slate-600"
+                      }`}
+                    >
+                      {comparedIds.includes(model.id) ? (
+                        <CheckSquare className="h-4 w-4 text-[#1b4b96]" />
+                      ) : (
+                        <Square className="h-4 w-4" />
+                      )}
+                    </button>
+                  </td>
+                  <td className="py-4 pl-3 pr-3 font-mono font-bold text-[#1b4b96]">
                     {String(model.id).padStart(2, "0")}
                   </td>
                   <td className="py-4 px-3">
@@ -711,7 +760,7 @@ export function ContainerCatalog() {
       </div>
 
       {/* ============================================================ */}
-      {/* Layer 4: Slide-Over Engineering Specification Drawer (§6.5)  */}
+      {/* Layer 4: Slide-Over Engineering Specification Drawer */}
       {/* ============================================================ */}
       <Sheet open={!!selectedModel} onOpenChange={(open) => !open && setSelectedModel(null)}>
         <SheetContent side="right" className="w-full sm:max-w-2xl overflow-y-auto p-6 lg:p-8">
@@ -806,7 +855,7 @@ export function ContainerCatalog() {
                 </div>
               )}
 
-              {/* Exact Section 6.5 Spec Table */}
+              {/* Approved Engineering Spec Table */}
               <div>
                 <p className="eyebrow text-[#1b4b96] mb-3">
                   Approved Technical Specifications
@@ -950,7 +999,7 @@ export function ContainerCatalog() {
                   </p>
                 )}
 
-                {/* Approved Engineering Standards Block (Content Master Section 6.5) */}
+                {/* Approved Engineering Standards Block */}
                 <div className="mt-4 rounded-lg border border-[#d9dfe6] bg-[#f8fafc] p-4 text-xs">
                   <span className="font-bold text-[#101820] block mb-2">
                     Applicable Approved Engineering Standards
@@ -1021,6 +1070,297 @@ export function ContainerCatalog() {
           )}
         </SheetContent>
       </Sheet>
+
+      {/* Floating Side-by-Side Comparison Pill Bar */}
+      {comparedIds.length > 0 && (
+        <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-40 flex items-center gap-3 rounded-full border border-[#1b4b96] bg-[#0e2a55] px-5 py-3 text-white shadow-2xl backdrop-blur-md animate-in slide-in-from-bottom duration-300">
+          <div className="flex items-center gap-2">
+            <Scale className="h-4 w-4 text-amber-300" />
+            <span className="font-mono text-xs font-bold">
+              Comparing ({comparedIds.length}/3 Models):
+            </span>
+            <div className="flex -space-x-1 overflow-hidden">
+              {comparedModels.map((m) => (
+                <span
+                  key={m.id}
+                  className="inline-block rounded-full bg-[#1b4b96] px-2 py-0.5 text-[10px] font-mono font-bold text-white border border-white/20"
+                >
+                  #{String(m.id).padStart(2, "0")}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <Button
+            size="sm"
+            onClick={() => setIsCompareOpen(true)}
+            data-testid="open-compare-modal-btn"
+            className="h-8 rounded-full bg-emerald-500 px-4 text-xs font-bold text-white hover:bg-emerald-600 shadow cursor-pointer"
+          >
+            Compare Side-by-Side &rarr;
+          </Button>
+
+          <button
+            type="button"
+            onClick={() => setComparedIds([])}
+            className="text-white/70 hover:text-white text-xs font-mono underline ml-1 cursor-pointer"
+          >
+            Clear
+          </button>
+        </div>
+      )}
+
+      {/* Side-by-Side Model Comparison Modal */}
+      {isCompareOpen && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Side-by-Side Container Comparison"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-xs animate-in fade-in duration-200"
+          onClick={() => setIsCompareOpen(false)}
+        >
+          <div
+            className="relative flex max-h-[92vh] w-full max-w-6xl flex-col overflow-hidden rounded-2xl bg-white shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Modal Header */}
+            <div className="flex items-center justify-between border-b border-[#d9dfe6] bg-[#0e2a55] px-6 py-4 text-white">
+              <div>
+                <span className="font-mono text-xs font-bold text-amber-300">
+                  Interactive Model Comparison &middot; Up to 3 Configurations
+                </span>
+                <h3 className="font-display text-lg font-bold text-white">
+                  Side-by-Side Container Engineering Comparison
+                </h3>
+              </div>
+              <button
+                type="button"
+                onClick={() => setIsCompareOpen(false)}
+                aria-label="Close comparison"
+                className="rounded-full p-2 text-white/80 hover:bg-white/10 hover:text-white"
+              >
+                <X className="h-5 w-5" />
+              </button>
+            </div>
+
+            {/* Modal Content Table */}
+            <div className="overflow-x-auto p-6 text-xs">
+              <table className="w-full border-collapse text-left">
+                <thead>
+                  <tr className="border-b border-[#d9dfe6]">
+                    <th className="py-3 px-4 font-mono font-bold text-[#1b4b96] uppercase bg-slate-50 w-48">
+                      Specification
+                    </th>
+                    {comparedModels.map((m) => (
+                      <th
+                        key={m.id}
+                        className="py-3 px-4 font-display font-bold text-[#101820] text-sm bg-slate-50 border-l border-[#d9dfe6]"
+                      >
+                        <div className="flex items-center justify-between">
+                          <span>{m.name}</span>
+                          <button
+                            type="button"
+                            onClick={() => toggleCompare(m.id)}
+                            className="text-xs text-rose-600 hover:underline font-mono"
+                          >
+                            Remove
+                          </button>
+                        </div>
+                        <span className="block font-mono text-[10px] font-medium text-[#44505e] mt-0.5">
+                          {m.categoryLabel} &middot; {m.nominalSize}
+                        </span>
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#d9dfe6]">
+                  {/* Photo row */}
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                      Visual Photograph
+                    </td>
+                    {comparedModels.map((m) => {
+                      const asset = CONTAINER_MODEL_ASSETS[m.id];
+                      return (
+                        <td key={m.id} className="py-3 px-4 border-l border-[#d9dfe6]">
+                          <div className="aspect-[16/10] overflow-hidden rounded border border-slate-200 bg-slate-100 max-w-[200px]">
+                            {asset ? (
+                              <img
+                                src={asset.src}
+                                alt={asset.alt}
+                                className="h-full w-full object-cover"
+                              />
+                            ) : (
+                              <div className="flex h-full items-center justify-center text-slate-400 font-mono text-[10px]">
+                                Photo
+                              </div>
+                            )}
+                          </div>
+                        </td>
+                      );
+                    })}
+                  </tr>
+
+                  {/* External Dimensions */}
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                      External L × W × H
+                    </td>
+                    {comparedModels.map((m) => (
+                      <td key={m.id} className="py-3 px-4 font-mono text-[#44505e] border-l border-[#d9dfe6]">
+                        {m.externalDim}
+                      </td>
+                    ))}
+                  </tr>
+
+                  {/* Internal Dimensions */}
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                      Internal L × W × H
+                    </td>
+                    {comparedModels.map((m) => (
+                      <td key={m.id} className="py-3 px-4 font-mono text-[#44505e] border-l border-[#d9dfe6]">
+                        {m.internalDim}
+                      </td>
+                    ))}
+                  </tr>
+
+                  {/* Gross Weight */}
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                      Max Gross Weight (M.G.W.)
+                    </td>
+                    {comparedModels.map((m) => (
+                      <td key={m.id} className="py-3 px-4 font-mono font-bold text-[#101820] border-l border-[#d9dfe6]">
+                        {m.grossWeight}
+                      </td>
+                    ))}
+                  </tr>
+
+                  {/* Tare Weight */}
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                      Tare Weight
+                    </td>
+                    {comparedModels.map((m) => (
+                      <td key={m.id} className="py-3 px-4 font-mono text-[#44505e] border-l border-[#d9dfe6]">
+                        {m.tareWeight}
+                      </td>
+                    ))}
+                  </tr>
+
+                  {/* Max Payload */}
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                      Max Payload Capacity
+                    </td>
+                    {comparedModels.map((m) => (
+                      <td key={m.id} className="py-3 px-4 font-mono font-bold text-emerald-700 border-l border-[#d9dfe6]">
+                        {m.maxPayload}
+                      </td>
+                    ))}
+                  </tr>
+
+                  {/* Cubic Capacity */}
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                      Cubic Volume
+                    </td>
+                    {comparedModels.map((m) => (
+                      <td key={m.id} className="py-3 px-4 font-mono font-bold text-amber-700 border-l border-[#d9dfe6]">
+                        {m.cubicCapacity}
+                      </td>
+                    ))}
+                  </tr>
+
+                  {/* Floor Strength */}
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                      Floor Strength
+                    </td>
+                    {comparedModels.map((m) => (
+                      <td key={m.id} className="py-3 px-4 font-semibold text-[#101820] border-l border-[#d9dfe6]">
+                        {m.floorStrength}
+                      </td>
+                    ))}
+                  </tr>
+
+                  {/* Stacking Load */}
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                      Stacking Test Load
+                    </td>
+                    {comparedModels.map((m) => (
+                      <td key={m.id} className="py-3 px-4 text-[#44505e] border-l border-[#d9dfe6]">
+                        {m.stackingTestLoad}
+                      </td>
+                    ))}
+                  </tr>
+
+                  {/* Standard Ref */}
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                      Engineering Standard
+                    </td>
+                    {comparedModels.map((m) => (
+                      <td key={m.id} className="py-3 px-4 font-mono text-[10px] text-[#1b4b96] border-l border-[#d9dfe6]">
+                        {m.standardRef}
+                      </td>
+                    ))}
+                  </tr>
+
+                  {/* Commercial Advantage */}
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                      Commercial Advantage
+                    </td>
+                    {comparedModels.map((m) => (
+                      <td key={m.id} className="py-3 px-4 text-[11px] text-[#44505e] leading-relaxed border-l border-[#d9dfe6]">
+                        {m.commercialAdvantage}
+                      </td>
+                    ))}
+                  </tr>
+
+                  {/* Action */}
+                  <tr>
+                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                      Actions
+                    </td>
+                    {comparedModels.map((m) => (
+                      <td key={m.id} className="py-3 px-4 border-l border-[#d9dfe6]">
+                        <div className="flex flex-col gap-2">
+                          <Button
+                            size="sm"
+                            onClick={() => {
+                              setIsCompareOpen(false);
+                              setSelectedModel(m);
+                            }}
+                            className="h-8 rounded bg-[#1b4b96] text-white hover:bg-[#143a75] text-[11px] font-bold"
+                          >
+                            Open Spec Drawer
+                          </Button>
+                          <Button
+                            size="sm"
+                            variant="outline"
+                            asChild
+                            className="h-8 rounded border-[#d9dfe6] text-[11px] font-semibold text-[#101820]"
+                          >
+                            <SiteLink
+                              to={`/contact?product=${encodeURIComponent(m.name)}#enquiry-form`}
+                            >
+                              Enquire for Model &rarr;
+                            </SiteLink>
+                          </Button>
+                        </div>
+                      </td>
+                    ))}
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

@@ -10,6 +10,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { SiteSearch } from "./SiteSearch";
+import { ThemeToggle } from "./ThemeToggle";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -88,6 +89,7 @@ export function SiteHeader() {
 
         <div className="flex shrink-0 items-center gap-2 sm:gap-4">
           <SiteSearch />
+          <ThemeToggle />
           <SiteLink
             to="/investor-relations"
             className="hidden items-center gap-1 text-sm font-semibold text-primary lg:inline-flex"

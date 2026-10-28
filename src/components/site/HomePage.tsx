@@ -25,6 +25,8 @@ import { StakeholderSolutions } from "./StakeholderSolutions";
 import { WhyShivlakhaCoLocation } from "./WhyShivlakhaCoLocation";
 import { MilestonesLedger2026 } from "./MilestonesLedger2026";
 import { QuickCommercialCapture } from "./QuickCommercialCapture";
+import { CargoMatcher } from "./CargoMatcher";
+import { CertificatesGallery } from "./CertificatesGallery";
 
 /* ------------------------------------------------------------------ */
 /* 4 Visual Application Cards — Content Master §1                      */
@@ -73,58 +75,64 @@ const applicationCards = [
 /* ------------------------------------------------------------------ */
 const processSteps = [
   {
-    num: 1,
+    badge: "3D CAD & FEA",
     title: "CAD & Drawing Review",
-    tag: "3D CAD & FEA",
+    tag: "Rewari Engineering",
     caption:
       "3D structural modelling in AutoCAD and SolidWorks against cargo weight, loading method and rail clearances.",
     src: "/assets/containers/40_spl_steel_drawing_elevation.png",
     machineInfo: "Rewari Engineering Centre · AutoCAD & SolidWorks 3D Modeling",
+    icon: Ruler,
   },
   {
-    num: 2,
+    badge: "IS 12117 Class A",
     title: "Foundry & Corner Castings",
-    tag: "IS 12117 Class A",
+    tag: "Lloyd's Register Approved",
     caption:
       "Induction melting at 2,000 kg and 1,000 kg, 10 TPH no-bake sand moulding, and Lloyd's Register approved corner castings.",
     src: "/assets/castings/corner-castings-for-containers.png",
     machineInfo: "Rewari Foundry · 2,000 kg Induction Furnace & No-Bake Line",
+    icon: Factory,
   },
   {
-    num: 3,
+    badge: "Precision Alignment Jigs",
     title: "Sub-Assembly Jigs",
-    tag: "Precision Fit-Up",
+    tag: "Hydraulic Fixtures",
     caption:
       "Dedicated fixtures for base underframes, side walls, end walls, roof panels and doors.",
     src: "/assets/manufacturing/Industrial Container Boxing Process.png",
     machineInfo: "Rewari Shed 2 · Hydraulic Sub-Assembly Jig Line",
+    icon: Wrench,
   },
   {
-    num: 4,
+    badge: "Certified Automatic Seam & MIG",
     title: "Automated & MIG Welding",
-    tag: "Certified MIG",
+    tag: "High-Load Structure",
     caption:
       "Automatic panel seam welding and certified MIG welding across high-load container frames.",
     src: "/assets/manufacturing/Steel Fabrication Hall in Action.png",
     machineInfo: "Rewari Shed 3 · Automatic Corrugation Seam & MIG Stations",
+    icon: ShieldCheck,
   },
   {
-    num: 5,
+    badge: "High-Build Marine Epoxy Protection",
     title: "Shot Blasting & Painting",
-    tag: "Surface Protection",
+    tag: "Covered Paint Hall",
     caption:
       "1,000 kg blasting facility and covered paint booth for surface preparation and protective coating.",
     src: "/assets/manufacturing/Contrs Coming Out from Paint Booth.jpg",
     machineInfo: "Rewari Shed 4 · 1,000 kg Blasting & Covered Paint Booth",
+    icon: Paintbrush,
   },
   {
-    num: 6,
+    badge: "ISO 1496 Series-1 Physical Rig",
     title: "Load, Floor & Water Testing",
-    tag: "ISO 1496 Series-1",
+    tag: "Full-Scale Testing",
     caption:
       "Physical testing on our ISO 1496 Series-1 rig for stacking loads, floor wheel loads and water tightness.",
     src: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
     machineInfo: "Rewari Testing Yard · ISO 1496 Series-1 Structural Test Rig",
+    icon: Award,
   },
 ];
 
@@ -263,6 +271,9 @@ export function HomePage() {
               </SiteLink>
             ))}
           </div>
+
+          {/* Interactive Cargo Matcher */}
+          <CargoMatcher className="mt-16" />
         </div>
       </section>
 
@@ -287,7 +298,7 @@ export function HomePage() {
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {processSteps.map((step) => (
               <div
-                key={step.num}
+                key={step.title}
                 className="group relative flex flex-col overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm"
               >
                 <div className="relative aspect-[16/9] overflow-hidden bg-[#f1f4f8]">
@@ -297,8 +308,8 @@ export function HomePage() {
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
                   />
-                  <div className="absolute top-2.5 left-2.5 rounded bg-[#0e2a55]/90 px-2 py-0.5 font-mono text-[10px] font-bold tracking-wider text-white backdrop-blur-sm">
-                    STAGE 0{step.num}
+                  <div className="absolute top-2.5 left-2.5 rounded bg-[#0e2a55]/90 px-2.5 py-0.5 font-mono text-[10px] font-bold tracking-wider text-white backdrop-blur-sm">
+                    {step.badge}
                   </div>
                   <div className="absolute bottom-2.5 right-2.5 rounded bg-black/70 px-2 py-0.5 text-[10px] font-medium text-white/90 backdrop-blur-xs">
                     {step.tag}
@@ -310,9 +321,9 @@ export function HomePage() {
                 <div className="p-5 flex-1 flex flex-col justify-between">
                   <div>
                     <div className="flex items-center gap-2">
-                      <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#0e2a55] font-mono text-xs font-bold text-white">
-                        {step.num}
-                      </span>
+                      <div className="inline-flex h-7 w-7 items-center justify-center rounded-md bg-[#1b4b96]/10 text-[#1b4b96]">
+                        <step.icon className="h-4 w-4" />
+                      </div>
                       <h3 className="font-display text-sm font-bold text-[#101820]">{step.title}</h3>
                     </div>
                     <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{step.caption}</p>
@@ -341,6 +352,9 @@ export function HomePage() {
               </SiteLink>
             </Button>
           </div>
+
+          {/* Interactive Certificates Gallery with Modal Lightbox */}
+          <CertificatesGallery className="mt-16" />
         </div>
       </section>
 
@@ -391,7 +405,7 @@ export function HomePage() {
             </div>
             <div className="bg-[#07162c] px-5 py-3 text-xs text-white/70 border-t border-white/10 flex items-center justify-between flex-wrap gap-2">
               <div>
-                <strong className="text-white">Live site photography:</strong> Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145
+                <strong className="text-white">Operational Broad-Gauge Siding &amp; GCT Staging Wharf:</strong> Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India
               </div>
               <span className="font-mono text-emerald-400 font-semibold">Broad-Gauge Siding Active</span>
             </div>

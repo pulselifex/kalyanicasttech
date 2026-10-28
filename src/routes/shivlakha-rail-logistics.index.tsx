@@ -6,6 +6,7 @@ import { ShivlakhaInteractiveMasterplan } from "@/components/site/ShivlakhaInter
 import { WhyShivlakhaCoLocation } from "@/components/site/WhyShivlakhaCoLocation";
 import { MilestonesLedger2026 } from "@/components/site/MilestonesLedger2026";
 import { QuickCommercialCapture } from "@/components/site/QuickCommercialCapture";
+import { RakeCalculator } from "@/components/site/RakeCalculator";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 
@@ -49,26 +50,26 @@ const catchmentIndustries = [
 
 const evaluationStages = [
   {
-    stage: 1,
-    title: "Cargo & Volume",
+    stepName: "Volume Profiling",
+    title: "Cargo & Volume Profiling",
     caption:
       "The commodity, its packaging, unit handling profile, monthly shipment volume and dispatch frequency.",
   },
   {
-    stage: 2,
-    title: "Route & Mode",
+    stepName: "Route Feasibility",
+    title: "Route & Mode Feasibility",
     caption:
       "Origin, destination, current road or rail haulage mode, and railway wagon type compatibility.",
   },
   {
-    stage: 3,
-    title: "First Mile, Terminal & Last Mile",
+    stepName: "Multimodal First/Last Mile",
+    title: "First Mile & Terminal Handling",
     caption:
       "Road distance from plant to terminal, handling equipment requirements at both ends, and staging storage needs.",
   },
   {
-    stage: 4,
-    title: "Total Logistics Cost & Trial Feasibility",
+    stepName: "Cost & Commercial Feasibility",
+    title: "Logistics Cost & Commercial Trial",
     caption:
       "Full door-to-door cost comparison before proposing a commercial rail movement or test rake trial run.",
   },
@@ -347,17 +348,17 @@ function ShivlakhaPage() {
           </div>
 
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {evaluationStages.map((stg) => (
+            {evaluationStages.map((stg, idx) => (
               <div
-                key={stg.stage}
-                className="relative rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-5"
+                key={stg.title}
+                className="relative rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-5 shadow-xs"
               >
                 <div className="flex items-center justify-between">
-                  <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#1b4b96] font-mono text-xs font-bold text-white">
-                    {stg.stage}
+                  <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[#1b4b96] font-mono text-xs font-bold text-white">
+                    {idx + 1}
                   </span>
-                  <span className="font-mono text-[10px] uppercase font-bold text-[#44505e]">
-                    Stage 0{stg.stage}
+                  <span className="font-mono text-[10px] uppercase font-bold text-[#1b4b96]">
+                    {stg.stepName}
                   </span>
                 </div>
                 <h3 className="mt-3 font-display text-sm font-bold text-[#101820]">{stg.title}</h3>
@@ -365,6 +366,9 @@ function ShivlakhaPage() {
               </div>
             ))}
           </div>
+
+          {/* Interactive Rake & Payload Calculator */}
+          <RakeCalculator className="mt-12" />
 
           <div className="mt-8 rounded-lg bg-[#ebf3fe] border border-[#b8c9e5] p-4 text-xs text-[#101820] leading-relaxed">
             <strong>What an enquiry does and does not do:</strong> Submitting cargo details starts a

@@ -664,7 +664,7 @@ export function ShivlakhaInteractiveMasterplan() {
                   </linearGradient>
                 </defs>
 
-                {/* Baked-In Label Callout Masks (Covering legacy 700m and 1 Lac labels on JPEG) */}
+                {/* Baked-In Label Callout Masks (Covering legacy labels on JPEG with 720m and 60-Acre badges) */}
                 <g className="canvas-callout-masks pointer-events-none">
                   {/* Mask 1: North Platform 720 m × 30 m */}
                   <rect x="65" y="190" width="180" height="36" rx="5" fill="#0f172a" fillOpacity="0.97" stroke="#38bdf8" strokeWidth="1.5" />

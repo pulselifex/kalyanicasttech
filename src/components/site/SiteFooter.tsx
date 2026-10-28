@@ -228,11 +228,11 @@ export function SiteFooter() {
           </p>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {/* 1. Registered Office */}
+            {/* Registered Office */}
             <div className="rounded-lg border border-white/15 bg-white/5 p-4 text-xs leading-relaxed text-white/80">
               <div className="flex items-center gap-2 font-bold text-amber-300">
                 <Building2 className="h-4 w-4 shrink-0" />
-                <span>1. Registered Office</span>
+                <span>Registered Office</span>
               </div>
               <p className="mt-2 text-white/95">{SITE_CONFIG.registeredOffice.address}</p>
               <p className="mt-2 text-white/70">
@@ -256,11 +256,11 @@ export function SiteFooter() {
               </p>
             </div>
 
-            {/* 2. Rewari Manufacturing Works */}
+            {/* Manufacturing Works (Rewari) */}
             <div className="rounded-lg border border-white/15 bg-white/5 p-4 text-xs leading-relaxed text-white/80">
               <div className="flex items-center gap-2 font-bold text-amber-300">
                 <MapPin className="h-4 w-4 shrink-0" />
-                <span>2. Manufacturing Works (Rewari)</span>
+                <span>Manufacturing Works (Rewari)</span>
               </div>
               <p className="mt-2 text-white/95">{SITE_CONFIG.manufacturingWorks.location}</p>
               <p className="mt-2 text-white/70">
@@ -279,11 +279,11 @@ export function SiteFooter() {
               </p>
             </div>
 
-            {/* 3. Shivlakha Site */}
+            {/* Shivlakha Site */}
             <div className="rounded-lg border border-white/15 bg-white/5 p-4 text-xs leading-relaxed text-white/80">
               <div className="flex items-center gap-2 font-bold text-emerald-400">
                 <MapPin className="h-4 w-4 shrink-0" />
-                <span>3. Shivlakha Rail &amp; Logistics Platform (Kachchh)</span>
+                <span>Shivlakha Rail &amp; Logistics Platform (Kachchh)</span>
               </div>
               <p className="mt-2 text-white/95">{SITE_CONFIG.logisticsHub.location}</p>
               <p className="mt-2 text-white/70">
@@ -306,11 +306,11 @@ export function SiteFooter() {
               </p>
             </div>
 
-            {/* 4. Kolkata Regional Office */}
+            {/* Kolkata Regional Office */}
             <div className="rounded-lg border border-white/15 bg-white/5 p-4 text-xs leading-relaxed text-white/80">
               <div className="flex items-center gap-2 font-bold text-amber-300">
                 <Building2 className="h-4 w-4 shrink-0" />
-                <span>4. Kolkata Regional Office</span>
+                <span>Kolkata Regional Office</span>
               </div>
               <p className="mt-2 text-white/95">{SITE_CONFIG.regionalOffices?.kolkata}</p>
               <p className="mt-2 text-white/70">
@@ -328,11 +328,11 @@ export function SiteFooter() {
               </p>
             </div>
 
-            {/* 5. Canada Associate */}
+            {/* Canada Associate */}
             <div className="rounded-lg border border-white/15 bg-white/5 p-4 text-xs leading-relaxed text-white/80">
               <div className="flex items-center gap-2 font-bold text-amber-300">
                 <Globe className="h-4 w-4 shrink-0" />
-                <span>5. Canada Associate (Global)</span>
+                <span>Canada Associate (Global)</span>
               </div>
               <p className="mt-2 text-white/95">{SITE_CONFIG.regionalOffices?.canadaAssociate}</p>
               <p className="mt-2 text-white/70">
@@ -346,11 +346,11 @@ export function SiteFooter() {
               </p>
             </div>
 
-            {/* 6. Investor Grievance & Compliance */}
+            {/* Investor Grievance & Compliance */}
             <div className="rounded-lg border border-white/15 bg-white/5 p-4 text-xs leading-relaxed text-white/80">
               <div className="flex items-center gap-2 font-bold text-amber-300">
                 <Phone className="h-4 w-4 shrink-0" />
-                <span>6. Investor Grievance Redressal</span>
+                <span>Investor Grievance Redressal</span>
               </div>
               <p className="mt-2 font-semibold text-white/95">
                 {SITE_CONFIG.investorRelations.complianceOfficer}

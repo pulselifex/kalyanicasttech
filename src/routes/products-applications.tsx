@@ -5,6 +5,8 @@ import { ContainerCatalog } from "@/components/site/ContainerCatalog";
 import { WagonCatalog } from "@/components/site/WagonCatalog";
 import { CargoSolutionsGrid } from "@/components/site/CargoSolutionsGrid";
 import { QuickCommercialCapture } from "@/components/site/QuickCommercialCapture";
+import { CargoMatcher } from "@/components/site/CargoMatcher";
+import { RakeCalculator } from "@/components/site/RakeCalculator";
 import { Button } from "@/components/ui/button";
 import {
   Package,
@@ -166,8 +168,10 @@ export function ProductsApplicationsPage() {
         {/* ============================================================ */}
         {/* 6-Sector Cargo & Industry Solutions Grid                     */}
         {/* ============================================================ */}
-        <div className="mt-16">
+        <div id="cargo-solutions" className="mt-16 scroll-mt-28">
           <CargoSolutionsGrid />
+          <CargoMatcher className="mt-12" />
+          <RakeCalculator className="mt-16" />
         </div>
 
         {/* ============================================================ */}
@@ -303,7 +307,7 @@ export function ProductsApplicationsPage() {
 
           <div className="mt-8 grid gap-6 md:grid-cols-2">
             <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-6">
-              <span className="font-mono text-xs font-bold text-[#1b4b96]">SPECIFICATION 01</span>
+              <span className="font-mono text-xs font-bold text-[#1b4b96]">ISO 1161 &amp; DWARF CORNER FITTINGS</span>
               <h3 className="mt-1 font-display text-base font-bold text-[#101820]">
                 Container Corner Fittings (ISO 1161 &amp; Dwarf)
               </h3>
@@ -326,7 +330,7 @@ export function ProductsApplicationsPage() {
             </div>
 
             <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-6">
-              <span className="font-mono text-xs font-bold text-[#1b4b96]">SPECIFICATION 02</span>
+              <span className="font-mono text-xs font-bold text-[#1b4b96]">IS 12117 CLASS A FOUNDRY / RDSO RAILWAY CASTINGS</span>
               <h3 className="mt-1 font-display text-base font-bold text-[#101820]">
                 Railway Rolling-Stock Castings (20 kg to 2,000 kg)
               </h3>
