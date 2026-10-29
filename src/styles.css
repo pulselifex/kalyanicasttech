@@ -168,6 +168,8 @@
 @layer base {
   body {
     font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.65;
     -webkit-font-smoothing: antialiased;
   }
   h1,
@@ -178,8 +180,27 @@
     letter-spacing: 0;
     text-wrap: balance;
   }
-  p {
+  h2 {
+    font-size: clamp(1.85rem, 3vw, 2.5rem);
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  h3 {
+    font-size: max(1.25rem, 20px);
+    font-weight: 700;
+    line-height: 1.35;
+  }
+  p,
+  li {
+    font-size: max(1rem, 16px);
+    line-height: 1.65;
+    max-width: 65ch;
     text-wrap: pretty;
+  }
+  td,
+  th {
+    font-size: max(0.875rem, 14px);
+    line-height: 1.5;
   }
   :focus-visible {
     outline: 2px solid var(--color-ring);
@@ -187,9 +208,20 @@
   }
 }
 
+/* Enforce minimum spec / badge / pill font size */
+@layer base {
+  .badge,
+  [data-slot="badge"],
+  [class*="pill"],
+  [class*="spec-"] {
+    font-size: max(0.875rem, 14px);
+    line-height: 1.5;
+  }
+}
+
 @utility eyebrow {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.8125rem;
   letter-spacing: 0;
   text-transform: uppercase;
 }
@@ -228,7 +260,7 @@
 
 @layer base {
   html {
-    scroll-padding-top: 9rem;
+    scroll-padding-top: 6rem;
     scroll-behavior: smooth;
   }
   @media print {

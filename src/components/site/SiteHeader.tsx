@@ -15,7 +15,6 @@ import { ThemeToggle } from "./ThemeToggle";
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
 
-  // 7 navigation categories per Content Master Section 0
   const contactGroup = {
     label: "Contact",
     to: "/contact",
@@ -40,15 +39,15 @@ export function SiteHeader() {
         }
       }}
     >
-      {/* Top Utility Bar — Content Master §0 */}
-      <div className="hidden border-b border-[#e2e8f0] bg-[#f8fafc] text-[11px] font-mono text-[#44505e] md:block">
+      {/* ── Bar 1: Slim Statutory Strip (desktop only) ── */}
+      <div className="hidden border-b border-[#e2e8f0] bg-[#f8fafc] text-xs font-mono text-[#44505e] md:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-1.5 lg:px-8">
           <div className="flex items-center gap-2">
             <span className="font-semibold text-[#0e2a55]">Kalyani Cast Tech Limited</span>
             <span>&middot;</span>
             <span>CIN: L26990DL2012PLC242760</span>
             <span>&middot;</span>
-            <span className="rounded bg-[#e2e8f0] px-1.5 py-0.2 text-[#1b4b96] font-bold">
+            <span className="rounded bg-[#e2e8f0] px-1.5 py-0.5 text-[#1b4b96] font-bold">
               BSE SME: 544023
             </span>
           </div>
@@ -61,80 +60,34 @@ export function SiteHeader() {
               to="/shivlakha-rail-logistics"
               className="text-[#44505e] hover:text-[#1b4b96]"
             >
-              Shivlakha Site (Kachchh, Gujarat)
-            </SiteLink>
-            <span className="text-gray-300">&middot;</span>
-            <SiteLink to="/investor-relations" className="font-semibold text-[#1b4b96] hover:underline">
-              Investor Relations &rarr;
+              Shivlakha GCT (Kachchh, Gujarat)
             </SiteLink>
           </div>
         </div>
       </div>
 
-      {/* Main Header / Brand Bar */}
-      <div className="mx-auto grid min-h-20 max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-3 px-5 lg:px-8">
-        <SiteLink to="/" className="flex min-w-0 items-center gap-3" onClick={() => setOpen(false)}>
+      {/* ── Bar 2: Main Sticky Navigation ── */}
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-2 lg:px-8">
+        {/* Left: Logo + Brand */}
+        <SiteLink to="/" className="flex shrink-0 items-center gap-3" onClick={() => setOpen(false)}>
           <img
             src="/assets/company/Kalyani Cast Tech Logo.jpeg"
             alt="Kalyani Cast Tech Ltd. logo"
-            className="h-12 w-12 shrink-0 object-contain"
+            className="h-10 w-10 shrink-0 object-contain"
           />
-          <span className="min-w-0 font-display text-sm font-bold leading-tight text-foreground sm:text-lg">
+          <span className="font-display text-base font-bold leading-tight text-foreground sm:text-lg">
             Kalyani Cast Tech
-            <span className="block font-sans text-xs font-medium text-muted-foreground">
-              Limited &middot; BSE SME: 544023
-            </span>
           </span>
         </SiteLink>
 
-        <div className="flex shrink-0 items-center gap-2 sm:gap-4">
-          <SiteSearch />
-          <ThemeToggle />
-          <SiteLink
-            to="/investor-relations"
-            className="hidden items-center gap-1 text-sm font-semibold text-primary lg:inline-flex"
-            onClick={() => setOpen(false)}
-          >
-            Investor Relations <ArrowUpRight className="h-4 w-4" />
-          </SiteLink>
-          <SiteLink
-            to="/contact"
-            className="hidden text-sm font-medium text-foreground lg:block hover:text-primary"
-          >
-            Contact
-          </SiteLink>
-          <Button
-            asChild
-            className="hidden h-10 rounded-md bg-[#1b4b96] px-4 font-semibold text-white shadow-sm hover:bg-[#143a75] sm:inline-flex"
-          >
-            <SiteLink to="/contact#enquiry-form">
-              Business Enquiry <ArrowUpRight className="ml-1 h-4 w-4" />
-            </SiteLink>
-          </Button>
-          <Button
-            type="button"
-            variant="ghost"
-            size="icon"
-            className="shrink-0 rounded-none xl:hidden"
-            aria-label={open ? "Close menu" : "Open menu"}
-            aria-expanded={open}
-            aria-controls="mobile-menu"
-            onClick={() => setOpen(!open)}
-          >
-            {open ? <X /> : <Menu />}
-          </Button>
-        </div>
-      </div>
-
-      {/* Main Navigation (7 items per Section 0) */}
-      <div className="border-t border-border bg-white">
-        <nav aria-label="Main" className="mx-auto hidden max-w-7xl items-center gap-6 px-8 xl:flex">
+        {/* Center: Primary page links (desktop) */}
+        <nav aria-label="Main" className="hidden items-center gap-1 xl:flex">
           {desktopDropdownGroups.map((g) => (
             <DropdownMenu key={g.to}>
               <DropdownMenuTrigger asChild>
                 <Button
                   variant="ghost"
-                  className="h-auto rounded-none px-2 py-3 text-sm font-medium text-foreground hover:text-primary hover:bg-transparent"
+                  className="h-auto rounded-md px-3 py-2 text-sm font-medium text-foreground hover:text-primary hover:bg-transparent"
                 >
                   {g.label}
                   <ChevronDown className="ml-1 h-3.5 w-3.5 text-muted-foreground" />
@@ -148,7 +101,7 @@ export function SiteHeader() {
                   <DropdownMenuItem
                     key={c.to}
                     asChild
-                    className="rounded-md px-3 py-2 text-xs font-medium cursor-pointer"
+                    className="rounded-md px-3 py-2 text-sm font-medium cursor-pointer"
                   >
                     <SiteLink to={c.to}>{c.label}</SiteLink>
                   </DropdownMenuItem>
@@ -158,37 +111,45 @@ export function SiteHeader() {
           ))}
           <SiteLink
             to="/contact"
-            className="px-2 py-3 text-sm font-medium text-foreground hover:text-primary"
+            className="px-3 py-2 text-sm font-medium text-foreground hover:text-primary"
           >
             Contact
           </SiteLink>
         </nav>
 
-        {/* Small screen quick bar */}
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-2.5 sm:hidden border-t border-border bg-slate-50">
-          <SiteLink
-            to="/investor-relations"
-            className="text-xs font-semibold text-primary"
-            onClick={() => setOpen(false)}
+        {/* Right: Utilities + CTA */}
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+          <SiteSearch />
+          <ThemeToggle />
+          <Button
+            asChild
+            className="hidden h-10 rounded-md bg-[#1b4b96] px-5 text-sm font-semibold text-white shadow-sm hover:bg-[#143a75] sm:inline-flex"
           >
-            Investor Relations &rarr;
-          </SiteLink>
-          <SiteLink
-            to="/contact#enquiry-form"
-            className="text-xs font-semibold text-[#1b4b96]"
-            onClick={() => setOpen(false)}
+            <SiteLink to="/contact#enquiry-form">
+              Send Business Enquiry <ArrowUpRight className="ml-1 h-4 w-4" />
+            </SiteLink>
+          </Button>
+          <Button
+            type="button"
+            variant="ghost"
+            size="icon"
+            className="shrink-0 rounded-md xl:hidden"
+            aria-label={open ? "Close menu" : "Open menu"}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            onClick={() => setOpen(!open)}
           >
-            Send Enquiry &rarr;
-          </SiteLink>
+            {open ? <X /> : <Menu />}
+          </Button>
         </div>
       </div>
 
-      {/* Mobile Drawer (375px responsive accordion - 7 categories per Section 0) */}
+      {/* ── Mobile Drawer (accordion — all categories) ── */}
       {open && (
         <nav
           id="mobile-menu"
           aria-label="Mobile"
-          className="max-h-[calc(100dvh-8rem)] overflow-y-auto border-t border-border bg-background px-5 pb-6 xl:hidden"
+          className="max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-border bg-background px-5 pb-6 xl:hidden"
         >
           {allNavCategories.map((g) => (
             <details key={g.to} className="border-b border-border">
@@ -202,7 +163,7 @@ export function SiteHeader() {
                     key={c.to}
                     to={c.to}
                     onClick={() => setOpen(false)}
-                    className="block py-2 text-xs font-medium text-muted-foreground hover:text-primary"
+                    className="block py-2 text-sm font-medium text-muted-foreground hover:text-primary"
                   >
                     {c.label}
                   </SiteLink>
@@ -216,7 +177,7 @@ export function SiteHeader() {
               className="w-full rounded-md bg-[#1b4b96] py-3 text-sm font-semibold text-white hover:bg-[#143a75]"
             >
               <SiteLink to="/contact#enquiry-form" onClick={() => setOpen(false)}>
-                Business Enquiry <ArrowUpRight className="ml-1 h-4 w-4" />
+                Send Business Enquiry <ArrowUpRight className="ml-1 h-4 w-4" />
               </SiteLink>
             </Button>
           </div>

@@ -71,11 +71,10 @@ export function ShivlakhaStatus({ dark }: { dark?: boolean }) {
             <li key={c.name}>
               <SiteLink
                 to={c.to}
-                className={`flex h-full flex-col justify-between gap-4 rounded-lg border p-5 transition-all ${
-                  dark
-                    ? "border-white/15 bg-white/5 hover:border-white/30 hover:bg-white/10"
-                    : "border-[#d9dfe6] bg-white hover:border-[#1b4b96] hover:shadow-sm"
-                }`}
+                className={`flex h-full flex-col justify-between gap-4 rounded-lg border p-5 transition-all ${dark
+                  ? "border-white/15 bg-white/5 hover:border-white/30 hover:bg-white/10"
+                  : "border-[#d9dfe6] bg-white hover:border-[#1b4b96] hover:shadow-sm"
+                  }`}
               >
                 <div className="space-y-2">
                   <span className="font-mono text-[11px] uppercase tracking-wider opacity-60">
