@@ -75,64 +75,46 @@ const applicationCards = [
 /* ------------------------------------------------------------------ */
 const processSteps = [
   {
-    badge: "3D CAD & FEA",
-    title: "CAD & Drawing Review",
-    tag: "Rewari Engineering",
-    caption:
-      "3D structural modelling in AutoCAD and SolidWorks against cargo weight, loading method and rail clearances.",
+    zoneBadge: "Stage 01 · Rewari Engineering",
+    title: "CAD & 3D Structural Modelling",
+    sentence:
+      "3D structural modelling and FEA in AutoCAD and SolidWorks validated against physical cargo weight and rail clearances.",
     src: "/assets/containers/40_spl_steel_drawing_elevation.png",
-    machineInfo: "Rewari Engineering Centre · AutoCAD & SolidWorks 3D Modeling",
-    icon: Ruler,
   },
   {
-    badge: "IS 12117 Class A",
+    zoneBadge: "Stage 02 · Class A Foundry",
     title: "Foundry & Corner Castings",
-    tag: "Lloyd's Register Approved",
-    caption:
-      "Induction melting at 2,000 kg and 1,000 kg, 10 TPH no-bake sand moulding, and Lloyd's Register approved corner castings.",
+    sentence:
+      "Induction melting from 20 kg to 2,000 kg single pours and Lloyd's Register approved ISO 1161 corner castings.",
     src: "/assets/castings/corner-castings-for-containers.png",
-    machineInfo: "Rewari Foundry · 2,000 kg Induction Furnace & No-Bake Line",
-    icon: Factory,
   },
   {
-    badge: "Precision Alignment Jigs",
-    title: "Sub-Assembly Jigs",
-    tag: "Hydraulic Fixtures",
-    caption:
-      "Dedicated fixtures for base underframes, side walls, end walls, roof panels and doors.",
+    zoneBadge: "Stage 03 · Hydraulic Jig Line",
+    title: "Precision Sub-Assembly Jigs",
+    sentence:
+      "Hydraulic sub-assembly fixtures guaranteeing millimetre fit-up tolerances (+0/-5 mm) across container underframes and walls.",
     src: "/assets/manufacturing/Industrial Container Boxing Process.png",
-    machineInfo: "Rewari Shed 2 · Hydraulic Sub-Assembly Jig Line",
-    icon: Wrench,
   },
   {
-    badge: "Certified Automatic Seam & MIG",
+    zoneBadge: "Stage 04 · Certified Welding Line",
     title: "Automated & MIG Welding",
-    tag: "High-Load Structure",
-    caption:
-      "Automatic panel seam welding and certified MIG welding across high-load container frames.",
+    sentence:
+      "Automatic corrugation seam welding and certified MIG stations built for high-load structural container frames.",
     src: "/assets/manufacturing/Steel Fabrication Hall in Action.png",
-    machineInfo: "Rewari Shed 3 · Automatic Corrugation Seam & MIG Stations",
-    icon: ShieldCheck,
   },
   {
-    badge: "High-Build Marine Epoxy Protection",
-    title: "Shot Blasting & Painting",
-    tag: "Covered Paint Hall",
-    caption:
-      "1,000 kg blasting facility and covered paint booth for surface preparation and protective coating.",
+    zoneBadge: "Stage 05 · Surface Finishing Hall",
+    title: "Shot Blasting & Marine Coating",
+    sentence:
+      "1,000 kg shot blasting to SA 2.5 cleanliness with covered booth application of high-build marine epoxy coatings.",
     src: "/assets/manufacturing/Contrs Coming Out from Paint Booth.jpg",
-    machineInfo: "Rewari Shed 4 · 1,000 kg Blasting & Covered Paint Booth",
-    icon: Paintbrush,
   },
   {
-    badge: "ISO 1496 Series-1 Physical Rig",
-    title: "Load, Floor & Water Testing",
-    tag: "Full-Scale Testing Under Load",
-    caption:
-      "Full physical testing on our Rewari in-house ISO 1496 Series-1 physical test rig under load—verifying 96,000 kg 9-high stacking compressive loads, 7,260 kg forklift floor wheel strength, lifting, and multi-nozzle high-pressure water tightness.",
+    zoneBadge: "Stage 06 · ISO 1496 Test Rig",
+    title: "Full-Scale Load & Proof Testing",
+    sentence:
+      "In-house physical test rig verifying 96,000 kg stacking loads, 7,260 kg forklift floor strength, and high-pressure water tightness.",
     src: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
-    machineInfo: "Rewari Testing Yard · In-House ISO 1496 Series-1 Structural Test Rig (Under Load)",
-    icon: Award,
   },
 ];
 
@@ -290,39 +272,33 @@ export function HomePage() {
             </p>
           </div>
 
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {processSteps.map((step) => (
               <div
                 key={step.title}
-                className="group relative flex flex-col overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm"
+                className="group relative flex flex-col overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md"
               >
-                <div className="relative aspect-[16/9] overflow-hidden bg-[#f1f4f8]">
+                {/* 1. 16:9 Image with 1 single top-left badge */}
+                <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#f1f4f8]">
                   <img
                     src={step.src}
                     alt={step.title}
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
                   />
-                  <div className="absolute top-2.5 left-2.5 rounded bg-[#0e2a55]/90 px-2.5 py-0.5 font-mono text-[10px] font-bold tracking-wider text-white backdrop-blur-sm">
-                    {step.badge}
-                  </div>
-                  <div className="absolute bottom-2.5 right-2.5 rounded bg-black/70 px-2 py-0.5 text-[10px] font-medium text-white/90 backdrop-blur-xs">
-                    {step.tag}
+                  <div className="absolute top-3 left-3 rounded-md bg-[#0e2a55]/90 px-3 py-1 font-mono text-xs font-bold text-white backdrop-blur-sm shadow-sm">
+                    {step.zoneBadge}
                   </div>
                 </div>
-                <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-3.5 py-1.5 text-[10px] font-mono font-medium text-white/90">
-                  {step.machineInfo}
-                </div>
-                <div className="p-5 flex-1 flex flex-col justify-between">
-                  <div>
-                    <div className="flex items-center gap-2">
-                      <div className="inline-flex h-7 w-7 items-center justify-center rounded-md bg-[#1b4b96]/10 text-[#1b4b96]">
-                        <step.icon className="h-4 w-4" />
-                      </div>
-                      <h3 className="font-display text-sm font-bold text-[#101820]">{step.title}</h3>
-                    </div>
-                    <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{step.caption}</p>
-                  </div>
+
+                {/* 2 & 3: Content Block */}
+                <div className="p-5 flex-1 flex flex-col justify-start">
+                  <h3 className="font-display text-[20px] font-bold text-[#101820] leading-snug">
+                    {step.title}
+                  </h3>
+                  <p className="mt-2 text-[15px] sm:text-base leading-snug text-[#44505e]">
+                    {step.sentence}
+                  </p>
                 </div>
               </div>
             ))}

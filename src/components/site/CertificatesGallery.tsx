@@ -16,6 +16,9 @@ export interface CertificateItem {
   title: string;
   issuer: string;
   code: string;
+  authority: string;
+  refStandard: string;
+  verifiedScope: string;
   validity: string;
   scope: string;
   notes: string;
@@ -30,6 +33,9 @@ export const VERIFIED_CERTIFICATES: CertificateItem[] = [
     title: "Certificate of Capacity (Report DLH21X014)",
     issuer: "Indian Register of Shipping (IRS)",
     code: "Report No. DLH21X014",
+    authority: "Indian Register of Shipping (IRS)",
+    refStandard: "Report DLH21X014 · ISO 1496:2013 & CSC 1972",
+    verifiedScope: "Annual capacity ≥1,000 ISO freight containers (20ft High Cube 34T).",
     validity: "Assessed & Approved",
     scope: "Annual capacity to manufacture ≥1,000 ISO freight containers (20ft High Cube End Open 34T as per ISO 1496:2013 and CSC 1972).",
     notes: "Official statutory capacity assessment verifying manufacturing facilities, tooling, assembly jigs, and testing rigs at Rewari Works.",
@@ -42,6 +48,9 @@ export const VERIFIED_CERTIFICATES: CertificateItem[] = [
     title: "Competent Manufacturer Certification",
     issuer: "Indian Register of Shipping (IRS)",
     code: "Competency Assessment",
+    authority: "Indian Register of Shipping (IRS)",
+    refStandard: "Competency Assessment · CSC 1972 Convention",
+    verifiedScope: "Competency approval for container fabrication, welding & QA.",
     validity: "Approved Manufacturer",
     scope: "Competency certification for container manufacturing covering structural fabrication, certified welding, surface protection, and quality assurance.",
     notes: "Assessed under IRS Rules and International Convention for Safe Containers (CSC 1972).",
@@ -54,6 +63,9 @@ export const VERIFIED_CERTIFICATES: CertificateItem[] = [
     title: "Foundry Approval for Container Corner Castings",
     issuer: "Lloyd's Register (LR Rules for Materials)",
     code: "LR2489004WA / Chapter 4 Section 9",
+    authority: "Lloyd's Register",
+    refStandard: "LR2489004WA · LR Rules for Materials Ch. 4 Sec. 9",
+    verifiedScope: "Approved manufacture of ISO 1161 container corner castings.",
     validity: "Certified Scope (2024–2027)",
     scope: "Manufacture of container corner castings in accordance with Lloyd's Register Rules for Materials (ISO 1161 & proprietary dwarf container fittings).",
     notes: "Specifically scoped to container corner fittings cast in annealed killed carbon-manganese steel up to 18.00 kg piece weight.",
@@ -66,6 +78,9 @@ export const VERIFIED_CERTIFICATES: CertificateItem[] = [
     title: "IS 12117:1996 Class A Ferrous Foundry",
     issuer: "Bureau of Indian Standards / Industrial Quality Audit",
     code: "IS 12117:1996 Class A Classification",
+    authority: "Bureau of Indian Standards",
+    refStandard: "IS 12117:1996 · Class A Foundry Accreditation",
+    verifiedScope: "Class A classification for cast steel & SG iron (20–2,000 kg).",
     validity: "Class A Accredited",
     scope: "Comprehensive foundry classification for cast steel, SG ductile iron, and graded grey iron castings from 20 kg to 2,000 kg single pours.",
     notes: "Supplying structural railway rolling-stock castings, locomotive adapters, bearing housings, and buffer components to Indian Railways specifications.",
@@ -78,6 +93,9 @@ export const VERIFIED_CERTIFICATES: CertificateItem[] = [
     title: "ISO 9001:2015 Quality Management System",
     issuer: "Accredited QMS Certification Authority",
     code: "ISO 9001:2015 Standard",
+    authority: "Accredited Certification Authority",
+    refStandard: "ISO 9001:2015 · Quality Management System",
+    verifiedScope: "Design, manufacture & testing of freight containers & castings.",
     validity: "Certified QMS",
     scope: "Design, manufacture, testing, and supply of standard & specialised freight containers, railway rolling-stock fabrications, and ferrous castings.",
     notes: "Covers complete quality control lifecycle from raw material spectral analysis to ISO 1496 Series-1 physical load testing.",
@@ -148,17 +166,40 @@ export function CertificatesGallery({
                 </div>
               </div>
 
-              {/* Title & Metadata */}
-              <div className="p-4">
-                <p className="font-mono text-[10px] font-bold uppercase text-[#1b4b96]">
-                  {cert.issuer}
-                </p>
-                <h3 className="mt-1 font-display text-xs font-bold text-[#101820] leading-snug line-clamp-2">
+              {/* Title & 3-Row Scannable Metadata Block */}
+              <div className="p-4 flex flex-col justify-between flex-1">
+                <h3 className="font-display text-[15px] font-bold text-[#101820] leading-snug">
                   {cert.title}
                 </h3>
-                <p className="mt-2 text-[11px] text-[#44505e] leading-relaxed line-clamp-3">
-                  {cert.scope}
-                </p>
+
+                <div className="mt-3 space-y-2.5 border-t border-[#e2e8f0] pt-2.5 text-sm">
+                  <div>
+                    <span className="block font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
+                      Authority
+                    </span>
+                    <span className="text-sm font-semibold text-[#101820] leading-tight block">
+                      {cert.authority}
+                    </span>
+                  </div>
+
+                  <div>
+                    <span className="block font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
+                      Ref / Standard
+                    </span>
+                    <span className="font-mono text-xs font-medium text-[#44505e] leading-tight block">
+                      {cert.refStandard}
+                    </span>
+                  </div>
+
+                  <div>
+                    <span className="block font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
+                      Verified Scope
+                    </span>
+                    <span className="text-sm font-medium text-[#44505e] leading-snug line-clamp-2 block">
+                      {cert.verifiedScope}
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
 
@@ -167,20 +208,20 @@ export function CertificatesGallery({
               <button
                 type="button"
                 onClick={() => setActiveCert(cert)}
-                className="inline-flex items-center gap-1 text-[11px] font-bold text-[#1b4b96] hover:underline"
+                className="inline-flex items-center gap-1.5 text-sm font-bold text-[#1b4b96] hover:underline cursor-pointer"
               >
-                <ZoomIn className="h-3 w-3" /> Inspect
+                <ZoomIn className="h-4 w-4" /> Inspect Scan
               </button>
               {cert.pdfUrl && (
                 <a
                   href={cert.pdfUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 rounded bg-white px-2 py-1 text-[10px] font-semibold text-[#101820] border border-[#d9dfe6] shadow-xs hover:border-[#1b4b96] hover:text-[#1b4b96]"
+                  className="inline-flex items-center gap-1 rounded bg-white px-2.5 py-1 text-xs font-semibold text-[#101820] border border-[#d9dfe6] shadow-xs hover:border-[#1b4b96] hover:text-[#1b4b96]"
                   title="Download / View Document"
                 >
-                  <Download className="h-3 w-3 text-[#1b4b96]" />
-                  <span>Document</span>
+                  <Download className="h-3.5 w-3.5 text-[#1b4b96]" />
+                  <span>PDF Scan</span>
                 </a>
               )}
             </div>
