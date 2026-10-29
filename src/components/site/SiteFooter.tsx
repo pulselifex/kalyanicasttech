@@ -391,11 +391,10 @@ export function SiteFooter() {
       </div>
 
       {/* Mandatory SEBI Safe Harbor & Forward-Looking Statements Disclaimer Bar */}
-      <div className="border-t border-white/10 bg-[#07162c] px-5 py-5 text-[11px] leading-relaxed text-white/70">
+      <div className="border-t border-white/10 bg-[#07162c] px-5 py-3 text-xs leading-relaxed text-white/70">
         <div className="mx-auto max-w-7xl lg:px-8">
           <p>
-            <strong className="text-amber-300">Statutory &amp; Safe Harbor Disclaimer (BSE SME Scrip Code: 544023 &middot; CIN: L26990DL2012PLC242760):</strong>{" "}
-            <em>Container dimensions, weights, and load ratings depend on the current approved engineering data sheet for the specific model and revision. Certain statements on this website regarding phased infrastructure development at Shivlakha—including target readiness timelines for Railway Wagon Manufacturing (Target Q4 FY 2026-27) and the Inland Container Depot (CBIC LoI dated 10 September 2026; Target Operational Date April 2027 / Q1 FY 2027-28, subject to customs notifications and regulatory approvals)—constitute forward-looking statements. Actual operational dates and commercial availability depend on statutory clearances, railway permissions, and commercial agreements. Historical financial data and corporate disclosures should be read solely from the company&apos;s official filings with BSE Limited.</em>
+            <strong className="text-amber-300">Statutory &amp; Safe Harbor Disclaimer (BSE SME Scrip Code: 544023 &middot; CIN: L26990DL2012PLC242760)</strong>
           </p>
         </div>
       </div>
