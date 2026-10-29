@@ -390,15 +390,6 @@ export function SiteFooter() {
         </div>
       </div>
 
-      {/* Mandatory SEBI Safe Harbor & Forward-Looking Statements Disclaimer Bar */}
-      <div className="border-t border-white/10 bg-[#07162c] px-5 py-3 text-xs leading-relaxed text-white/70">
-        <div className="mx-auto max-w-7xl lg:px-8">
-          <p>
-            <strong className="text-amber-300">Statutory &amp; Safe Harbor Disclaimer (BSE SME Scrip Code: 544023 &middot; CIN: L26990DL2012PLC242760)</strong>
-          </p>
-        </div>
-      </div>
-
       {/* Bottom Copyright Bar */}
       <div className="border-t border-white/15 bg-[#0a1f3d]">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 py-6 text-xs text-white/60 sm:flex-row lg:px-8">
