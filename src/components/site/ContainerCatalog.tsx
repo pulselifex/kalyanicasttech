@@ -720,50 +720,50 @@ export function ContainerCatalog() {
                       )}
                     </button>
                   </td>
-                  <td className="py-4 pl-3 pr-3 font-mono font-bold text-[#1b4b96]">
+                  <td className="py-4 pl-3 pr-3 font-mono font-bold text-[#1b4b96] text-sm">
                     {String(model.id).padStart(2, "0")}
                   </td>
                   <td className="py-4 px-3">
-                    <span className="font-display font-bold text-[#101820] group-hover:text-[#1b4b96]">
+                    <span className="font-display font-bold text-base text-[#101820] group-hover:text-[#1b4b96]">
                       {model.name}
                     </span>
-                    <span className="block text-[10px] font-medium text-[#44505e]">
+                    <span className="block text-xs font-medium text-[#44505e]">
                       {model.categoryLabel}
                     </span>
                     {model.id === 4 && (
-                      <span className="mt-0.5 inline-block rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-900">
+                      <span className="mt-0.5 inline-block rounded bg-amber-100 px-2 py-0.5 text-xs font-bold text-amber-900">
                         84 m³ (84 Cu.m) Cotton Bale Capacity
                       </span>
                     )}
                     {model.commercialAdvantage && (
-                      <span className="mt-1 block max-w-xs text-[10px] text-[#556579] line-clamp-2">
+                      <span className="mt-1 block max-w-xs text-xs text-[#556579] line-clamp-2">
                         <strong className="text-[#1b4b96]">Advantage:</strong> {model.commercialAdvantage}
                       </span>
                     )}
                   </td>
-                  <td className="py-4 px-3 font-mono text-[#44505e]">{model.nominalSize}</td>
-                  <td className="py-4 px-3 font-mono text-[11px] text-[#44505e]">
+                  <td className="py-4 px-3 font-mono text-sm text-[#44505e] [font-variant-numeric:tabular-nums]">{model.nominalSize}</td>
+                  <td className="py-4 px-3 font-mono text-sm text-[#44505e] [font-variant-numeric:tabular-nums]">
                     {model.externalDim.replace(/ · /g, " ")}
                   </td>
-                  <td className="py-4 px-3 font-mono text-[11px] text-[#44505e]">
+                  <td className="py-4 px-3 font-mono text-sm text-[#44505e] [font-variant-numeric:tabular-nums]">
                     {model.internalDim.replace(/ · /g, " ")}
                   </td>
-                  <td className="py-4 px-3 font-mono text-[11px] text-[#101820]">
+                  <td className="py-4 px-3 font-mono text-sm text-[#101820] [font-variant-numeric:tabular-nums]">
                     <span className="font-bold">{model.grossWeight.split(" / ")[0]}</span> /{" "}
                     {model.tareWeight.split(" / ")[0]}
-                    <span className="block text-[10px] font-semibold text-[#1b4b96]">
+                    <span className="block text-xs font-semibold text-[#1b4b96]">
                       Payload: {model.maxPayload.split(" (")[0]}
                     </span>
                   </td>
-                  <td className="py-4 px-3 text-[11px] text-[#44505e]">
-                    <span className="block font-semibold text-emerald-700">7,260 kg floor</span>
-                    <span>{model.stackingTestLoad.split(" / ")[0]}</span>
+                  <td className="py-4 px-3 text-sm text-[#44505e] [font-variant-numeric:tabular-nums]">
+                    <span className="block font-semibold text-emerald-700 font-mono">7,260 kg floor</span>
+                    <span className="font-mono">{model.stackingTestLoad.split(" / ")[0]}</span>
                   </td>
                   <td className="py-4 pl-3 pr-6 text-right">
                     <Button
                       size="sm"
                       variant="outline"
-                      className="rounded border-[#d9dfe6] text-[11px] font-semibold text-[#1b4b96] group-hover:border-[#1b4b96] group-hover:bg-[#1b4b96] group-hover:text-white transition-all"
+                      className="rounded border-[#d9dfe6] text-xs font-semibold text-[#1b4b96] group-hover:border-[#1b4b96] group-hover:bg-[#1b4b96] group-hover:text-white transition-all h-9"
                       onClick={(e) => {
                         e.stopPropagation();
                         setSelectedModel(model);
@@ -876,146 +876,197 @@ export function ContainerCatalog() {
               )}
 
               {/* Approved Engineering Spec Table */}
-              <div>
-                <p className="eyebrow text-[#1b4b96] mb-3">
-                  Approved Technical Specifications
-                </p>
-                <div className="rounded-lg border border-[#d9dfe6] overflow-hidden bg-white shadow-sm text-xs">
-                  <div className="divide-y divide-[#d9dfe6]">
-                    <div className="grid grid-cols-3 p-3 bg-slate-50">
-                      <span className="font-bold text-[#101820]">External Dimensions</span>
-                      <span className="col-span-2 font-mono text-[#44505e]">
-                        {selectedModel.externalDim}
-                      </span>
-                    </div>
+              <div className="space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <p className="eyebrow text-[#1b4b96]">
+                    Approved Technical Specifications
+                  </p>
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-300 bg-slate-100 px-2.5 py-1 font-mono text-xs font-semibold text-[#101820]">
+                    Tolerance: +0 / -5 mm (standard)
+                  </span>
+                </div>
 
-                    <div className="grid grid-cols-3 p-3">
-                      <span className="font-bold text-[#101820]">Internal Dimensions</span>
-                      <span className="col-span-2 font-mono text-[#44505e]">
-                        {selectedModel.internalDim}
-                      </span>
-                    </div>
+                <div className="overflow-hidden rounded-lg border border-[#d9dfe6] bg-white shadow-sm">
+                  <div className="max-h-[55vh] overflow-y-auto">
+                    <table className="w-full border-collapse text-left [font-variant-numeric:tabular-nums]">
+                      <thead className="sticky top-0 z-10 bg-[#0e2a55] text-white shadow-xs">
+                        <tr>
+                          <th className="w-2/5 px-4 py-3 font-mono text-xs font-bold uppercase tracking-wider text-white">
+                            Engineering Parameter
+                          </th>
+                          <th className="w-3/5 px-4 py-3 font-mono text-xs font-bold uppercase tracking-wider text-amber-300">
+                            Certified Value (+0/-5 mm)
+                          </th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-[#e2e8f0]">
+                        <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                          <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                            External Dimensions (L × W × H)
+                          </td>
+                          <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-semibold text-[#101820] [font-variant-numeric:tabular-nums] align-top">
+                            {selectedModel.externalDim}
+                          </td>
+                        </tr>
 
-                    {selectedModel.doorOpening && (
-                      <div className="grid grid-cols-3 p-3 bg-slate-50">
-                        <span className="font-bold text-[#101820]">End / Door Opening</span>
-                        <span className="col-span-2 font-mono text-[#44505e]">
-                          {selectedModel.doorOpening}
-                        </span>
-                      </div>
-                    )}
+                        <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                          <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                            Internal Dimensions (L × W × H)
+                          </td>
+                          <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-semibold text-[#101820] [font-variant-numeric:tabular-nums] align-top">
+                            {selectedModel.internalDim}
+                          </td>
+                        </tr>
 
-                    {selectedModel.sideDoorOpening && (
-                      <div className="grid grid-cols-3 p-3">
-                        <span className="font-bold text-[#101820]">Side Door Opening</span>
-                        <span className="col-span-2 font-mono text-[#44505e]">
-                          {selectedModel.sideDoorOpening}
-                        </span>
-                      </div>
-                    )}
+                        {selectedModel.doorOpening && (
+                          <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                            <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                              End / Rear Door Opening
+                            </td>
+                            <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-medium text-[#44505e] [font-variant-numeric:tabular-nums] align-top">
+                              {selectedModel.doorOpening}
+                            </td>
+                          </tr>
+                        )}
 
-                    {selectedModel.topHatchOpening && (
-                      <div className="grid grid-cols-3 p-3 bg-slate-50">
-                        <span className="font-bold text-[#101820]">Top Hatch / Discharge</span>
-                        <span className="col-span-2 font-mono text-[#44505e]">
-                          {selectedModel.topHatchOpening}
-                        </span>
-                      </div>
-                    )}
+                        {selectedModel.sideDoorOpening && (
+                          <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                            <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                              Side Door Opening
+                            </td>
+                            <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-medium text-[#44505e] [font-variant-numeric:tabular-nums] align-top">
+                              {selectedModel.sideDoorOpening}
+                            </td>
+                          </tr>
+                        )}
 
-                    <div className="grid grid-cols-3 p-3 bg-slate-50">
-                      <span className="font-bold text-[#101820]">Max. Gross Weight</span>
-                      <span className="col-span-2 font-mono font-bold text-[#101820]">
-                        {selectedModel.grossWeight}
-                      </span>
-                    </div>
+                        {selectedModel.topHatchOpening && (
+                          <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                            <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                              Top Hatch / Discharge Opening
+                            </td>
+                            <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-medium text-[#44505e] [font-variant-numeric:tabular-nums] align-top">
+                              {selectedModel.topHatchOpening}
+                            </td>
+                          </tr>
+                        )}
 
-                    <div className="grid grid-cols-3 p-3">
-                      <span className="font-bold text-[#101820]">Tare Weight</span>
-                      <span className="col-span-2 font-mono text-[#44505e]">
-                        {selectedModel.tareWeight}
-                      </span>
-                    </div>
+                        <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                          <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                            Max. Gross Weight (M.G.W.)
+                          </td>
+                          <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-bold text-[#101820] [font-variant-numeric:tabular-nums] align-top">
+                            {selectedModel.grossWeight}
+                          </td>
+                        </tr>
 
-                    <div className="grid grid-cols-3 p-3 bg-slate-50">
-                      <span className="font-bold text-[#101820]">Max. Payload</span>
-                      <span className="col-span-2 font-mono font-bold text-[#1b4b96]">
-                        {selectedModel.maxPayload}
-                      </span>
-                    </div>
+                        <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                          <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                            Tare Weight
+                          </td>
+                          <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-medium text-[#44505e] [font-variant-numeric:tabular-nums] align-top">
+                            {selectedModel.tareWeight}
+                          </td>
+                        </tr>
 
-                    <div className="grid grid-cols-3 p-3">
-                      <span className="font-bold text-[#101820]">Cubic Capacity</span>
-                      <span className="col-span-2 font-mono font-bold text-[#101820]">
-                        {selectedModel.cubicCapacity}
-                      </span>
-                    </div>
+                        <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                          <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                            Max. Payload
+                          </td>
+                          <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-bold text-[#1b4b96] [font-variant-numeric:tabular-nums] align-top">
+                            {selectedModel.maxPayload}
+                          </td>
+                        </tr>
 
-                    <div className="grid grid-cols-3 p-3 bg-slate-50">
-                      <span className="font-bold text-[#101820]">Floor Strength</span>
-                      <span className="col-span-2 font-mono font-bold text-emerald-700">
-                        {selectedModel.floorStrength}
-                      </span>
-                    </div>
+                        <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                          <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                            Cubic Capacity
+                          </td>
+                          <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-bold text-[#101820] [font-variant-numeric:tabular-nums] align-top">
+                            {selectedModel.cubicCapacity}
+                          </td>
+                        </tr>
 
-                    <div className="grid grid-cols-3 p-3">
-                      <span className="font-bold text-[#101820]">Stacking Test Load</span>
-                      <span className="col-span-2 font-mono text-[#44505e]">
-                        {selectedModel.stackingTestLoad}
-                      </span>
-                    </div>
+                        <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                          <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                            Floor Strength
+                          </td>
+                          <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-bold text-emerald-700 [font-variant-numeric:tabular-nums] align-top">
+                            {selectedModel.floorStrength}
+                          </td>
+                        </tr>
 
-                    {selectedModel.handlingRating && (
-                      <div className="grid grid-cols-3 p-3 bg-amber-50">
-                        <span className="font-bold text-amber-900">Handling Rating</span>
-                        <span className="col-span-2 font-mono font-bold text-amber-900">
-                          {selectedModel.handlingRating}
-                        </span>
-                      </div>
-                    )}
+                        <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                          <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                            Stacking Test Load
+                          </td>
+                          <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-medium text-[#44505e] [font-variant-numeric:tabular-nums] align-top">
+                            {selectedModel.stackingTestLoad}
+                          </td>
+                        </tr>
 
-                    {selectedModel.handlingMethod && (
-                      <div className="grid grid-cols-3 p-3">
-                        <span className="font-bold text-[#101820]">Handling Method</span>
-                        <span className="col-span-2 font-mono text-[#44505e]">
-                          {selectedModel.handlingMethod}
-                        </span>
-                      </div>
-                    )}
+                        {selectedModel.handlingRating && (
+                          <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors bg-amber-50/60">
+                            <td className="px-4 py-3 text-sm font-bold text-amber-900 align-top">
+                              Handling Rating
+                            </td>
+                            <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-bold text-amber-900 [font-variant-numeric:tabular-nums] align-top">
+                              {selectedModel.handlingRating}
+                            </td>
+                          </tr>
+                        )}
 
-                    {selectedModel.unitVehicleCapacity && (
-                      <div className="grid grid-cols-3 p-3 bg-slate-50">
-                        <span className="font-bold text-[#101820]">Vehicle Capacity</span>
-                        <span className="col-span-2 font-mono text-[#44505e]">
-                          {selectedModel.unitVehicleCapacity}
-                        </span>
-                      </div>
-                    )}
+                        {selectedModel.handlingMethod && (
+                          <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                            <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                              Handling Method
+                            </td>
+                            <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-medium text-[#44505e] [font-variant-numeric:tabular-nums] align-top">
+                              {selectedModel.handlingMethod}
+                            </td>
+                          </tr>
+                        )}
 
-                    {selectedModel.railWagonLoading && (
-                      <div className="grid grid-cols-3 p-3">
-                        <span className="font-bold text-[#101820]">Rail Wagon Loading</span>
-                        <span className="col-span-2 font-mono text-[#44505e]">
-                          {selectedModel.railWagonLoading}
-                        </span>
-                      </div>
-                    )}
+                        {selectedModel.unitVehicleCapacity && (
+                          <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                            <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                              Vehicle Capacity
+                            </td>
+                            <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-medium text-[#44505e] [font-variant-numeric:tabular-nums] align-top">
+                              {selectedModel.unitVehicleCapacity}
+                            </td>
+                          </tr>
+                        )}
 
-                    {selectedModel.parcelCargoPerRake && (
-                      <div className="grid grid-cols-3 p-3 bg-slate-50">
-                        <span className="font-bold text-[#101820]">Rake Logistics</span>
-                        <span className="col-span-2 font-mono text-[#44505e]">
-                          {selectedModel.parcelCargoPerRake} &middot;{" "}
-                          {selectedModel.twoWheelerPerRake}
-                        </span>
-                      </div>
-                    )}
+                        {selectedModel.railWagonLoading && (
+                          <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                            <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                              Rail Wagon Loading
+                            </td>
+                            <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-medium text-[#44505e] [font-variant-numeric:tabular-nums] align-top">
+                              {selectedModel.railWagonLoading}
+                            </td>
+                          </tr>
+                        )}
+
+                        {selectedModel.parcelCargoPerRake && (
+                          <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                            <td className="px-4 py-3 text-sm font-bold text-[#101820] align-top">
+                              Rake Logistics
+                            </td>
+                            <td className="px-4 py-3 font-mono text-sm sm:text-[15px] font-medium text-[#44505e] [font-variant-numeric:tabular-nums] align-top">
+                              {selectedModel.parcelCargoPerRake} &middot; {selectedModel.twoWheelerPerRake}
+                            </td>
+                          </tr>
+                        )}
+                      </tbody>
+                    </table>
                   </div>
                 </div>
 
                 {selectedModel.tolerancesNote && (
-                  <p className="mt-3 text-xs text-[#44505e] italic">
-                    Note: {selectedModel.tolerancesNote}
+                  <p className="mt-2 text-xs text-[#44505e] italic font-mono">
+                    Tolerance Note: {selectedModel.tolerancesNote}
                   </p>
                 )}
 
@@ -1164,29 +1215,29 @@ export function ContainerCatalog() {
             </div>
 
             {/* Modal Content Table */}
-            <div className="overflow-x-auto p-6 text-xs">
-              <table className="w-full border-collapse text-left">
-                <thead>
-                  <tr className="border-b border-[#d9dfe6]">
-                    <th className="py-3 px-4 font-mono font-bold text-[#1b4b96] uppercase bg-slate-50 w-48">
+            <div className="overflow-x-auto p-6 max-h-[78vh] overflow-y-auto">
+              <table className="w-full border-collapse text-left [font-variant-numeric:tabular-nums]">
+                <thead className="sticky top-0 z-20 shadow-xs">
+                  <tr className="border-b border-[#0e2a55] bg-[#0e2a55] text-white">
+                    <th className="py-3 px-4 font-mono font-bold text-amber-300 uppercase w-48 text-xs">
                       Specification
                     </th>
                     {comparedModels.map((m) => (
                       <th
                         key={m.id}
-                        className="py-3 px-4 font-display font-bold text-[#101820] text-sm bg-slate-50 border-l border-[#d9dfe6]"
+                        className="py-3 px-4 font-display font-bold text-white text-sm border-l border-white/20 bg-[#0e2a55]"
                       >
                         <div className="flex items-center justify-between">
-                          <span>{m.name}</span>
+                          <span className="text-white font-bold">{m.name}</span>
                           <button
                             type="button"
                             onClick={() => toggleCompare(m.id)}
-                            className="text-xs text-rose-600 hover:underline font-mono"
+                            className="text-xs text-rose-300 hover:text-white hover:underline font-mono"
                           >
                             Remove
                           </button>
                         </div>
-                        <span className="block font-mono text-[10px] font-medium text-[#44505e] mt-0.5">
+                        <span className="block font-mono text-xs font-normal text-white/80 mt-0.5">
                           {m.categoryLabel} &middot; {m.nominalSize}
                         </span>
                       </th>
@@ -1195,8 +1246,8 @@ export function ContainerCatalog() {
                 </thead>
                 <tbody className="divide-y divide-[#d9dfe6]">
                   {/* Photo row */}
-                  <tr>
-                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                  <tr className="bg-slate-50">
+                    <td className="py-3 px-4 font-semibold text-[#101820] text-sm">
                       Visual Photograph
                     </td>
                     {comparedModels.map((m) => {
@@ -1211,7 +1262,7 @@ export function ContainerCatalog() {
                                 className="h-full w-full object-cover"
                               />
                             ) : (
-                              <div className="flex h-full items-center justify-center text-slate-400 font-mono text-[10px]">
+                              <div className="flex h-full items-center justify-center text-slate-400 font-mono text-xs">
                                 Photo
                               </div>
                             )}
@@ -1222,128 +1273,128 @@ export function ContainerCatalog() {
                   </tr>
 
                   {/* External Dimensions */}
-                  <tr>
-                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
-                      External L × W × H
+                  <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                    <td className="py-3 px-4 font-semibold text-[#101820] text-sm">
+                      External L × W × H (+0/-5)
                     </td>
                     {comparedModels.map((m) => (
-                      <td key={m.id} className="py-3 px-4 font-mono text-[#44505e] border-l border-[#d9dfe6]">
+                      <td key={m.id} className="py-3 px-4 font-mono text-sm sm:text-[15px] font-medium text-[#101820] [font-variant-numeric:tabular-nums] border-l border-[#d9dfe6]">
                         {m.externalDim}
                       </td>
                     ))}
                   </tr>
 
                   {/* Internal Dimensions */}
-                  <tr>
-                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
-                      Internal L × W × H
+                  <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                    <td className="py-3 px-4 font-semibold text-[#101820] text-sm">
+                      Internal L × W × H (+0/-5)
                     </td>
                     {comparedModels.map((m) => (
-                      <td key={m.id} className="py-3 px-4 font-mono text-[#44505e] border-l border-[#d9dfe6]">
+                      <td key={m.id} className="py-3 px-4 font-mono text-sm sm:text-[15px] font-medium text-[#101820] [font-variant-numeric:tabular-nums] border-l border-[#d9dfe6]">
                         {m.internalDim}
                       </td>
                     ))}
                   </tr>
 
                   {/* Gross Weight */}
-                  <tr>
-                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                  <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                    <td className="py-3 px-4 font-semibold text-[#101820] text-sm">
                       Max Gross Weight (M.G.W.)
                     </td>
                     {comparedModels.map((m) => (
-                      <td key={m.id} className="py-3 px-4 font-mono font-bold text-[#101820] border-l border-[#d9dfe6]">
+                      <td key={m.id} className="py-3 px-4 font-mono text-sm sm:text-[15px] font-bold text-[#101820] [font-variant-numeric:tabular-nums] border-l border-[#d9dfe6]">
                         {m.grossWeight}
                       </td>
                     ))}
                   </tr>
 
                   {/* Tare Weight */}
-                  <tr>
-                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                  <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                    <td className="py-3 px-4 font-semibold text-[#101820] text-sm">
                       Tare Weight
                     </td>
                     {comparedModels.map((m) => (
-                      <td key={m.id} className="py-3 px-4 font-mono text-[#44505e] border-l border-[#d9dfe6]">
+                      <td key={m.id} className="py-3 px-4 font-mono text-sm sm:text-[15px] font-medium text-[#44505e] [font-variant-numeric:tabular-nums] border-l border-[#d9dfe6]">
                         {m.tareWeight}
                       </td>
                     ))}
                   </tr>
 
                   {/* Max Payload */}
-                  <tr>
-                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                  <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                    <td className="py-3 px-4 font-semibold text-[#101820] text-sm">
                       Max Payload Capacity
                     </td>
                     {comparedModels.map((m) => (
-                      <td key={m.id} className="py-3 px-4 font-mono font-bold text-emerald-700 border-l border-[#d9dfe6]">
+                      <td key={m.id} className="py-3 px-4 font-mono text-sm sm:text-[15px] font-bold text-emerald-700 [font-variant-numeric:tabular-nums] border-l border-[#d9dfe6]">
                         {m.maxPayload}
                       </td>
                     ))}
                   </tr>
 
                   {/* Cubic Capacity */}
-                  <tr>
-                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                  <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                    <td className="py-3 px-4 font-semibold text-[#101820] text-sm">
                       Cubic Volume
                     </td>
                     {comparedModels.map((m) => (
-                      <td key={m.id} className="py-3 px-4 font-mono font-bold text-amber-700 border-l border-[#d9dfe6]">
+                      <td key={m.id} className="py-3 px-4 font-mono text-sm sm:text-[15px] font-bold text-amber-700 [font-variant-numeric:tabular-nums] border-l border-[#d9dfe6]">
                         {m.cubicCapacity}
                       </td>
                     ))}
                   </tr>
 
                   {/* Floor Strength */}
-                  <tr>
-                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                  <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                    <td className="py-3 px-4 font-semibold text-[#101820] text-sm">
                       Floor Strength
                     </td>
                     {comparedModels.map((m) => (
-                      <td key={m.id} className="py-3 px-4 font-semibold text-[#101820] border-l border-[#d9dfe6]">
+                      <td key={m.id} className="py-3 px-4 font-mono text-sm sm:text-[15px] font-semibold text-[#101820] [font-variant-numeric:tabular-nums] border-l border-[#d9dfe6]">
                         {m.floorStrength}
                       </td>
                     ))}
                   </tr>
 
                   {/* Stacking Load */}
-                  <tr>
-                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                  <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                    <td className="py-3 px-4 font-semibold text-[#101820] text-sm">
                       Stacking Test Load
                     </td>
                     {comparedModels.map((m) => (
-                      <td key={m.id} className="py-3 px-4 text-[#44505e] border-l border-[#d9dfe6]">
+                      <td key={m.id} className="py-3 px-4 font-mono text-sm sm:text-[15px] text-[#44505e] [font-variant-numeric:tabular-nums] border-l border-[#d9dfe6]">
                         {m.stackingTestLoad}
                       </td>
                     ))}
                   </tr>
 
                   {/* Standard Ref */}
-                  <tr>
-                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                  <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                    <td className="py-3 px-4 font-semibold text-[#101820] text-sm">
                       Engineering Standard
                     </td>
                     {comparedModels.map((m) => (
-                      <td key={m.id} className="py-3 px-4 font-mono text-[10px] text-[#1b4b96] border-l border-[#d9dfe6]">
+                      <td key={m.id} className="py-3 px-4 font-mono text-xs text-[#1b4b96] border-l border-[#d9dfe6]">
                         {m.standardRef}
                       </td>
                     ))}
                   </tr>
 
                   {/* Commercial Advantage */}
-                  <tr>
-                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                  <tr className="odd:bg-white even:bg-slate-50 hover:bg-blue-50/50 transition-colors">
+                    <td className="py-3 px-4 font-semibold text-[#101820] text-sm">
                       Commercial Advantage
                     </td>
                     {comparedModels.map((m) => (
-                      <td key={m.id} className="py-3 px-4 text-[11px] text-[#44505e] leading-relaxed border-l border-[#d9dfe6]">
+                      <td key={m.id} className="py-3 px-4 text-xs text-[#44505e] leading-relaxed border-l border-[#d9dfe6]">
                         {m.commercialAdvantage}
                       </td>
                     ))}
                   </tr>
 
                   {/* Action */}
-                  <tr>
-                    <td className="py-3 px-4 font-semibold text-[#101820] bg-slate-50">
+                  <tr className="bg-slate-50">
+                    <td className="py-3 px-4 font-semibold text-[#101820] text-sm">
                       Actions
                     </td>
                     {comparedModels.map((m) => (
@@ -1355,7 +1406,7 @@ export function ContainerCatalog() {
                               setIsCompareOpen(false);
                               setSelectedModel(m);
                             }}
-                            className="h-8 rounded bg-[#1b4b96] text-white hover:bg-[#143a75] text-[11px] font-bold"
+                            className="h-9 rounded bg-[#1b4b96] text-white hover:bg-[#143a75] text-xs font-bold"
                           >
                             Open Spec Drawer
                           </Button>
@@ -1363,7 +1414,7 @@ export function ContainerCatalog() {
                             size="sm"
                             variant="outline"
                             asChild
-                            className="h-8 rounded border-[#d9dfe6] text-[11px] font-semibold text-[#101820]"
+                            className="h-9 rounded border-[#d9dfe6] text-xs font-semibold text-[#101820]"
                           >
                             <SiteLink
                               to={`/contact?product=${encodeURIComponent(m.name)}#enquiry-form`}
