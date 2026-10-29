@@ -9,17 +9,7 @@
 /innovations/online-casino-hu/  /410.html  410!
 /innovations/online-casino-pl/  /410.html  410!
 
-# 2. Canonical Trailing Slash Normalization & Core Redirects (HTTP 301 Moved Permanently)
-/about-us/                                                             /about-us 301!
-/leadership/                                                           /leadership 301!
-/facilities/                                                           /facilities 301!
-/products-applications/                                                /products-applications 301!
-/engineering-quality/                                                  /engineering-quality 301!
-/investor-relations/                                                   /investor-relations 301!
-/contact/                                                              /contact 301!
-/manufacturing/                                                        /manufacturing 301!
-/resources/                                                            /resources 301!
-/shivlakha-rail-logistics/                                             /shivlakha-rail-logistics 301!
+# 2. Canonical Trailing Slashes are automatically normalized by Netlify Pretty URLs
 
 # 3. Legacy Slug Redirects to 11 Canonical Routes (HTTP 301)
 /company                                                               /about-us 301!
