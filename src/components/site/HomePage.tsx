@@ -137,28 +137,24 @@ const processSteps = [
 ];
 
 /* ------------------------------------------------------------------ */
-/* 4-Point Fact Strip — Content Master §1                              */
+/* Single Authoritative 4-Column KPI Ribbon                          */
 /* ------------------------------------------------------------------ */
-const factStrip = [
+const kpiRibbon = [
   {
-    value: "Since 2012",
-    label: "Foundry & Container Manufacturing",
-    sub: "Incorporated September 2012 (CIN: L26990DL2012PLC242760)",
+    kpi: "Since 2012",
+    label: "BSE SME Listed (544023) · Class A Foundry & Container Works",
   },
   {
-    value: "BSE SME: 544023",
-    label: "Listed Public Company",
-    sub: "Regular stock-exchange disclosures and statutory governance",
+    kpi: "16 Models",
+    label: "ISO, Dwarf, Coiltainer, CUBOID & 304-SS Salt Containers",
   },
   {
-    value: "16 Configurations",
-    label: "Standard & Special Containers",
-    sub: "20′, 40′ and 42′ dry, dwarf, open-top coil, tank, hopper and parcel designs",
+    kpi: "720m × 30m",
+    label: "Operational BG Rail Siding & Gati Shakti Terminal (Shivlakha)",
   },
   {
-    value: "2 Operating Sites",
-    label: "Rewari & Shivlakha",
-    sub: "Established plant in Haryana plus container fabrication and GCT in Kachchh",
+    kpi: "IRS & Lloyd's",
+    label: "Certified Manufacturing + RDSO Stage-I Wagon Approval",
   },
 ];
 
@@ -179,20 +175,19 @@ export function HomePage() {
       <HomeIntegratedHero />
 
       {/* ============================================================ */}
-      {/* 4-POINT FACT STRIP — Content Master §1                       */}
+      {/* AUTHORITATIVE 4-COLUMN KPI RIBBON                           */}
       {/* ============================================================ */}
-      <section className="bg-white border-b border-[#d9dfe6]">
+      <section className="bg-white border-b border-[#d9dfe6] shadow-sm">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
-          <div className="grid grid-cols-2 divide-x divide-[#d9dfe6] sm:grid-cols-4">
-            {factStrip.map((s) => (
-              <div key={s.value} className="flex flex-col gap-0.5 px-5 py-7">
-                <span className="font-display text-2xl font-extrabold text-[#0e2a55] sm:text-3xl">
-                  {s.value}
+          <div className="grid grid-cols-1 divide-y divide-[#d9dfe6] sm:grid-cols-2 sm:divide-y-0 sm:divide-x lg:grid-cols-4">
+            {kpiRibbon.map((item) => (
+              <div key={item.kpi} className="flex flex-col justify-center px-6 py-7">
+                <span className="font-display text-[28px] sm:text-[32px] font-extrabold text-[#0e2a55] tracking-tight leading-none">
+                  {item.kpi}
                 </span>
-                <span className="text-xs font-bold uppercase tracking-wide text-[#1b4b96]">
-                  {s.label}
+                <span className="mt-2 text-sm font-medium text-[#44505e] leading-snug">
+                  {item.label}
                 </span>
-                <span className="text-xs text-[#44505e]">{s.sub}</span>
               </div>
             ))}
           </div>

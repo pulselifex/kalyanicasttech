@@ -281,10 +281,15 @@ export function CargoMatcher({ className = "" }: { className?: string }) {
 
       {/* Step 1: Select Commodity */}
       <div className="mt-8">
-        <label className="block font-mono text-xs font-bold uppercase tracking-wider text-amber-300 mb-3">
-          Step 1: Select Physical Commodity
-        </label>
-        <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+        <div className="flex items-center justify-between mb-3">
+          <label className="block font-mono text-xs font-bold uppercase tracking-wider text-amber-300">
+            Step 1: Select Physical Freight Commodity
+          </label>
+          <span className="text-xs text-white/60 font-mono hidden sm:inline">
+            Click commodity card to view tailored hardware &amp; specs
+          </span>
+        </div>
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {COMMODITIES.map((c) => {
             const isSelected = c.id === selectedCommodityId;
             return (
@@ -293,20 +298,39 @@ export function CargoMatcher({ className = "" }: { className?: string }) {
                 type="button"
                 data-testid={`commodity-btn-${c.id}`}
                 onClick={() => handleCommoditySelect(c)}
-                className={`flex items-center gap-2 rounded-lg p-3 text-left transition-all border ${
+                className={`group relative flex min-h-[88px] items-center gap-3.5 rounded-xl p-3.5 text-left transition-all cursor-pointer ${
                   isSelected
-                    ? "bg-[#1b4b96] border-emerald-400 text-white shadow-md ring-2 ring-emerald-400/50"
-                    : "bg-white/5 border-white/10 text-white/80 hover:bg-white/10 hover:text-white"
+                    ? "bg-[#1b4b96] border-2 border-emerald-400 text-white shadow-xl ring-2 ring-emerald-400/40"
+                    : "bg-white/5 border border-white/20 text-white/85 hover:bg-white/10 hover:border-white/40 hover:text-white"
                 }`}
               >
                 <div
-                  className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-md ${
-                    isSelected ? "bg-emerald-500 text-white" : "bg-white/10 text-white/70"
+                  className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-lg transition-colors ${
+                    isSelected
+                      ? "bg-emerald-500 text-white shadow-md"
+                      : "bg-white/10 text-white/70 group-hover:bg-white/20 group-hover:text-white"
                   }`}
                 >
-                  <Boxes className="h-4 w-4" />
+                  <Boxes className="h-5 w-5" />
                 </div>
-                <span className="text-xs font-semibold leading-tight">{c.name}</span>
+                <div className="min-w-0 flex-1">
+                  <span className="block text-[15px] font-bold leading-snug text-white">
+                    {c.name}
+                  </span>
+                  <span
+                    className={`mt-1 block font-mono text-xs font-medium truncate ${
+                      isSelected ? "text-emerald-300" : "text-white/60"
+                    }`}
+                  >
+                    {c.matchedCategory}
+                  </span>
+                </div>
+                {isSelected && (
+                  <span className="absolute top-2.5 right-2.5 flex h-2.5 w-2.5">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+                  </span>
+                )}
               </button>
             );
           })}
@@ -314,11 +338,11 @@ export function CargoMatcher({ className = "" }: { className?: string }) {
       </div>
 
       {/* Step 2: Select Operating / Route Mode */}
-      <div className="mt-6">
+      <div className="mt-8">
         <label className="block font-mono text-xs font-bold uppercase tracking-wider text-amber-300 mb-3">
-          Step 2: Select Operating / Route Clearance Mode
+          Step 2: Select Operating Corridor &amp; Handling Mode
         </label>
-        <div className="flex flex-wrap gap-2">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {OPERATING_MODES.map((mode) => {
             const isSelected = mode === selectedMode;
             return (
@@ -327,13 +351,29 @@ export function CargoMatcher({ className = "" }: { className?: string }) {
                 type="button"
                 data-testid={`mode-btn-${mode.replace(/\s+/g, "-").toLowerCase()}`}
                 onClick={() => setSelectedMode(mode)}
-                className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-all border ${
+                className={`group relative flex min-h-[88px] flex-col justify-between rounded-xl p-3.5 text-left transition-all cursor-pointer ${
                   isSelected
-                    ? "bg-emerald-500 border-emerald-300 text-white shadow-sm"
-                    : "bg-white/5 border-white/15 text-white/75 hover:bg-white/15 hover:text-white"
+                    ? "bg-[#143a75] border-2 border-emerald-400 text-white shadow-xl ring-2 ring-emerald-400/40"
+                    : "bg-white/5 border border-white/20 text-white/85 hover:bg-white/10 hover:border-white/40 hover:text-white"
                 }`}
               >
-                {mode}
+                <div className="flex items-center justify-between w-full">
+                  <div
+                    className={`flex h-8 w-8 items-center justify-center rounded-md ${
+                      isSelected ? "bg-emerald-500 text-white" : "bg-white/10 text-white/60"
+                    }`}
+                  >
+                    <Train className="h-4 w-4" />
+                  </div>
+                  {isSelected && (
+                    <span className="rounded bg-emerald-500/25 border border-emerald-400/60 px-2 py-0.5 font-mono text-[11px] font-bold text-emerald-300">
+                      Selected
+                    </span>
+                  )}
+                </div>
+                <span className="mt-2 text-[15px] font-bold leading-snug text-white">
+                  {mode}
+                </span>
               </button>
             );
           })}
@@ -390,54 +430,54 @@ export function CargoMatcher({ className = "" }: { className?: string }) {
               </div>
 
               {/* 4-Cell Engineering Specification Grid */}
-              <div className="mt-4 grid grid-cols-2 gap-3 text-xs">
-                <div className="rounded bg-white/10 p-2.5 border border-white/10">
-                  <span className="block font-mono text-[10px] text-white/60 uppercase">
+              <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                <div className="rounded-lg bg-white/10 p-3 border border-white/10">
+                  <span className="block font-mono text-xs text-white/70 uppercase">
                     External Dimensions
                   </span>
-                  <span className="font-mono font-bold text-white text-[11px]">
+                  <span className="mt-0.5 block font-mono font-bold text-white text-sm">
                     {matched.externalDim}
                   </span>
                 </div>
 
-                <div className="rounded bg-white/10 p-2.5 border border-white/10">
-                  <span className="block font-mono text-[10px] text-white/60 uppercase">
+                <div className="rounded-lg bg-white/10 p-3 border border-white/10">
+                  <span className="block font-mono text-xs text-white/70 uppercase">
                     Internal Dimensions
                   </span>
-                  <span className="font-mono font-bold text-white text-[11px]">
+                  <span className="mt-0.5 block font-mono font-bold text-white text-sm">
                     {matched.internalDim}
                   </span>
                 </div>
 
-                <div className="rounded bg-white/10 p-2.5 border border-white/10">
-                  <span className="block font-mono text-[10px] text-white/60 uppercase">
+                <div className="rounded-lg bg-white/10 p-3 border border-white/10">
+                  <span className="block font-mono text-xs text-white/70 uppercase">
                     Maximum Payload
                   </span>
-                  <span className="font-mono font-bold text-emerald-400 text-[11px]">
+                  <span className="mt-0.5 block font-mono font-bold text-emerald-400 text-sm">
                     {matched.maxPayload}
                   </span>
                 </div>
 
-                <div className="rounded bg-white/10 p-2.5 border border-white/10">
-                  <span className="block font-mono text-[10px] text-white/60 uppercase">
+                <div className="rounded-lg bg-white/10 p-3 border border-white/10">
+                  <span className="block font-mono text-xs text-white/70 uppercase">
                     Cubic Capacity
                   </span>
-                  <span className="font-mono font-bold text-amber-300 text-[11px]">
+                  <span className="mt-0.5 block font-mono font-bold text-amber-300 text-sm">
                     {matched.cubicCapacity}
                   </span>
                 </div>
               </div>
 
               {/* Operating Features */}
-              <div className="mt-4">
-                <span className="font-mono text-[11px] font-bold uppercase text-white/70 block mb-1.5">
+              <div className="mt-5">
+                <span className="font-mono text-xs font-bold uppercase tracking-wide text-white/80 block mb-2">
                   Structural &amp; Operational Features:
                 </span>
-                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs text-white/80">
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-white/90">
                   {matched.operatingFeatures.map((feat, idx) => (
-                    <li key={idx} className="flex items-start gap-1.5">
-                      <CheckCircle2 className="h-3.5 w-3.5 text-emerald-400 shrink-0 mt-0.5" />
-                      <span className="text-[11px]">{feat}</span>
+                    <li key={idx} className="flex items-start gap-2">
+                      <CheckCircle2 className="h-4 w-4 text-emerald-400 shrink-0 mt-0.5" />
+                      <span className="text-sm leading-snug">{feat}</span>
                     </li>
                   ))}
                 </ul>
@@ -448,7 +488,7 @@ export function CargoMatcher({ className = "" }: { className?: string }) {
             <div className="mt-6 flex flex-wrap items-center gap-3 pt-4 border-t border-white/15">
               <Button
                 asChild
-                className="h-10 rounded-md bg-[#1b4b96] px-5 text-xs font-bold text-white hover:bg-[#143a75]"
+                className="h-11 rounded-lg bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75] shadow-md transition-all hover:shadow-lg"
               >
                 <SiteLink
                   to={`/contact?subject=${encodeURIComponent(
@@ -461,7 +501,7 @@ export function CargoMatcher({ className = "" }: { className?: string }) {
               <Button
                 asChild
                 variant="outline"
-                className="h-10 rounded-md border-white/30 bg-white/10 px-4 text-xs font-semibold text-white hover:bg-white hover:text-[#0e2a55]"
+                className="h-11 rounded-lg border-white/30 bg-white/10 px-5 text-sm font-semibold text-white hover:bg-white hover:text-[#0e2a55] transition-all"
               >
                 <a href="#catalogue">
                   Inspect in Full Catalogue
