@@ -199,6 +199,12 @@ export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
     caption: "Model 16 · CUBOID 12.5 m³ Modular Parcel Box for BLC Rail Wagons (10 motorbikes / 4 three-wheelers)",
     aspect: "3/2",
   },
+  17: {
+    src: "/assets/containers/Salt  n multipurpose Containers.png",
+    alt: "20 Feet 304-Grade Stainless Steel Salt Container",
+    caption: "Model 17 · 20ft 304-Grade Stainless Steel Salt Container (2.6 MT Tare · Jindal Stainless / Bhimasar Trialed)",
+    aspect: "3/2",
+  },
 };
 
 /**

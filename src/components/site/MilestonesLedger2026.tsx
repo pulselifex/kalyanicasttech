@@ -3,17 +3,17 @@ import { CalendarCheck2, ShieldCheck, Train, CheckCircle2 } from "lucide-react";
 export const MILESTONES_2026 = [
   {
     date: "19 August 2026",
-    title: "Gati Shakti Terminal Registration",
-    authority: "Western Railway / PM Gati Shakti",
-    desc: "Kalyani Cast Tech Limited secured formal statutory registration for the Shivlakha freight terminal project in Taluka Bhachau, District Kachchh, Gujarat.",
-    status: "🟢 Registered",
+    title: "GCT Statutory Registration & Terminal Code",
+    authority: "Western Railway (Terminal Code: KEGS / 08524078, Track Capacity: CC+8)",
+    desc: "Kalyani Cast Tech Limited secured statutory terminal registration and commercial code notification from Western Railway for the Shivlakha Gati Shakti Cargo Terminal, commissioned via subsidiary KMT Engineering Pvt. Ltd.",
+    status: "🟢 Commissioned & Coded",
     icon: CalendarCheck2,
   },
   {
-    date: "21 August 2026",
-    title: "First Trial Freight Train Received",
-    authority: "Shivlakha Private Siding Operations",
-    desc: "Successfully inducted the first broad-gauge trial train onto the 720 m × 30 m Shivlakha GCT rail siding via Chitrod Junction turnout.",
+    date: "20 August 2026",
+    title: "First Container Trial Train Received",
+    authority: "Western Railway / Shivlakha Private Rail Siding",
+    desc: "Successfully received and placed the first broad-gauge trial train carrying Rewari-built containers onto the 720 m × 30 m Shivlakha GCT rail siding via Chitrod Junction turnout.",
     status: "🟢 Trial Completed",
     icon: Train,
   },
@@ -21,17 +21,25 @@ export const MILESTONES_2026 = [
     date: "10 September 2026",
     title: "CBIC Letter of Intent (LoI) for 30-Acre ICD",
     authority: "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance",
-    desc: "Received formal approval (following Inter-Ministerial Committee review on 25 August 2026) to establish the Inland Container Depot at Shivlakha. Target Operational Date: April 2027 / Q1 FY 2027-28 (statutory 1-year window to 10 September 2027).",
-    status: "🟡 LoI Granted · Commissioning in Progress",
+    desc: "Following Inter-Ministerial Committee (IMC) review on 25 August 2026, CBIC issued the formal LoI for the 30-Acre Inland Container Depot (1-year statutory window). Target operational Q1 FY 2027-28 on NA-approved layout (233,304 sq. m / 114-acre footprint) registered under Gujarat Logistics Policy 2021.",
+    status: "🟡 CBIC Approved · Target Q1 FY 2027-28",
     icon: ShieldCheck,
   },
   {
-    date: "14 September 2026",
-    title: "Commercial GCT Activation & Bulk Salt Rake Flag-Off",
-    authority: "Commercial Rail Cargo Operations",
-    desc: "Commenced commercial freight operations at the Western Railway-approved Shivlakha Gati Shakti Cargo Terminal with the ceremonial flag-off of an industrial bulk salt rail rake dispatch.",
-    status: "🟢 Commercial Operations Active",
+    date: "15 September 2026",
+    title: "First Commercial Rake Inauguration",
+    authority: "Hon'ble Minister of Railways Shri Ashwini Vaishnaw",
+    desc: "First commercial freight train rake officially inaugurated and flagged off by Hon'ble Minister of Railways Shri Ashwini Vaishnaw, commencing regular commercial dispatches from the 720 m × 30 m siding.",
+    status: "🟢 Inaugurated & Operational",
     icon: CheckCircle2,
+  },
+  {
+    date: "26 October 2026",
+    title: "RDSO Stage-I Wagon Concept Design Approval",
+    authority: "RDSO, Ministry of Railways",
+    desc: "Secured RDSO Stage-I Concept Design Approval for next-generation specialized freight railway wagons engineered to carry ISO, domestic, and dwarf containers (backed by ~2,400 wagons/annum Shivlakha capacity).",
+    status: "🟢 Stage-I Approved",
+    icon: ShieldCheck,
   },
 ];
 
@@ -50,15 +58,15 @@ export function MilestonesLedger2026({ className = "" }: { className?: string })
             2026 Project &amp; Regulatory Milestones
           </h2>
           <p className="mt-1 text-xs text-[#556579]">
-            Verified milestones achieved by Kalyani Cast Tech Limited across terminal commissioning and statutory clearances.
+            Verified milestones achieved by Kalyani Cast Tech Limited across terminal commissioning, rolling-stock design approvals, and statutory clearances.
           </p>
         </div>
         <div className="rounded-md bg-emerald-50 border border-emerald-300 px-3 py-1 font-mono text-[11px] font-bold text-emerald-800 shrink-0">
-          🟢 Operational Terminal + Approved ICD Pipeline
+          🟢 Operational Terminal + Approved ICD &amp; Wagon Pipeline
         </div>
       </div>
 
-      <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-6 grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
         {MILESTONES_2026.map((m, idx) => {
           const Icon = m.icon;
           return (

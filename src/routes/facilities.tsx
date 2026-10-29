@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
 import { ShivlakhaStatus } from "@/components/site/ShivlakhaStatus";
+import { MilestonesLedger2026 } from "@/components/site/MilestonesLedger2026";
 import { Button } from "@/components/ui/button";
 import {
   Factory,
@@ -332,6 +333,13 @@ export function FacilitiesPage() {
               </Button>
             </div>
           </div>
+        </div>
+
+        {/* ============================================================ */}
+        {/* 2026 Project & Regulatory Milestones                         */}
+        {/* ============================================================ */}
+        <div className="mt-16">
+          <MilestonesLedger2026 />
         </div>
 
         {/* ============================================================ */}

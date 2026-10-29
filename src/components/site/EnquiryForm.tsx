@@ -1,4 +1,5 @@
 import { useState, useEffect, type FormEvent } from "react";
+import { CheckCircle2, ShieldCheck, Train, Info } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -7,8 +8,10 @@ import { cn } from "@/lib/utils";
 
 export const ENQUIRY_CATEGORIES = [
   "Container Purchase / Custom Build",
-  "Technical Data Sheet / Certificate Request",
   "Shivlakha Cargo Movement Evaluation",
+  "GCT / Rail Logistics Enquiry",
+  "Rolling Stock / Railway Wagon Enquiry",
+  "Technical Data Sheet / Certificate Request",
   "Foundry & Railway Castings",
   "Vendor / General Enquiry",
 ] as const;
@@ -31,6 +34,10 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
         : "");
 
   const [enquiryType, setEnquiryType] = useState<string>(defaultCategory);
+  const [cargo, setCargo] = useState<string>("");
+  const [originDestination, setOriginDestination] = useState<string>("");
+  const [volumeFrequency, setVolumeFrequency] = useState<string>("");
+  const [notes, setNotes] = useState<string>("");
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [sent, setSent] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -45,22 +52,58 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
     if (typeof window === "undefined") return;
     const params = new URLSearchParams(window.location.search);
     const queryType = params.get("type")?.toLowerCase();
-    if (!queryType) return;
+    const querySubject = params.get("subject");
+    const queryProduct = params.get("product");
+    const queryCargo = params.get("cargo");
 
-    if (queryType === "cargo" || queryType === "b") {
-      setEnquiryType("Shivlakha Cargo Movement Evaluation");
-    } else if (queryType === "container" || queryType === "a") {
+    if (queryProduct) {
+      setCargo(queryProduct);
       setEnquiryType("Container Purchase / Custom Build");
-    } else if (queryType === "foundry" || queryType === "casting") {
-      setEnquiryType("Foundry & Railway Castings");
-    } else if (queryType === "tds" || queryType === "certificate") {
-      setEnquiryType("Technical Data Sheet / Certificate Request");
-    } else if (queryType === "vendor" || queryType === "general") {
-      setEnquiryType("Vendor / General Enquiry");
+    }
+
+    if (queryCargo) {
+      setCargo(queryCargo);
+    }
+
+    if (querySubject) {
+      const sub = querySubject.trim();
+      if (!queryCargo && !queryProduct) {
+        setCargo(sub.replace(/^(Commercial Enquiry:\s*|Rolling Stock Enquiry\s*-\s*)/i, ""));
+      }
+      const lower = sub.toLowerCase();
+      if (lower.includes("shivlakha") || lower.includes("rail logistics") || lower.includes("gct")) {
+        setEnquiryType("Shivlakha Cargo Movement Evaluation");
+      } else if (lower.includes("rolling stock") || lower.includes("wagon")) {
+        setEnquiryType("Rolling Stock / Railway Wagon Enquiry");
+      } else if (lower.includes("container") || lower.includes("model")) {
+        setEnquiryType("Container Purchase / Custom Build");
+      } else if (lower.includes("casting") || lower.includes("foundry")) {
+        setEnquiryType("Foundry & Railway Castings");
+      }
+    }
+
+    if (queryType) {
+      if (queryType === "cargo" || queryType === "b") {
+        setEnquiryType("Shivlakha Cargo Movement Evaluation");
+      } else if (queryType === "gct" || queryType === "rail") {
+        setEnquiryType("GCT / Rail Logistics Enquiry");
+      } else if (queryType === "container" || queryType === "a") {
+        setEnquiryType("Container Purchase / Custom Build");
+      } else if (queryType === "wagon" || queryType === "rolling-stock") {
+        setEnquiryType("Rolling Stock / Railway Wagon Enquiry");
+      } else if (queryType === "foundry" || queryType === "casting") {
+        setEnquiryType("Foundry & Railway Castings");
+      } else if (queryType === "tds" || queryType === "certificate") {
+        setEnquiryType("Technical Data Sheet / Certificate Request");
+      } else if (queryType === "vendor" || queryType === "general") {
+        setEnquiryType("Vendor / General Enquiry");
+      }
     }
   }, []);
 
-  const isShivlakhaMovement = enquiryType === "Shivlakha Cargo Movement Evaluation";
+  const isRailMovement =
+    enquiryType === "Shivlakha Cargo Movement Evaluation" ||
+    enquiryType === "GCT / Rail Logistics Enquiry";
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -73,10 +116,10 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
     const contact = String(data.get("contact") ?? "").trim();
     const email = String(data.get("email") ?? "").trim();
     const phone = String(data.get("phone") ?? "").trim();
-    const cargo = String(data.get("cargo") ?? "").trim();
-    const originDestination = String(data.get("originDestination") ?? "").trim();
-    const volumeFrequency = String(data.get("volumeFrequency") ?? "").trim();
-    const notes = String(data.get("notes") ?? "").trim();
+    const cargoVal = String(data.get("cargo") ?? "").trim();
+    const originDestVal = String(data.get("originDestination") ?? "").trim();
+    const volumeVal = String(data.get("volumeFrequency") ?? "").trim();
+    const notesVal = String(data.get("notes") ?? "").trim();
     const hasConsent = !!data.get("consent");
 
     // 1. Enquiry type (Required)
@@ -107,14 +150,20 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
     }
 
     // 6. Cargo type, container model or casting part (Required)
-    if (!cargo) {
+    if (!cargoVal) {
       next["cargo"] = "Cargo type, container model or casting part is required.";
     }
 
-    // 7. Origin and destination (Dynamically required for Shivlakha movement)
-    if (typeVal === "Shivlakha Cargo Movement Evaluation" && !originDestination) {
+    // 7. Origin and destination (Required for rail movements)
+    if (isRailMovement && !originDestVal) {
       next["originDestination"] =
-        "Origin and destination is required for Shivlakha cargo movement evaluations.";
+        "Origin & Destination corridor is required for rail logistics and siding placement evaluations.";
+    }
+
+    // 8. Approximate monthly cargo volume (Required for rail movements)
+    if (isRailMovement && !volumeVal) {
+      next["volumeFrequency"] =
+        "Approximate monthly cargo volume (MT / TEUs) is required for rake planning and siding capacity assessment.";
     }
 
     // 10. Consent (Required)
@@ -138,10 +187,10 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
       contact,
       email,
       phone,
-      cargo,
-      originDestination,
-      volumeFrequency,
-      notes,
+      cargo: cargoVal,
+      originDestination: originDestVal,
+      volumeFrequency: volumeVal,
+      notes: notesVal,
       consent: hasConsent,
     };
 
@@ -366,6 +415,17 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
                 id="cargo"
                 name="cargo"
                 type="text"
+                value={cargo}
+                onChange={(e) => {
+                  setCargo(e.target.value);
+                  if (errors["cargo"]) {
+                    setErrors((prev) => {
+                      const copy = { ...prev };
+                      delete copy["cargo"];
+                      return copy;
+                    });
+                  }
+                }}
                 placeholder="e.g. Steel Coils / Model 08 Dwarf Open Top Coiltainer / Side Bearer Casting"
                 className="h-11 rounded-none"
                 aria-required="true"
@@ -379,12 +439,12 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
               )}
             </div>
 
-            {/* Field 7: Origin and destination (Required for Shivlakha movement, optional otherwise) */}
+            {/* Field 7: Origin and destination (Required for rail movements, optional otherwise) */}
             <div className="space-y-2 sm:col-span-2">
               <Label htmlFor="originDestination" className="font-semibold text-foreground">
-                7. Origin and destination{" "}
-                {isShivlakhaMovement ? (
-                  <span className="text-destructive font-medium">* (Required for Shivlakha cargo movements)</span>
+                7. Origin &amp; Destination Corridor{" "}
+                {isRailMovement ? (
+                  <span className="text-destructive font-medium">* (Required for rail terminal &amp; movement evaluation)</span>
                 ) : (
                   <span className="text-xs font-normal text-muted-foreground">(optional)</span>
                 )}
@@ -393,9 +453,20 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
                 id="originDestination"
                 name="originDestination"
                 type="text"
+                value={originDestination}
+                onChange={(e) => {
+                  setOriginDestination(e.target.value);
+                  if (errors["originDestination"]) {
+                    setErrors((prev) => {
+                      const copy = { ...prev };
+                      delete copy["originDestination"];
+                      return copy;
+                    });
+                  }
+                }}
                 placeholder="e.g. Mundra Port / Gandhidham to Rewari ICD (or route constraints)"
-                className={cn("h-11 rounded-none", isShivlakhaMovement && "border-primary/60 bg-blue-50/20")}
-                aria-required={isShivlakhaMovement}
+                className={cn("h-11 rounded-none", isRailMovement && "border-primary/60 bg-blue-50/20")}
+                aria-required={isRailMovement}
                 aria-invalid={!!errors["originDestination"]}
                 aria-describedby={errors["originDestination"] ? "originDestination-error" : undefined}
               />
@@ -406,20 +477,56 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
               )}
             </div>
 
-            {/* Field 8: Approximate quantity or volume and frequency (Optional) */}
+            {/* Field 8: Approximate Monthly Cargo Volume (Required for rail movements, optional otherwise) */}
             <div className="space-y-2 sm:col-span-2">
               <Label htmlFor="volumeFrequency" className="font-semibold text-foreground">
-                8. Approximate quantity or volume and frequency{" "}
-                <span className="text-xs font-normal text-muted-foreground">(optional)</span>
+                8. Approximate Monthly Cargo Volume (MT / TEUs){" "}
+                {isRailMovement ? (
+                  <span className="text-destructive font-medium">* (Required for siding &amp; rake capacity planning)</span>
+                ) : (
+                  <span className="text-xs font-normal text-muted-foreground">(optional)</span>
+                )}
               </Label>
               <Input
                 id="volumeFrequency"
                 name="volumeFrequency"
                 type="text"
+                value={volumeFrequency}
+                onChange={(e) => {
+                  setVolumeFrequency(e.target.value);
+                  if (errors["volumeFrequency"]) {
+                    setErrors((prev) => {
+                      const copy = { ...prev };
+                      delete copy["volumeFrequency"];
+                      return copy;
+                    });
+                  }
+                }}
                 placeholder="e.g. 50 container units / 3 train rakes per month / 5,000 MT bulk minerals"
-                className="h-11 rounded-none"
+                className={cn("h-11 rounded-none", isRailMovement && "border-primary/60 bg-blue-50/20")}
+                aria-required={isRailMovement}
+                aria-invalid={!!errors["volumeFrequency"]}
+                aria-describedby={errors["volumeFrequency"] ? "volumeFrequency-error" : undefined}
               />
+              {errors["volumeFrequency"] && (
+                <p id="volumeFrequency-error" className="text-xs text-destructive">
+                  {errors["volumeFrequency"]}
+                </p>
+              )}
             </div>
+
+            {/* Direct Shivlakha Terminal Head Routing Callout */}
+            {isRailMovement && (
+              <div className="sm:col-span-2 rounded-lg border border-emerald-300 bg-emerald-50/90 p-4 text-xs text-emerald-950 flex items-start gap-2.5 shadow-xs">
+                <CheckCircle2 className="h-4 w-4 text-emerald-700 shrink-0 mt-0.5" />
+                <div>
+                  <strong className="font-semibold text-emerald-900">Direct Terminal Routing Protocol:</strong>
+                  <p className="mt-0.5 text-emerald-800 leading-relaxed">
+                    This rail movement enquiry is directly routed to the <strong>Shivlakha Terminal Head</strong> (<code>terminal.head@kalyanicasttech.com</code>) for technical siding placement, rake slot scheduling, and corridor feasibility review.
+                  </p>
+                </div>
+              </div>
+            )}
 
             {/* Field 9: Loading method, dimensions and technical notes (Optional, with file attachment input) */}
             <div className="space-y-3 sm:col-span-2">
@@ -431,6 +538,8 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
                 id="notes"
                 name="notes"
                 rows={4}
+                value={notes}
+                onChange={(e) => setNotes(e.target.value)}
                 placeholder="Detail any special loading arrangements (overhead crane, forklift roll-in, tippler discharge), payload dimensions, rail schedule requirements, or technical tolerances..."
                 className="rounded-none resize-y"
               />

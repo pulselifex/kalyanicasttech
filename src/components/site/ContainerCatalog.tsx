@@ -124,17 +124,17 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     category: "standard-iso",
     categoryLabel: "Standard ISO",
     externalDim: "12192 +0/-10 × 2438 +0/-5 × 2896 +0/-5 mm",
-    internalDim: "12027 +0/-10 × 2350 +0/-5 × 2692 +0/-5 mm",
+    internalDim: "12,032 mm (L) × 2,550 mm (W) × 2,735 mm (H)",
     doorOpening: "2338 +0/-5 × 2594 +0/-5 mm",
     grossWeight: "40,000 kg / 88,185 lb",
     tareWeight: "4,700 kg / 10,362 lb (±2%)",
-    maxPayload: "35,300 kg / 77,823 lb",
+    maxPayload: "34,000 kg / 74,957 lb (34 MT payload rating for Cotton Bale configurations)",
     cubicCapacity: "84.00 m³ (84 Cu.m) / 2,966 cu.ft (verified for Cotton Bale cargo; Standard ISO 76.09 m³)",
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,000 kg / 211,644 lb",
-    standardRef: "High-Cube 84 m³ Volumetric Standard · ISO 1496 Series-1",
+    standardRef: "High-Cube 84 m³ Volumetric Standard · ISO 1496 Series-1 · CSC 1972 · IRS Certified",
     commercialAdvantage:
-      "Verified 84.00 m³ internal capacity provides +10.4% more cargo volume per container compared to a standard 76.09 m³ ISO 40' HC container, maximizing bale count per wagon for cotton, textiles, and high-cube domestic cargo at 35,300 kg payload.",
+      "Verified 84.00 m³ internal capacity provides +10.4% more cargo volume per container compared to a standard 76.09 m³ ISO 40' HC container, maximizing bale count per wagon for cotton, textiles, and high-cube domestic cargo at 34,000 kg payload (34 MT rating).",
   },
   {
     id: 5,
@@ -388,6 +388,26 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     commercialAdvantage:
       "Six CUBOID units lock onto a single standard BLC flat wagon (270 boxes per 45-wagon rake), enabling a single train rake to carry 2,160 motorbikes, 810 three-wheelers, or 675 MT of LTL parcels/FMCG with rapid 5 MT forklift side-loading.",
   },
+  {
+    id: 17,
+    name: "20 Feet 304-Grade Stainless Steel Salt Container",
+    nominalSize: "20' x 8' x 8.5'",
+    category: "tank-hopper",
+    categoryLabel: "Stainless Steel Salt & Marine Cargo",
+    externalDim: "6058 +0/-6 × 2438 +0/-5 × 2590 +0/-5 mm",
+    internalDim: "5900 +0/-5 × 2346 +0/-5 × 2389 +0/-5 mm",
+    doorOpening: "2338 +0/-5 × 2281 +0/-5 mm",
+    grossWeight: "30,500 kg / 67,240 lb",
+    tareWeight: "2,600 kg / 5,732 lb (2.6 MT Tare Weight)",
+    maxPayload: "27,900 kg / 61,508 lb",
+    cubicCapacity: "33.07 m³ / 1,168 cu.ft",
+    floorStrength: "7,260 kg / 16,006 lb",
+    stackingTestLoad: "96,012 kg / 211,670 lb",
+    standardRef: "ISO 1496 Series-1 · CSC 1972 · IRS Certified · Lloyd's Register",
+    featured: true,
+    commercialAdvantage:
+      "Developed in strategic collaboration with Jindal Stainless and rigorously field-trialed at Bhimasar, Gandhidham. Constructed with 304-grade stainless steel to resist severe saline corrosion from raw marine salt while maintaining an ultra-light 2.6 MT tare weight (2,600 kg). Certified strictly to ISO 1496 Series-1, CSC 1972, IRS, and Lloyd's Register.",
+  },
 ];
 
 export function ContainerCatalog() {
@@ -415,11 +435,11 @@ export function ContainerCatalog() {
   }, [comparedIds]);
 
   const categories = [
-    { id: "all", label: "All 16 Models" },
+    { id: "all", label: "All Models" },
     { id: "standard-iso", label: "Standard ISO", anchor: "standard-iso" },
     { id: "dwarf", label: "Dwarf Containers", anchor: "dwarf" },
     { id: "coiltainers", label: "Coiltainers & Heavy", anchor: "coiltainers" },
-    { id: "tank-hopper", label: "Tank & Hopper", anchor: "tank-hopper" },
+    { id: "tank-hopper", label: "Tank, Hopper & Stainless", anchor: "tank-hopper" },
     { id: "cuboid", label: "CUBOID Rail Boxes", anchor: "cuboid" },
   ];
 
@@ -476,7 +496,7 @@ export function ContainerCatalog() {
 
         <div className="mt-4 flex items-center justify-between border-t border-[#d9dfe6] pt-3 text-xs text-[#44505e]">
           <span>
-            Showing <strong>{filteredModels.length}</strong> of 16 published models
+            Showing <strong>{filteredModels.length}</strong> of {CONTAINER_MODELS.length} published models
           </span>
           <span className="font-mono text-[11px] text-[#1b4b96]">
             Tolerances &amp; specs verified per ISO &amp; IRS standards

@@ -127,11 +127,11 @@ const processSteps = [
   {
     badge: "ISO 1496 Series-1 Physical Rig",
     title: "Load, Floor & Water Testing",
-    tag: "Full-Scale Testing",
+    tag: "Full-Scale Testing Under Load",
     caption:
-      "Physical testing on our ISO 1496 Series-1 rig for stacking loads, floor wheel loads and water tightness.",
+      "Full physical testing on our Rewari in-house ISO 1496 Series-1 physical test rig under load—verifying 96,000 kg 9-high stacking compressive loads, 7,260 kg forklift floor wheel strength, lifting, and multi-nozzle high-pressure water tightness.",
     src: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
-    machineInfo: "Rewari Testing Yard · ISO 1496 Series-1 Structural Test Rig",
+    machineInfo: "Rewari Testing Yard · In-House ISO 1496 Series-1 Structural Test Rig (Under Load)",
     icon: Award,
   },
 ];

@@ -62,7 +62,7 @@ export function RakeCalculator({ className = "" }: { className?: string }) {
               id: "cotton",
               name: "40' HC Cotton Bale (84.00 m³)",
               tag: "+10.4% Volumetric Advantage",
-              desc: "84 Cu.m High-Cube box carrying 168 bales per container at 35.3T payload.",
+              desc: "84 Cu.m High-Cube box carrying 168 bales per container at 34 MT payload (34,000 kg).",
             },
             {
               id: "dwarf",
@@ -427,3 +427,4 @@ export function RakeCalculator({ className = "" }: { className?: string }) {
     </section>
   );
 }
+

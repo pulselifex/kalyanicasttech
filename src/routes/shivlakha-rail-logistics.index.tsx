@@ -110,9 +110,9 @@ function ShivlakhaPage() {
             <span className="text-amber-300">Shivlakha Platform</span>
           </nav>
 
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
+          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-950/60 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-emerald-200 backdrop-blur-sm">
             <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-            Taluka Bhachau, Kachchh, Gujarat &middot; Private Broad-Gauge Rail Siding
+            Operational GCT · Western Railway Code: KEGS / 08524078 (CC+8) · 720 m × 30 m Broad-Gauge Rail Siding
           </div>
 
           <h1 className="mt-6 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">

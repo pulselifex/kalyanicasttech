@@ -198,7 +198,34 @@ export function WagonCatalog() {
   const [selectedWagon, setSelectedWagon] = useState<WagonModel | null>(null);
 
   return (
-    <div className="space-y-12">
+    <div className="space-y-8">
+      {/* RDSO Stage-I Concept Approval & Shivlakha Expansion Banner */}
+      <div className="rounded-xl border border-emerald-300 bg-gradient-to-r from-emerald-50 via-teal-50 to-emerald-50 p-5 shadow-sm">
+        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="flex items-start gap-3.5">
+            <div className="rounded-lg bg-emerald-600 p-2.5 text-white shrink-0 mt-0.5">
+              <ShieldCheck className="h-6 w-6" />
+            </div>
+            <div>
+              <div className="flex items-center gap-2 flex-wrap">
+                <span className="font-mono text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100/90 px-2.5 py-0.5 rounded border border-emerald-300">
+                  RDSO Stage-I Concept Design Approval Secured · 26 October 2026
+                </span>
+                <span className="font-mono text-xs font-bold text-slate-700 bg-white px-2 py-0.5 rounded border border-slate-200">
+                  Target Capacity: ~2,400 Wagons/Annum
+                </span>
+              </div>
+              <h3 className="mt-1.5 font-display text-base font-bold text-[#101820]">
+                Next-Generation Specialized Freight Wagons for ISO, Domestic &amp; Dwarf Containers
+              </h3>
+              <p className="mt-1 text-xs text-[#44505e] leading-relaxed">
+                Kalyani Cast Tech Limited achieved formal Stage-I Concept Design Approval from RDSO (Ministry of Railways) on 26 October 2026. Rolling-stock manufacturing is being established at the Shivlakha heavy engineering complex with an annual licensed capacity of ~2,400 specialized railway wagons, directly integrated with the operational 720 m GCT rail sidings.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
       {/* 4-Model Visual Capability Grid */}
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {WAGON_MODELS.map((wagon) => (

@@ -1,11 +1,70 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
+import {
+  TrendingUp,
+  FileText,
+  CalendarCheck2,
+  ShieldCheck,
+  CheckCircle2,
+  Award,
+  Clock,
+} from "lucide-react";
 
 export const Route = createFileRoute("/investor-relations")({
   head: () => pageHead("/investor-relations"),
   component: InvestorRelationsPage,
 });
+
+const financialHighlights = [
+  { metric: "Total Audited Revenue", value: "~₹150 Cr", change: "Substantial Scale Expansion", note: "FY 2025-26 Performance" },
+  { metric: "Net Profit (PAT)", value: "₹17.05 Cr", change: "Up +20% YoY", note: "Net Margin Expansion" },
+  { metric: "Return on Capital Employed", value: "~30.1% ROCE", change: "Industry-Leading Efficiency", note: "Asset Turn & Capital Productivity" },
+  { metric: "14th Annual General Meeting", value: "30 Sept 2026", change: "Successfully Concluded", note: "Unanimous Shareholder Resolutions" },
+];
+
+const materialDisclosures = [
+  {
+    date: "26 October 2026",
+    title: "RDSO Stage-I Concept Design Approval for Specialized Railway Wagons",
+    reg: "Regulation 30 (LODR)",
+    authority: "RDSO, Ministry of Railways",
+    desc: "Kalyani Cast Tech Limited secured formal Stage-I Concept Design Approval from RDSO (Ministry of Railways) on 26 October 2026 for its next-generation specialized freight railway wagons engineered to carry ISO, domestic, and dwarf containers. Supported by ~2,400 wagons/annum licensed capacity under execution at Shivlakha.",
+    status: "🟢 Concept Approval Received",
+  },
+  {
+    date: "30 September 2026",
+    title: "Proceedings and Voting Results of the 14th Annual General Meeting (AGM)",
+    reg: "Regulation 30 & 44 (LODR)",
+    authority: "BSE Limited / MCA",
+    desc: "Successfully concluded the 14th AGM of the Company with unanimous approval across all statutory agenda items, adoption of FY25-26 audited accounts, and director re-appointments.",
+    status: "🟢 AGM Concluded & Filed",
+  },
+  {
+    date: "15 September 2026",
+    title: "Official Commercial Rake Inauguration at Shivlakha GCT by Railway Minister",
+    reg: "Regulation 30 (LODR)",
+    authority: "Ministry of Railways / Western Railway",
+    desc: "First commercial freight train rake officially inaugurated and flagged off by Hon'ble Minister of Railways Shri Ashwini Vaishnaw, commencing active commercial operations from the 720 m × 30 m broad-gauge siding at Shivlakha.",
+    status: "🟢 Operational Commissioning",
+  },
+  {
+    date: "10 September 2026",
+    title: "CBIC Letter of Intent (LoI) for 30-Acre Inland Container Depot (ICD)",
+    reg: "Regulation 30 (LODR)",
+    authority: "CBIC, Ministry of Finance",
+    desc: "Received formal approval / LoI from the Central Board of Indirect Taxes and Customs (CBIC) following Inter-Ministerial Committee (IMC) review on 25 August 2026 to set up an Inland Container Depot at Shivlakha. Target operational Q1 FY 2027-28 on NA-approved layout (233,304 sq. m / 114-acre footprint).",
+    status: "🟡 LoI Granted · Commissioning Active",
+  },
+  {
+    date: "10 September 2026",
+    title: "BSE In-Principle Approval for Preferential Issue of Convertible Warrants",
+    reg: "Regulation 28 & 30 (LODR)",
+    authority: "BSE Limited",
+    desc: "Received formal in-principle approval from BSE Limited for the proposed preferential issue and allotment of convertible warrants to fund ongoing manufacturing and terminal expansion at Shivlakha.",
+    status: "🟢 In-Principle Approval Granted",
+  },
+];
 
 const corporateDetails = [
   { item: "Company Name", detail: "Kalyani Cast Tech Limited (formerly Kalyani Cast Tech Private Limited)" },
@@ -189,6 +248,44 @@ export function InvestorRelationsPage() {
       </header>
 
       <div className="mx-auto max-w-7xl space-y-12 px-4 py-8 sm:px-6 lg:px-8">
+        {/* Key Audited Financial Highlights (FY25-26) */}
+        <section aria-labelledby="financial-highlights-heading">
+          <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 border-b border-border pb-3">
+            <div>
+              <span className="font-mono text-xs font-bold uppercase tracking-wider text-primary">
+                Audited Performance &amp; Shareholder Value
+              </span>
+              <h2 id="financial-highlights-heading" className="mt-1 font-display text-xl font-bold text-foreground">
+                FY 2025-26 Audited Financial Highlights
+              </h2>
+            </div>
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 font-mono text-xs font-bold text-emerald-800 border border-emerald-300">
+              <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />
+              14th AGM Concluded (30 Sept 2026)
+            </span>
+          </div>
+
+          <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {financialHighlights.map((fh, idx) => (
+              <div
+                key={idx}
+                className="flex flex-col justify-between rounded-xl border border-border bg-card p-5 shadow-xs transition-all hover:border-primary"
+              >
+                <div>
+                  <span className="font-mono text-xs text-muted-foreground">{fh.metric}</span>
+                  <div className="mt-2 font-display text-2xl font-extrabold text-foreground">{fh.value}</div>
+                </div>
+                <div className="mt-4 border-t border-border/60 pt-3 flex items-center justify-between text-xs">
+                  <span className="font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+                    {fh.change}
+                  </span>
+                  <span className="text-[11px] text-muted-foreground font-mono">{fh.note}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
         {/* Section 1: Corporate and Listing Details */}
         <section aria-labelledby="corporate-details-heading">
           <div className="border-b border-border pb-2">
@@ -366,6 +463,64 @@ export function InvestorRelationsPage() {
                       >
                         Access Documents &rarr;
                       </SiteLink>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        {/* Section: Material Regulatory & Corporate Disclosures (Regulation 30 LODR) */}
+        <section id="regulation-30" aria-labelledby="material-disclosures-heading" className="scroll-mt-24">
+          <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 border-b border-border pb-2">
+            <div>
+              <div className="text-xs font-mono uppercase tracking-wider text-primary">SEBI LODR Regulation 30</div>
+              <h2 id="material-disclosures-heading" className="font-display text-lg font-bold text-foreground">
+                Recent Material Corporate &amp; Regulatory Disclosures
+              </h2>
+              <p className="text-xs text-muted-foreground">
+                Authoritative event-based and price-sensitive disclosures notified to BSE Limited under Regulation 30 of SEBI (LODR) Regulations, 2015.
+              </p>
+            </div>
+            <SiteLink
+              to="/investors/stock-exchange-disclosures"
+              className="text-xs font-semibold text-primary hover:underline shrink-0"
+            >
+              All BSE Disclosures &rarr;
+            </SiteLink>
+          </div>
+
+          <div className="mt-4 overflow-x-auto border border-border">
+            <table className="w-full border-collapse text-left text-xs sm:text-sm">
+              <thead className="border-b border-border bg-muted/60 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                <tr>
+                  <th scope="col" className="w-28 border-r border-border p-3">Date</th>
+                  <th scope="col" className="w-1/4 border-r border-border p-3">Disclosure Title &amp; Regulation</th>
+                  <th scope="col" className="border-r border-border p-3">Regulatory Authority &amp; Scope Summary</th>
+                  <th scope="col" className="w-36 p-3 text-right">Statutory Status</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-border">
+                {materialDisclosures.map((d, idx) => (
+                  <tr key={idx} className={idx % 2 === 0 ? "bg-background" : "bg-muted/20"}>
+                    <td className="border-r border-border p-3 font-mono font-bold text-primary whitespace-nowrap">
+                      {d.date}
+                    </td>
+                    <td className="border-r border-border p-3">
+                      <div className="font-bold text-foreground leading-snug">{d.title}</div>
+                      <span className="mt-1 inline-block font-mono text-[10px] text-muted-foreground bg-muted px-1.5 py-0.5 rounded">
+                        {d.reg}
+                      </span>
+                    </td>
+                    <td className="border-r border-border p-3 text-muted-foreground leading-relaxed">
+                      <div className="font-mono text-xs font-semibold text-foreground mb-1">{d.authority}</div>
+                      {d.desc}
+                    </td>
+                    <td className="p-3 text-right">
+                      <span className="font-mono text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded border border-emerald-300 inline-block whitespace-nowrap">
+                        {d.status}
+                      </span>
                     </td>
                   </tr>
                 ))}

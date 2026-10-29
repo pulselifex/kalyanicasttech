@@ -28,10 +28,10 @@ export const CARGO_SECTORS: CargoSector[] = [
     title: "Industrial Salt, Soda Ash & Marine Chemicals",
     tag: "Bulk & Coastal Catchment",
     icon: Waves,
-    hardware: "20' Hopper (37 m³ · Model 15) & 40' Dwarf Open-Top (Model 08) in corrosion-resistant Corten/SS builds",
+    hardware: "20' SS Salt Container (2.6 MT tare · Jindal Stainless / Bhimasar trialed), 20' Hopper (Model 15) & 40' Dwarf Open-Top (Model 08)",
     terminalSolution:
       "Direct bulk rake loading and containerized dispatch at Shivlakha GCT 720 m × 30 m North Platform, connecting coastal Kachchh salt works to pan-India rail corridors.",
-    roiCallout: "Eliminates spillage and dual handling; supports pneumatic / gravity discharge directly to rail wagons.",
+    roiCallout: "Eliminates spillage and dual handling; 2.6 MT SS tare weight maximizes payload per wagon with zero marine corrosion.",
     enquiryType: "cargo",
   },
   {
@@ -50,10 +50,10 @@ export const CARGO_SECTORS: CargoSector[] = [
     title: "Cotton Bales, Textiles & Light-Density FMCG",
     tag: "High-Cube Volume Maximisation",
     icon: Sparkles,
-    hardware: "40' HC 84 Cu.m Container (Model 04 · 84.00 m³ / 35.3T payload) & 40' Side-Access Dwarf (Model 05 · 54.1 m³)",
+    hardware: "40' HC 84 Cu.m Container (Model 04 · 84.00 m³ / 34 MT payload rating) & 40' Side-Access Dwarf (Model 05 · 54.1 m³)",
     terminalSolution:
       "Double-stack rail clearance under electrified overhead catenary (OHE) wires via Chitrod Junction on the Mundra–Kandla–Palanpur corridor.",
-    roiCallout: "+10.4% more internal volume vs. standard 76.09 m³ ISO boxes; maximizes bale count per wagon under full payload limits.",
+    roiCallout: "+10.4% more internal volume vs. standard 76.09 m³ ISO boxes; maximizes bale count per wagon under 34 MT payload limits.",
     enquiryType: "container",
   },
   {

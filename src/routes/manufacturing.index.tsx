@@ -22,21 +22,21 @@ const equipmentGroups = [
     badge: "Rewari Shed 3",
     spec: "Rewari Works Shed 3 · Automatic Corrugation Seam & Certified MIG Welding Stations",
     desc: "Automatic panel seam welding machines for side-wall, end-wall and roof corrugations; certified MIG welding stations across high-load container underframes.",
-    photo: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
+    photo: "/assets/manufacturing/Steel Fabrication Hall in Action.png",
   },
   {
     title: "2,000 kg & 1,000 kg Induction Furnaces",
     badge: "Foundry Melting Shop",
     spec: "Rewari Foundry Shed 1 · 2,000 kg & 1,000 kg Medium-Frequency Induction Furnaces",
     desc: "Dual medium-frequency induction melting furnaces delivering high metallurgical purity for structural cast steel, SG iron, and graded grey cast iron from 20 kg to 2,000 kg single pours.",
-    photo: "/assets/manufacturing/Steel Fabrication Hall in Action.png",
+    photo: "/assets/castings/corner-castings-for-containers.png",
   },
   {
     title: "In-House Corner Castings & Pattern Shop",
     badge: "Foundry Range",
     spec: "Rewari Foundry · ISO 1161 & Dwarf Corner Castings (Lloyd's Register Approved)",
     desc: "In-house casting of standard ISO 1161 container corner fittings and modified 242 × 115 × 178 mm dwarf fittings, certified by Lloyd's Register under LR Rules for Materials.",
-    photo: "/assets/castings/corner-castings-for-containers.png",
+    photo: "/assets/manufacturing/Precision Metal Fabrication Machines.png",
   },
   {
     title: "1,000 kg Shot Blasting & Covered Paint Booth",
@@ -46,11 +46,11 @@ const equipmentGroups = [
     photo: "/assets/manufacturing/Contrs Coming Out from Paint Booth.jpg",
   },
   {
-    title: "10-Tonne Heat Treatment Furnace",
-    badge: "Metallurgical Quality",
-    spec: "Rewari Metallurgy Shop · 10-Tonne Computerized Annealing & Normalizing Furnace",
-    desc: "Computerised 10-tonne annealing and normalising furnace with continuous multi-point temperature data logging and agitated water quenching for stress-relieving heavy rail castings.",
-    photo: "/assets/manufacturing/Precision Metal Fabrication Machines.png",
+    title: "ISO 1496 Series-1 Structural Test Rig (Under Load)",
+    badge: "Physical Testing Yard",
+    spec: "Rewari Testing Yard · In-House ISO 1496 Series-1 Structural Rig (Under Load)",
+    desc: "Full physical testing on our Rewari in-house ISO 1496 Series-1 physical test rig under load—verifying 96,000 kg 9-high stacking compressive loads, 7,260 kg forklift floor wheel strength, lifting, and multi-nozzle high-pressure water tightness.",
+    photo: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
   },
 ];
 

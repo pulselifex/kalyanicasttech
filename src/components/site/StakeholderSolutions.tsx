@@ -59,12 +59,12 @@ const stakeholders: StakeholderGroup[] = [
   {
     id: "railways",
     audience: "Indian Railways, PSUs & Classification",
-    badge: "IRS · Lloyd's Register · RDSO Aligned",
+    badge: "IS 12117 Class A · ISO 1496 · IRS · Lloyd's Register",
     icon: ShieldCheck,
     painPoint:
       "Unreliable foundry metallurgical quality, lack of certified test facilities, and inconsistent third-party inspection compliance.",
     solution:
-      "IS 12117 Class A certified foundry at Rewari, ISO 1161 container corner casting approvals by Lloyd's Register & IRS, and in-house ISO 1496 Series-1 physical test rig.",
+      "IS 12117 Class A certified foundry at Rewari, ISO 1161 container corner casting approvals by Lloyd's Register & IRS, in-house ISO 1496 Series-1 physical test rig, and RDSO Stage-I wagon approvals.",
     features: [
       "Spectrometric analysis, ultrasonic NDT, and pull test rig",
       "Machined castings from 20 kg to 2,000 kg single pour weight",

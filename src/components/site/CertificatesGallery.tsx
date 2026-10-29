@@ -288,3 +288,4 @@ export function CertificatesGallery({
     </section>
   );
 }
+

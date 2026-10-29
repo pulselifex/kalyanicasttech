@@ -63,25 +63,25 @@ export const COMMODITIES: CommodityOption[] = [
     id: "industrial-salt",
     name: "Industrial Salt & Marine Chemicals",
     iconName: "Boxes",
-    recommendedMode: "Top-Loading / Bottom-Discharge Bulk",
+    recommendedMode: "Stainless Steel Anti-Corrosion / Bulk Top-Loading",
     matchedModelId: 8,
-    matchedName: "40ft Dwarf Open Top Multipurpose Container (Model 08)",
-    matchedCategory: "Bulk & Coastal Cargo",
+    matchedName: "20ft SS Salt Container (2.6 MT Tare) & 40ft Dwarf Open-Top",
+    matchedCategory: "Corrosion-Resistant Bulk & Coastal Cargo",
     image: "/assets/containers/Salt  n multipurpose Containers.png",
-    externalDim: "12,192 × 2,600 × 1,930 mm (40' × 8.5' × 6.3')",
-    internalDim: "12,032 × 2,488 × 1,650 mm",
-    maxPayload: "67,000 kg / 147,710 lb",
-    cubicCapacity: "49.40 m³ / 1,745 cu.ft",
-    grossWeight: "73,000 kg / 160,937 lb",
-    roiCallout: "Zero Bagging & Rapid Gravity/Tipper Handling",
-    roiSub: "Direct salt works loading from Kachchh/Saurashtra salt pans straight to 720m rail siding wharf, bypassing road transshipment.",
+    externalDim: "6,058 × 2,438 × 2,590 mm (20' SS) / 12,192 × 2,600 × 1,930 mm (40' Dwarf)",
+    internalDim: "5,900 × 2,346 × 2,389 mm (20') / 12,032 × 2,488 × 1,650 mm (40')",
+    maxPayload: "27,900 kg (20' SS · 2.6 MT Tare) / 67,000 kg (40' Dwarf)",
+    cubicCapacity: "33.07 m³ (20' SS) / 49.40 m³ (40' Dwarf)",
+    grossWeight: "30,500 kg (20' SS) / 73,000 kg (40' Dwarf)",
+    roiCallout: "2.6 MT Tare Weight · 304-Grade Stainless Steel · Anti-Corrosion",
+    roiSub: "Developed with Jindal Stainless and trialed at Bhimasar, Gandhidham. 304-grade stainless body eliminates corrosion from raw marine salt, locking tare weight strictly to 2.6 MT (2,600 kg) with ISO 1496 Series-1, CSC 1972, IRS, and Lloyd's Register certification.",
     operatingFeatures: [
-      "Corrosion-resistant corten steel with marine-grade epoxy lining",
-      "Operates under electrified double-stack rail clearances",
-      "Continuous tarpaulin eyelets and reinforced top side rails",
-      "Handles industrial salt, bromine derivatives, and bulk gypsum",
+      "304-Grade stainless steel shell preventing corrosive marine salt degradation",
+      "Ultra-light 2.6 MT tare weight (2,600 kg) maximizing payload per wagon",
+      "Field-trialed at Bhimasar, Gandhidham with bulk salt producers",
+      "Statutory approvals: ISO 1496 Series-1, CSC 1972, IRS & Lloyd's Register",
     ],
-    enquiryParam: "Industrial Salt & Marine Chemicals (Model 08)",
+    enquiryParam: "20ft SS Salt Container (2.6 MT Tare) & Model 08 Dwarf",
   },
   {
     id: "cotton-bales",
@@ -93,8 +93,8 @@ export const COMMODITIES: CommodityOption[] = [
     matchedCategory: "Volumetric Agricultural Cargo",
     image: "/assets/containers/Relink Logistics Cotton Loading Showcase.png",
     externalDim: "12,192 × 2,438 × 2,896 mm (40' × 8' × 9'6\")",
-    internalDim: "12,032 × 2,352 × 2,698 mm",
-    maxPayload: "35,300 kg / 77,823 lb",
+    internalDim: "12,032 mm (L) × 2,550 mm (W) × 2,735 mm (H)",
+    maxPayload: "34,000 kg / 74,957 lb (34 MT payload rating)",
     cubicCapacity: "84.00 m³ / 2,966 cu.ft (vs. 76.09 m³ Standard ISO)",
     grossWeight: "40,000 kg / 88,185 lb",
     roiCallout: "+10.4% Volume Advantage (+7.91 m³ per Container)",
@@ -103,7 +103,7 @@ export const COMMODITIES: CommodityOption[] = [
       "Engineered floor load rating of 7,260 kg (16,006 lb) for forklift stuffing",
       "Full 2,585 mm door opening height for 3-tier bale stacking",
       "Full-perimeter weather-tight gasket sealing against moisture ingress",
-      "IRS DLH21X014 capacity certification baseline",
+      "IRS DLH21X014 capacity certification baseline · 34 MT payload rating",
     ],
     enquiryParam: "Cotton Bales & Volumetric Cargo (Model 04 - 84 Cu.m)",
   },
@@ -213,7 +213,7 @@ export const COMMODITIES: CommodityOption[] = [
     matchedCategory: "Cast Metallurgy & Component Range",
     image: "/assets/castings/corner-castings-for-containers.png",
     externalDim: "20 kg to 2,000 kg Piece Weight Castings",
-    internalDim: "Machined to RDSO & DIN 17182 Tolerances",
+    internalDim: "Machined to RDSO (Rolling Stock) & DIN 17182 Tolerances",
     maxPayload: "IS 12117:1996 Class A / Lloyd's Register Certified",
     cubicCapacity: "High-Tensile Cast Steel & SG Ductile Iron",
     grossWeight: "ISO 1161 & Proprietary Dwarf Corner Fittings",
@@ -464,7 +464,7 @@ export function CargoMatcher({ className = "" }: { className?: string }) {
                 className="h-10 rounded-md border-white/30 bg-white/10 px-4 text-xs font-semibold text-white hover:bg-white hover:text-[#0e2a55]"
               >
                 <a href="#catalogue">
-                  Inspect in 16-Model Catalogue
+                  Inspect in Full Catalogue
                 </a>
               </Button>
             </div>
@@ -474,3 +474,4 @@ export function CargoMatcher({ className = "" }: { className?: string }) {
     </section>
   );
 }
+
