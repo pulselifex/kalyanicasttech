@@ -68,10 +68,10 @@ export const VERIFIED_CERTIFICATES: CertificateItem[] = [
     verifiedScope: "Approved manufacture of ISO 1161 container corner castings.",
     validity: "Certified Scope (2024–2027)",
     scope: "Manufacture of container corner castings in accordance with Lloyd's Register Rules for Materials (ISO 1161 & proprietary dwarf container fittings).",
-    notes: "Specifically scoped to container corner fittings cast in annealed killed carbon-manganese steel up to 18.00 kg piece weight.",
+    notes: "Specifically scoped to container corner fittings cast in annealed killed carbon-manganese steel up to 18.00 kg piece weight. Certificate LR2489004WA valid to 30 June 2027.",
     thumbnail: "/documents/approvals/LR-Foundry-Approval-2024-Page-1.png",
-    highRes: "/documents/approvals/Foundry-Approval-from-LR-1.jpg",
-    pdfUrl: "/documents/approvals/Foundry-Approval-from-LR.pdf",
+    highRes: "/documents/approvals/LR-Foundry-Approval-2024-Page-1.png",
+    pdfUrl: "/documents/approvals/LR-Foundry-Approval-2024-Page-1.png",
   },
   {
     id: "is-12117",
@@ -81,12 +81,11 @@ export const VERIFIED_CERTIFICATES: CertificateItem[] = [
     authority: "Bureau of Indian Standards",
     refStandard: "IS 12117:1996 · Class A Foundry Accreditation",
     verifiedScope: "Class A classification for cast steel & SG iron (20–2,000 kg).",
-    validity: "Class A Accredited",
+    validity: "Under Document Update",
     scope: "Comprehensive foundry classification for cast steel, SG ductile iron, and graded grey iron castings from 20 kg to 2,000 kg single pours.",
-    notes: "Supplying structural railway rolling-stock castings, locomotive adapters, bearing housings, and buffer components to Indian Railways specifications.",
-    thumbnail: "/documents/approvals/Picture1.jpg",
-    highRes: "/documents/approvals/Picture1.jpg",
-    pdfUrl: "/documents/approvals/Picture1.jpg",
+    notes: "Certificate documentation is being updated. Please contact the company for current approved documentation.",
+    thumbnail: "",
+    highRes: "",
   },
   {
     id: "iso-9001",
@@ -96,12 +95,11 @@ export const VERIFIED_CERTIFICATES: CertificateItem[] = [
     authority: "Accredited Certification Authority",
     refStandard: "ISO 9001:2015 · Quality Management System",
     verifiedScope: "Design, manufacture & testing of freight containers & castings.",
-    validity: "Certified QMS",
+    validity: "Under Document Update",
     scope: "Design, manufacture, testing, and supply of standard & specialised freight containers, railway rolling-stock fabrications, and ferrous castings.",
-    notes: "Covers complete quality control lifecycle from raw material spectral analysis to ISO 1496 Series-1 physical load testing.",
-    thumbnail: "/documents/approvals/7.1.jpg",
-    highRes: "/documents/approvals/7.1.jpg",
-    pdfUrl: "/documents/approvals/7.1.jpg",
+    notes: "Certificate documentation is being updated. Please contact the company for current approved documentation.",
+    thumbnail: "",
+    highRes: "",
   },
 ];
 
@@ -145,25 +143,40 @@ export function CertificatesGallery({
           >
             <div>
               {/* 3:4 Aspect Ratio Portrait Container */}
-              <div
-                className="relative aspect-[3/4] w-full overflow-hidden bg-slate-100 cursor-pointer"
-                onClick={() => setActiveCert(cert)}
-              >
-                <img
-                  src={cert.thumbnail}
-                  alt={`${cert.title} scan thumbnail`}
-                  className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 bg-[#0e2a55]/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0e2a55]/90 px-3 py-1.5 font-mono text-[11px] font-bold text-white backdrop-blur-sm shadow-md">
-                    <ZoomIn className="h-3.5 w-3.5 text-amber-300" /> Click to Zoom
+              {cert.thumbnail ? (
+                <div
+                  className="relative aspect-[3/4] w-full overflow-hidden bg-slate-100 cursor-pointer"
+                  onClick={() => setActiveCert(cert)}
+                >
+                  <img
+                    src={cert.thumbnail}
+                    alt={`${cert.title} scan thumbnail`}
+                    className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 bg-[#0e2a55]/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0e2a55]/90 px-3 py-1.5 font-mono text-[11px] font-bold text-white backdrop-blur-sm shadow-md">
+                      <ZoomIn className="h-3.5 w-3.5 text-amber-300" /> Click to Zoom
+                    </span>
+                  </div>
+                  <div className="absolute top-2 left-2 rounded bg-[#0e2a55]/90 px-2 py-0.5 font-mono text-[9px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
+                    {cert.validity}
+                  </div>
+                </div>
+              ) : (
+                <div className="relative aspect-[3/4] w-full overflow-hidden bg-slate-50 flex flex-col items-center justify-center p-5 text-center border-b border-[#e2e8f0]">
+                  <ShieldCheck className="h-10 w-10 text-[#1b4b96]/50 mb-3" />
+                  <span className="font-mono text-xs font-bold text-[#101820] uppercase tracking-wider">
+                    {cert.code}
                   </span>
+                  <p className="mt-2 text-xs text-[#44505e] leading-relaxed">
+                    Certificate documentation is being updated. Please contact the company for current approved documentation.
+                  </p>
+                  <div className="mt-3 rounded bg-amber-50 border border-amber-300 px-2.5 py-1 font-mono text-[10px] font-semibold text-amber-800">
+                    Under Document Update
+                  </div>
                 </div>
-                <div className="absolute top-2 left-2 rounded bg-[#0e2a55]/90 px-2 py-0.5 font-mono text-[9px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
-                  {cert.validity}
-                </div>
-              </div>
+              )}
 
               {/* Title & 3-Row Scannable Metadata Block */}
               <div className="p-4 flex flex-col justify-between flex-1">
@@ -204,23 +217,34 @@ export function CertificatesGallery({
 
             {/* Actions Bar */}
             <div className="border-t border-[#e2e8f0] bg-[#f8fafc] p-3 flex items-center justify-between gap-2">
-              <button
-                type="button"
-                onClick={() => setActiveCert(cert)}
-                className="inline-flex items-center gap-1.5 text-sm font-bold text-[#1b4b96] hover:underline cursor-pointer"
-              >
-                <ZoomIn className="h-4 w-4" /> Inspect Scan
-              </button>
-              {cert.pdfUrl && (
+              {cert.thumbnail ? (
+                <>
+                  <button
+                    type="button"
+                    onClick={() => setActiveCert(cert)}
+                    className="inline-flex items-center gap-1.5 text-sm font-bold text-[#1b4b96] hover:underline cursor-pointer"
+                  >
+                    <ZoomIn className="h-4 w-4" /> Inspect Scan
+                  </button>
+                  {cert.pdfUrl && (
+                    <a
+                      href={cert.pdfUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 rounded bg-white px-2.5 py-1 text-xs font-semibold text-[#101820] border border-[#d9dfe6] shadow-xs hover:border-[#1b4b96] hover:text-[#1b4b96]"
+                      title="Download / View Document"
+                    >
+                      <Download className="h-3.5 w-3.5 text-[#1b4b96]" />
+                      <span>View Document</span>
+                    </a>
+                  )}
+                </>
+              ) : (
                 <a
-                  href={cert.pdfUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 rounded bg-white px-2.5 py-1 text-xs font-semibold text-[#101820] border border-[#d9dfe6] shadow-xs hover:border-[#1b4b96] hover:text-[#1b4b96]"
-                  title="Download / View Document"
+                  href="mailto:info@kalyanicasttech.com?subject=Certificate%20Documentation%20Enquiry"
+                  className="inline-flex items-center gap-1 text-xs font-bold text-[#1b4b96] hover:underline"
                 >
-                  <Download className="h-3.5 w-3.5 text-[#1b4b96]" />
-                  <span>PDF Scan</span>
+                  <ExternalLink className="h-3.5 w-3.5" /> Contact for Copy
                 </a>
               )}
             </div>

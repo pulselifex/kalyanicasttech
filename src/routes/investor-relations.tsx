@@ -71,7 +71,7 @@ const corporateDetails = [
   { item: "Corporate Identification Number (CIN)", detail: "L26990DL2012PLC242760" },
   { item: "Stock Exchange Listing", detail: "BSE SME Platform" },
   { item: "BSE SME Scrip Code", detail: "544023" },
-  { item: "ISIN", detail: "INE0P7F01017" },
+  { item: "ISIN", detail: "INE0N6U01018" },
   {
     item: "Registered Office",
     detail: "B-144, Second Floor, DDA Shed, Phase-1, Okhla Industrial Area Phase-1, New Delhi, South Delhi, Delhi – 110020, India",
@@ -236,7 +236,7 @@ export function InvestorRelationsPage() {
             <span>&middot;</span>
             <span>CIN: <strong className="text-foreground">L26990DL2012PLC242760</strong></span>
             <span>&middot;</span>
-            <span>ISIN: <strong className="text-foreground">INE0P7F01017</strong></span>
+            <span>ISIN: <strong className="text-foreground">INE0N6U01018</strong></span>
           </div>
           <h1 className="mt-3 font-display text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
             Investor Relations
@@ -566,9 +566,9 @@ export function InvestorRelationsPage() {
                     <td className="p-3 text-right">
                       <SiteLink
                         to="/investors/corporate-governance"
-                        className="text-xs font-medium text-primary hover:underline"
+                        className="text-xs font-semibold text-primary hover:underline"
                       >
-                        Download PDF
+                        View Policy &rarr;
                       </SiteLink>
                     </td>
                   </tr>

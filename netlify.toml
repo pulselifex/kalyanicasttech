@@ -5,6 +5,7 @@
 [build.environment]
   DEPLOY_TARGET = "netlify"
   NODE_VERSION = "24.18.0"
+  VITE_SITE_URL = "https://kalyanicasttech.netlify.app"
 
 [[headers]]
   for = "/*"

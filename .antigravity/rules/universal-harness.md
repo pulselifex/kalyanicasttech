@@ -18,3 +18,4 @@ Every time you begin a task session, you must adhere strictly to this lifecycle:
 
 4. CLOCK OUT (State Persistence):
    - Update `docs/progress.md` with your exact progress and remaining blockers so the next model session resumes instantly without context loss.
+

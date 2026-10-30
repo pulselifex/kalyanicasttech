@@ -143,10 +143,12 @@ function ProfileAvatar({ name, image }: { name: string; image?: string | null })
     .join("");
 
   return (
-    <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-b from-[#1b4b96] to-[#0e2a55] p-4 text-white">
+    <div
+      aria-hidden="true"
+      className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-b from-[#1b4b96] to-[#0e2a55] p-4 text-white select-none"
+    >
       <User className="mb-2 h-10 w-10 text-white/50" />
       <span className="font-display text-2xl font-bold tracking-wider text-white">{initials}</span>
-      <span className="mt-1 text-[10px] uppercase tracking-wider text-white/60">KCT Limited</span>
     </div>
   );
 }

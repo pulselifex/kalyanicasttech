@@ -24,19 +24,19 @@ export const Route = createFileRoute("/resources/")({
 const brochuresAndCerts = [
   {
     title: "ISO 9001:2015 Quality Management System Certificate",
-    scope: "Design, manufacture and supply of freight containers and ferrous castings.",
+    scope: "Certificate documentation is being updated. Quality assurance protocols adhere to ISO 9001 standards; please contact the company for current approved documentation.",
     type: "Certificate Document",
-    fileSize: "Official Quality Certificate",
-    url: "/documents/approvals/7.1.jpg",
+    fileSize: "Under Document Update",
+    url: "",
     badge: "Quality Management",
   },
   {
-    title: "Lloyd's Register Approval",
+    title: "Lloyd's Register Steel Castings Foundry Approval (LR2489004WA)",
     scope:
-      "Specifically scoped to manufacture of container corner fittings under LR Rules for Materials, Chapter 4, Section 9 — not the foundry as a whole.",
-    type: "PDF Document",
-    fileSize: "Classification Approval",
-    url: "/documents/approvals/Foundry-Approval-from-LR.pdf",
+      "Approved manufacture of container corner castings in accordance with LR Rules for Materials, Chapter 4, Section 9. Valid 01 July 2024 to 30 June 2027.",
+    type: "Approval Document",
+    fileSize: "Valid 2024–2027",
+    url: "/documents/approvals/LR-Foundry-Approval-2024-Page-1.png",
     badge: "Lloyd's Register",
   },
   {
@@ -58,12 +58,12 @@ const brochuresAndCerts = [
     badge: "Indian Register of Shipping",
   },
   {
-    title: "IS 12117:1996 (Reaffirmed 2007) Class A Ferrous Foundry",
+    title: "IS 12117:1996 Class A Ferrous Foundry Accreditation",
     scope:
-      "Bureau of Indian Standards Class A Ferrous Foundry compliance for steel, SG iron and graded iron castings.",
+      "Certificate documentation is being updated. Class A Ferrous Foundry compliance for steel, SG iron and graded iron castings; please contact the company for current approved documentation.",
     type: "Certificate Document",
-    fileSize: "Class A Foundry",
-    url: "/documents/approvals/Picture1.jpg",
+    fileSize: "Under Document Update",
+    url: "",
     badge: "BIS Foundry Standard",
   },
   {
@@ -283,16 +283,25 @@ export function ResourcesPage() {
 
                   <div className="mt-6 flex items-center justify-between border-t border-[#f1f4f8] pt-4">
                     <span className="font-mono text-xs text-[#44505e]">{doc.fileSize}</span>
-                    <Button
-                      asChild
-                      size="sm"
-                      variant="outline"
-                      className="rounded-none border-[#d9dfe6] text-xs font-semibold text-[#1b4b96] hover:border-[#1b4b96] hover:bg-[#1b4b96] hover:text-white"
-                    >
-                      <SiteLink to="/resources/quality-certifications">
-                        View Certificate &rarr;
-                      </SiteLink>
-                    </Button>
+                    {doc.url ? (
+                      <Button
+                        asChild
+                        size="sm"
+                        variant="outline"
+                        className="rounded-none border-[#d9dfe6] text-xs font-semibold text-[#1b4b96] hover:border-[#1b4b96] hover:bg-[#1b4b96] hover:text-white"
+                      >
+                        <a href={doc.url} target="_blank" rel="noopener noreferrer">
+                          View Document &rarr;
+                        </a>
+                      </Button>
+                    ) : (
+                      <a
+                        href="mailto:info@kalyanicasttech.com?subject=Certificate%20Documentation%20Request"
+                        className="text-xs font-semibold text-[#1b4b96] hover:underline"
+                      >
+                        Request Copy &rarr;
+                      </a>
+                    )}
                   </div>
                 </div>
               ))}

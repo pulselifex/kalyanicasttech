@@ -78,10 +78,12 @@ export interface CorporateConfig {
 
 const isProdEnv = typeof process !== "undefined" && process.env?.NODE_ENV === "production";
 const configuredSiteUrl =
-  (typeof process !== "undefined" && process.env?.VITE_SITE_URL) ||
+  (typeof process !== "undefined" && (process.env?.VITE_SITE_URL || process.env?.URL)) ||
   (typeof import.meta !== "undefined" &&
     (import.meta as unknown as { env?: Record<string, string> }).env?.VITE_SITE_URL) ||
-  "https://kalyanicasttech.com";
+  (typeof window !== "undefined" && window.location?.origin
+    ? window.location.origin
+    : "https://kalyanicasttech.netlify.app");
 
 export const SITE_CONFIG: CorporateConfig = {
   legalName: "Kalyani Cast Tech Limited",
@@ -169,7 +171,10 @@ export const SITE_CONFIG: CorporateConfig = {
 };
 
 export function getCanonicalUrl(path: string = "/"): string {
-  const base = SITE_CONFIG.siteUrl.replace(/\/+$/, "");
+  const origin =
+    (typeof window !== "undefined" && window.location?.origin) ||
+    SITE_CONFIG.siteUrl;
+  const base = origin.replace(/\/+$/, "");
   const normalizedPath = path.startsWith("/") ? path : `/${path}`;
   if (normalizedPath === "/" || normalizedPath === "") {
     return `${base}/`;

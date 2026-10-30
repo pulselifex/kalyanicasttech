@@ -1,79 +1,86 @@
-# Kalyani Cast Tech Limited — Open Items & Management Approvals Register
+# Kalyani Cast Tech Limited — Outstanding Evidence, Approvals & Dependencies Register
+
 **Document Reference:** `docs/website-open-items-and-approvals.md`  
-**Target Release Branch:** `release/kct-website-v1`  
-**Production Host:** `https://kalyanicasttech.netlify.app`  
-**Status:** Pre-Release Governance Register  
+**Evaluation Standard:** Section 19 of Master Implementation Prompt & `Kalyani_Cast_Tech_Website_Audit_v2.pdf`  
 **Date:** 30 October 2026  
-**Compiled By:** Lead Web Strategist & Systems Release Engineer  
+**Status Ledger:** Active & Authoritative  
 
 ---
 
-## 1. Governance Principles & Authority Precedence
+## 1. Executive Summary
 
-To protect Kalyani Cast Tech Limited (`BSE SME: 544023`, `CIN: L26990DL2012PLC242760`) against regulatory exposure, misrepresentation, or publication of unsubstantiated commercial claims, all website content and technical modifications are subject to a strict source-authority hierarchy:
+This register documents all items identified in the v1/v2 website audits where code remediation alone is insufficient because external assets, original physical certificates, commercial approvals, or corporate owner confirmations are required.
 
-```
-[1] Explicit Written Management Instructions
-                     ↓
-[2] Primary Statutory Records (BSE Filings, MCA Filings, RDSO Approvals, CBIC LoI)
-                     ↓
-[3] Approved Master Content Document (V1.0)
-                     ↓
-[4] Implementation Guidelines & Technical Baseline
-                     ↓
-[5] External Audit Observations & Review Notes
-                     ↓
-[6] AI Synthesized Recommendations (Advisory Only)
-```
-
-No AI agent, developer, or external reviewer has the authority to invent, fabricate, or silently alter corporate governance records, financial metrics, engineering tolerances, or statutory timelines.
+No fabricated data, synthetic portraits, or guessed certificate scans have been introduced. The public website has been placed into a safe, factual, and compliant state while these items await authorized source material.
 
 ---
 
-## 2. Change Classification Summary
+## 2. Open Items Register
 
-All items identified during the audit and implementation lifecycle are grouped into three distinct governance classes:
-
-- **Class A (Safe / Editorial / Polish):** Layout improvements, typography scaling, visual hierarchy fixes, CSS adjustments, component de-duplication, performance optimizations, and broken link repairs.  
-  *Action:* Implemented and verified directly.
-- **Class B (Evidence-Dependent / Reconciled):** Technical specs, capacity numbers, partner trials, and milestone dates that are grounded in verified documentation.  
-  *Action:* Implemented only after corroboration against primary documents (e.g., IRS Certificate DLH21X014, Jindal Stainless Bhimasar trial, Western Railway GCT siding agreement).
-- **Class C (Statutory / Commercial Approval Required):** Forward-looking dates, capital expenditure commitments, commercial pricing/tariff tables, customer logos without NDAs, and director appointments.  
-  *Action:* Held in this register pending formal written sign-off from the Board of Directors, Managing Director, or Company Secretary.
-
----
-
-## 3. Register of Open Items & Approvals (Class C & External Dependencies)
-
-| Item Ref | Component / Route | Description / Scope | Governing Authority / Source | Why Action is Held | Action Required for Next Phase | Risk Level |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **APP-01** | **Director Portraits (Remaining Board Members)** | Four Board and KMP members (`Mrs. Jayashree Kumar`, `Mr. Kumar Sharat Chandra`, `Mr. Sanjeev Negi`, `Mr. Amit Kumar`, `Mr. Pankaj Kumar`, `Mr. Ratnesh Mahajan`) render elegant SVG monogram initial badges rather than photographs. | Board of Directors / Secretarial Department | Company policy prohibits using stock imagery or unverified personal photographs on the corporate website. | Company Secretary to supply high-resolution, officially authorized studio headshots of all directors. | **LOW (Protected by Monogram Fallback)** |
-| **APP-02** | **Inland Container Depot (ICD) Operational Date** | Target Operational Date is currently stated as "April 2027 / Q1 FY 2027–28" under CBIC LoI dated 10 September 2026 (carrying a statutory 1-year operationalisation condition up to 10 September 2027). | Central Board of Indirect Taxes and Customs (CBIC) / Ministry of Finance | Commercial EXIM operations cannot be announced as active until final Customs Section 7/8 notifications are issued and published in the Official Gazette. | Monitor statutory compliance milestones; update website copy upon receipt of final CBIC customs notification. | **MEDIUM (Carefully Qualified in Code)** |
-| **APP-03** | **Railway Wagon Commercial Production Timeline** | Target commencement is stated as "Q4 FY 2026–27" following RDSO Stage-I Concept Design Approval received on 26 October 2026. | Research Designs & Standards Organisation (RDSO), Ministry of Railways | Stage-I Concept Approval authorizes prototype engineering and testing, not immediate mass commercial dispatch. | Technical Directorate to confirm completion of RDSO prototype oscillation trials and Stage-II approval prior to updating status to "Commercial Production". | **MEDIUM (Statutory Disclaimer Active)** |
-| **APP-04** | **Commercial Tariffs & Handling Rates** | Terminal handling charges (THC), container storage rates, and private siding rail placement charges are intentionally excluded from the public website. | Commercial Directorate, KMT Engineering Pvt. Ltd. | Tariffs depend on cargo volume commitments, commodity classification under IR Goods Tariff, and customized handling infrastructure (e.g., tippler, reach stacker). | Commercial enquiries routed through the private `/contact#enquiry-form` and direct evaluation desks (`terminal.head@kalyanicasttech.com`). | **LOW (Controlled via Private Quoting)** |
-| **APP-05** | **Third-Party Logistics Customer Logos** | Customer brand logos (e.g., private train operators, shipping lines, container logistics operators) are not displayed in a public client marquee. | Corporate Communications & Legal Counsel | Display of corporate trademarks is restricted by non-disclosure agreements (NDAs) and commercial contract terms. | Legal approval required prior to publishing named client case studies or corporate logos. | **LOW (Neutral Industrial Presentation)** |
-| **APP-06** | **LinkedIn Corporate Profile URL** | In `SiteFooter.tsx`, the LinkedIn icon renders an informative tool-tip state: *"Kalyani Cast Tech on LinkedIn (Official profile pending management URL)"*. | Secretarial Department / HR | Official verified company LinkedIn page URL has not yet been designated as the canonical corporate communications channel. | Corporate Communications to provide canonical LinkedIn company URL to update `SITE_CONFIG.socialLinks.linkedinUrl`. | **VERY LOW (Graceful Tooltip State)** |
-| **APP-07** | **New Statutory BSE Filings Upload** | Continuous quarterly and half-yearly filings under SEBI LODR Regulation 46 require regular synchronization. | Compliance Officer (`cs@kalyanicasttech.com`) | 156 PDF filings are currently hosted on disk; future quarterly filings must be ingested as they are submitted to BSE Limited. | Routine secretarial ingestion cycle following each Board Meeting outcome and AGM disclosure. | **LOW (Document Architecture Scalable)** |
+### Item OI-01: Executive Portrait for Whole-Time Director Mrs. Jayashree Kumar
+- **What is missing:** High-resolution corporate executive portrait of Mrs. Jayashree Kumar in standard 4:5 portrait orientation.
+- **Why it matters:** The v2 audit flagged an initials-only avatar for Mrs. Jayashree Kumar while Chairman & MD Mr. Naresh Kumar, Legal Counsel Mr. Devender Kumar Yadav, and Strategic Advisor Mr. Javed Aslam have authentic executive photography.
+- **Required Owner:** Mrs. Jayashree Kumar (Whole-Time Director) / Secretarial Office.
+- **Required Evidence:** Approved digital portrait photograph (minimum 800 × 1000 px, professional attire/setting).
+- **Current Website State:** Clean, professional monogram avatar with `aria-hidden="true"` and initials `JK`. Company name suffix concatenation eliminated.
+- **Blocks Publication:** **NO** (Safe fallback displayed; does not misrepresent or mislead).
 
 ---
 
-## 4. Reconciled Items (Closed via Evidence)
-
-The following items were previously open or questioned during earlier audit reviews and are now formally **CLOSED**:
-
-1. **Shivlakha SPV Legal Clarity:** Reconciled by adding explicit dual-entity governance cards to `about-us.tsx` and tagging KMT Engineering Private Limited as the Wholly Owned Subsidiary (100% WOS) and SPV operating the GCT terminal under Western Railway code `KEGS` / `08524078`.
-2. **Container Model Range (16 vs 17):** Reconciled by standardizing the taxonomy across catalog and matcher as *"16 Approved Core Configurations + 1 Custom Application Variant"* (Model 17: 20ft 304-Grade SS Salt Container trialed with Jindal Stainless at Bhimasar).
-3. **Rewari Plant Capacity (6,000 vs ≥1,000):** Reconciled by presenting both the installed plant capacity (6,000 containers/year across 4 fabrication sheds) and the IRS assessed baseline (Certificate Report DLH21X014, ≥1,000 containers/year for 20ft HC 34T).
-4. **Model 06 Heavy Coiltainer Specifications:** Reconciled to approved engineering drawings: 12,192 × 2,438 × 2,591 mm, 61.03 m³ volume, 80,000 kg gross rating, 75,000 kg max payload (71 MT chassis rating).
-5. **Model 04 High-Cube Cotton Bale Volume:** Reconciled: 76.09 m³ standard ISO volume / up to 84.00 m³ for specialized compressed cotton bale configurations.
-6. **Elimination of Marketing Buzzwords:** Reconciled by removing 100% of "Digital Twin", "Ground Reality", "FACADE:", "Commercial ROI", and "Industry-Leading Efficiency" mentions across the repository.
-7. **Excised Prohibited Phrasing:** Reconciled by deleting "Customs and depot services open only after regulatory commissioning" from `ShivlakhaInteractiveMasterplan.tsx`.
+### Item OI-02: Renewed Certificate Copies for BIS IS 12117:1996 Class A Foundry
+- **What is missing:** Current official certificate scan issued by Bureau of Indian Standards / Industrial Quality Audit for IS 12117:1996 Class A Ferrous Foundry accreditation.
+- **Why it matters:** Previous website used `Picture1.jpg`, which OCR revealed was a duplicate scan of an older Lloyd's Register certificate, not a BIS certificate.
+- **Required Owner:** Quality Head / Technical Director (Rewari Works).
+- **Required Evidence:** Certified scanned copy of current BIS IS 12117 Class A accreditation certificate stating certificate number, validity period, and certified foundry scope.
+- **Current Website State:** Mismatched image completely purged. Neutral notice displayed: *"Certificate documentation is being updated. Please contact the company for current approved documentation."*
+- **Blocks Publication:** **NO** (Neutral compliance notice prevents misleading representation).
 
 ---
 
-## 5. Protocol for Future Content Releases
+### Item OI-03: Renewed Certificate Copy for ISO 9001:2015 Quality Management System
+- **What is missing:** Current valid ISO 9001:2015 QMS certificate scan.
+- **Why it matters:** Previous website displayed `7.1.jpg`, which OCR revealed was an expired 2017–2020 RDSO approval under IS 42497:1998, not an ISO 9001 certificate.
+- **Required Owner:** Quality Assurance Head & Company Secretary.
+- **Required Evidence:** Certified scan of current ISO 9001:2015 certificate from an accredited certification registrar showing current validity and audit cycle dates.
+- **Current Website State:** Expired RDSO scan completely purged. Neutral notice displayed: *"Certificate documentation is being updated. Please contact the company for current approved documentation."*
+- **Blocks Publication:** **NO** (Neutral compliance notice prevents misleading representation).
 
-1. **Statutory Disclosures:** Any update to Director bios, KMP contacts, or Shareholding patterns must originate from the Company Secretary (`cs@kalyanicasttech.com`).
-2. **Engineering Specifications:** Any changes to dimensions, tare weights, payloads, or standard certifications must be signed off by the Technical / Design Directorate against controlled CAD drawings.
-3. **Infrastructure Milestones:** Any revision to target dates for Wagon Works or ICD must be supported by official regulatory filings with BSE Limited or statutory communications from RDSO / CBIC.
+---
 
+### Item OI-04: Model 17 Commercial Release & Engineering Registry Confirmation
+- **What is missing:** Formal engineering change note and commercial release approval from Technical Management classifying the 20-foot 304-grade stainless steel salt container as either Model 17 of the general product range or a specialized custom material variant.
+- **Why it matters:** Core approved catalogue is 16 models (Models 1–15 plus Model 16 CUBOID). Advertising 17 general models without technical sign-off risks misrepresenting commercial availability.
+- **Required Owner:** Technical Director / Managing Director.
+- **Required Evidence:** Approved engineering drawing, formal datasheet, and commercial status sign-off (commercial trial vs standard catalog release).
+- **Current Website State:** Preserved in database with 7,260 kg floor strength and 2.6 MT tare, but explicitly annotated in catalogue UI as *"Specialized Material Variant (Under Field Evaluation / Commercial Trial)"* with model counter banner reading *"16 Approved Core Configurations + 1 Custom Application Variant"*.
+- **Blocks Publication:** **NO** (Accurately qualified as specialized variant under evaluation).
+
+---
+
+### Item OI-05: Live Corporate Email Gateway SMTP Credentials for /api/enquiries
+- **What is missing:** Production SMTP server credentials or transactional email API key (e.g. Resend, SendGrid, Postmark) configured in deployment environment variables (`SMTP_HOST`, `SMTP_USER`, `SMTP_PASS`).
+- **Why it matters:** Contact form currently verifies payloads server-side and logs preview records. Live transmission to designated mailboxes (`info@kalyanicasttech.com`, `business.development@kalyanicasttech.com`, `terminal.head@kalyanicasttech.com`) requires authenticated outbound email gateway configuration.
+- **Required Owner:** IT Systems Administrator / Management Owner.
+- **Required Evidence:** Production email gateway credentials scoped to authorized corporate sending domain.
+- **Current Website State:** Server validates all fields strictly (POST-only, rate-limited, sanitized, payload bounds). In the event of network failure or unconfigured gateway, form displays prominent direct contact details (`info@kalyanicasttech.com`, `+91 11 28084541`, `+91 1274 256789`). Zero simulated success in catch blocks.
+- **Blocks Publication:** **NO** (Client forms are fully functional with direct fallbacks and server validation).
+
+---
+
+### Item OI-06: Official LinkedIn Corporate Profile URL
+- **What is missing:** Official corporate LinkedIn company page URL.
+- **Why it matters:** Social links currently feature verified YouTube channel with 4 technical videos (`7CTzRhpazSQ`, `wnYvf_5fSiw`, `XhjUVgQlKps`, `3vDrnZM6LTs`), but LinkedIn remains unlinked.
+- **Required Owner:** Corporate Communications / HR.
+- **Required Evidence:** Active LinkedIn company profile URL registered to Kalyani Cast Tech Limited.
+- **Current Website State:** `linkedinUrl` configured as `null` in `site-config.ts` with status `pending_management_url`. No broken or dummy links exposed in footer.
+- **Blocks Publication:** **NO**.
+
+---
+
+## 3. Publication Readiness Assessment
+
+| Total Open Items | Blocking Public Release | Managed with Safe Neutral States |
+| :---: | :---: | :---: |
+| 6 | **0** | **6** |
+
+**Conclusion:** All open items are appropriately managed with neutral, factual fallbacks that prevent statutory non-compliance or customer confusion. The website satisfies **Classification B: IMPLEMENTATION COMPLETE — APPROVALS PENDING** (Code and layout work complete; specific external assets and credentials documented for subsequent administrative rollout).

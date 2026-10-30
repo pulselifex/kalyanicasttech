@@ -45,8 +45,8 @@ export function FacilitiesPage() {
               Home
             </SiteLink>
             <span>/</span>
-            <SiteLink to="/manufacturing" className="hover:text-amber-300">
-              Manufacturing &amp; Quality
+            <SiteLink to="/about-us" className="hover:text-amber-300">
+              Company
             </SiteLink>
             <span>/</span>
             <span className="text-amber-300">Facilities &amp; Locations</span>
@@ -81,7 +81,7 @@ export function FacilitiesPage() {
             {[
               { value: "5 Acres", label: "Land Area", sub: "Industrial manufacturing plant at Rewari" },
               { value: ">6,000 sq.m", label: "Covered Workshop", sub: "Across 4 fabrication & painting sheds" },
-              { value: "6,000 / Year", label: "Installed Capacity", sub: "Containers per year annual capacity" },
+              { value: "Up to 6,000 / Yr", label: "Installed Capacity", sub: "Annual tooling capacity (IRS DLH21X014 baseline ≥1,000/yr)" },
               { value: "20 kg – 2,000 kg", label: "Class A Castings", sub: "Single pour ferrous casting range" },
             ].map((m) => (
               <div key={m.label} className="p-5 flex flex-col justify-between">

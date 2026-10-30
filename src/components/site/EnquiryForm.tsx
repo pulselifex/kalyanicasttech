@@ -140,13 +140,15 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
     // 4. Business email (Required)
     if (!email) {
       next["email"] = "Business email is required.";
-    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      next["email"] = "Enter a valid email address.";
+    } else if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(email)) {
+      next["email"] = "Enter a valid business email address.";
     }
 
     // 5. Telephone number with country code (Required)
     if (!phone) {
       next["phone"] = "Telephone number with country code is required.";
+    } else if (!/^[+]?[\d\s\-().]{8,20}$/.test(phone)) {
+      next["phone"] = "Enter a valid telephone number (8–20 digits/characters).";
     }
 
     // 6. Cargo type, container model or casting part (Required)
@@ -213,23 +215,23 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
           category: typeVal,
         });
       } else {
+        setSent(false);
         if (result.errors) {
           setErrors(result.errors);
-        } else {
-          setServerFeedback({
-            mode: "error",
-            message: result.message ?? "Submission could not be completed. Please try again.",
-          });
         }
+        setServerFeedback({
+          mode: "error",
+          message:
+            result.message ??
+            "Submission could not be completed. Please contact our commercial desk directly at info@kalyanicasttech.com or telephone +91 11 28084541 / +91 1274 256789.",
+        });
       }
     } catch {
-      // In offline / client-only mode fallback safely:
-      setSent(true);
+      setSent(false);
       setServerFeedback({
-        mode: "preview",
+        mode: "error",
         message:
-          "Form details verified and queued. (Preview Mode: Live transmission paused awaiting official corporate email gateway authorization).",
-        category: typeVal,
+          "Network transmission error: Unable to route your enquiry to the server. Please contact our commercial desk directly at info@kalyanicasttech.com or telephone +91 11 28084541 / +91 1274 256789.",
       });
     } finally {
       setIsSubmitting(false);
@@ -276,7 +278,26 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
           </div>
         </div>
       ) : (
-        <form noValidate onSubmit={onSubmit} className="p-6 sm:p-8">
+        <form method="POST" action="/api/enquiries" noValidate onSubmit={onSubmit} className="p-6 sm:p-8">
+          {serverFeedback?.mode === "error" && (
+            <div className="mb-6 border-l-4 border-destructive bg-destructive/10 p-4 text-xs text-destructive" role="alert">
+              <p className="font-semibold">{serverFeedback.message}</p>
+              <p className="mt-2 text-[11px] text-foreground">
+                Alternative direct contacts:{" "}
+                <a href="mailto:info@kalyanicasttech.com" className="font-mono font-medium underline">
+                  info@kalyanicasttech.com
+                </a>{" "}
+                &middot; Rewari Plant:{" "}
+                <a href="tel:+911274256789" className="font-mono font-medium underline">
+                  +91 1274 256789
+                </a>{" "}
+                &middot; Delhi Corporate:{" "}
+                <a href="tel:+911128084541" className="font-mono font-medium underline">
+                  +91 11 28084541
+                </a>
+              </p>
+            </div>
+          )}
           <div className="grid gap-6 sm:grid-cols-2">
             {/* Field 1: Enquiry type (Required) */}
             <div className="space-y-2 sm:col-span-2">

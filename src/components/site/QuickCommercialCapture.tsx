@@ -139,12 +139,17 @@ export function QuickCommercialCapture({
       if (res.ok && data.success) {
         setSubmitted(true);
       } else {
-        // Even if local preview returns error, show completion in client mock
-        setSubmitted(true);
+        setSubmitted(false);
+        setErrorMsg(
+          data.message ||
+            "Submission could not be completed. Please contact our commercial desk directly at info@kalyanicasttech.com or telephone +91 11 28084541 / +91 1274 256789.",
+        );
       }
     } catch {
-      // In offline / static preview mode, show success acknowledgement
-      setSubmitted(true);
+      setSubmitted(false);
+      setErrorMsg(
+        "Transmission error: Unable to route your enquiry to the server. Please contact our commercial desk directly at info@kalyanicasttech.com or telephone +91 11 28084541 / +91 1274 256789.",
+      );
     } finally {
       setIsSubmitting(false);
     }
@@ -255,7 +260,7 @@ export function QuickCommercialCapture({
           </div>
         </div>
       ) : (
-        <form onSubmit={handleSubmit} className="mt-8 space-y-6">
+        <form method="POST" action="/api/enquiries" onSubmit={handleSubmit} className="mt-8 space-y-6">
           {errorMsg && (
             <div className="flex items-center gap-2 rounded-lg bg-red-900/40 border border-red-500/40 p-3 text-xs text-red-200">
               <ShieldAlert className="h-4 w-4 shrink-0 text-red-400" />
