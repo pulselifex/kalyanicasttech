@@ -126,8 +126,7 @@ export function CertificatesGallery({
               Visual Trust &amp; Approvals Gallery
             </h2>
             <p className="mt-1.5 text-xs sm:text-sm text-[#44505e] max-w-2xl leading-relaxed">
-              Click any certificate scan below to zoom and inspect official registration seals,
-              assessed scopes, and statutory capacity reports.
+              Statutory classification certifications, foundry accreditations, and IRS / Lloyd&apos;s Register compliance records. Select any certificate scan to review official registration seals and assessed capacity reports.
             </p>
           </div>
           <div className="rounded-md bg-emerald-50 border border-emerald-300 px-3 py-1 font-mono text-[11px] font-bold text-emerald-800 shrink-0">

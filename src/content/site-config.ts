@@ -40,6 +40,14 @@ export interface CorporateConfig {
     emails: string[];
     status: "phased_operations";
   };
+  subsidiary?: {
+    legalName: string;
+    shortName: string;
+    relationship: string;
+    location: string;
+    role: string;
+    spvRole: string;
+  };
   investorRelations: {
     complianceOfficer: string;
     address: string;
@@ -114,6 +122,15 @@ export const SITE_CONFIG: CorporateConfig = {
       "Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India",
     emails: ["terminal.head@kalyanicasttech.com", "business.development@kalyanicasttech.com"],
     status: "phased_operations",
+  },
+  subsidiary: {
+    legalName: "KMT Engineering Private Limited",
+    shortName: "KMT Engineering",
+    relationship: "Wholly Owned Subsidiary of Kalyani Cast Tech Limited",
+    location:
+      "Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India",
+    role: "Responsible for the Shivlakha Integrated Plant's container and railway wagon manufacturing activities.",
+    spvRole: "Operates the Shivlakha Gati Shakti Cargo Terminal (GCT) as the Special Purpose Vehicle (SPV).",
   },
   investorRelations: {
     complianceOfficer: "Mr. Pankaj Kumar (Company Secretary and Compliance Officer)",

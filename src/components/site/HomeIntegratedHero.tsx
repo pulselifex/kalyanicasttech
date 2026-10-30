@@ -43,9 +43,7 @@ export function HomeIntegratedHero() {
             </h1>
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
-              We manufacture standard and special-application freight containers, produce ferrous
-              castings for rail and industry, and operate a rail-linked cargo platform with broad-gauge
-              sidings at Shivlakha in Kachchh, Gujarat.
+              We manufacture standard and special-application freight containers, produce ferrous castings for rail and industry at Rewari Works (Haryana), and operate a rail-linked manufacturing and cargo terminal platform at Shivlakha (Kachchh, Gujarat) through wholly owned subsidiary KMT Engineering Private Limited.
             </p>
 
             {/* 3 Primary CTAs */}
@@ -56,7 +54,7 @@ export function HomeIntegratedHero() {
                 className="h-12 rounded-lg bg-[#1b4b96] px-6 text-sm font-bold text-white shadow-lg transition-all hover:bg-[#143a75] hover:shadow-xl hover:-translate-y-0.5"
               >
                 <SiteLink to="/products-applications">
-                  Explore 16 Container Models <ArrowRight className="ml-2 h-4 w-4" />
+                  Explore Containers &amp; Castings <ArrowRight className="ml-2 h-4 w-4" />
                 </SiteLink>
               </Button>
               <Button
@@ -65,7 +63,7 @@ export function HomeIntegratedHero() {
                 className="h-12 rounded-lg border border-white/30 bg-white/10 px-6 text-sm font-bold text-white backdrop-blur-md transition-all hover:bg-white hover:text-[#07162c]"
               >
                 <SiteLink to="/shivlakha-rail-logistics">
-                  Explore Shivlakha Rail Platform
+                  Explore Shivlakha Platform
                 </SiteLink>
               </Button>
               <Button
@@ -75,7 +73,7 @@ export function HomeIntegratedHero() {
                 className="h-12 rounded-lg text-sm font-semibold text-white/90 hover:bg-white/10 hover:text-white"
               >
                 <SiteLink to="/contact#enquiry-form">
-                  Send a Business Enquiry &rarr;
+                  Business Enquiry &rarr;
                 </SiteLink>
               </Button>
             </div>

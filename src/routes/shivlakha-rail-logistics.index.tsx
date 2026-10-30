@@ -228,12 +228,12 @@ function ShivlakhaPage() {
                 />
                 <div className="absolute inset-0 bg-[#0e2a55]/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                   <span className="rounded bg-[#1b4b96] px-4 py-2 font-mono text-xs font-bold uppercase text-white shadow-lg">
-                    Launch Interactive 3D Explorer &darr;
+                    Launch Interactive Master Plan &darr;
                   </span>
                 </div>
               </div>
               <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-4 py-2.5 text-xs font-mono text-white/90 flex items-center justify-between">
-                <span>3D Isometric Master Plan &amp; Digital Twin (12 Zones)</span>
+                <span>Interactive Isometric Master Plan (12 Zones)</span>
                 <span className="text-emerald-400 font-bold">&darr; Launch</span>
               </div>
             </a>
@@ -275,7 +275,7 @@ function ShivlakhaPage() {
         </div>
 
         {/* ============================================================ */}
-        {/* Interactive 3D Master Plan & Digital Twin Explorer           */}
+        {/* Interactive Isometric Master Plan Explorer                   */}
         {/* ============================================================ */}
         <div className="mt-20">
           <ShivlakhaInteractiveMasterplan />

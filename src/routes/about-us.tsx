@@ -166,8 +166,85 @@ export function AboutUsPage() {
                   />
                 </div>
                 <div className="border-t border-white/20 bg-[#0e2a55] px-3.5 py-2 font-mono text-[11px] text-white">
-                  <span className="font-bold text-amber-300">FACADE:</span> Rewari Works Operating Facility &middot; Rewari, Haryana
+                  Rewari Works Manufacturing Facility &middot; Rewari, Haryana
                 </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* ============================================================ */}
+        {/* Corporate Structure & Subsidiary Relationship                */}
+        {/* ============================================================ */}
+        <div className="mt-12 border border-[#d9dfe6] bg-white p-6 sm:p-8">
+          <div className="border-b border-[#e2e8f0] pb-4">
+            <p className="eyebrow text-[#1b4b96]">Statutory Governance &amp; Corporate Structure</p>
+            <h2 className="mt-1 font-display text-2xl font-bold text-[#101820]">
+              Parent Entity &amp; Operating Subsidiary Structure
+            </h2>
+            <p className="mt-2 text-sm text-[#44505e] max-w-3xl leading-relaxed">
+              Kalyani Cast Tech Limited functions as the listed holding and operating parent entity, with its wholly owned subsidiary executing dedicated infrastructure and rail terminal operations in Kachchh, Gujarat.
+            </p>
+          </div>
+
+          <div className="mt-6 grid gap-6 md:grid-cols-2">
+            {/* Parent Card */}
+            <div className="rounded-lg border-2 border-[#1b4b96]/30 bg-slate-50/50 p-6 flex flex-col justify-between">
+              <div>
+                <div className="flex items-center justify-between">
+                  <span className="rounded bg-[#0e2a55] px-2.5 py-1 font-mono text-[11px] font-bold uppercase text-white">
+                    Listed Parent Entity (100%)
+                  </span>
+                  <span className="font-mono text-xs font-bold text-[#1b4b96]">BSE SME: 544023</span>
+                </div>
+                <h3 className="mt-3 font-display text-xl font-bold text-[#101820]">
+                  Kalyani Cast Tech Limited
+                </h3>
+                <p className="mt-1 font-mono text-xs text-[#556375]">
+                  CIN: L26990DL2012PLC242760 &middot; Inc. Sept 2012
+                </p>
+                <div className="mt-4 space-y-2 text-sm text-[#44505e]">
+                  <p>
+                    <strong className="text-[#101820]">Corporate Role:</strong> Public listed parent entity holding corporate assets, engineering IP, foundry accreditations, and group governance.
+                  </p>
+                  <p>
+                    <strong className="text-[#101820]">Direct Operating Facility:</strong> Rewari Works (Bawal Industrial Corridor, Haryana). IS 12117 Class A Ferrous Foundry, container fabrication lines, and ISO 1496 physical testing rig.
+                  </p>
+                </div>
+              </div>
+              <div className="mt-6 border-t border-slate-200 pt-3 flex items-center justify-between text-xs font-mono text-[#1b4b96]">
+                <span>Status: Listed &amp; Operational</span>
+                <span>Ownership: 100% Parent</span>
+              </div>
+            </div>
+
+            {/* Subsidiary Card */}
+            <div className="rounded-lg border-2 border-emerald-600/30 bg-emerald-50/30 p-6 flex flex-col justify-between">
+              <div>
+                <div className="flex items-center justify-between">
+                  <span className="rounded bg-emerald-800 px-2.5 py-1 font-mono text-[11px] font-bold uppercase text-white">
+                    Wholly Owned Subsidiary (WOS)
+                  </span>
+                  <span className="font-mono text-xs font-bold text-emerald-800">Special Purpose Vehicle</span>
+                </div>
+                <h3 className="mt-3 font-display text-xl font-bold text-[#101820]">
+                  KMT Engineering Private Limited
+                </h3>
+                <p className="mt-1 font-mono text-xs text-[#556375]">
+                  Wholly Owned Operating Subsidiary &middot; Incorporated under Companies Act, 2013
+                </p>
+                <div className="mt-4 space-y-2 text-sm text-[#44505e]">
+                  <p>
+                    <strong className="text-[#101820]">Operational Role:</strong> Project SPV and terminal operator for the Shivlakha Integrated Manufacturing &amp; Logistics Platform. Executed Gati Shakti Cargo Terminal (GCT) agreement with Indian Railways (Western Railway, Ahmedabad Division) under IR GCT Policy 2021.
+                  </p>
+                  <p>
+                    <strong className="text-[#101820]">Operating Complex:</strong> Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat. Siding Alpha code <span className="font-mono font-bold text-[#101820]">KEGS</span>, Numerical code <span className="font-mono font-bold text-[#101820]">08524078</span>.
+                  </p>
+                </div>
+              </div>
+              <div className="mt-6 border-t border-emerald-200 pt-3 flex items-center justify-between text-xs font-mono text-emerald-800">
+                <span>Consolidation: 100% Group Subsidiary</span>
+                <span>Location: Shivlakha, Kachchh</span>
               </div>
             </div>
           </div>

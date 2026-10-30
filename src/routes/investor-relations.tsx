@@ -19,7 +19,7 @@ export const Route = createFileRoute("/investor-relations")({
 const financialHighlights = [
   { metric: "Total Audited Revenue", value: "~₹150 Cr", change: "Substantial Scale Expansion", note: "FY 2025-26 Performance" },
   { metric: "Net Profit (PAT)", value: "₹17.05 Cr", change: "Up +20% YoY", note: "Net Margin Expansion" },
-  { metric: "Return on Capital Employed", value: "~30.1% ROCE", change: "Industry-Leading Efficiency", note: "Asset Turn & Capital Productivity" },
+  { metric: "Return on Capital Employed", value: "~30.1% ROCE", change: "Audited Financial Baseline", note: "Asset Turn & Capital Productivity" },
   { metric: "14th Annual General Meeting", value: "30 Sept 2026", change: "Successfully Concluded", note: "Unanimous Shareholder Resolutions" },
 ];
 

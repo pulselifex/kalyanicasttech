@@ -466,7 +466,7 @@ export function ShivlakhaInteractiveMasterplan() {
             <div className="flex items-center gap-2">
               <span className="flex h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
               <p className="font-mono text-xs font-bold uppercase tracking-wider text-emerald-300">
-                Interactive 3D Digital Twin &middot; Khasra No. 438, Shivlakha
+                Interactive Isometric Master Plan &middot; Khasra No. 438, Shivlakha
               </p>
             </div>
             <h2 className="mt-1 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">
@@ -913,14 +913,14 @@ export function ShivlakhaInteractiveMasterplan() {
               </div>
             </div>
 
-            {/* Ground Reality Photograph Preview Card */}
+            {/* Facility Site Photograph Preview Card */}
             {selectedZone.groundPhoto && (
               <div className="mt-5 rounded-lg border border-[#b8c9e5] bg-white p-3 shadow-sm">
                 <div className="flex items-center justify-between text-[11px] font-mono font-semibold text-[#1b4b96] mb-1.5">
                   <span className="flex items-center gap-1.5">
-                    <Eye className="h-3.5 w-3.5" /> Ground Reality Photograph
+                    <Eye className="h-3.5 w-3.5" /> Facility Site Photograph
                   </span>
-                  <span className="text-[10px] text-[#44505e]">Verified Physical Asset</span>
+                  <span className="text-[10px] text-[#44505e]">Operational Infrastructure</span>
                 </div>
                 <div className="aspect-[16/9] w-full overflow-hidden rounded bg-slate-100 border border-[#d9dfe6]">
                   <img

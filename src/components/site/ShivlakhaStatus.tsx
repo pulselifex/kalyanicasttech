@@ -5,6 +5,7 @@ export interface ShivlakhaNode {
   name: string;
   badge: string;
   color: "emerald" | "blue" | "amber";
+  operator: string;
   specs: string;
   copy: string;
   to: string;
@@ -16,35 +17,39 @@ const nodes: ShivlakhaNode[] = [
     name: "Gati Shakti Cargo Terminal (GCT)",
     badge: "Operational · Inaugurated 15 Sept 2026",
     color: "emerald",
+    operator: "SPV: KMT Engineering Pvt. Ltd. (Wholly Owned Subsidiary)",
     specs: "720m × 30m BG Siding · Code KEGS (08524078) · CC+8 Capacity",
-    copy: "Western Railway siding commissioned via subsidiary KMT Engineering Pvt. Ltd. First commercial rake officially inaugurated on 15 September 2026 by Hon'ble Minister of Railways Shri Ashwini Vaishnaw.",
+    copy: "Broad-gauge rail siding connecting to Indian Railways mainline. First commercial rake officially inaugurated on 15 September 2026 by Hon'ble Minister of Railways Shri Ashwini Vaishnaw. Terminal infrastructure is operational; specific commercial cargo movements are evaluated on route and commodity feasibility.",
     to: "/shivlakha-rail-logistics",
   },
   {
     nodeId: "Node 02",
     name: "Container Manufacturing Plant",
-    badge: "Operational",
+    badge: "Operational · Commenced June 2026",
     color: "emerald",
-    specs: "~10,000 TEUs/Annum Capacity · Special & ISO Containers",
-    copy: "Active fabrication in 220 m × 45 m covered workshop and 60-acre master plan envelope for standard dry, dwarf, coil, and bulk salt containers.",
+    operator: "Operated by KMT Engineering Pvt. Ltd. (Wholly Owned Subsidiary)",
+    specs: "~10,000 TEUs/Annum Planned Capacity · Special & ISO Containers",
+    copy: "Commercial fabrication commenced in June 2026 within the 220 m × 45 m covered workshop and 60-acre master plan envelope for standard dry, dwarf, coil, and bulk salt containers.",
     to: "/manufacturing",
   },
   {
     nodeId: "Node 03",
     name: "Railway Wagon Manufacturing",
-    badge: "RDSO Stage-I Approved (26 Oct 2026)",
+    badge: "Under Development · Target Q4 FY 2026–27",
     color: "blue",
-    specs: "~2,400 Wagons/Annum Planned Capacity · Container & Special Freight Wagons",
-    copy: "Secured RDSO Stage-I Concept Design Approval for specialized rolling stock to carry ISO, domestic, and dwarf containers. ~2,400 wagons/annum facility under execution.",
+    operator: "Under Execution by KMT Engineering Pvt. Ltd.",
+    specs: "RDSO Stage-I Approved (26 Oct 2026) · ~2,400 Wagons/Annum Design Target",
+    copy: "Facility under development with target commencement in Q4 FY 2026–27. Secured RDSO Stage-I Concept Design Approval on 26 Oct 2026 for specialized rolling stock to carry ISO, domestic, and dwarf containers. (Note: Concept approval precedes commercial wagon production).",
     to: "/products-applications#wagons",
   },
   {
     nodeId: "Node 04",
     name: "Inland Container Depot (ICD)",
-    badge: "CBIC LoI Issued 10 Sept 2026 · Target Q1 FY 2027-28",
+    badge: "Under Development · Target Q1 FY 2027–28",
     color: "amber",
-    specs: "EXIM Customs Clearance · LDB & RFID Gate Integration",
-    copy: "30-acre customs bonded area on NA-approved layout (233,304 sq. m / 114-acre footprint) registered under Gujarat Logistics Policy 2021 following IMC approval.",
+    operator: "Under Execution by KMT Engineering Pvt. Ltd.",
+    specs: "CBIC LoI Issued 10 Sept 2026 · 1-Year Condition · EXIM Customs Clearance",
+    copy: "CBIC Letter of Intent received on 10 Sept 2026 carrying a statutory 1-year operationalisation condition. Management target is to bring operational readiness forward to Q1 FY 2027–28 on the 30-acre customs bonded footprint (subject to final customs notification; not currently operational for EXIM cargo).",
     to: "/shivlakha-rail-logistics",
   },
 ];
@@ -94,14 +99,14 @@ export function ShivlakhaStatus({ dark }: { dark?: boolean }) {
         <div>
           <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-emerald-800">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
-            4-Node Integrated Logistics &amp; Manufacturing Complex
+            4-Node Integrated Logistics &amp; Manufacturing Complex · Shivlakha (Gujarat)
           </span>
           <p
             className={`mt-2 font-mono text-xs uppercase tracking-wider ${
               dark ? "text-white/70" : "text-[#44505e]"
             }`}
           >
-            Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India
+            Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145 · KMT Engineering Pvt. Ltd. (Wholly Owned Subsidiary)
           </p>
         </div>
       </div>
@@ -141,6 +146,11 @@ export function ShivlakhaStatus({ dark }: { dark?: boolean }) {
                   <h3 className="font-display text-lg font-bold leading-snug tracking-tight text-inherit group-hover:text-[#1b4b96] transition-colors">
                     {node.name}
                   </h3>
+
+                  <div className="text-[11px] font-medium opacity-80">
+                    <span className="font-mono uppercase text-[10px] tracking-wider block opacity-70">Entity</span>
+                    {node.operator}
+                  </div>
 
                   {/* Spec Box */}
                   <div
@@ -183,8 +193,7 @@ export function ShivlakhaStatus({ dark }: { dark?: boolean }) {
       <p
         className={`mt-4 text-xs leading-relaxed ${dark ? "text-white/60" : "text-muted-foreground"}`}
       >
-        Separate infrastructure components at different development stages. Having infrastructure
-        operational does not mean every service is available for every cargo stream.
+        Separate infrastructure components at different development stages. Operational terminal infrastructure does not confirm availability of every commercial service for every cargo stream. Specific movements are evaluated individually.
       </p>
     </div>
   );

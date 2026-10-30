@@ -44,18 +44,18 @@ export const COMMODITIES: CommodityOption[] = [
     matchedName: "40ft Heavy Open-Top Coiltainer (Model 06)",
     matchedCategory: "Heavy Metallurgy Freight",
     image: "/assets/containers/Spl Cont Salt n Steel cargoHD.jpeg",
-    externalDim: "12,192 × 2,438 × 1,930 mm (40' × 8' × 6'4\")",
-    internalDim: "12,032 × 2,286 × 1,600 mm",
+    externalDim: "12,192 +0/-10 × 2,438 +0/-5 × 2,591 +0/-5 mm (40' × 8' × 8.5')",
+    internalDim: "12,084 +0/-10 × 2,347 +0/-5 × 2,152 +0/-5 mm",
     maxPayload: "75,000 kg / 165,347 lb (Rated for 71 MT chassis)",
-    cubicCapacity: "44.00 m³ / 1,554 cu.ft",
-    grossWeight: "80,000 kg / 176,370 lb",
+    cubicCapacity: "61.03 m³ / 2,155 cu.ft",
+    grossWeight: "80,000 kg / 176,369 lb",
     roiCallout: "75,000 kg Payload & 71 MT Chassis Rating",
-    roiSub: "Integrated transversal V-shaped cradles prevent coil rolling without external dunnage, eliminating transit damage and speeding EOT crane cycle times.",
+    roiSub: "Integrated transversal V-shaped cradles support coil placement without external wooden dunnage, designed for overhead EOT crane loading.",
     operatingFeatures: [
       "88,888 kg stacking load test per corner post",
-      "Designed for 71 MT road chassis & heavy-haul rail placement",
+      "Operational ratings: Lift-On/Lift-Off 36 MT · Chassis operation 71 MT",
       "Removable roof bows with all-weather tarpaulin tie-downs",
-      "Tested to ISO 1496 Series-1 extreme load protocol",
+      "Tested to ISO 1496 Series-1 structural test protocol",
     ],
     enquiryParam: "Hot-Rolled Steel Coils & TMT Bars (Model 06 Coiltainer)",
   },
@@ -74,7 +74,7 @@ export const COMMODITIES: CommodityOption[] = [
     cubicCapacity: "33.07 m³ (20' SS) / 49.40 m³ (40' Dwarf)",
     grossWeight: "30,500 kg (20' SS) / 73,000 kg (40' Dwarf)",
     roiCallout: "2.6 MT Tare Weight · 304-Grade Stainless Steel · Anti-Corrosion",
-    roiSub: "Developed with Jindal Stainless and trialed at Bhimasar, Gandhidham. 304-grade stainless body eliminates corrosion from raw marine salt, locking tare weight strictly to 2.6 MT (2,600 kg) with ISO 1496 Series-1, CSC 1972, IRS, and Lloyd's Register certification.",
+    roiSub: "Developed in collaboration with Jindal Stainless and trialed at Bhimasar, Gandhidham. 304-grade stainless body eliminates corrosion from raw marine salt, maintaining 2.6 MT tare weight (2,600 kg) with ISO 1496 Series-1, CSC 1972, IRS, and Lloyd's Register certification.",
     operatingFeatures: [
       "304-Grade stainless steel shell preventing corrosive marine salt degradation",
       "Ultra-light 2.6 MT tare weight (2,600 kg) maximizing payload per wagon",
@@ -92,20 +92,20 @@ export const COMMODITIES: CommodityOption[] = [
     matchedName: "40ft High Cube Cotton Bale Container (Model 04)",
     matchedCategory: "Volumetric Agricultural Cargo",
     image: "/assets/containers/Relink Logistics Cotton Loading Showcase.png",
-    externalDim: "12,192 × 2,438 × 2,896 mm (40' × 8' × 9'6\")",
-    internalDim: "12,032 mm (L) × 2,550 mm (W) × 2,735 mm (H)",
-    maxPayload: "34,000 kg / 74,957 lb (34 MT payload rating)",
-    cubicCapacity: "84.00 m³ / 2,966 cu.ft (vs. 76.09 m³ Standard ISO)",
+    externalDim: "12,192 +0/-10 × 2,438 +0/-5 × 2,896 +0/-5 mm (40' × 8' × 9.5')",
+    internalDim: "12,027 +0/-10 × 2,350 +0/-5 × 2,692 +0/-5 mm",
+    maxPayload: "35,300 kg / 77,823 lb",
+    cubicCapacity: "76.09 m³ (Standard ISO) / up to 84.00 m³ (Cotton bale configuration)",
     grossWeight: "40,000 kg / 88,185 lb",
-    roiCallout: "+10.4% Volume Advantage (+7.91 m³ per Container)",
-    roiSub: "Carries up to 168 compressed cotton bales per box vs. 150 in standard ISO containers, slashing per-bale rail freight and handling costs.",
+    roiCallout: "Volumetric High-Cube Packing Configuration",
+    roiSub: "High-cube internal clearance engineered to fit compressed cotton bales with full 2,594 mm door opening height for forklift stuffing.",
     operatingFeatures: [
+      "76.09 m³ standard ISO volume (up to 84.00 m³ specialized bale packing)",
       "Engineered floor load rating of 7,260 kg (16,006 lb) for forklift stuffing",
-      "Full 2,585 mm door opening height for 3-tier bale stacking",
-      "Full-perimeter weather-tight gasket sealing against moisture ingress",
-      "IRS DLH21X014 capacity certification baseline · 34 MT payload rating",
+      "Full 2,594 mm door opening height for efficient bale stacking",
+      "IRS DLH21X014 capacity certification baseline",
     ],
-    enquiryParam: "Cotton Bales & Volumetric Cargo (Model 04 - 84 Cu.m)",
+    enquiryParam: "Cotton Bales & Volumetric Cargo (Model 04)",
   },
   {
     id: "auto-two-wheelers",
@@ -418,15 +418,20 @@ export function CargoMatcher({ className = "" }: { className?: string }) {
           {/* Technical Specs & ROI Callout */}
           <div className="lg:col-span-7 flex flex-col justify-between">
             <div>
-              {/* ROI Callout Banner */}
+              {/* Technical Capability Callout Banner */}
               <div className="rounded-lg border border-amber-400/30 bg-amber-500/10 p-3.5 text-amber-200">
                 <div className="flex items-center gap-2 font-display text-sm font-bold text-amber-300">
                   <TrendingUp className="h-4 w-4 shrink-0 text-amber-400" />
-                  <span>Commercial ROI Advantage: {matched.roiCallout}</span>
+                  <span>Key Engineering Highlight: {matched.roiCallout}</span>
                 </div>
                 <p className="mt-1 text-xs text-white/90 leading-relaxed">
                   {matched.roiSub}
                 </p>
+              </div>
+
+              {/* Preliminary Matching Engineering Notice */}
+              <div className="mt-3 rounded-md border border-white/10 bg-white/5 px-3 py-2 text-[11px] font-mono text-white/70 leading-relaxed">
+                <strong className="text-amber-300 font-sans font-semibold">Preliminary Engineering Match:</strong> Automated recommendation is an indicative preliminary fit for initial feasibility review. Final equipment selection requires detailed review of loading method, cargo density, axle loads, and route clearances.
               </div>
 
               {/* 4-Cell Engineering Specification Grid */}

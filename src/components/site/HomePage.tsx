@@ -20,10 +20,7 @@ import { SiteLink } from "./SiteLink";
 import { ShivlakhaStatus } from "./ShivlakhaStatus";
 import { SectionBody } from "./ContentPage";
 import { HomeIntegratedHero } from "./HomeIntegratedHero";
-import { GrowthMatrix } from "./GrowthMatrix";
-import { StakeholderSolutions } from "./StakeholderSolutions";
 import { WhyShivlakhaCoLocation } from "./WhyShivlakhaCoLocation";
-import { MilestonesLedger2026 } from "./MilestonesLedger2026";
 import { QuickCommercialCapture } from "./QuickCommercialCapture";
 import { CargoMatcher } from "./CargoMatcher";
 import { CertificatesGallery } from "./CertificatesGallery";
@@ -172,6 +169,103 @@ export function HomePage() {
                 </span>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ============================================================ */}
+      {/* THREE DISTINCT BUSINESS PILLARS — Master Section 6           */}
+      {/* ============================================================ */}
+      <section className="bg-white py-16 lg:py-20 border-b border-[#d9dfe6]">
+        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+          <div className="mb-10 text-center max-w-3xl mx-auto">
+            <p className="eyebrow text-[#1b4b96]">Three Core Business Pillars</p>
+            <h2 className="mt-2 font-display text-3xl font-extrabold text-[#101820] sm:text-4xl">
+              Integrated Engineering &amp; Rail Logistics
+            </h2>
+            <p className="mt-3 text-base text-[#44505e] leading-relaxed">
+              From precision casting and container fabrication to an operational Gati Shakti rail terminal, each pillar fulfills distinct freight logistics and manufacturing requirements.
+            </p>
+          </div>
+
+          <div className="grid gap-8 md:grid-cols-3">
+            {/* Pillar 1 */}
+            <div className="flex flex-col justify-between rounded-xl border border-[#d9dfe6] bg-slate-50/50 p-7 shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md">
+              <div>
+                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-[#0e2a55] text-white">
+                  <Package className="h-6 w-6" />
+                </div>
+                <span className="mt-4 inline-block font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
+                  Pillar 01 &middot; Operational
+                </span>
+                <h3 className="mt-1 font-display text-xl font-bold text-[#101820]">
+                  Freight Containers &amp; Specialised Units
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-[#44505e]">
+                  Standard 20&apos; &amp; 40&apos; ISO dry freight containers, 40&apos; &amp; 42&apos; double-stack dwarf containers, heavy coiltainers, and specialized 304-grade stainless steel salt containers engineered for severe corrosion resistance.
+                </p>
+              </div>
+              <div className="mt-6 border-t border-[#e2e8f0] pt-4">
+                <SiteLink
+                  to="/products-applications"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4b96] hover:underline"
+                >
+                  Explore 16 Configurations &rarr;
+                </SiteLink>
+              </div>
+            </div>
+
+            {/* Pillar 2 */}
+            <div className="flex flex-col justify-between rounded-xl border border-[#d9dfe6] bg-slate-50/50 p-7 shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md">
+              <div>
+                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-[#0e2a55] text-white">
+                  <Factory className="h-6 w-6" />
+                </div>
+                <span className="mt-4 inline-block font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
+                  Pillar 02 &middot; Operational
+                </span>
+                <h3 className="mt-1 font-display text-xl font-bold text-[#101820]">
+                  Foundry &amp; Precision Castings
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-[#44505e]">
+                  IS 12117 Class A Ferrous Foundry at Rewari Works. Lloyd&apos;s Register approved ISO 1161 container corner castings and dwarf fittings, plus heavy rolling-stock castings from 20 kg to 2,000 kg single pour weight.
+                </p>
+              </div>
+              <div className="mt-6 border-t border-[#e2e8f0] pt-4">
+                <SiteLink
+                  to="/manufacturing"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4b96] hover:underline"
+                >
+                  Foundry Capabilities &rarr;
+                </SiteLink>
+              </div>
+            </div>
+
+            {/* Pillar 3 */}
+            <div className="flex flex-col justify-between rounded-xl border border-emerald-600/30 bg-emerald-50/30 p-7 shadow-sm transition-all hover:border-emerald-600 hover:shadow-md">
+              <div>
+                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-800 text-white">
+                  <Train className="h-6 w-6" />
+                </div>
+                <span className="mt-4 inline-block font-mono text-xs font-bold uppercase tracking-wider text-emerald-800">
+                  Pillar 03 &middot; Active &amp; Phased Hub
+                </span>
+                <h3 className="mt-1 font-display text-xl font-bold text-[#101820]">
+                  Shivlakha Integrated Platform
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-[#44505e]">
+                  Operated by wholly owned subsidiary KMT Engineering Pvt. Ltd. at Shivlakha, Kachchh, Gujarat. Operational broad-gauge rail siding and Gati Shakti Cargo Terminal (KEGS: 08524078) co-located with container manufacturing, wagon works, and ICD.
+                </p>
+              </div>
+              <div className="mt-6 border-t border-emerald-200 pt-4">
+                <SiteLink
+                  to="/shivlakha-rail-logistics"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-800 hover:underline"
+                >
+                  Platform Readiness Status &rarr;
+                </SiteLink>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -434,13 +528,13 @@ export function HomePage() {
                   />
                   <div className="absolute inset-0 bg-[#0e2a55]/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                     <span className="rounded bg-emerald-500 px-4 py-2 font-mono text-xs font-bold uppercase text-white shadow-xl">
-                      Launch Interactive 3D Digital Twin &rarr;
+                      Launch Interactive Isometric Master Plan &rarr;
                     </span>
                   </div>
                 </div>
                 <div className="border-t border-white/10 p-4 text-xs text-white/75 flex items-center justify-between">
                   <div>
-                    <strong className="text-white">3D Master Plan &middot; 12 Zones:</strong>{" "}
+                    <strong className="text-white">Isometric Master Plan &middot; 12 Zones:</strong>{" "}
                     Platforms, rail sidings, container plant &amp; ICD.
                   </div>
                   <span className="font-mono text-emerald-400 font-bold ml-2 shrink-0">
@@ -460,21 +554,6 @@ export function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* ============================================================ */}
-      {/* 3-HORIZON CAPABILITY & GROWTH MATRIX                          */}
-      {/* ============================================================ */}
-      <section className="bg-white py-16 lg:py-24 border-b border-[#d9dfe6]">
-        <div className="mx-auto max-w-7xl px-5 lg:px-8 space-y-16">
-          <GrowthMatrix />
-          <MilestonesLedger2026 />
-        </div>
-      </section>
-
-      {/* ============================================================ */}
-      {/* SOLUTIONS BY STAKEHOLDER GATEWAY STRIP                        */}
-      {/* ============================================================ */}
-      <StakeholderSolutions />
 
       {/* ============================================================ */}
       {/* INVESTOR & RESOURCES SPLIT BANNER — Content Master §1        */}

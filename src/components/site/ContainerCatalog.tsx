@@ -124,17 +124,17 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     category: "standard-iso",
     categoryLabel: "Standard ISO",
     externalDim: "12192 +0/-10 × 2438 +0/-5 × 2896 +0/-5 mm",
-    internalDim: "12,032 mm (L) × 2,550 mm (W) × 2,735 mm (H)",
+    internalDim: "12027 +0/-10 × 2350 +0/-5 × 2692 +0/-5 mm",
     doorOpening: "2338 +0/-5 × 2594 +0/-5 mm",
     grossWeight: "40,000 kg / 88,185 lb",
     tareWeight: "4,700 kg / 10,362 lb (±2%)",
-    maxPayload: "34,000 kg / 74,957 lb (34 MT payload rating for Cotton Bale configurations)",
-    cubicCapacity: "84.00 m³ (84 Cu.m) / 2,966 cu.ft (verified for Cotton Bale cargo; Standard ISO 76.09 m³)",
+    maxPayload: "35,300 kg / 77,823 lb",
+    cubicCapacity: "76.09 m³ (Standard ISO 40' HC) / up to 84.00 m³ (Cotton bale configuration)",
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,000 kg / 211,644 lb",
-    standardRef: "High-Cube 84 m³ Volumetric Standard · ISO 1496 Series-1 · CSC 1972 · IRS Certified",
+    standardRef: "High-Cube Volumetric Standard · ISO 1496 Series-1 · CSC 1972 · IRS Certified",
     commercialAdvantage:
-      "Verified 84.00 m³ internal capacity provides +10.4% more cargo volume per container compared to a standard 76.09 m³ ISO 40' HC container, maximizing bale count per wagon for cotton, textiles, and high-cube domestic cargo at 34,000 kg payload (34 MT rating).",
+      "Delivers 76.09 m³ standard ISO capacity with 35,300 kg max payload at 40,000 kg gross weight. For agricultural and textile corridors, high-cube internal geometry accommodates up to 84.00 m³ specialized packing configurations for compressed cotton bales.",
   },
   {
     id: 5,
@@ -164,20 +164,20 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     nominalSize: "40' x 8' x 8.5'",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
-    externalDim: "12192 × 2438 × 2591 mm",
-    internalDim: "12084 × 2347 × 2152 mm",
-    doorOpening: "1510 × 1860 mm (Mid-side door)",
-    sideDoorOpening: "764 × 1860 mm (Side door)",
+    externalDim: "12192 +0/-10 × 2438 +0/-5 × 2591 +0/-5 mm",
+    internalDim: "12084 +0/-10 × 2347 +0/-5 × 2152 +0/-5 mm",
+    doorOpening: "1510 +0/-5 × 1860 +0/-5 mm (Mid-side door)",
+    sideDoorOpening: "764 +0/-5 × 1860 +0/-5 mm (Side door)",
     grossWeight: "80,000 kg / 176,369 lb",
-    tareWeight: "5,000 kg / 11,023 lb",
+    tareWeight: "5,000 kg / 11,023 lb (±2%)",
     maxPayload: "75,000 kg / 165,347 lb",
     cubicCapacity: "61.03 m³ / 2,155 cu.ft",
     floorStrength: "7,260 kg / 16,006 lb",
-    handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
+    handlingRating: "Lift-On & Lift-Off: 36 MT (36,000 kg) · Chassis Operation: 71 MT (71,000 kg)",
     stackingTestLoad: "88,888 kg / 195,964 lb",
     standardRef: "Heavy Metallurgy Open-Top Coiltainer · 71 MT Chassis Protocol",
     commercialAdvantage:
-      "Engineered for extreme payload density (75,000 kg max payload; 80.0T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. Open-top design enables overhead EOT crane loading of heavy coils without end-door damage.",
+      "Engineered for high payload density (75,000 kg max payload; 80,000 kg gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. Open-top design enables overhead EOT crane loading of heavy coils without end-door damage.",
   },
   {
     id: 7,
@@ -496,10 +496,10 @@ export function ContainerCatalog() {
 
         <div className="mt-4 flex items-center justify-between border-t border-[#d9dfe6] pt-3 text-xs text-[#44505e]">
           <span>
-            Showing <strong>{filteredModels.length}</strong> of {CONTAINER_MODELS.length} published models
+            Showing <strong>{filteredModels.length}</strong> Container Specifications (16 Approved Core Configurations + 1 Custom Application Variant)
           </span>
           <span className="font-mono text-[11px] text-[#1b4b96]">
-            Tolerances &amp; specs verified per ISO &amp; IRS standards
+            Controlled specifications per ISO 1496 Series-1, CSC 1972 &amp; IRS standards
           </span>
         </div>
       </div>

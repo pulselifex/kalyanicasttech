@@ -133,7 +133,7 @@ export function FacilitiesPage() {
                   Rewari Manufacturing Works
                 </h2>
                 <p className="mt-2 text-xs font-semibold text-[#44505e]">
-                  Established Container Fabrication, Class A Foundry &amp; ISO 1496 Rig
+                  Directly Owned &amp; Operated by Kalyani Cast Tech Limited &middot; Class A Foundry, Fabrication &amp; ISO 1496 Rig
                 </p>
 
                 {/* Confirmed Rewari Plant Stats Visual Grid per Section 5 */}
@@ -266,7 +266,7 @@ export function FacilitiesPage() {
                   Shivlakha Rail &amp; Logistics Platform
                 </h2>
                 <p className="mt-2 text-xs font-semibold text-[#44505e]">
-                  Integrated Container Fabrication, Rail Siding, GCT &amp; Inland Depot
+                  Operated by KMT Engineering Pvt. Ltd. (Wholly Owned Subsidiary / Project SPV) &middot; Container Fabrication, Siding, GCT &amp; ICD
                 </p>
 
                 {/* Status Callout Note per Section 5 */}
@@ -294,7 +294,7 @@ export function FacilitiesPage() {
                     </div>
                     <div>
                       <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-emerald-400 block">
-                        3D Digital Twin Explorer
+                        Interactive Isometric Master Plan
                       </span>
                       <p className="font-display text-sm font-bold text-white">
                         Shivlakha 12-Zone Isometric Master Plan
