@@ -88,7 +88,7 @@ const configuredSiteUrl =
 export const SITE_CONFIG: CorporateConfig = {
   legalName: "Kalyani Cast Tech Limited",
   shortName: "Kalyani Cast Tech",
-  tagline: "Engineering Solutions for Cargo Movement",
+  tagline: "Built for what India moves.",
   supportingLine:
     "Container manufacturing, specialised cargo applications and an evolving rail and logistics platform.",
   cin: "L26990DL2012PLC242760",

@@ -159,7 +159,7 @@ export function ResourcesPage() {
                 : "bg-white text-[#44505e] border border-[#d9dfe6] hover:bg-[#f1f4f8]"
             }`}
           >
-            16 Container Data Sheets
+            Container Technical Data Sheets
           </button>
           <button
             onClick={() => setActiveTab("certs")}
@@ -191,7 +191,7 @@ export function ResourcesPage() {
             <div className="border border-[#d9dfe6] bg-white p-6">
               <p className="eyebrow text-[#1b4b96]">Published Container Models</p>
               <h2 className="mt-1 font-display text-2xl font-bold text-[#101820]">
-                16 Published Container Engineering Data Sheets
+                Published Container Technical Data Sheets
               </h2>
               <p className="mt-2 text-xs sm:text-sm text-[#44505e] leading-relaxed">
                 Sixteen documented models carry approved engineering specification tables.

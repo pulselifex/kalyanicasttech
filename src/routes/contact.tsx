@@ -140,8 +140,11 @@ function ContactPage() {
             Direct Commercial &amp; Operational Routing
           </div>
 
-          <h1 className="mt-6 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Contact &amp; Business Enquiry
+          <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">
+            Contact &amp; Enquiry Directory
+          </p>
+          <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            Tell us what you are moving. We&apos;ll route it to the right desk.
           </h1>
 
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">

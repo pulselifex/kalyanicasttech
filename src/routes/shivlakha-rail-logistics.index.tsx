@@ -115,8 +115,11 @@ function ShivlakhaPage() {
             Operational GCT · Western Railway Code: KEGS / 08524078 (CC+8) · 720 m × 30 m Broad-Gauge Rail Siding
           </div>
 
-          <h1 className="mt-6 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+          <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">
             Shivlakha Integrated Rail &amp; Logistics Hub
+          </p>
+          <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            Manufacturing meets rail-linked logistics.
           </h1>
 
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
@@ -145,7 +148,7 @@ function ShivlakhaPage() {
               variant="ghost"
               className="h-11 rounded-md text-sm font-semibold text-white/90 hover:bg-white/10 hover:text-white"
             >
-              <SiteLink to="/contact">Evaluate Cargo Movement</SiteLink>
+              <SiteLink to="/contact">Discuss a rail-linked cargo requirement</SiteLink>
             </Button>
           </div>
         </div>

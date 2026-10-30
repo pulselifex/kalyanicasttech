@@ -120,44 +120,36 @@ export function SiteFooter() {
             {/* Column 2 */}
             <div>
               <p className="font-mono text-xs font-bold uppercase tracking-wider text-amber-300">
-                Containers &amp; Logistics
+                Products &amp; Shivlakha
               </p>
               <ul className="mt-3 space-y-2 text-xs">
                 <li>
                   <SiteLink to="/products-applications" className="text-white/75 hover:text-white">
-                    All Container Models
+                    Products Portfolio
                   </SiteLink>
                 </li>
                 <li>
                   <SiteLink
-                    to="/products-applications#standard-iso"
+                    to="/products-applications#containers"
                     className="text-white/75 hover:text-white"
                   >
-                    Standard ISO Series
+                    Containers
                   </SiteLink>
                 </li>
                 <li>
                   <SiteLink
-                    to="/products-applications#dwarf"
+                    to="/products-applications#wagons"
                     className="text-white/75 hover:text-white"
                   >
-                    Dwarf &amp; Coiltainers
+                    Railway Wagons
                   </SiteLink>
                 </li>
                 <li>
                   <SiteLink
-                    to="/products-applications#cuboid"
+                    to="/products-applications#foundry"
                     className="text-white/75 hover:text-white"
                   >
-                    CUBOID Parcel Boxes
-                  </SiteLink>
-                </li>
-                <li>
-                  <SiteLink
-                    to="/products-applications#castings"
-                    className="text-white/75 hover:text-white"
-                  >
-                    Foundry &amp; Castings
+                    Foundry &amp; Corner Castings
                   </SiteLink>
                 </li>
                 <li>
@@ -166,14 +158,6 @@ export function SiteFooter() {
                     className="text-white/75 hover:text-white"
                   >
                     Shivlakha Rail Platform
-                  </SiteLink>
-                </li>
-                <li>
-                  <SiteLink
-                    to="/shivlakha-rail-logistics#status"
-                    className="text-white/75 hover:text-white"
-                  >
-                    Component Readiness Status
                   </SiteLink>
                 </li>
               </ul>

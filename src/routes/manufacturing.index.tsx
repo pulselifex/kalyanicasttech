@@ -57,7 +57,7 @@ const equipmentGroups = [
 const rewariMetrics = [
   { value: "5 Acres", label: "Land Area", sub: "Industrial manufacturing plant at Rewari" },
   { value: ">6,000 sq.m", label: "Covered Workshop", sub: "Across 4 fabrication & painting sheds" },
-  { value: "Up to 6,000 / Yr", label: "Installed Capacity", sub: "Annual tooling capacity (IRS DLH21X014 baseline ≥1,000/yr)" },
+  { value: "≥1,000 / Yr", label: "IRS Baseline", sub: "Approved tooling baseline under IRS DLH21X014" },
   { value: "20 kg – 2,000 kg", label: "Class A Castings", sub: "Single pour ferrous casting range" },
 ];
 
@@ -265,7 +265,7 @@ function ManufacturingPage() {
               variant="outline"
               className="h-11 rounded-md border-[#d9dfe6] px-6 text-sm font-semibold text-[#101820]"
             >
-              <SiteLink to="/products-applications">View 16 Published Models</SiteLink>
+              <SiteLink to="/products-applications">View Container Portfolio</SiteLink>
             </Button>
           </div>
         </div>

@@ -21,16 +21,36 @@ interface LeadershipMember {
   statutoryNote?: string;
 }
 
-// 1. Management Team
-const managementMembers: LeadershipMember[] = [
+// 1. Senior Leadership & Promoter Profiles (Sequence: 1. Naresh Kumar, 2. Javed Aslam, 3. Jay Bhagnani)
+const seniorLeadershipMembers: LeadershipMember[] = [
   {
     name: "Mr. Naresh Kumar",
     role: "Chairman & Managing Director",
     qualifications: "B.E. Mechanical, M.Tech — IIT Madras",
-    category: "Executive Director",
+    category: "Promoter & Managing Director",
     image: "/images/leadership/Naresh-Kumar.jpg",
-    bio: "Seventeen years with Indian Railways in technical and management roles, including chief executive of a railway wagon and coach manufacturing unit. Previously Technical Unit Head at Container Corporation of India Limited (CONCOR) and Pipavav Railway Corporation Limited, handling container-crane procurement and maintenance, electrical installations and wagon development. Designed the Double Stack Dwarf Container, which enables double-stacked container movement beneath electrified overhead wires.",
+    bio: "An M.Tech in Mechanical Engineering from IIT Madras, Naresh Kumar served Indian Railways for 17 years as a Class A officer in senior technical and operational roles, including chief executive of a railway wagon and coach manufacturing unit, and Technical Unit Head at CONCOR and Pipavav Railway Corporation Limited. He designed the Double Stack Dwarf Container, enabling double-stacked movement under electrified overhead wires. At Kalyani, he leads overall corporate management, the design and manufacturing of specialised freight containers, and the development of new-generation railway wagons to expand freight logistics capabilities.",
   },
+  {
+    name: "Mr. Javed Aslam",
+    role: "Promoter & Strategic Advisor",
+    qualifications: "B.Sc. Civil Engineering, REC / NIT Kurukshetra",
+    category: "Promoter & Strategic Advisory",
+    image: "/images/leadership/Javed-Aslam.jpg",
+    bio: "A Civil Engineer and real estate entrepreneur with business interests in India and overseas, Javed Aslam advises the Company on strategically important matters.",
+  },
+  {
+    name: "Mr. Jay Bhagnani",
+    role: "Promoter Group & Strategic Advisor",
+    category: "Promoter Group & Advisory",
+    bio: "An entrepreneur based in Kolkata with experience in running an NBFC, Jay Bhagnani advises the Company on strategic planning and financial matters.",
+    statutoryNote:
+      "Statutory Note: Name recorded as Jai Prakash Bangani in earlier corporate filings; under formal review against statutory registers.",
+  },
+];
+
+// 2. Other Directors (Sequence: Jayashree Kumar, Devendra Kumar)
+const otherDirectors: LeadershipMember[] = [
   {
     name: "Mrs. Jayashree Kumar",
     role: "Whole-Time Director",
@@ -41,11 +61,11 @@ const managementMembers: LeadershipMember[] = [
       "Member — Stakeholders Relationship Committee",
       "Member — Corporate Social Responsibility Committee",
     ],
-    bio: "Executive director on the board. Chairperson of the Internal Complaints Committee and member of the Stakeholders Relationship Committee and the Corporate Social Responsibility Committee.",
+    bio: "Executive director on the board. Chairperson of the Internal Complaints Committee (POSH) and member of the Stakeholders Relationship Committee and the Corporate Social Responsibility Committee.",
   },
   {
-    name: "Mr. Devender Kumar Yadav",
-    role: "Non-Executive Non-Independent Director & Legal Advisor",
+    name: "Mr. Devendra Kumar",
+    role: "Non-Executive Director & Legal Advisor",
     qualifications: "B.A. LL.B., LL.M.",
     category: "Non-Executive Director & Legal Counsel",
     image: "/images/leadership/Devender-Kumar.jpg",
@@ -57,35 +77,7 @@ const managementMembers: LeadershipMember[] = [
   },
 ];
 
-// 2. Promoter Group – Experience & Strategic Contribution
-const promoterMembers: LeadershipMember[] = [
-  {
-    name: "Mr. Javed Aslam",
-    role: "Promoter & Strategic Advisor",
-    qualifications: "B.Sc. Civil Engineering, REC / NIT Kurukshetra",
-    category: "Promoter Group",
-    image: "/images/leadership/Javed-Aslam.jpg",
-    bio: "A Civil Engineer and real estate entrepreneur with business interests in India and overseas, Javed Aslam advises the Company on strategically important matters.",
-  },
-  {
-    name: "Mr. Jay Bhagnani",
-    role: "Promoter Group & Strategic Advisor",
-    category: "Promoter Group",
-    bio: "An entrepreneur based in Kolkata with experience in running an NBFC, Jay Bhagnani advises the Company on strategic planning and financial matters.",
-    statutoryNote:
-      "Statutory Note: Name recorded as Jai Prakash Bangani in earlier corporate records. Formal reconciliation against statutory registers is registered in the website approvals ledger.",
-  },
-  {
-    name: "Mr. Naresh Kumar",
-    role: "Promoter & Managing Director",
-    qualifications: "B.E. Mechanical, M.Tech — IIT Madras",
-    category: "Promoter Group",
-    image: "/images/leadership/Naresh-Kumar.jpg",
-    bio: "An M.Tech in Mechanical Engineering from IIT Madras, Naresh Kumar served Indian Railways for 17 years as a Class A officer. He has been associated with several innovative railway initiatives, including double-stack trains and double-stack dwarf trains for electrified routes. At Kalyani, he contributes to the design, development and manufacturing of specialised containers aimed at improving transportation economics, as well as the development of new-generation container wagons to expand the commodity basket for Indian Railways.",
-  },
-];
-
-// 3. Independent Directors
+// 3. Independent Directors (Sequence: Kumar Sharat Chandra, Sanjeev Negi)
 const independentDirectors: LeadershipMember[] = [
   {
     name: "Mr. Kumar Sharat Chandra",
@@ -113,7 +105,7 @@ const independentDirectors: LeadershipMember[] = [
   },
 ];
 
-// 4. Key Personnel
+// 4. Key Personnel (Sequence: Amit Kumar, Pankaj Kumar, Ratnesh Mahajan)
 const keyPersonnel: LeadershipMember[] = [
   {
     name: "Mr. Amit Kumar",
@@ -252,7 +244,7 @@ function LeadershipCard({
 export function LeadershipPage() {
   return (
     <div className="min-h-screen bg-[#f8f9fa] pb-24">
-      {/* Hero Banner */}
+      {/* Hero Banner with Approved Headline per Section 3.2 */}
       <div className="bg-[#0e2a55] px-5 py-16 text-white sm:py-20 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <nav
@@ -264,7 +256,7 @@ export function LeadershipPage() {
             </SiteLink>
             <span>/</span>
             <SiteLink to="/about-us" className="hover:text-amber-300">
-              About Us
+              Company
             </SiteLink>
             <span>/</span>
             <span className="text-amber-300">Board &amp; Management</span>
@@ -274,57 +266,57 @@ export function LeadershipPage() {
             BSE SME: 544023 · Corporate Governance
           </div>
           <h1 className="mt-4 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
-            Board &amp; Management
+            Engineering experience. Industrial leadership. Responsible governance.
           </h1>
           <p className="mt-4 max-w-3xl text-sm leading-relaxed text-white/80 sm:text-base lg:text-lg">
-            Experience across Indian Railways rolling-stock operations, container terminal
-            engineering, foundry production and corporate governance.
+            Executive leadership, strategic advisors, independent directors and key personnel guiding
+            rolling-stock operations, container engineering, foundry manufacturing and corporate governance.
           </p>
         </div>
       </div>
 
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         {/* ============================================================ */}
-        {/* 1. Management Team                                           */}
+        {/* 1. Senior Leadership & Promoter Profiles                     */}
         {/* ============================================================ */}
-        <section id="management-team" className="mt-14 scroll-mt-28">
+        <section id="senior-leadership" className="mt-14 scroll-mt-28">
           <div className="flex flex-col justify-between gap-2 border-b border-[#d9dfe6] pb-4 sm:flex-row sm:items-end">
             <div>
-              <p className="eyebrow text-[#1b4b96]">Executive Operations</p>
+              <p className="eyebrow text-[#1b4b96]">Executive &amp; Strategic Leadership</p>
               <h2 className="font-display text-2xl font-bold text-[#101820] sm:text-3xl">
-                Management Team
+                Senior Leadership &amp; Promoter Profiles
               </h2>
             </div>
             <p className="text-xs text-[#44505e]">
-              Executive and legal leadership overseeing manufacturing and logistics operations
+              3 Profiles in verified sequence
             </p>
           </div>
 
           <div className="mt-8 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {managementMembers.map((member, idx) => (
+            {seniorLeadershipMembers.map((member, idx) => (
               <LeadershipCard key={idx} member={member} />
             ))}
           </div>
         </section>
 
         {/* ============================================================ */}
-        {/* 2. Promoter Group – Experience & Strategic Contribution       */}
+        {/* 2. Other Directors                                           */}
         {/* ============================================================ */}
-        <section id="promoter-group" className="mt-16 scroll-mt-28">
+        <section id="other-directors" className="mt-16 scroll-mt-28">
           <div className="flex flex-col justify-between gap-2 border-b border-[#d9dfe6] pb-4 sm:flex-row sm:items-end">
             <div>
-              <p className="eyebrow text-[#1b4b96]">Strategic Vision &amp; Enterprise</p>
+              <p className="eyebrow text-[#1b4b96]">Board of Directors</p>
               <h2 className="font-display text-2xl font-bold text-[#101820] sm:text-3xl">
-                Promoter Group – Experience &amp; Strategic Contribution
+                Other Directors
               </h2>
             </div>
             <p className="text-xs text-[#44505e]">
-              3 Promoter Profiles in verified sequence
+              Executive and legal directors overseeing operations and compliance
             </p>
           </div>
 
-          <div className="mt-8 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {promoterMembers.map((member, idx) => (
+          <div className="mt-8 grid gap-8 md:grid-cols-2 max-w-4xl">
+            {otherDirectors.map((member, idx) => (
               <LeadershipCard key={idx} member={member} />
             ))}
           </div>
@@ -364,7 +356,7 @@ export function LeadershipPage() {
                 Key Personnel
               </h2>
             </div>
-            <p className="text-xs text-[#44505e]">Key Managerial Personnel &amp; Advisors</p>
+            <p className="text-xs text-[#44505e]">Key Managerial Personnel &amp; Financial Advisory</p>
           </div>
 
           <div className="mt-8 grid gap-8 md:grid-cols-2 lg:grid-cols-3">

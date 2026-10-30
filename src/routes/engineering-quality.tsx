@@ -107,8 +107,11 @@ export function EngineeringQualityPage() {
             ISO 1496 Series-1 Test Rig &middot; Metallurgical &amp; NDT Laboratory
           </div>
 
-          <h1 className="mt-6 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+          <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">
             Engineering, Testing &amp; Quality
+          </p>
+          <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            From design to testing &mdash; engineering under one roof.
           </h1>
 
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">

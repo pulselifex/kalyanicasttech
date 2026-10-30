@@ -61,42 +61,29 @@ export const navGroups: NavGroup[] = [
     label: "Company",
     to: "/about-us",
     children: [
-      { label: "About Us", to: "/about-us" },
+      { label: "About Kalyani Cast Tech", to: "/about-us" },
       { label: "Board & Management", to: "/leadership" },
       { label: "Facilities & Locations", to: "/facilities" },
     ],
   },
   {
-    label: "Containers, Wagons & Castings",
+    label: "Products",
     to: "/products-applications",
     children: [
-      { label: "Products & Applications", to: "/products-applications" },
-      { label: "Cargo & Industry Solutions", to: "/products-applications#cargo-solutions" },
-      { label: "Standard ISO Containers", to: "/products-applications#standard-iso" },
-      { label: "Dwarf & Wide-Body Containers", to: "/products-applications#dwarf" },
-      { label: "Open-Top Coiltainers", to: "/products-applications#coiltainers" },
-      { label: "Tank & Hopper Containers", to: "/products-applications#tank-hopper" },
-      { label: "Parcel & Two-Wheeler Boxes — CUBOID", to: "/products-applications#cuboid" },
-      { label: "Railway Wagons", to: "/products-applications#wagons" },
-      { label: "Foundry & Railway Castings", to: "/products-applications#castings" },
+      { label: "Containers", to: "/products-applications#containers" },
+      { label: "Wagons", to: "/products-applications#wagons" },
+      { label: "Foundry (Corner Castings)", to: "/products-applications#foundry" },
     ],
   },
   {
-    label: "Manufacturing & Quality",
-    to: "/manufacturing",
-    children: [
-      { label: "Manufacturing Process", to: "/manufacturing" },
-      { label: "Engineering, Testing & Quality", to: "/engineering-quality" },
-    ],
-  },
-  {
-    label: "Shivlakha Hub",
+    label: "Shivlakha",
     to: "/shivlakha-rail-logistics",
-    children: [
-      { label: "Shivlakha Overview", to: "/shivlakha-rail-logistics" },
-      { label: "Development Components", to: "/shivlakha-rail-logistics#status" },
-      { label: "Cargo Evaluation", to: "/shivlakha-rail-logistics#cargo-evaluation" },
-    ],
+    children: [],
+  },
+  {
+    label: "Engineering & Quality",
+    to: "/engineering-quality",
+    children: [],
   },
 ];
 

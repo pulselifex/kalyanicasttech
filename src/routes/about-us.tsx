@@ -85,8 +85,11 @@ export function AboutUsPage() {
             BSE SME: 544023 &middot; Incorporated September 2012
           </div>
 
-          <h1 className="mt-6 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+          <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">
             About Kalyani Cast Tech Limited
+          </p>
+          <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            One company. Two plants. A rail-linked cargo story still being written.
           </h1>
 
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
@@ -146,7 +149,7 @@ export function AboutUsPage() {
                 </div>
                 <div>
                   <span className="block text-muted-foreground">ANNUAL RUN</span>
-                  <span className="font-bold text-foreground">6,000 Containers</span>
+                  <span className="font-bold text-foreground">≥1,000 ISO/Yr (IRS Base)</span>
                 </div>
                 <div>
                   <span className="block text-muted-foreground">FOUNDRY CLASS</span>
@@ -289,7 +292,7 @@ export function AboutUsPage() {
                   to="/products-applications"
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4b96] hover:underline"
                 >
-                  Explore 16 Models &rarr;
+                  Explore Container Portfolio &rarr;
                 </SiteLink>
               </div>
             </div>

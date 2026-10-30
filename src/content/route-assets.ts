@@ -100,7 +100,7 @@ export const PROCESS_STAGES_ASSETS = [
 ];
 
 /**
- * Chapter 3 — 16-Model Technical Container Catalogue Image Bindings
+ * Chapter 3 — Technical Container Catalogue Image Bindings
  */
 export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
   1: {
@@ -251,7 +251,7 @@ export const FACILITY_ASSETS = {
   rewariWorks: {
     src: "/assets/manufacturing/Rewari Kalyani Casttech.png",
     alt: "Rewari Manufacturing Plant Facade, Haryana",
-    caption: "Rewari Works: 5 acres, >6,000 sq.m across 4 sheds, 6,000 containers/year.",
+    caption: "Rewari Works: 5 acres, >6,000 sq.m across 4 sheds, IRS baseline ≥1,000 containers/year.",
     aspect: "2/1",
   },
   rewariInterior: {
@@ -299,7 +299,7 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
   "/facilities": {
     src: "/assets/manufacturing/Rewari Kalyani Casttech.png",
     alt: "Rewari Manufacturing Plant Facade, Haryana",
-    caption: "Rewari Works: 5 acres, >6,000 sq.m across 4 sheds, 6,000 containers/year.",
+    caption: "Rewari Works: 5 acres, >6,000 sq.m across 4 sheds, IRS baseline ≥1,000 containers/year.",
     aspect: "16/10",
   },
   "/products-applications": {
@@ -394,7 +394,7 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
     src: "/assets/manufacturing/Rewari Factory.jpg",
     alt: "Rewari manufacturing plant overview",
     caption:
-      "Rewari Works (5 acres, 6,000 containers/year) & Shivlakha Hub (GCT Rail Terminal).",
+      "Rewari Works (5 acres, IRS baseline ≥1,000 containers/year) & Shivlakha Hub (GCT Rail Terminal).",
     aspect: "16/10",
   },
   "/shivlakha-rail-logistics": {

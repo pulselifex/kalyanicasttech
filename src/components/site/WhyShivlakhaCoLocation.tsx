@@ -29,10 +29,10 @@ export const CO_LOCATION_ADVANTAGES = [
   {
     num: "03",
     title: "Purpose-Built Container Fleet for Regional Cargo",
-    tag: "16 Engineered Designs",
+    tag: "Specialised Designs",
     icon: Boxes,
     summary:
-      "Direct access to Kalyani's 16 specialized container designs engineered for heavy and high-cube commodities.",
+      "Direct access to Kalyani's specialized container designs engineered for heavy and high-cube commodities.",
     detail:
       "Includes 80T gross / 71T chassis open-top coiltainers for steel coils and TMT bars, 40'/42' double-stack dwarf containers (1,930 mm height) for electrified OHE routes, 84 Cu.m cotton bale boxes, and 37 m³ bulk hoppers for salt, cement, and minerals.",
     stat: "80 MT Gross",
@@ -67,7 +67,7 @@ export function WhyShivlakhaCoLocation({
       <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end border-b border-[#d9dfe6] pb-6">
         <div>
           <span className="inline-flex items-center gap-1.5 font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
-            Platform Economics &middot; Zero Empty Runs
+            Platform Economics &middot; Co-Located Infrastructure
           </span>
           <h2 className="mt-2 font-display text-2xl font-extrabold text-[#101820] sm:text-3xl">
             Why Shivlakha? &mdash; Co-Located Manufacturing &amp; Rail Economics

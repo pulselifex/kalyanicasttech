@@ -82,33 +82,43 @@ export function SiteHeader() {
 
         {/* Center: Primary page links (desktop) */}
         <nav aria-label="Main" className="hidden items-center gap-1 xl:flex">
-          {desktopDropdownGroups.map((g) => (
-            <DropdownMenu key={g.to}>
-              <DropdownMenuTrigger asChild>
-                <Button
-                  variant="ghost"
-                  className="h-auto rounded-md px-3 py-2 text-sm font-medium text-foreground hover:text-primary hover:bg-transparent"
-                >
-                  {g.label}
-                  <ChevronDown className="ml-1 h-3.5 w-3.5 text-muted-foreground" />
-                </Button>
-              </DropdownMenuTrigger>
-              <DropdownMenuContent
-                align="start"
-                className="w-72 rounded-lg p-2 shadow-lg border border-border"
+          {desktopDropdownGroups.map((g) =>
+            g.children.length === 0 ? (
+              <SiteLink
+                key={g.to}
+                to={g.to}
+                className="rounded-md px-3 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors"
               >
-                {g.children.map((c) => (
-                  <DropdownMenuItem
-                    key={c.to}
-                    asChild
-                    className="rounded-md px-3 py-2 text-sm font-medium cursor-pointer"
+                {g.label}
+              </SiteLink>
+            ) : (
+              <DropdownMenu key={g.to}>
+                <DropdownMenuTrigger asChild>
+                  <Button
+                    variant="ghost"
+                    className="h-auto rounded-md px-3 py-2 text-sm font-medium text-foreground hover:text-primary hover:bg-transparent"
                   >
-                    <SiteLink to={c.to}>{c.label}</SiteLink>
-                  </DropdownMenuItem>
-                ))}
-              </DropdownMenuContent>
-            </DropdownMenu>
-          ))}
+                    {g.label}
+                    <ChevronDown className="ml-1 h-3.5 w-3.5 text-muted-foreground" />
+                  </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent
+                  align="start"
+                  className="w-72 rounded-lg p-2 shadow-lg border border-border"
+                >
+                  {g.children.map((c) => (
+                    <DropdownMenuItem
+                      key={c.to}
+                      asChild
+                      className="rounded-md px-3 py-2 text-sm font-medium cursor-pointer"
+                    >
+                      <SiteLink to={c.to}>{c.label}</SiteLink>
+                    </DropdownMenuItem>
+                  ))}
+                </DropdownMenuContent>
+              </DropdownMenu>
+            )
+          )}
           <SiteLink
             to="/contact"
             className="px-3 py-2 text-sm font-medium text-foreground hover:text-primary"
@@ -151,26 +161,37 @@ export function SiteHeader() {
           aria-label="Mobile"
           className="max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-border bg-background px-5 pb-6 xl:hidden"
         >
-          {allNavCategories.map((g) => (
-            <details key={g.to} className="border-b border-border">
-              <summary className="flex cursor-pointer list-none items-center justify-between py-4 font-display text-sm font-semibold text-foreground">
+          {allNavCategories.map((g) =>
+            g.children.length === 0 ? (
+              <SiteLink
+                key={g.to}
+                to={g.to}
+                onClick={() => setOpen(false)}
+                className="block border-b border-border py-4 font-display text-sm font-semibold text-foreground hover:text-primary"
+              >
                 {g.label}
-                <ChevronDown className="h-4 w-4 text-muted-foreground" />
-              </summary>
-              <div className="pb-3 pl-3 space-y-1">
-                {g.children.map((c) => (
-                  <SiteLink
-                    key={c.to}
-                    to={c.to}
-                    onClick={() => setOpen(false)}
-                    className="block py-2 text-sm font-medium text-muted-foreground hover:text-primary"
-                  >
-                    {c.label}
-                  </SiteLink>
-                ))}
-              </div>
-            </details>
-          ))}
+              </SiteLink>
+            ) : (
+              <details key={g.to} className="border-b border-border">
+                <summary className="flex cursor-pointer list-none items-center justify-between py-4 font-display text-sm font-semibold text-foreground">
+                  {g.label}
+                  <ChevronDown className="h-4 w-4 text-muted-foreground" />
+                </summary>
+                <div className="pb-3 pl-3 space-y-1">
+                  {g.children.map((c) => (
+                    <SiteLink
+                      key={c.to}
+                      to={c.to}
+                      onClick={() => setOpen(false)}
+                      className="block py-2 text-sm font-medium text-muted-foreground hover:text-primary"
+                    >
+                      {c.label}
+                    </SiteLink>
+                  ))}
+                </div>
+              </details>
+            )
+          )}
           <div className="pt-4">
             <Button
               asChild

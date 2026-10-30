@@ -45,17 +45,17 @@ const horizons: HorizonItem[] = [
     facility: "Rewari Works (Haryana) & Shivlakha Hub (Gujarat)",
     icon: Package,
     summary:
-      "Scaling container manufacturing to 6,000 units annually across 16 configurations, public listing on BSE SME (544023), and activation of Shivlakha rail siding.",
+      "Scaling container manufacturing across specialized configurations, public listing on BSE SME (544023), and operational commissioning of Shivlakha rail terminal.",
     points: [
       "Annual manufacturing run of up to 6,000 standard and specialised containers",
-      "16 controlled configurations: ISO dry, 40'/42' dwarf double-stack, coiltainers, tanks & CUBOID",
+      "Engineered configurations: ISO dry, 40'/42' dwarf double-stack, coiltainers, tanks & CUBOID",
       "Full-scale ISO 1496 Series-1 physical structural test rig at Rewari",
       "BSE SME public listing (Scrip Code: 544023 · CIN: L26990DL2012PLC242760)",
       "Operational 720 m broad-gauge private rail siding connecting to IR mainline at Shivlakha",
       "720 m (L) × 30 m (W) Gati Shakti Cargo Terminal (GCT) North platform operational",
     ],
     link: "/products-applications",
-    linkText: "View 16 Container Models",
+    linkText: "View Container Portfolio",
   },
   {
     horizon: "Horizon 3",

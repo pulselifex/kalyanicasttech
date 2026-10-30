@@ -37,9 +37,9 @@ export function HomeIntegratedHero() {
             </div>
 
             <h1 className="mt-5 font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl xl:text-6xl">
-              Engineering Solutions{" "}
+              Built for what{" "}
               <br />
-              <span className="text-[#5b8def]">for Cargo Movement</span>
+              <span className="text-[#5b8def]">India moves.</span>
             </h1>
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
@@ -97,7 +97,7 @@ export function HomeIntegratedHero() {
                 {/* Floating Engineering Badge 1 (Top-Left) */}
                 <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-emerald-400/40 bg-[#07162c]/85 px-3.5 py-1.5 font-mono text-xs font-bold uppercase tracking-wider text-emerald-300 backdrop-blur-md shadow-lg">
                   <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-                  <span>16 Container Configurations</span>
+                  <span>Engineered Container Solutions</span>
                 </div>
 
                 {/* Floating Engineering Badge 2 (Top-Right) */}

@@ -124,7 +124,7 @@ const kpiRibbon = [
     label: "BSE SME Listed (544023) · Class A Foundry & Container Works",
   },
   {
-    kpi: "16 Models",
+    kpi: "Portfolio",
     label: "ISO, Dwarf, Coiltainer, CUBOID & 304-SS Salt Containers",
   },
   {
@@ -210,7 +210,7 @@ export function HomePage() {
                   to="/products-applications"
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4b96] hover:underline"
                 >
-                  Explore 16 Configurations &rarr;
+                  Explore Container Portfolio &rarr;
                 </SiteLink>
               </div>
             </div>

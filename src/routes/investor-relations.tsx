@@ -238,8 +238,11 @@ export function InvestorRelationsPage() {
             <span>&middot;</span>
             <span>ISIN: <strong className="text-foreground">INE0N6U01018</strong></span>
           </div>
-          <h1 className="mt-3 font-display text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
-            Investor Relations
+          <p className="mt-3 text-xs font-mono font-bold uppercase tracking-wider text-primary">
+            Investor Relations &amp; Statutory Governance
+          </p>
+          <h1 className="mt-1 font-display text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
+            Listed. Disclosed. Audited.
           </h1>
           <p className="mt-1 max-w-3xl text-sm leading-relaxed text-muted-foreground">
             Official financial documents, stock-exchange disclosures, corporate governance policies, committee charters, and statutory shareholder contacts.

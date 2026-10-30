@@ -53,11 +53,14 @@ export function ProductsApplicationsPage() {
 
           <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
             <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-            16 Published Configurations &middot; ISO 1496 Series-1 Tested
+            Engineered Container Specifications &middot; ISO 1496 Series-1 Tested
           </div>
 
-          <h1 className="mt-6 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+          <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">
             Products &amp; Applications
+          </p>
+          <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            The cargo picks the container. We engineer it.
           </h1>
 
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
@@ -80,7 +83,7 @@ export function ProductsApplicationsPage() {
               variant="outline"
               className="h-11 rounded-md border-white/30 bg-white/10 px-6 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
             >
-              <a href="#catalogue">Browse 16-Model Catalogue</a>
+              <a href="#containers">Browse Container Catalogue</a>
             </Button>
             <Button
               asChild
@@ -177,13 +180,14 @@ export function ProductsApplicationsPage() {
         {/* ============================================================ */}
         {/* Interactive 16-Model Catalogue with Spec Drawer              */}
         {/* ============================================================ */}
+        <div id="containers" className="scroll-mt-28" />
         <div id="catalogue" className="mt-16 scroll-mt-28">
           <div className="mb-8">
             <p className="eyebrow text-[#1b4b96]">
               Interactive Engineering Master
             </p>
             <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
-              Complete 16-Model Container Range
+              Complete Container Range &amp; Custom Specifications
             </h2>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
               Filter by container category, search by dimensional parameters, or click any model to
@@ -223,6 +227,7 @@ export function ProductsApplicationsPage() {
         {/* ============================================================ */}
         {/* Foundry & Railway Castings Section (#castings)               */}
         {/* ============================================================ */}
+        <div id="foundry" className="scroll-mt-28" />
         <div
           id="castings"
           className="mt-20 scroll-mt-28 rounded-xl border border-[#d9dfe6] bg-white p-8 shadow-sm"

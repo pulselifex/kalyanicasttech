@@ -57,8 +57,11 @@ export function FacilitiesPage() {
             Positioned Operating Hubs
           </div>
 
-          <h1 className="mt-6 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+          <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">
             Facilities &amp; Locations
+          </p>
+          <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            Two plants. One engineering standard.
           </h1>
 
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
@@ -81,7 +84,7 @@ export function FacilitiesPage() {
             {[
               { value: "5 Acres", label: "Land Area", sub: "Industrial manufacturing plant at Rewari" },
               { value: ">6,000 sq.m", label: "Covered Workshop", sub: "Across 4 fabrication & painting sheds" },
-              { value: "Up to 6,000 / Yr", label: "Installed Capacity", sub: "Annual tooling capacity (IRS DLH21X014 baseline ≥1,000/yr)" },
+              { value: "≥1,000 / Yr", label: "IRS Approved Base", sub: "Annual tooling capacity (IRS DLH21X014 baseline ≥1,000/yr)" },
               { value: "20 kg – 2,000 kg", label: "Class A Castings", sub: "Single pour ferrous casting range" },
             ].map((m) => (
               <div key={m.label} className="p-5 flex flex-col justify-between">

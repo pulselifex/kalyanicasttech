@@ -496,7 +496,7 @@ export function ContainerCatalog() {
 
         <div className="mt-4 flex items-center justify-between border-t border-[#d9dfe6] pt-3 text-xs text-[#44505e]">
           <span>
-            Showing <strong>{filteredModels.length}</strong> Container Specifications (16 Approved Core Configurations + 1 Custom Application Variant)
+            Showing <strong>{filteredModels.length}</strong> Container Specifications across Standard, Specialised &amp; Custom Configurations
           </span>
           <span className="font-mono text-[11px] text-[#1b4b96]">
             Controlled specifications per ISO 1496 Series-1, CSC 1972 &amp; IRS standards
@@ -664,7 +664,7 @@ export function ContainerCatalog() {
                 Engineering Specification Master
               </p>
               <h3 className="font-display text-xl font-bold text-[#101820]">
-                Published 16-Model Specification Table
+                Container Specification Table
               </h3>
             </div>
             <p className="text-xs text-[#44505e]">
