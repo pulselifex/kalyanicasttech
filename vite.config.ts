@@ -7,7 +7,7 @@ import viteReact from "@vitejs/plugin-react";
 import { nitro } from "nitro/vite";
 
 export default defineConfig(({ command }) => {
-  const isNetlify = process.env.NETLIFY === "true" || process.env.DEPLOY_TARGET === "netlify";
+  const isNetlify = process.env.NETLIFY === "true" || process.env.DEPLOY_TARGET?.trim() === "netlify";
 
   return {
     resolve: {
