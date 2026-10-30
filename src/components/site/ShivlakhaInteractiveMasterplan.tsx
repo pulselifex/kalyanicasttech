@@ -149,7 +149,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     dimBadge: "30 Acres Paved Container Yard · Target April 2027",
     headline: "Customs-Bonded Inland Container Depot & Container Freight Station",
     description:
-      "30-acre planned customs-bonded container depot backed by CBIC Letter of Intent (LoI) issued on 10 September 2026. Target Operational Date: April 2027 / Q1 FY 2027-28 (Statutory operationalization window up to 10 September 2027). Customs and EXIM depot services open after regulatory commissioning.",
+      "30-acre planned customs-bonded container depot backed by CBIC Letter of Intent (LoI) issued on 10 September 2026. Target Operational Date: April 2027 / Q1 FY 2027-28 (Statutory operationalization window up to 10 September 2027).",
     specs: [
       { label: "Total Yard Area", value: "30 Acres Paved Surface" },
       { label: "Target Operational Date", value: "April 2027 / Q1 FY 2027-28" },
