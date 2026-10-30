@@ -263,7 +263,7 @@ export const FACILITY_ASSETS = {
   shivlakhaGct: {
     src: "/assets/shivlakha/Shivlakha GCT Rail Terminal.png",
     alt: "Shivlakha Rail Siding and Terminal, Kachchh",
-    caption: "Shivlakha Platform: Operational Gati Shakti Cargo Terminal (GCT) rail siding.",
+    caption: "Shivlakha Hub: Operational Gati Shakti Cargo Terminal (GCT) rail siding.",
     aspect: "2/1",
   },
   shivlakhaAdmin: {
@@ -394,7 +394,7 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
     src: "/assets/manufacturing/Rewari Factory.jpg",
     alt: "Rewari manufacturing plant overview",
     caption:
-      "Rewari Works (5 acres, 6,000 containers/year) & Shivlakha Platform (GCT Rail Terminal).",
+      "Rewari Works (5 acres, 6,000 containers/year) & Shivlakha Hub (GCT Rail Terminal).",
     aspect: "16/10",
   },
   "/shivlakha-rail-logistics": {

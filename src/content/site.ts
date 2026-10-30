@@ -90,19 +90,12 @@ export const navGroups: NavGroup[] = [
     ],
   },
   {
-    label: "Shivlakha Platform",
+    label: "Shivlakha Hub",
     to: "/shivlakha-rail-logistics",
     children: [
       { label: "Shivlakha Overview", to: "/shivlakha-rail-logistics" },
-      { label: "Component Status", to: "/shivlakha-rail-logistics#status" },
+      { label: "Development Components", to: "/shivlakha-rail-logistics#status" },
       { label: "Cargo Evaluation", to: "/shivlakha-rail-logistics#cargo-evaluation" },
-    ],
-  },
-  {
-    label: "Resources",
-    to: "/resources",
-    children: [
-      { label: "Data Sheets, Brochures & Certificates", to: "/resources" },
     ],
   },
 ];
@@ -120,7 +113,7 @@ export function ctaTarget(label: string, page: PageContent): string {
   const l = label.toLowerCase();
   if (/enquir|discuss|talk|requirement|contact|request a/.test(l) && !/data sheet/.test(l))
     return "/contact#enquiry-form";
-  if (/data sheet/.test(l)) return "/resources";
+  if (/data sheet/.test(l)) return "/products-applications";
   const match = pages.find((p) => l.includes(p.name.toLowerCase()));
   if (match) return match.url;
   if (/container|product/.test(l)) return "/products-applications";

@@ -200,10 +200,10 @@ export function SiteFooter() {
                 </li>
                 <li>
                   <SiteLink
-                    to="/resources"
+                    to="/engineering-quality"
                     className="text-white/75 hover:text-white"
                   >
-                    Resources &amp; Certificates
+                    Engineering &amp; Quality Certifications
                   </SiteLink>
                 </li>
                 <li>
@@ -412,8 +412,8 @@ export function SiteFooter() {
             <SiteLink to="/leadership" className="hover:text-white">
               Committees &amp; Board
             </SiteLink>
-            <SiteLink to="/resources" className="hover:text-white">
-              Certifications &amp; Resources
+            <SiteLink to="/engineering-quality" className="hover:text-white">
+              Quality &amp; Certifications
             </SiteLink>
           </span>
         </div>

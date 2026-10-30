@@ -63,7 +63,7 @@ export function HomeIntegratedHero() {
                 className="h-12 rounded-lg border border-white/30 bg-white/10 px-6 text-sm font-bold text-white backdrop-blur-md transition-all hover:bg-white hover:text-[#07162c]"
               >
                 <SiteLink to="/shivlakha-rail-logistics">
-                  Explore Shivlakha Platform
+                  Explore Shivlakha Hub
                 </SiteLink>
               </Button>
               <Button

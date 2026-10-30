@@ -62,8 +62,8 @@ export function FacilitiesPage() {
           </h1>
 
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
-            Rewari, Haryana for foundry and container production. Shivlakha, Kachchh for container
-            manufacturing and a developing rail-linked cargo platform.
+            Rewari, Haryana for foundry and container manufacturing. Shivlakha, Kachchh, Gujarat for
+            container manufacturing and an expanding rail-linked logistics hub.
           </p>
         </div>
       </div>
@@ -130,10 +130,10 @@ export function FacilitiesPage() {
                 </div>
 
                 <h2 className="mt-3 font-display text-2xl font-bold text-[#101820]">
-                  Rewari Manufacturing Works
+                  Rewari, Haryana
                 </h2>
-                <p className="mt-2 text-xs font-semibold text-[#44505e]">
-                  Directly Owned &amp; Operated by Kalyani Cast Tech Limited &middot; Class A Foundry, Fabrication &amp; ISO 1496 Rig
+                <p className="mt-2 text-sm font-semibold text-[#1b4b96]">
+                  Foundry and container manufacturing.
                 </p>
 
                 {/* Confirmed Rewari Plant Stats Visual Grid per Section 5 */}
@@ -236,7 +236,7 @@ export function FacilitiesPage() {
             </div>
           </div>
 
-          {/* Facility 2: Shivlakha Platform */}
+          {/* Facility 2: Shivlakha Integrated Rail & Logistics Hub */}
           <div className="flex flex-col justify-between overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-lg">
             <div>
               {/* 2:1 Photo Panel */}
@@ -253,7 +253,7 @@ export function FacilitiesPage() {
                 </div>
               </div>
               <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-4 py-2 text-xs font-mono text-white/90">
-                Shivlakha Rail &amp; Logistics Platform &middot; Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India
+                Shivlakha Integrated Rail &amp; Logistics Hub &middot; Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India
               </div>
 
               <div className="p-7">
@@ -263,10 +263,10 @@ export function FacilitiesPage() {
                 </div>
 
                 <h2 className="mt-3 font-display text-2xl font-bold text-[#101820]">
-                  Shivlakha Rail &amp; Logistics Platform
+                  Shivlakha, Kachchh, Gujarat
                 </h2>
-                <p className="mt-2 text-xs font-semibold text-[#44505e]">
-                  Operated by KMT Engineering Pvt. Ltd. (Wholly Owned Subsidiary / Project SPV) &middot; Container Fabrication, Siding, GCT &amp; ICD
+                <p className="mt-2 text-sm font-semibold text-[#1b4b96]">
+                  Container manufacturing and an expanding rail-linked logistics hub.
                 </p>
 
                 {/* Status Callout Note per Section 5 */}
@@ -354,9 +354,8 @@ export function FacilitiesPage() {
               </h3>
               <p className="mt-2 text-xs sm:text-sm text-[#44505e] leading-relaxed">
                 Customer technical audits, classification society surveys and engineering site
-                visits to Rewari works or the Shivlakha platform can be arranged in advance through
-                our central commercial office. Please contact us in advance to verify security
-                clearances and PPE requirements.
+                visits to Rewari Works and the Shivlakha facility can be arranged in advance through
+                our central commercial office.
               </p>
             </div>
             <div className="mt-6 sm:mt-0 sm:shrink-0">

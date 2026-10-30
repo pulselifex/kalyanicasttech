@@ -63,7 +63,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     hotspot: { x: 164, y: 245 },
     groundPhoto: {
       src: "/assets/shivlakha/Shivlakha GCT Rail Terminal.png",
-      caption: "Operational 720m GCT concrete platform and rail siding at Shivlakha platform",
+      caption: "Operational 720m GCT concrete platform and rail siding at Shivlakha Hub",
       alt: "North Platform 720m at Shivlakha",
     },
   },
@@ -87,7 +87,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     hotspot: { x: 319, y: 245 },
     groundPhoto: {
       src: "/assets/shivlakha/Shivlakha GCT Rail Terminal1.png",
-      caption: "GCT rail platform and track assembly at Shivlakha platform",
+      caption: "GCT rail platform and track assembly at Shivlakha Hub",
       alt: "South Platform GCT",
     },
   },
@@ -245,11 +245,11 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     statusBadge: "Master Plan Infrastructure / Proposed Phase",
     readiness: "planned",
     dimBadge: "220 MW GETCO Power Supply Area",
-    headline: "High-Voltage Dedicated Electrical Distribution Node",
+    headline: "High-Voltage Dedicated Electrical Distribution Substation",
     description:
       "Dedicated Gujarat Energy Transmission Corporation (GETCO) high-voltage distribution substation ensuring uninterruptible industrial power supply for welding bays, overhead cranes, and electrified rail yard operations.",
     specs: [
-      { label: "Capacity Rating", value: "220 MW Power Distribution Node" },
+      { label: "Capacity Rating", value: "220 MW Power Distribution Substation" },
       { label: "Utility Partner", value: "Gujarat Energy Transmission Corp (GETCO)" },
       { label: "Grid Integration", value: "Dedicated High-Tension Industrial Feeder" },
       { label: "Redundancy Role", value: "Heavy Industrial Loads & Electric Rail Yard" },

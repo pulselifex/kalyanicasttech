@@ -42,7 +42,7 @@ const horizons: HorizonItem[] = [
     title: "Scaled Container Manufacturing & GCT Siding",
     status: "Operational Today",
     statusColor: "border-blue-500/30 bg-blue-50 text-blue-800",
-    facility: "Rewari Works (Haryana) & Shivlakha Platform (Gujarat)",
+    facility: "Rewari Works (Haryana) & Shivlakha Hub (Gujarat)",
     icon: Package,
     summary:
       "Scaling container manufacturing to 6,000 units annually across 16 configurations, public listing on BSE SME (544023), and activation of Shivlakha rail siding.",

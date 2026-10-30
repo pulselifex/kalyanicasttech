@@ -69,7 +69,7 @@ const brochuresAndCerts = [
   {
     title: "Kalyani Cast Tech Corporate Brochure",
     scope:
-      "Comprehensive overview of Rewari manufacturing works, container product portfolio and Shivlakha platform.",
+      "Comprehensive overview of Rewari manufacturing works, container product portfolio and Shivlakha Integrated Rail & Logistics Hub.",
     type: "PDF Brochure",
     fileSize: "Corporate Profile",
     url: "/documents/corporate/Kalyani cast Brochure1.pdf",

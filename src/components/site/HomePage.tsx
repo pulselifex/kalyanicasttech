@@ -450,7 +450,7 @@ export function HomePage() {
                 },
                 {
                   src: "/assets/shivlakha/Shivlakha GCT Rail Terminal2.png",
-                  caption: "Wharf and container handling staging area at Shivlakha platform",
+                  caption: "Wharf and container handling staging area at Shivlakha Hub",
                 },
               ].map((item, i) => (
                 <div key={i} className="flex flex-col overflow-hidden">
@@ -483,7 +483,7 @@ export function HomePage() {
                 Manufacturing & Rail Handling in Kachchh
               </div>
               <h2 className="mt-4 font-display text-3xl font-extrabold text-white sm:text-4xl lg:text-5xl">
-                Shivlakha Platform
+                Shivlakha Integrated Rail &amp; Logistics Hub
               </h2>
               <p className="mt-5 text-base leading-relaxed text-white/80">
                 At Village Shivlakha (Taluka Bhachau, Kachchh) we are developing container

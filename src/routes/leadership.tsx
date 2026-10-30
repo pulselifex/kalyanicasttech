@@ -1,35 +1,28 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
-import { User, Phone, Mail, Award, ShieldCheck, ArrowRight } from "lucide-react";
+import { User, Phone, Mail, Award, ShieldCheck, ArrowRight, AlertCircle } from "lucide-react";
 
 export const Route = createFileRoute("/leadership")({
   head: () => pageHead("/leadership"),
   component: LeadershipPage,
 });
 
-interface BoardMember {
-  name: string;
-  role: string;
-  qualifications: string;
-  category: string;
-  committees?: string[];
-  image?: string | null;
-  bio: string;
-}
-
-interface KMPMember {
+interface LeadershipMember {
   name: string;
   role: string;
   qualifications?: string;
   category: string;
-  phone?: string;
-  email?: string;
+  committees?: string[];
   image?: string | null;
   bio: string;
+  phone?: string;
+  email?: string;
+  statutoryNote?: string;
 }
 
-const boardMembers: BoardMember[] = [
+// 1. Management Team
+const managementMembers: LeadershipMember[] = [
   {
     name: "Mr. Naresh Kumar",
     role: "Chairman & Managing Director",
@@ -62,6 +55,38 @@ const boardMembers: BoardMember[] = [
     ],
     bio: "Advises the board on corporate law, regulatory compliance, commercial contracts and dispute resolution. Member of the Nomination & Remuneration Committee and the Internal Complaints Committee.",
   },
+];
+
+// 2. Promoter Group – Experience & Strategic Contribution
+const promoterMembers: LeadershipMember[] = [
+  {
+    name: "Mr. Javed Aslam",
+    role: "Promoter & Strategic Advisor",
+    qualifications: "B.Sc. Civil Engineering, REC / NIT Kurukshetra",
+    category: "Promoter Group",
+    image: "/images/leadership/Javed-Aslam.jpg",
+    bio: "A Civil Engineer and real estate entrepreneur with business interests in India and overseas, Javed Aslam advises the Company on strategically important matters.",
+  },
+  {
+    name: "Mr. Jay Bhagnani",
+    role: "Promoter Group & Strategic Advisor",
+    category: "Promoter Group",
+    bio: "An entrepreneur based in Kolkata with experience in running an NBFC, Jay Bhagnani advises the Company on strategic planning and financial matters.",
+    statutoryNote:
+      "Statutory Note: Name recorded as Jai Prakash Bangani in earlier corporate records. Formal reconciliation against statutory registers is registered in the website approvals ledger.",
+  },
+  {
+    name: "Mr. Naresh Kumar",
+    role: "Promoter & Managing Director",
+    qualifications: "B.E. Mechanical, M.Tech — IIT Madras",
+    category: "Promoter Group",
+    image: "/images/leadership/Naresh-Kumar.jpg",
+    bio: "An M.Tech in Mechanical Engineering from IIT Madras, Naresh Kumar served Indian Railways for 17 years as a Class A officer. He has been associated with several innovative railway initiatives, including double-stack trains and double-stack dwarf trains for electrified routes. At Kalyani, he contributes to the design, development and manufacturing of specialised containers aimed at improving transportation economics, as well as the development of new-generation container wagons to expand the commodity basket for Indian Railways.",
+  },
+];
+
+// 3. Independent Directors
+const independentDirectors: LeadershipMember[] = [
   {
     name: "Mr. Kumar Sharat Chandra",
     role: "Independent Director",
@@ -88,7 +113,8 @@ const boardMembers: BoardMember[] = [
   },
 ];
 
-const kmpMembers: KMPMember[] = [
+// 4. Key Personnel
+const keyPersonnel: LeadershipMember[] = [
   {
     name: "Mr. Amit Kumar",
     role: "Chief Financial Officer",
@@ -104,14 +130,6 @@ const kmpMembers: KMPMember[] = [
     phone: "+91-9711735302",
     email: "cs@kalyanicasttech.com",
     bio: "Secretarial compliance, BSE SME disclosures and investor grievance redressal.",
-  },
-  {
-    name: "Mr. Javed Aslam",
-    role: "Promoter & Advisor",
-    qualifications: "B.Sc. Civil Engineering, REC / NIT Kurukshetra",
-    category: "Promoter & Strategic Advisory",
-    image: "/images/leadership/Javed-Aslam.jpg",
-    bio: "Over thirty years across international trade, petroleum distribution software for Indian Oil Corporation and Indo-Burma Petroleum, real estate and manufacturing. Former Chairman of the Haryana Forest Development Corporation. Advises on business development and infrastructure execution.",
   },
   {
     name: "Mr. Ratnesh Mahajan",
@@ -153,6 +171,84 @@ function ProfileAvatar({ name, image }: { name: string; image?: string | null })
   );
 }
 
+function LeadershipCard({
+  member,
+  showContact = false,
+}: {
+  member: LeadershipMember;
+  showContact?: boolean;
+}) {
+  return (
+    <div className="flex flex-col overflow-hidden border border-[#d9dfe6] bg-white transition-all hover:border-[#1b4b96] hover:shadow-xs">
+      {/* Header with balanced 4:5 portrait & designation */}
+      <div className="flex gap-4 border-b border-[#f1f4f8] bg-gradient-to-br from-[#f8f9fa] to-white p-5">
+        <div className="aspect-[4/5] w-24 shrink-0 overflow-hidden border border-[#d9dfe6] bg-[#f1f4f8] sm:w-28">
+          <ProfileAvatar name={member.name} image={member.image} />
+        </div>
+        <div className="flex flex-1 flex-col justify-center min-w-0">
+          <span className="inline-flex self-start border border-border bg-[#f1f4f8] px-2 py-0.5 font-mono text-[9px] font-semibold text-[#1b4b96]">
+            {member.category}
+          </span>
+          <h3 className="mt-1.5 font-display text-base font-bold leading-snug text-[#101820] sm:text-lg">
+            {member.name}
+          </h3>
+          <p className="mt-1 text-xs font-semibold text-amber-700">{member.role}</p>
+          {member.qualifications && (
+            <p className="mt-1 font-mono text-[11px] text-[#44505e]">{member.qualifications}</p>
+          )}
+        </div>
+      </div>
+
+      {/* Bio text */}
+      <div className="flex flex-1 flex-col justify-between p-5">
+        <div>
+          <p className="text-xs leading-relaxed text-[#44505e] sm:text-sm">{member.bio}</p>
+
+          {member.statutoryNote && (
+            <div className="mt-3 flex items-start gap-2 border border-amber-200 bg-amber-50/70 p-2.5 text-[11px] text-amber-900">
+              <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-700" />
+              <p className="leading-tight">{member.statutoryNote}</p>
+            </div>
+          )}
+
+          {member.committees && member.committees.length > 0 && (
+            <div className="mt-4 border border-[#e2e8f0] bg-[#f8fafc] p-3 text-xs">
+              <span className="font-semibold text-[#101820]">Board Committees:</span>
+              <ul className="mt-1.5 space-y-1 text-[11px] text-[#44505e]">
+                {member.committees.map((c, cIdx) => (
+                  <li key={cIdx} className="flex items-start gap-1.5">
+                    <span className="text-[#1b4b96]">&bull;</span>
+                    <span>{c}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+
+        {showContact && (member.phone || member.email) && (
+          <div className="mt-4 border-t border-[#f1f4f8] pt-3 text-xs space-y-1">
+            {member.phone && (
+              <p className="flex items-center gap-1.5 text-xs text-[#44505e]">
+                <Phone className="h-3.5 w-3.5 text-[#1b4b96]" />
+                <span>{member.phone}</span>
+              </p>
+            )}
+            {member.email && (
+              <p className="flex items-center gap-1.5 text-xs text-[#44505e]">
+                <Mail className="h-3.5 w-3.5 text-[#1b4b96]" />
+                <a href={`mailto:${member.email}`} className="underline hover:text-[#1b4b96]">
+                  {member.email}
+                </a>
+              </p>
+            )}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
 export function LeadershipPage() {
   return (
     <div className="min-h-screen bg-[#f8f9fa] pb-24">
@@ -189,147 +285,99 @@ export function LeadershipPage() {
 
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         {/* ============================================================ */}
-        {/* Section 3.1 Board of Directors (5 Profiles)                   */}
+        {/* 1. Management Team                                           */}
         {/* ============================================================ */}
-        <div className="mt-14">
+        <section id="management-team" className="mt-14 scroll-mt-28">
           <div className="flex flex-col justify-between gap-2 border-b border-[#d9dfe6] pb-4 sm:flex-row sm:items-end">
             <div>
-              <p className="eyebrow text-[#1b4b96]">Corporate Governance</p>
+              <p className="eyebrow text-[#1b4b96]">Executive Operations</p>
               <h2 className="font-display text-2xl font-bold text-[#101820] sm:text-3xl">
-                Board of Directors
+                Management Team
               </h2>
             </div>
             <p className="text-xs text-[#44505e]">
-              5 Board Members (Executive, Whole-Time &amp; Independent Directors)
+              Executive and legal leadership overseeing manufacturing and logistics operations
             </p>
           </div>
 
           <div className="mt-8 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {boardMembers.map((member, idx) => (
-              <div
-                key={idx}
-                className="flex flex-col overflow-hidden border border-[#d9dfe6] bg-white transition-all hover:border-[#1b4b96]"
-              >
-                {/* Header with 4:5 portrait & basic info */}
-                <div className="flex gap-4 border-b border-[#f1f4f8] bg-gradient-to-br from-[#f8f9fa] to-white p-5">
-                  <div className="aspect-[4/5] w-28 shrink-0 overflow-hidden border border-[#d9dfe6] bg-[#f1f4f8] sm:w-32">
-                    <ProfileAvatar name={member.name} image={member.image} />
-                  </div>
-                  <div className="flex flex-1 flex-col justify-center">
-                    <span className="inline-flex self-start border border-border bg-[#f1f4f8] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#1b4b96]">
-                      {member.category}
-                    </span>
-                    <h3 className="mt-2 font-display text-lg font-bold leading-snug text-[#101820]">
-                      {member.name}
-                    </h3>
-                    <p className="mt-1 text-xs font-semibold text-amber-700">{member.role}</p>
-                    <p className="mt-1 font-mono text-[11px] text-[#44505e]">
-                      {member.qualifications}
-                    </p>
-                  </div>
-                </div>
-
-                {/* Bio text - completely un-clamped */}
-                <div className="flex flex-1 flex-col justify-between p-5">
-                  <p className="text-xs leading-relaxed text-[#44505e] sm:text-sm">{member.bio}</p>
-
-                  {member.committees && member.committees.length > 0 && (
-                    <div className="mt-4 border border-[#e2e8f0] bg-[#f8fafc] p-3 text-xs">
-                      <span className="font-semibold text-[#101820]">Board Committees:</span>
-                      <ul className="mt-1.5 space-y-1 text-[11px] text-[#44505e]">
-                        {member.committees.map((c, cIdx) => (
-                          <li key={cIdx} className="flex items-start gap-1.5">
-                            <span className="text-[#1b4b96]">&bull;</span>
-                            <span>{c}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-                </div>
-              </div>
+            {managementMembers.map((member, idx) => (
+              <LeadershipCard key={idx} member={member} />
             ))}
           </div>
-        </div>
+        </section>
 
         {/* ============================================================ */}
-        {/* Key Managerial Personnel & Advisors (4 Profiles)             */}
+        {/* 2. Promoter Group – Experience & Strategic Contribution       */}
         {/* ============================================================ */}
-        <div className="mt-16">
+        <section id="promoter-group" className="mt-16 scroll-mt-28">
           <div className="flex flex-col justify-between gap-2 border-b border-[#d9dfe6] pb-4 sm:flex-row sm:items-end">
             <div>
-              <p className="eyebrow text-[#1b4b96]">
-                Operations &amp; Strategic Advisory
-              </p>
+              <p className="eyebrow text-[#1b4b96]">Strategic Vision &amp; Enterprise</p>
               <h2 className="font-display text-2xl font-bold text-[#101820] sm:text-3xl">
-                Key Managerial Personnel &amp; Advisors
+                Promoter Group – Experience &amp; Strategic Contribution
               </h2>
             </div>
-            <p className="text-xs text-[#44505e]">4 Executive Officers &amp; Strategic Advisors</p>
+            <p className="text-xs text-[#44505e]">
+              3 Promoter Profiles in verified sequence
+            </p>
           </div>
 
-          <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {kmpMembers.map((member, idx) => (
-              <div
-                key={idx}
-                className="flex flex-col overflow-hidden border border-[#d9dfe6] bg-white transition-all hover:border-[#1b4b96]"
-              >
-                <div className="flex gap-4 border-b border-[#f1f4f8] bg-gradient-to-br from-[#f8f9fa] to-white p-5">
-                  <div className="aspect-[4/5] w-20 shrink-0 overflow-hidden border border-[#d9dfe6] bg-[#f1f4f8]">
-                    <ProfileAvatar name={member.name} image={member.image} />
-                  </div>
-                  <div className="flex flex-1 flex-col justify-center min-w-0">
-                    <span className="inline-flex self-start border border-border bg-[#f1f4f8] px-2 py-0.5 font-mono text-[9px] font-semibold text-[#1b4b96]">
-                      {member.category}
-                    </span>
-                    <h3 className="mt-1.5 font-display text-base font-bold leading-tight text-[#101820]">
-                      {member.name}
-                    </h3>
-                    <p className="mt-1 text-xs font-semibold text-amber-700">{member.role}</p>
-                  </div>
-                </div>
-
-                <div className="flex flex-1 flex-col justify-between p-5">
-                  <div>
-                    {member.qualifications && (
-                      <p className="mb-2 font-mono text-xs font-medium text-[#1b4b96]">
-                        {member.qualifications}
-                      </p>
-                    )}
-                    <p className="text-xs leading-relaxed text-[#44505e]">{member.bio}</p>
-                  </div>
-
-                  {(member.phone || member.email) && (
-                    <div className="mt-4 border-t border-[#f1f4f8] pt-3 text-xs space-y-1">
-                      {member.phone && (
-                        <p className="flex items-center gap-1.5 text-xs text-[#44505e]">
-                          <Phone className="h-3.5 w-3.5 text-[#1b4b96]" />
-                          <span>{member.phone}</span>
-                        </p>
-                      )}
-                      {member.email && (
-                        <p className="flex items-center gap-1.5 text-xs text-[#44505e]">
-                          <Mail className="h-3.5 w-3.5 text-[#1b4b96]" />
-                          <a
-                            href={`mailto:${member.email}`}
-                            className="underline hover:text-[#1b4b96]"
-                          >
-                            {member.email}
-                          </a>
-                        </p>
-                      )}
-                    </div>
-                  )}
-                </div>
-              </div>
+          <div className="mt-8 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+            {promoterMembers.map((member, idx) => (
+              <LeadershipCard key={idx} member={member} />
             ))}
           </div>
-        </div>
+        </section>
+
+        {/* ============================================================ */}
+        {/* 3. Independent Directors                                     */}
+        {/* ============================================================ */}
+        <section id="independent-directors" className="mt-16 scroll-mt-28">
+          <div className="flex flex-col justify-between gap-2 border-b border-[#d9dfe6] pb-4 sm:flex-row sm:items-end">
+            <div>
+              <p className="eyebrow text-[#1b4b96]">Statutory Governance</p>
+              <h2 className="font-display text-2xl font-bold text-[#101820] sm:text-3xl">
+                Independent Directors
+              </h2>
+            </div>
+            <p className="text-xs text-[#44505e]">
+              2 Independent Directors chairing core SEBI LODR statutory committees
+            </p>
+          </div>
+
+          <div className="mt-8 grid gap-8 md:grid-cols-2 max-w-4xl">
+            {independentDirectors.map((member, idx) => (
+              <LeadershipCard key={idx} member={member} />
+            ))}
+          </div>
+        </section>
+
+        {/* ============================================================ */}
+        {/* 4. Key Personnel                                             */}
+        {/* ============================================================ */}
+        <section id="key-personnel" className="mt-16 scroll-mt-28">
+          <div className="flex flex-col justify-between gap-2 border-b border-[#d9dfe6] pb-4 sm:flex-row sm:items-end">
+            <div>
+              <p className="eyebrow text-[#1b4b96]">Operations &amp; Compliance</p>
+              <h2 className="font-display text-2xl font-bold text-[#101820] sm:text-3xl">
+                Key Personnel
+              </h2>
+            </div>
+            <p className="text-xs text-[#44505e]">Key Managerial Personnel &amp; Advisors</p>
+          </div>
+
+          <div className="mt-8 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+            {keyPersonnel.map((member, idx) => (
+              <LeadershipCard key={idx} member={member} showContact={true} />
+            ))}
+          </div>
+        </section>
 
         {/* ============================================================ */}
         {/* Committee Composition Callout Card                            */}
         {/* ============================================================ */}
-        <div className="mt-14 border border-[#b8c9e5] bg-gradient-to-r from-[#ebf3fe] to-white p-8 sm:flex sm:items-center sm:justify-between">
+        <div className="mt-16 border border-[#b8c9e5] bg-gradient-to-r from-[#ebf3fe] to-white p-8 sm:flex sm:items-center sm:justify-between">
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
               <Award className="h-4 w-4" />

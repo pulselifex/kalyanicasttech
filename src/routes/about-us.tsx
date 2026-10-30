@@ -332,7 +332,7 @@ export function AboutUsPage() {
                   Integrated Rail Hub &middot; Phased Development
                 </span>
                 <h3 className="mt-2 font-display text-xl font-bold text-[#101820]">
-                  Shivlakha Platform
+                  Shivlakha Integrated Rail &amp; Logistics Hub
                 </h3>
                 <p className="mt-3 text-xs leading-relaxed text-[#44505e]">
                   Connecting container fabrication with an active broad-gauge rail siding and Gati

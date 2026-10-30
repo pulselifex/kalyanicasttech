@@ -40,8 +40,8 @@ export function QuickCommercialCapture({
   const [payloadQuantity, setPayloadQuantity] = useState("");
 
   // Mode C fields
-  const [siteSelection, setSiteSelection] = useState<"Rewari Works" | "Shivlakha Platform">(
-    "Shivlakha Platform",
+  const [siteSelection, setSiteSelection] = useState<"Rewari Works" | "Shivlakha Integrated Rail & Logistics Hub">(
+    "Shivlakha Integrated Rail & Logistics Hub",
   );
   const [preferredDate, setPreferredDate] = useState("");
 
@@ -379,12 +379,12 @@ export function QuickCommercialCapture({
                   <select
                     value={siteSelection}
                     onChange={(e) =>
-                      setSiteSelection(e.target.value as "Rewari Works" | "Shivlakha Platform")
+                      setSiteSelection(e.target.value as "Rewari Works" | "Shivlakha Integrated Rail & Logistics Hub")
                     }
                     className="mt-1.5 h-10 w-full rounded-md border border-white/20 bg-[#0e2a55] px-3 text-xs text-white focus:border-emerald-400"
                   >
-                    <option value="Shivlakha Platform">
-                      Shivlakha Rail &amp; Logistics Platform (Bhachau, Kachchh, Gujarat)
+                    <option value="Shivlakha Integrated Rail & Logistics Hub">
+                      Shivlakha Integrated Rail &amp; Logistics Hub (Bhachau, Kachchh, Gujarat)
                     </option>
                     <option value="Rewari Works">
                       Rewari Manufacturing Works &amp; Class A Foundry (Rewari, Haryana)

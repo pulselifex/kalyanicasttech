@@ -107,7 +107,7 @@ function ShivlakhaPage() {
               Home
             </SiteLink>
             <span>/</span>
-            <span className="text-amber-300">Shivlakha Platform</span>
+            <span className="text-amber-300">Shivlakha Integrated Rail &amp; Logistics Hub</span>
           </nav>
 
           <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-950/60 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-emerald-200 backdrop-blur-sm">
@@ -116,7 +116,7 @@ function ShivlakhaPage() {
           </div>
 
           <h1 className="mt-6 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Shivlakha Rail &amp; Logistics
+            Shivlakha Integrated Rail &amp; Logistics Hub
           </h1>
 
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
@@ -138,7 +138,7 @@ function ShivlakhaPage() {
               variant="outline"
               className="h-11 rounded-md border-white/30 bg-white/10 px-6 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
             >
-              <a href="#status">Check 4-Component Status</a>
+              <a href="#status">Development Components</a>
             </Button>
             <Button
               asChild
@@ -241,22 +241,10 @@ function ShivlakhaPage() {
         </div>
 
         {/* ============================================================ */}
-        {/* 4-Component Status Grid (#status & #status-grid)             */}
+        {/* Development Components (#status & #status-grid)              */}
         {/* ============================================================ */}
         <div id="status" className="mt-16 scroll-mt-28">
           <div id="status-grid" className="scroll-mt-28" />
-          <div className="mb-6">
-            <p className="eyebrow text-[#1b4b96]">Infrastructure Readiness</p>
-            <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
-              Component Status, Separated by Readiness
-            </h2>
-            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
-              Each component is at a different stage. Operational infrastructure does not by itself
-              confirm that a service is commercially available to a given cargo stream. We state
-              status transparently so customers know exactly what is operational today.
-            </p>
-          </div>
-
           <ShivlakhaStatus />
         </div>
 
