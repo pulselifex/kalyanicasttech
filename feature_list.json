@@ -1,0 +1,13 @@
+{
+  "project": "Active Workspace",
+  "features": [
+    {
+      "id": "f1",
+      "name": "Core Workspace Harness Initialization",
+      "status": "completed",
+      "acceptance_criteria": [
+        "AGENTS.md, feature_list.json, and progress logs are initialized"
+      ]
+    }
+  ]
+}

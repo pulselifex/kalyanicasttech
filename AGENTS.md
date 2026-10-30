@@ -1,8 +1,21 @@
-- Page copy lives in src/content/pages.json (extracted from the client's content master); route files are thin wrappers rendering ContentPage by URL — edit copy in JSON, not in components.
-- Never invent product specs, statuses, contacts or photos; missing items render as labelled "awaiting confirmation" / "approved photograph required" slots, because the client brief forbids unverified claims.
-- Shared presentation stays in the site components and semantic global tokens so all content routes retain one consistent industrial layout.
-- Enquiry-capable pages place the form before supporting content and use local form anchors; this avoids self-navigation and makes the enquiry journey direct.
-- Site search indexes the existing approved page model in the browser; no external search dependency is needed for this static content set.
-- Navigation menus and search dialogs use the existing Radix controls for keyboard navigation, dismissal and focus management.
-- Enquiry forms accept a context-specific initial variant and validate locally until a real delivery integration is approved and tested.
-- Canonical metadata is generated centrally from the public site origin and each approved content URL to keep all leaf pages consistent.
+# Progressive Disclosure Routing Map (AGENTS.md)
+
+This is the primary web application subsystem for Kalyani Cast Tech Limited.
+
+## Directory Structure
+
+- `src/`: Core application source.
+  - `src/routes/`: TanStack Start file-based routing and canonical 301 redirects.
+  - `src/components/site/`: Industrial layout components, interactive Cargo Matcher, and Rake Calculator.
+  - `src/components/ui/`: Base Radix UI and Tailwind v4 primitives.
+  - `src/content/`: Canonical content registry (`pages.json`, `site-config.ts`, `route-assets.ts`).
+  - `src/test/`: Vitest automated test suite.
+- `docs/`: Technical specifications, audit matrices, decisions, and session logs.
+- `public/`: Public static assets (156+ statutory investor PDFs, verified certificate scans, technical drawings).
+
+## Operating Rules
+
+1. **Page Copy**: Lives in `src/content/pages.json` and `src/content/site-config.ts`.
+2. **Statutory Integrity**: Grounded in official BSE SME (544023), CIN (L26990DL2012PLC242760), and RDSO/CBIC approvals.
+3. **No Fabrication**: Unverified assets or numbers are prohibited.
+4. **Proof of Work Sensor**: Must pass `npm test` (`node ./node_modules/vitest/vitest.mjs run`) with exit code 0.
