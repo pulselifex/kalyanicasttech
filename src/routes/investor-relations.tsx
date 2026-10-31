@@ -431,10 +431,10 @@ export function InvestorRelationsPage() {
           <div className="border-b border-border pb-2">
             <div className="text-xs font-mono uppercase tracking-wider text-primary">SEBI LODR Filings</div>
             <h2 id="filings-heading" className="font-display text-xl sm:text-2xl font-bold text-foreground">
-              Statutory Filings &amp; Document Categories (SEBI LODR Regulation 46)
+              SEBI LODR Filings
             </h2>
-            <p className="text-sm text-muted-foreground">
-              Filings grouped under Regulation 46 of the SEBI LODR Regulations. Authoritative records submitted to BSE SME.
+            <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
+              Corporate disclosures and statutory filings published for investors and shareholders.
             </p>
           </div>
 
