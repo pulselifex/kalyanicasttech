@@ -167,7 +167,7 @@ export function EngineeringQualityPage() {
                   loading="lazy"
                 />
               </div>
-              <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-3.5 py-2 text-[10px] font-mono font-medium text-white/90">
+              <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-3.5 py-2 text-xs font-mono font-medium text-white/90">
                 CONTAINER WELDING &amp; STRUCTURAL INSPECTION: Certified MIG welding, seam inspection &amp; ISO 1496 verification protocol &middot; Rewari Works
               </div>
               <div className="p-5 flex-1 flex flex-col justify-between">
@@ -176,10 +176,10 @@ export function EngineeringQualityPage() {
                     <Cpu className="h-4 w-4" />
                     <span>STRUCTURAL VALIDATION</span>
                   </div>
-                  <h3 className="mt-2 font-display text-base font-bold text-[#101820]">
+                  <h3 className="mt-2 font-display text-lg sm:text-xl font-bold text-[#101820]">
                     ISO 1496 Series-1 Testing &amp; Shop-Floor Quality Inspection
                   </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#44505e]">
                     Precision jig alignment, dimensional verification, and physical load testing
                     protocol at Rewari works. Full-scale test rig applies vertical compression forces
                     up to 96,012 kg per corner post, top/bottom lifting forces, and transverse
@@ -197,20 +197,20 @@ export function EngineeringQualityPage() {
                     <Layers className="h-4 w-4" />
                     <span>ISO 1496-1 &sect;6.8 SPECIFICATION</span>
                   </div>
-                  <span className="rounded bg-emerald-100 px-2 py-0.5 font-mono text-[10px] font-bold text-emerald-800">
+                  <span className="rounded bg-emerald-100 px-2 py-0.5 font-mono text-xs font-bold text-emerald-800">
                     7,260 kg Tested
                   </span>
                 </div>
 
-                <h3 className="mt-3 font-display text-lg font-bold text-[#101820]">
+                <h3 className="mt-3 font-display text-xl font-bold text-[#101820]">
                   Floor Strength &amp; Forklift Axle Load Testing
                 </h3>
-                <p className="mt-1 text-xs text-[#44505e] leading-relaxed">
+                <p className="mt-1 text-sm text-[#44505e] leading-relaxed">
                   Rigorous dynamic wheel load validation ensuring zero permanent structural
                   deflection under heavy industrial forklift operations:
                 </p>
 
-                <div className="mt-4 space-y-2.5 rounded-lg border border-[#d9dfe6] bg-white p-3.5 text-xs">
+                <div className="mt-4 space-y-2.5 rounded-lg border border-[#d9dfe6] bg-white p-3.5 text-sm">
                   <div className="flex justify-between border-b border-[#f1f4f8] pb-1.5">
                     <span className="text-[#44505e]">Certified Axle Load:</span>
                     <span className="font-mono font-bold text-[#101820]">7,260 kg (16,006 lb)</span>
@@ -229,7 +229,7 @@ export function EngineeringQualityPage() {
                   </div>
                 </div>
 
-                <div className="mt-4 rounded bg-[#f8fafc] border border-[#e2e8f0] p-3 text-[11px] text-[#44505e] leading-relaxed">
+                <div className="mt-4 rounded bg-[#f8fafc] border border-[#e2e8f0] p-3 text-xs sm:text-sm text-[#44505e] leading-relaxed">
                   <strong className="text-[#101820]">Flooring Configurations:</strong> Tested across
                   heavy-duty steel checker plate, laminated hardwood timber, and proprietary FRP
                   composite boards (saving ~400 kg per container while meeting ISO forklift limits).
@@ -245,48 +245,48 @@ export function EngineeringQualityPage() {
                     <FlaskConical className="h-4 w-4" />
                     <span>FOUNDRY METALLURGY &amp; NDT</span>
                   </div>
-                  <span className="rounded bg-white/10 px-2 py-0.5 font-mono text-[10px] font-semibold text-white/90">
+                  <span className="rounded bg-white/10 px-2 py-0.5 font-mono text-xs font-semibold text-white/90">
                     Rewari Works
                   </span>
                 </div>
 
-                <h3 className="mt-3 font-display text-lg font-bold text-white">
+                <h3 className="mt-3 font-display text-xl font-bold text-white">
                   Metallurgy &amp; NDT Testing Laboratory
                 </h3>
-                <p className="mt-1 text-xs text-white/80 leading-relaxed">
+                <p className="mt-1 text-sm text-white/85 leading-relaxed">
                   Complete calibrated laboratory bench for chemical verification, mechanical stress
                   analysis, and non-destructive examination:
                 </p>
 
-                <div className="mt-4 grid grid-cols-2 gap-2 text-[11px]">
+                <div className="mt-4 grid grid-cols-2 gap-2 text-xs">
                   <div className="rounded border border-white/15 bg-white/5 p-2">
                     <span className="font-bold text-amber-300 block">Spectrograph</span>
-                    <span className="text-white/70 text-[10px]">Multi-channel optical emission</span>
+                    <span className="text-white/70 text-xs">Multi-channel optical emission</span>
                   </div>
                   <div className="rounded border border-white/15 bg-white/5 p-2">
                     <span className="font-bold text-amber-300 block">40-Tonne UTM</span>
-                    <span className="text-white/70 text-[10px]">400 kN tensile &amp; yield</span>
+                    <span className="text-white/70 text-xs">400 kN tensile &amp; yield</span>
                   </div>
                   <div className="rounded border border-white/15 bg-white/5 p-2">
                     <span className="font-bold text-amber-300 block">-45°C Impact</span>
-                    <span className="text-white/70 text-[10px]">Sub-zero Charpy V-notch</span>
+                    <span className="text-white/70 text-xs">Sub-zero Charpy V-notch</span>
                   </div>
                   <div className="rounded border border-white/15 bg-white/5 p-2">
                     <span className="font-bold text-amber-300 block">NDT Suite</span>
-                    <span className="text-white/70 text-[10px]">USFD, MPI &amp; Dye Penetrant</span>
+                    <span className="text-white/70 text-xs">USFD, MPI &amp; Dye Penetrant</span>
                   </div>
                   <div className="rounded border border-white/15 bg-white/5 p-2">
                     <span className="font-bold text-amber-300 block">Radiography</span>
-                    <span className="text-white/70 text-[10px]">X-Ray &amp; Gamma internal check</span>
+                    <span className="text-white/70 text-xs">X-Ray &amp; Gamma internal check</span>
                   </div>
                   <div className="rounded border border-white/15 bg-white/5 p-2">
                     <span className="font-bold text-amber-300 block">Sand Lab</span>
-                    <span className="text-white/70 text-[10px]">Automated mould sand testing</span>
+                    <span className="text-white/70 text-xs">Automated mould sand testing</span>
                   </div>
                 </div>
               </div>
 
-              <div className="mt-4 pt-3 border-t border-white/15 text-[11px] font-mono text-white/70">
+              <div className="mt-4 pt-3 border-t border-white/15 text-xs font-mono text-white/70">
                 Staffed by ASNT/ISNT Level-II Certified NDT Technicians
               </div>
             </div>
@@ -302,14 +302,14 @@ export function EngineeringQualityPage() {
                 <div>
                   <div className="flex items-center justify-between">
                     <span className="font-mono text-xs font-bold text-[#1b4b96]">{lab.badge}</span>
-                    <span className="rounded bg-[#f1f4f8] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#44505e]">
+                    <span className="rounded bg-[#f1f4f8] px-2 py-0.5 font-mono text-xs font-semibold text-[#44505e]">
                       Rewari Works
                     </span>
                   </div>
-                  <h3 className="mt-3 font-display text-sm font-bold text-[#101820]">
+                  <h3 className="mt-3 font-display text-base font-bold text-[#101820]">
                     {lab.name}
                   </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{lab.desc}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-[#44505e]">{lab.desc}</p>
                 </div>
               </div>
             ))}
@@ -321,7 +321,7 @@ export function EngineeringQualityPage() {
         {/* ============================================================ */}
         <div className="mt-16 rounded-xl border border-[#b8c9e5] bg-[#ebf3fe] p-6 shadow-sm flex items-start gap-4">
           <AlertTriangle className="h-6 w-6 text-[#1b4b96] shrink-0 mt-0.5" />
-          <div className="text-xs sm:text-sm text-[#101820] leading-relaxed">
+          <div className="text-sm sm:text-base text-[#101820] leading-relaxed">
             <strong>Testing is Not Automatic Certification:</strong> Test equipment, inspection
             methods, test results and formal certification are separate things. A test facility does
             not establish certification for every product built in it, and a certificate applies

@@ -145,8 +145,8 @@ export function FacilitiesPage() {
                     <span className="font-display text-2xl font-extrabold text-[#0e2a55]">
                       5 Acres
                     </span>
-                    <span className="mt-1 block text-xs font-bold text-[#101820]">Land Area</span>
-                    <span className="mt-0.5 block text-[11px] text-[#44505e]">
+                    <span className="mt-1 block text-sm font-bold text-[#101820]">Land Area</span>
+                    <span className="mt-0.5 block text-xs sm:text-sm text-[#44505e]">
                       Industrial manufacturing facility at Rewari
                     </span>
                   </div>
@@ -155,10 +155,10 @@ export function FacilitiesPage() {
                     <span className="font-display text-2xl font-extrabold text-[#0e2a55]">
                       &gt;6,000 sq.m
                     </span>
-                    <span className="mt-1 block text-xs font-bold text-[#101820]">
+                    <span className="mt-1 block text-sm font-bold text-[#101820]">
                       Covered Workshop Area
                     </span>
-                    <span className="mt-0.5 block text-[11px] text-[#44505e]">
+                    <span className="mt-0.5 block text-xs sm:text-sm text-[#44505e]">
                       Across 4 fabrication and painting sheds
                     </span>
                   </div>
@@ -167,10 +167,10 @@ export function FacilitiesPage() {
                     <span className="font-display text-2xl font-extrabold text-[#1b4b96]">
                       6,000 / Year
                     </span>
-                    <span className="mt-1 block text-xs font-bold text-[#101820]">
+                    <span className="mt-1 block text-sm font-bold text-[#101820]">
                       Annual Production Capacity
                     </span>
-                    <span className="mt-0.5 block text-[11px] text-[#44505e]">
+                    <span className="mt-0.5 block text-xs sm:text-sm text-[#44505e]">
                       Containers per year installed capacity
                     </span>
                   </div>
@@ -179,10 +179,10 @@ export function FacilitiesPage() {
                     <span className="font-display text-xl font-extrabold text-[#0e2a55]">
                       20 kg to 2,000 kg
                     </span>
-                    <span className="mt-1 block text-xs font-bold text-[#101820]">
+                    <span className="mt-1 block text-sm font-bold text-[#101820]">
                       Foundry Casting Range
                     </span>
-                    <span className="mt-0.5 block text-[11px] text-[#44505e]">
+                    <span className="mt-0.5 block text-xs sm:text-sm text-[#44505e]">
                       Single-piece ferrous castings (IS 12117:1996 Class A Foundry)
                     </span>
                   </div>
@@ -192,14 +192,14 @@ export function FacilitiesPage() {
                       <span className="font-display text-xl font-extrabold text-[#1b4b96]">
                         &ge;1,000 Containers / Year
                       </span>
-                      <span className="rounded bg-[#1b4b96] px-2 py-0.5 text-[10px] font-bold text-white">
+                      <span className="rounded bg-[#1b4b96] px-2 py-0.5 text-xs font-bold text-white">
                         Report No. DLH21X014
                       </span>
                     </div>
-                    <span className="mt-1 block text-xs font-bold text-[#101820]">
+                    <span className="mt-1 block text-sm font-bold text-[#101820]">
                       Assessed Capacity Record
                     </span>
-                    <span className="mt-0.5 block text-[11px] leading-relaxed text-[#44505e]">
+                    <span className="mt-0.5 block text-xs sm:text-sm leading-relaxed text-[#44505e]">
                       IRS Certificate Report No. DLH21X014 (dated 24 June 2021, &ge;1,000
                       containers/year for 20&apos; HC End Open 34T under ISO 1496:2013 &amp; CSC
                       1972)
@@ -207,7 +207,7 @@ export function FacilitiesPage() {
                   </div>
                 </div>
 
-                <div className="mt-6 space-y-3 text-xs leading-relaxed text-[#44505e]">
+                <div className="mt-6 space-y-3 text-sm sm:text-base leading-relaxed text-[#44505e]">
                   <p>
                     <strong>Scope &amp; Equipment:</strong> Class A ferrous foundry to IS 12117:1996
                     (Reaffirmed 2007), machine shop, 3D CAD design centre (AutoCAD and SolidWorks),
@@ -219,7 +219,7 @@ export function FacilitiesPage() {
             </div>
 
             <div className="p-7 pt-0 border-t border-[#d9dfe6] mt-4 flex items-center justify-between">
-              <span className="text-xs font-mono text-[#44505e]">
+              <span className="text-sm font-mono text-[#44505e]">
                 Tel:{" "}
                 <a href="tel:+919650891119" className="text-[#1b4b96] hover:underline">
                   +91-9650891119
@@ -232,7 +232,7 @@ export function FacilitiesPage() {
               <Button
                 asChild
                 size="sm"
-                className="rounded-md bg-[#1b4b96] text-xs font-semibold text-white hover:bg-[#143a75]"
+                className="rounded-md bg-[#1b4b96] text-sm font-bold text-white hover:bg-[#143a75]"
               >
                 <SiteLink to="/manufacturing">Plant Details &rarr;</SiteLink>
               </Button>
@@ -273,7 +273,7 @@ export function FacilitiesPage() {
                 </p>
 
                 {/* Status Callout Note per Section 5 */}
-                <div className="mt-4 rounded-lg bg-[#ebf3fe] border border-[#b8c9e5] p-3 text-xs leading-relaxed text-[#101820]">
+                <div className="mt-4 rounded-lg bg-[#ebf3fe] border border-[#b8c9e5] p-3 text-sm leading-relaxed text-[#101820]">
                   <strong>Operational Transparency:</strong> Having terminal infrastructure
                   operational does not mean every service is available for every cargo stream.
                   Specific terminal handling or rail movements depend on applicable railway
@@ -296,13 +296,13 @@ export function FacilitiesPage() {
                       />
                     </div>
                     <div>
-                      <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-emerald-400 block">
+                      <span className="font-mono text-xs font-bold uppercase tracking-wider text-emerald-400 block">
                         Interactive Isometric Master Plan
                       </span>
-                      <p className="font-display text-sm font-bold text-white">
+                      <p className="font-display text-base font-bold text-white">
                         Shivlakha 12-Zone Isometric Master Plan
                       </p>
-                      <p className="text-[11px] text-white/75">
+                      <p className="text-xs text-white/80">
                         Interactive tour across platforms, rail sidings &amp; container factory.
                       </p>
                     </div>
@@ -310,7 +310,7 @@ export function FacilitiesPage() {
                   <Button
                     asChild
                     size="sm"
-                    className="shrink-0 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs"
+                    className="shrink-0 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm"
                   >
                     <SiteLink to="/shivlakha-rail-logistics#masterplan-explorer">
                       Explore 3D Plan &rarr;
@@ -323,14 +323,14 @@ export function FacilitiesPage() {
             <div className="p-7 pt-0 border-t border-[#d9dfe6] mt-4 flex items-center justify-between">
               <a
                 href="mailto:terminal.head@kalyanicasttech.com"
-                className="text-xs font-mono text-[#1b4b96] hover:underline"
+                className="text-sm font-mono text-[#1b4b96] hover:underline"
               >
                 terminal.head@kalyanicasttech.com
               </a>
               <Button
                 asChild
                 size="sm"
-                className="rounded-md bg-[#0e2a55] text-xs font-semibold text-white hover:bg-[#1b4b96]"
+                className="rounded-md bg-[#0e2a55] text-sm font-bold text-white hover:bg-[#1b4b96]"
               >
                 <SiteLink to="/shivlakha-rail-logistics">Shivlakha Hub &rarr;</SiteLink>
               </Button>
@@ -352,22 +352,21 @@ export function FacilitiesPage() {
           <div className="sm:flex sm:items-center sm:justify-between">
             <div className="max-w-2xl">
               <p className="eyebrow text-[#1b4b96]">Technical Audits &amp; Inspections</p>
-              <h3 className="mt-2 font-display text-xl font-bold text-[#101820]">
-                Customer Technical Audits &amp; Site Visits
+              <h3 className="mt-2 font-display text-2xl font-bold text-[#101820]">
+                Site Visits &amp; Technical Audits
               </h3>
-              <p className="mt-2 text-xs sm:text-sm text-[#44505e] leading-relaxed">
-                Customer technical audits, classification society surveys and engineering site
-                visits to Rewari Works and the Shivlakha facility can be arranged in advance through
-                our central commercial office.
+              <p className="mt-2 text-sm sm:text-base text-[#44505e] leading-relaxed">
+                Customer visits, technical audits and classification society inspections at
+                Rewari Works or Shivlakha can be arranged in advance through our commercial office.
               </p>
             </div>
             <div className="mt-6 sm:mt-0 sm:shrink-0">
               <Button
                 asChild
-                className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-semibold text-white hover:bg-[#143a75]"
+                className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
               >
                 <SiteLink to="/contact">
-                  Arrange Site Visit <ArrowRight className="ml-2 h-4 w-4" />
+                  Arrange a Site Visit <ArrowRight className="ml-2 h-4 w-4" />
                 </SiteLink>
               </Button>
             </div>

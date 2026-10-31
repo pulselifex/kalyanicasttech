@@ -97,7 +97,7 @@ export function HomeIntegratedHero() {
                     <span className="text-white/40">·</span>
                     <span className="text-white/70">Rewari Works (Haryana)</span>
                   </div>
-                  <span className="text-emerald-400 font-semibold text-[11px]">ISO 1496 Series-1</span>
+                  <span className="text-emerald-400 font-semibold text-xs">ISO 1496 Series-1</span>
                 </div>
               </div>
             </div>

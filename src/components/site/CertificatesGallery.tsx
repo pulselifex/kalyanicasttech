@@ -233,7 +233,7 @@ export function CertificatesGallery({
             <h2 className="mt-1 font-display text-2xl font-extrabold text-[#101820] sm:text-3xl">
               Official Approvals &amp; Tested Capacity Records
             </h2>
-            <p className="mt-1.5 text-xs sm:text-sm text-[#44505e] max-w-2xl leading-relaxed">
+            <p className="mt-1.5 text-sm sm:text-base text-[#44505e] max-w-2xl leading-relaxed">
               Technical certificates, statutory capacity assessments, and third-party quality accreditations issued by the Indian Register of Shipping (IRS), Lloyd&apos;s Register, QACS/UAF (ISO 9001 &amp; ISO 45001), PCPL (ISO 14001), and RDSO. Select any certificate to review the official verification report.
             </p>
           </div>
@@ -250,7 +250,7 @@ export function CertificatesGallery({
             key={cat}
             type="button"
             onClick={() => setSelectedFilter(cat)}
-            className={`rounded-md px-3.5 py-1.5 font-mono text-xs font-medium transition-all ${
+            className={`rounded-md px-3.5 py-1.5 font-mono text-xs sm:text-sm font-medium transition-all ${
               selectedFilter === cat
                 ? "bg-[#1b4b96] text-white shadow-xs font-bold"
                 : "border border-[#d9dfe6] bg-white text-[#44505e] hover:border-[#1b4b96] hover:text-[#101820]"
@@ -282,24 +282,24 @@ export function CertificatesGallery({
                   loading="lazy"
                 />
                 <div className="absolute inset-0 bg-[#0e2a55]/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0e2a55]/90 px-3 py-1.5 font-mono text-[11px] font-bold text-white backdrop-blur-sm shadow-md">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0e2a55]/90 px-3 py-1.5 font-mono text-xs font-bold text-white backdrop-blur-sm shadow-md">
                     <ZoomIn className="h-3.5 w-3.5 text-amber-300" /> Click to Zoom
                   </span>
                 </div>
-                <div className="absolute top-2 left-2 rounded bg-[#0e2a55]/90 px-2 py-0.5 font-mono text-[9px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
+                <div className="absolute top-2 left-2 rounded bg-[#0e2a55]/90 px-2 py-0.5 font-mono text-xs font-bold uppercase tracking-wider text-white backdrop-blur-sm">
                   {cert.validity}
                 </div>
               </div>
 
               {/* Title & Metadata */}
               <div className="p-4 flex flex-col justify-between flex-1">
-                <h3 className="font-display text-[15px] font-bold text-[#101820] leading-snug">
+                <h3 className="font-display text-base font-bold text-[#101820] leading-snug">
                   {cert.title}
                 </h3>
 
-                <div className="mt-3 space-y-2 border-t border-[#e2e8f0] pt-2.5 text-xs">
+                <div className="mt-3 space-y-2 border-t border-[#e2e8f0] pt-2.5 text-sm">
                   <div>
-                    <span className="block font-mono text-[10px] font-bold uppercase tracking-wider text-[#1b4b96]">
+                    <span className="block font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                       Issuing Authority
                     </span>
                     <span className="font-semibold text-[#101820] leading-tight block">
@@ -308,28 +308,28 @@ export function CertificatesGallery({
                   </div>
 
                   <div>
-                    <span className="block font-mono text-[10px] font-bold uppercase tracking-wider text-[#1b4b96]">
+                    <span className="block font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                       Reference / Code
                     </span>
-                    <span className="font-mono text-xs text-[#101820] block">
+                    <span className="font-mono text-xs font-semibold text-[#101820] block">
                       {cert.code}
                     </span>
                   </div>
 
                   <div>
-                    <span className="block font-mono text-[10px] font-bold uppercase tracking-wider text-[#1b4b96]">
+                    <span className="block font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                       Holder &amp; Location
                     </span>
-                    <span className="text-xs text-[#44505e] block">
+                    <span className="text-xs sm:text-sm text-[#44505e] block">
                       {cert.holder}
                     </span>
                   </div>
 
                   <div>
-                    <span className="block font-mono text-[10px] font-bold uppercase tracking-wider text-[#1b4b96]">
+                    <span className="block font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                       Verified Scope
                     </span>
-                    <p className="text-xs text-[#44505e] leading-relaxed line-clamp-3">
+                    <p className="text-xs sm:text-sm text-[#44505e] leading-relaxed line-clamp-3">
                       {cert.verifiedScope}
                     </p>
                   </div>
@@ -342,7 +342,7 @@ export function CertificatesGallery({
               <Button
                 variant="outline"
                 size="sm"
-                className="w-full text-xs font-semibold text-[#1b4b96] border-[#1b4b96]/30 hover:bg-[#1b4b96] hover:text-white"
+                className="w-full text-xs sm:text-sm font-semibold text-[#1b4b96] border-[#1b4b96]/30 hover:bg-[#1b4b96] hover:text-white"
                 onClick={() => setActiveCert(cert)}
               >
                 <ZoomIn className="mr-1.5 h-3.5 w-3.5" /> View Certificate
@@ -437,16 +437,16 @@ export function CertificatesGallery({
                   </div>
 
                   {activeCert.issueDate && (
-                    <div className="grid grid-cols-2 gap-3 rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-3 text-xs">
+                    <div className="grid grid-cols-2 gap-3 rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-3 text-sm">
                       <div>
-                        <span className="font-mono text-[10px] font-bold uppercase text-[#1b4b96] block">
+                        <span className="font-mono text-xs font-bold uppercase text-[#1b4b96] block">
                           Issue Date
                         </span>
                         <span className="font-mono font-bold text-[#101820]">{activeCert.issueDate}</span>
                       </div>
                       {activeCert.expiryDate && (
                         <div>
-                          <span className="font-mono text-[10px] font-bold uppercase text-[#1b4b96] block">
+                          <span className="font-mono text-xs font-bold uppercase text-[#1b4b96] block">
                             Expiry / Validity
                           </span>
                           <span className="font-mono font-bold text-emerald-700">{activeCert.expiryDate}</span>
@@ -459,7 +459,7 @@ export function CertificatesGallery({
                     <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                       Audited Technical Scope
                     </span>
-                    <p className="mt-1 text-xs leading-relaxed text-[#101820] bg-slate-50 border border-[#e2e8f0] p-3 rounded-lg">
+                    <p className="mt-1 text-sm leading-relaxed text-[#101820] bg-slate-50 border border-[#e2e8f0] p-3 rounded-lg">
                       {activeCert.scope}
                     </p>
                   </div>
@@ -468,7 +468,7 @@ export function CertificatesGallery({
                     <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                       Auditor Notes &amp; Verification Trail
                     </span>
-                    <p className="mt-1 text-xs leading-relaxed text-[#44505e]">
+                    <p className="mt-1 text-sm leading-relaxed text-[#44505e]">
                       {activeCert.notes}
                     </p>
                   </div>

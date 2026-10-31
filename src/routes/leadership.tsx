@@ -178,15 +178,15 @@ function LeadershipCard({
           <ProfileAvatar name={member.name} image={member.image} />
         </div>
         <div className="flex flex-1 flex-col justify-center min-w-0">
-          <span className="inline-flex self-start border border-border bg-[#f1f4f8] px-2 py-0.5 font-mono text-[9px] font-semibold text-[#1b4b96]">
+          <span className="inline-flex self-start border border-border bg-[#f1f4f8] px-2 py-0.5 font-mono text-xs font-semibold text-[#1b4b96]">
             {member.category}
           </span>
-          <h3 className="mt-1.5 font-display text-base font-bold leading-snug text-[#101820] sm:text-lg">
+          <h3 className="mt-1.5 font-display text-lg sm:text-xl font-bold leading-snug text-[#101820]">
             {member.name}
           </h3>
-          <p className="mt-1 text-xs font-semibold text-amber-700">{member.role}</p>
+          <p className="mt-1 text-sm font-semibold text-amber-700">{member.role}</p>
           {member.qualifications && (
-            <p className="mt-1 font-mono text-[11px] text-[#44505e]">{member.qualifications}</p>
+            <p className="mt-1 font-mono text-xs text-[#44505e]">{member.qualifications}</p>
           )}
         </div>
       </div>
@@ -194,19 +194,19 @@ function LeadershipCard({
       {/* Bio text */}
       <div className="flex flex-1 flex-col justify-between p-5">
         <div>
-          <p className="text-xs leading-relaxed text-[#44505e] sm:text-sm">{member.bio}</p>
+          <p className="text-sm sm:text-base leading-relaxed text-[#44505e]">{member.bio}</p>
 
           {member.statutoryNote && (
-            <div className="mt-3 flex items-start gap-2 border border-amber-200 bg-amber-50/70 p-2.5 text-[11px] text-amber-900">
+            <div className="mt-3 flex items-start gap-2 border border-amber-200 bg-amber-50/70 p-2.5 text-xs text-amber-900">
               <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-700" />
               <p className="leading-tight">{member.statutoryNote}</p>
             </div>
           )}
 
           {member.committees && member.committees.length > 0 && (
-            <div className="mt-4 border border-[#e2e8f0] bg-[#f8fafc] p-3 text-xs">
+            <div className="mt-4 border border-[#e2e8f0] bg-[#f8fafc] p-3 text-xs sm:text-sm">
               <span className="font-semibold text-[#101820]">Board Committees:</span>
-              <ul className="mt-1.5 space-y-1 text-[11px] text-[#44505e]">
+              <ul className="mt-1.5 space-y-1 text-xs text-[#44505e]">
                 {member.committees.map((c, cIdx) => (
                   <li key={cIdx} className="flex items-start gap-1.5">
                     <span className="text-[#1b4b96]">&bull;</span>
@@ -219,15 +219,15 @@ function LeadershipCard({
         </div>
 
         {showContact && (member.phone || member.email) && (
-          <div className="mt-4 border-t border-[#f1f4f8] pt-3 text-xs space-y-1">
+          <div className="mt-4 border-t border-[#f1f4f8] pt-3 text-sm space-y-1">
             {member.phone && (
-              <p className="flex items-center gap-1.5 text-xs text-[#44505e]">
+              <p className="flex items-center gap-1.5 text-sm text-[#44505e]">
                 <Phone className="h-3.5 w-3.5 text-[#1b4b96]" />
                 <span>{member.phone}</span>
               </p>
             )}
             {member.email && (
-              <p className="flex items-center gap-1.5 text-xs text-[#44505e]">
+              <p className="flex items-center gap-1.5 text-sm text-[#44505e]">
                 <Mail className="h-3.5 w-3.5 text-[#1b4b96]" />
                 <a href={`mailto:${member.email}`} className="underline hover:text-[#1b4b96]">
                   {member.email}

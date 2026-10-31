@@ -470,7 +470,7 @@ export function InvestorDocumentLibrary({
                 key={cat}
                 type="button"
                 onClick={() => setSelectedCategory(cat)}
-                className={`rounded-md px-3 py-1.5 text-xs font-medium transition-all ${
+                className={`rounded-md px-3 py-1.5 text-sm font-medium transition-all ${
                   selectedCategory === cat
                     ? "bg-primary text-primary-foreground shadow-xs font-semibold"
                     : "text-muted-foreground hover:text-foreground hover:bg-muted"
@@ -491,17 +491,17 @@ export function InvestorDocumentLibrary({
                 placeholder="Search document title..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full rounded-md border border-border bg-background py-1.5 pl-8 pr-3 text-xs text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-hidden"
+                className="w-full rounded-md border border-border bg-background py-1.5 pl-8 pr-3 text-sm text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-hidden"
               />
             </div>
 
             {/* FY Filter */}
-            <div className="flex items-center gap-1.5 text-xs text-muted-foreground">
+            <div className="flex items-center gap-1.5 text-sm text-muted-foreground">
               <Filter className="h-3.5 w-3.5" />
               <select
                 value={selectedFy}
                 onChange={(e) => setSelectedFy(e.target.value)}
-                className="rounded-md border border-border bg-background py-1.5 px-2 text-xs text-foreground focus:border-primary focus:outline-hidden font-mono"
+                className="rounded-md border border-border bg-background py-1.5 px-2 text-sm text-foreground focus:border-primary focus:outline-hidden font-mono"
               >
                 {fyOptions.map((opt) => (
                   <option key={opt} value={opt}>
@@ -560,7 +560,7 @@ export function InvestorDocumentLibrary({
                             {doc.title}
                           </div>
                           {doc.desc && (
-                            <p className="mt-1 text-xs text-muted-foreground leading-relaxed">
+                            <p className="mt-1 text-sm text-muted-foreground leading-relaxed">
                               {doc.desc}
                             </p>
                           )}
@@ -569,22 +569,22 @@ export function InvestorDocumentLibrary({
                     </td>
 
                     {/* Category */}
-                    <td className="p-3 align-top border-l border-border font-mono text-xs text-muted-foreground">
-                      <span className="inline-block rounded bg-muted px-2 py-0.5 text-[11px] font-semibold text-foreground">
+                    <td className="p-3 align-top border-l border-border font-mono text-sm text-muted-foreground">
+                      <span className="inline-block rounded bg-muted px-2 py-0.5 text-xs font-semibold text-foreground">
                         {doc.category}
                       </span>
                     </td>
 
                     {/* Period & Date */}
-                    <td className="p-3 align-top border-l border-border text-xs">
+                    <td className="p-3 align-top border-l border-border text-sm">
                       <div className="font-semibold text-foreground">{doc.period}</div>
-                      <div className="font-mono text-[11px] text-muted-foreground mt-0.5">{doc.date}</div>
+                      <div className="font-mono text-xs text-muted-foreground mt-0.5">{doc.date}</div>
                     </td>
 
                     {/* Format & Size */}
                     <td className="p-3 align-top border-l border-border text-center">
                       <span className="font-mono font-bold text-primary block">{doc.format}</span>
-                      <span className="font-mono text-[10px] text-muted-foreground block">{doc.size}</span>
+                      <span className="font-mono text-xs text-muted-foreground block">{doc.size}</span>
                     </td>
 
                     {/* Actions */}
@@ -594,7 +594,7 @@ export function InvestorDocumentLibrary({
                           asChild
                           size="sm"
                           variant="outline"
-                          className="h-8 text-xs font-semibold hover:border-primary hover:text-primary"
+                          className="h-8 text-xs sm:text-sm font-semibold hover:border-primary hover:text-primary"
                         >
                           <a
                             href={doc.url}
@@ -608,7 +608,7 @@ export function InvestorDocumentLibrary({
                         <Button
                           asChild
                           size="sm"
-                          className="h-8 text-xs font-semibold bg-primary text-primary-foreground hover:bg-primary/90"
+                          className="h-8 text-xs sm:text-sm font-semibold bg-primary text-primary-foreground hover:bg-primary/90"
                         >
                           <a
                             href={doc.url}
@@ -628,12 +628,12 @@ export function InvestorDocumentLibrary({
         )}
       </div>
 
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-3 text-xs text-muted-foreground border-t border-border pt-3">
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-3 text-sm text-muted-foreground border-t border-border pt-3">
         <div className="flex items-center gap-1.5 font-mono">
           <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />
           <span>All documents verified against source corporate records and statutory BSE filings.</span>
         </div>
-        <div className="text-[11px]">
+        <div className="text-xs">
           Statutory Filings Scrip Code: <strong className="text-foreground">544023</strong> (BSE SME)
         </div>
       </div>

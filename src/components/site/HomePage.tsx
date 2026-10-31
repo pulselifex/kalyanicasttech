@@ -162,7 +162,7 @@ export function HomePage() {
               <div className="mt-6 border-t border-[#f1f4f8] pt-4">
                 <SiteLink
                   to="/products-applications"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4b96] hover:underline"
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#1b4b96] hover:underline"
                 >
                   Explore Container Range &rarr;
                 </SiteLink>
@@ -189,7 +189,7 @@ export function HomePage() {
               <div className="mt-6 border-t border-[#f1f4f8] pt-4">
                 <SiteLink
                   to="/manufacturing"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4b96] hover:underline"
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#1b4b96] hover:underline"
                 >
                   Foundry Capabilities &rarr;
                 </SiteLink>
@@ -217,7 +217,7 @@ export function HomePage() {
               <div className="mt-6 border-t border-[#f1f4f8] pt-4">
                 <SiteLink
                   to="/shivlakha-rail-logistics"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-800 hover:underline"
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-emerald-800 hover:underline"
                 >
                   Shivlakha Hub Details &rarr;
                 </SiteLink>
@@ -275,18 +275,18 @@ export function HomePage() {
                     <div className="p-5">
                       <div className="flex items-center gap-2">
                         <Icon className="h-4 w-4 text-[#1b4b96]" />
-                        <h3 className="font-display text-base font-bold text-[#101820] group-hover:text-[#1b4b96]">
+                        <h3 className="font-display text-lg sm:text-xl font-bold text-[#101820] group-hover:text-[#1b4b96]">
                           {dest.title}
                         </h3>
                       </div>
-                      <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
+                      <p className="mt-2 text-sm leading-relaxed text-[#44505e]">
                         {dest.desc}
                       </p>
                     </div>
                   </div>
-                  <div className="border-t border-[#f1f4f8] p-4 bg-[#f8fafc] text-xs font-bold text-[#1b4b96] group-hover:underline flex items-center justify-between">
+                  <div className="border-t border-[#f1f4f8] p-4 bg-[#f8fafc] text-sm font-bold text-[#1b4b96] group-hover:underline flex items-center justify-between">
                     <span>{dest.linkText}</span>
-                    <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </div>
                 </SiteLink>
               );
@@ -338,24 +338,24 @@ export function HomePage() {
                       loading="lazy"
                     />
                   </div>
-                  <div className="border-t border-[#d9dfe6] bg-[#0e2a55] px-3.5 py-1.5 text-[10px] font-mono text-emerald-400 font-bold">
+                  <div className="border-t border-[#d9dfe6] bg-[#0e2a55] px-3.5 py-1.5 text-xs font-mono text-emerald-400 font-bold">
                     {card.tag}
                   </div>
                   <div className="p-5">
-                    <h3 className="font-display text-base font-bold text-[#101820] group-hover:text-[#1b4b96]">
+                    <h3 className="font-display text-lg sm:text-xl font-bold text-[#101820] group-hover:text-[#1b4b96]">
                       {card.title}
                     </h3>
-                    <div className="mt-2 rounded bg-[#f8fafc] border border-[#e2e8f0] px-2.5 py-1 font-mono text-[11px] font-semibold text-[#1b4b96]">
+                    <div className="mt-2 rounded bg-[#f8fafc] border border-[#e2e8f0] px-2.5 py-1 font-mono text-xs font-semibold text-[#1b4b96]">
                       {card.specs}
                     </div>
-                    <p className="mt-2.5 text-xs leading-relaxed text-[#44505e]">
+                    <p className="mt-2.5 text-sm leading-relaxed text-[#44505e]">
                       {card.copy}
                     </p>
                   </div>
                 </div>
-                <div className="border-t border-[#f1f4f8] p-4 text-xs font-semibold text-[#1b4b96] flex items-center justify-between">
+                <div className="border-t border-[#f1f4f8] p-4 text-sm font-semibold text-[#1b4b96] flex items-center justify-between">
                   <span>View Specifications</span>
-                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </div>
               </SiteLink>
             ))}
@@ -438,7 +438,7 @@ export function HomePage() {
                     </span>
                   </div>
                 </div>
-                <div className="border-t border-white/10 p-4 text-xs text-white/75 flex items-center justify-between">
+                <div className="border-t border-white/10 p-4 text-sm text-white/80 flex items-center justify-between">
                   <div>
                     <strong className="text-white">Isometric Master Plan &middot; 12 Zones:</strong>{" "}
                     Platforms, rail siding, container plant &amp; ICD.

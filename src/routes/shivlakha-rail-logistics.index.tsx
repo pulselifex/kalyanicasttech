@@ -292,7 +292,7 @@ function ShivlakhaPage() {
             <div className="shrink-0">
               <SiteLink
                 to="/products-applications#cargo-solutions"
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4b96] hover:underline"
+                className="inline-flex items-center gap-1.5 text-sm font-bold text-[#1b4b96] hover:underline"
               >
                 View 6-Sector Cargo Solutions &rarr;
               </SiteLink>
@@ -309,8 +309,8 @@ function ShivlakhaPage() {
                   <span className="font-mono text-xs font-bold text-[#1b4b96]">
                     Cargo Stream
                   </span>
-                  <h3 className="mt-2 font-display text-base font-bold text-[#101820]">{ind.name}</h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{ind.desc}</p>
+                  <h3 className="mt-2 font-display text-lg font-bold text-[#101820]">{ind.name}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#44505e]">{ind.desc}</p>
                 </div>
               </div>
             ))}
@@ -331,7 +331,7 @@ function ShivlakhaPage() {
             <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl">
               How We Assess a Cargo Opportunity
             </h2>
-            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
+            <p className="mt-2 max-w-3xl text-base leading-relaxed text-[#44505e]">
               Rail is not automatically cheaper or better than road for every movement. Four stages
               stand between an enquiry and a commercial proposal:
             </p>
@@ -347,17 +347,17 @@ function ShivlakhaPage() {
                   <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[#1b4b96] font-mono text-xs font-bold text-white">
                     {idx + 1}
                   </span>
-                  <span className="font-mono text-[10px] uppercase font-bold text-[#1b4b96]">
+                  <span className="font-mono text-xs uppercase font-bold text-[#1b4b96]">
                     {stg.stepName}
                   </span>
                 </div>
-                <h3 className="mt-3 font-display text-sm font-bold text-[#101820]">{stg.title}</h3>
-                <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{stg.caption}</p>
+                <h3 className="mt-3 font-display text-base font-bold text-[#101820]">{stg.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#44505e]">{stg.caption}</p>
               </div>
             ))}
           </div>
 
-          <div className="mt-8 rounded-lg bg-[#ebf3fe] border border-[#b8c9e5] p-4 text-xs text-[#101820] leading-relaxed">
+          <div className="mt-8 rounded-lg bg-[#ebf3fe] border border-[#b8c9e5] p-4 text-sm text-[#101820] leading-relaxed">
             <strong>What an enquiry does and does not do:</strong> Submitting cargo details starts a
             technical and commercial review. It does not confirm a route, a tariff, a service level
             or an operating start date. Movements that do not hold up commercially are identified

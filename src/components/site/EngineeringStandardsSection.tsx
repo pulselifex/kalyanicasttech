@@ -5,35 +5,47 @@ import { SiteLink } from "./SiteLink";
 const standardsCards = [
   {
     num: "01",
+    category: "Design & Stress Analysis",
     title: "Engineering & Design",
     tag: "3D CAD & FEA Analysis",
     copy: "In-house structural engineering, 3D CAD modeling, and finite element stress analysis validating corner-post rigidity and railway kinematic clearances.",
     img: "/assets/containers/40_spl_steel_drawing_elevation.png",
     icon: Cpu,
+    link: "/engineering-quality",
+    actionText: "View Design Engineering",
   },
   {
     num: "02",
+    category: "Precision Fabrication",
     title: "Manufacturing Processes",
     tag: "Automated Jigs & Certified MIG",
     copy: "Precision hydraulic assembly jigs, automatic seam welding lines, shot blasting to SA 2.5 cleanliness, and airless marine epoxy coating chambers.",
     img: "/assets/manufacturing/Steel Fabrication Hall in Action.png",
     icon: Factory,
+    link: "/manufacturing",
+    actionText: "View Manufacturing Process",
   },
   {
     num: "03",
+    category: "Testing & Structural Rig",
     title: "Inspection & Testing",
     tag: "ISO 1496 Series-1 Test Rig",
     copy: "Shopfloor structural quality inspection, calibrated NDT spectroscopy, 7,260 kg forklift floor deflection testing, and 96,012 kg corner post load testing.",
     img: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
     icon: ShieldCheck,
+    link: "/engineering-quality",
+    actionText: "View Load Testing Rig",
   },
   {
     num: "04",
-    title: "Certifications & Technical Documents",
+    category: "Regulatory Accreditations",
+    title: "Certifications & Approvals",
     tag: "IRS, LR & ISO Certifications",
     copy: "Third-party tested capacity (IRS Report DLH21X014), Lloyd's Register foundry material approval (LR2489004WA valid to 2027), and ISO 9001/14001/45001 accreditations.",
     img: "/documents/approvals/Certificate-of-Capacity-1.jpg",
     icon: FileCheck2,
+    link: "/engineering-quality",
+    actionText: "View Approved Certifications",
   },
 ];
 
@@ -82,7 +94,7 @@ export function EngineeringStandardsSection({ className = "" }: { className?: st
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                       loading="lazy"
                     />
-                    <div className="absolute top-2.5 left-2.5 rounded bg-[#0e2a55]/90 px-2.5 py-0.5 font-mono text-[10px] font-bold text-white backdrop-blur-sm">
+                    <div className="absolute top-2.5 left-2.5 rounded bg-[#0e2a55]/90 px-2.5 py-1 font-mono text-xs font-semibold text-white backdrop-blur-sm">
                       {card.tag}
                     </div>
                   </div>
@@ -92,14 +104,14 @@ export function EngineeringStandardsSection({ className = "" }: { className?: st
                       <span className="flex h-6 w-6 items-center justify-center rounded-md bg-[#ebf3fe] text-[#1b4b96]">
                         <Icon className="h-3.5 w-3.5" />
                       </span>
-                      <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#1b4b96]">
-                        Area {card.num}
+                      <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
+                        {card.category}
                       </span>
                     </div>
-                    <h3 className="mt-2.5 font-display text-base font-bold text-[#101820] group-hover:text-[#1b4b96]">
+                    <h3 className="mt-2.5 font-display text-lg sm:text-xl font-bold text-[#101820] group-hover:text-[#1b4b96]">
                       {card.title}
                     </h3>
-                    <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
+                    <p className="mt-2.5 text-sm leading-relaxed text-[#44505e]">
                       {card.copy}
                     </p>
                   </div>
@@ -107,10 +119,10 @@ export function EngineeringStandardsSection({ className = "" }: { className?: st
 
                 <div className="border-t border-[#f1f4f8] p-4 bg-[#f8fafc]">
                   <SiteLink
-                    to="/engineering-quality"
-                    className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4b96] hover:underline"
+                    to={card.link}
+                    className="inline-flex items-center gap-1.5 text-sm font-bold text-[#1b4b96] hover:underline"
                   >
-                    View Technical Scope &rarr;
+                    {card.actionText} &rarr;
                   </SiteLink>
                 </div>
               </div>
@@ -121,4 +133,3 @@ export function EngineeringStandardsSection({ className = "" }: { className?: st
     </section>
   );
 }
-

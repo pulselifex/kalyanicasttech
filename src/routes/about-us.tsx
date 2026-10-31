@@ -116,7 +116,7 @@ export function AboutUsPage() {
           </div>
 
           <div className="grid gap-8 md:grid-cols-3">
-            {/* Business Area 1: Manufacturing */}
+            {/* Business Focus 1: Heavy Manufacturing */}
             <div className="flex flex-col justify-between overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md">
               <div className="aspect-[16/10] overflow-hidden bg-slate-100">
                 <img
@@ -131,10 +131,10 @@ export function AboutUsPage() {
                   <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                     Core Capability 01
                   </span>
-                  <h3 className="mt-2 font-display text-xl font-bold text-[#101820]">
+                  <h3 className="mt-2 font-display text-xl sm:text-2xl font-bold text-[#101820]">
                     Heavy Manufacturing
                   </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#44505e]">
                     Freight container fabrication and IS 12117 Class A ferrous foundry at Rewari Works
                     (Haryana), plus operational container production at Shivlakha (Gujarat).
                   </p>
@@ -142,7 +142,7 @@ export function AboutUsPage() {
                 <div className="mt-6 border-t border-[#f1f4f8] pt-4">
                   <SiteLink
                     to="/manufacturing"
-                    className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4b96] hover:underline"
+                    className="inline-flex items-center gap-1.5 text-sm font-bold text-[#1b4b96] hover:underline"
                   >
                     Explore Manufacturing Facilities &rarr;
                   </SiteLink>
@@ -150,7 +150,7 @@ export function AboutUsPage() {
               </div>
             </div>
 
-            {/* Business Area 2: Engineering & Quality */}
+            {/* Business Focus 2: Engineering & Quality */}
             <div className="flex flex-col justify-between overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md">
               <div className="aspect-[16/10] overflow-hidden bg-slate-100">
                 <img
@@ -165,10 +165,10 @@ export function AboutUsPage() {
                   <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                     Core Capability 02
                   </span>
-                  <h3 className="mt-2 font-display text-xl font-bold text-[#101820]">
+                  <h3 className="mt-2 font-display text-xl sm:text-2xl font-bold text-[#101820]">
                     Engineering &amp; Quality
                   </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#44505e]">
                     In-house 3D CAD design, metallurgical laboratory, and full-scale ISO 1496 Series-1
                     structural load-testing rig verifying corner-post stacking up to 96,012 kg.
                   </p>
@@ -176,7 +176,7 @@ export function AboutUsPage() {
                 <div className="mt-6 border-t border-[#f1f4f8] pt-4">
                   <SiteLink
                     to="/engineering-quality"
-                    className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4b96] hover:underline"
+                    className="inline-flex items-center gap-1.5 text-sm font-bold text-[#1b4b96] hover:underline"
                   >
                     View Testing Rig &amp; Certifications &rarr;
                   </SiteLink>
@@ -184,7 +184,7 @@ export function AboutUsPage() {
               </div>
             </div>
 
-            {/* Business Area 3: Rail-Linked Logistics */}
+            {/* Business Focus 3: Rail-Linked Logistics */}
             <div className="flex flex-col justify-between overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md">
               <div className="aspect-[16/10] overflow-hidden bg-slate-100">
                 <img
@@ -199,10 +199,10 @@ export function AboutUsPage() {
                   <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                     Core Capability 03
                   </span>
-                  <h3 className="mt-2 font-display text-xl font-bold text-[#101820]">
+                  <h3 className="mt-2 font-display text-xl sm:text-2xl font-bold text-[#101820]">
                     Rail-Linked Logistics
                   </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#44505e]">
                     114-acre integrated terminal platform at Shivlakha, Kachchh with an operational
                     720 m × 30 m broad-gauge rail siding (Western Railway Code: KEGS), handling full rakes.
                   </p>
@@ -210,7 +210,7 @@ export function AboutUsPage() {
                 <div className="mt-6 border-t border-[#f1f4f8] pt-4">
                   <SiteLink
                     to="/shivlakha-rail-logistics"
-                    className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4b96] hover:underline"
+                    className="inline-flex items-center gap-1.5 text-sm font-bold text-[#1b4b96] hover:underline"
                   >
                     View Shivlakha Platform &rarr;
                   </SiteLink>
@@ -287,7 +287,7 @@ export function AboutUsPage() {
               <h3 className="mt-3 font-display text-lg font-bold text-[#101820] group-hover:text-[#1b4b96]">
                 Our Journey &rarr;
               </h3>
-              <p className="mt-1 text-xs text-[#44505e] leading-relaxed">
+              <p className="mt-1.5 text-sm text-[#44505e] leading-relaxed">
                 Review the 14-year chronological development ledger from 2012 incorporation to 2026 rail terminal milestones.
               </p>
             </SiteLink>
@@ -300,7 +300,7 @@ export function AboutUsPage() {
               <h3 className="mt-3 font-display text-lg font-bold text-[#101820] group-hover:text-[#1b4b96]">
                 Manufacturing Hub &rarr;
               </h3>
-              <p className="mt-1 text-xs text-[#44505e] leading-relaxed">
+              <p className="mt-1.5 text-sm text-[#44505e] leading-relaxed">
                 Explore our dual facilities at Rewari and Shivlakha, product capabilities, innovation, and quality rigs.
               </p>
             </SiteLink>
@@ -313,7 +313,7 @@ export function AboutUsPage() {
               <h3 className="mt-3 font-display text-lg font-bold text-[#101820] group-hover:text-[#1b4b96]">
                 Shivlakha Platform &rarr;
               </h3>
-              <p className="mt-1 text-xs text-[#44505e] leading-relaxed">
+              <p className="mt-1.5 text-sm text-[#44505e] leading-relaxed">
                 Explore the 114-acre master plan, operational GCT broad-gauge siding, and planned ICD development.
               </p>
             </SiteLink>
@@ -332,7 +332,7 @@ export function AboutUsPage() {
               <h3 className="mt-2 font-display text-2xl font-bold sm:text-3xl">
                 Tell us what you are moving. We&apos;ll route it to the right desk.
               </h3>
-              <p className="mt-2 max-w-2xl text-xs sm:text-sm text-white/80 leading-relaxed">
+              <p className="mt-2 max-w-2xl text-sm sm:text-base text-white/90 leading-relaxed">
                 Whether you require standard ISO containers, heavy coiltainers, railway castings, or
                 an evaluation of Shivlakha rail freight movements, our technical team is ready to assist.
               </p>

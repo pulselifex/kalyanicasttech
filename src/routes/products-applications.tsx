@@ -61,10 +61,8 @@ export function ProductsApplicationsPage() {
             The cargo picks the container. We engineer it.
           </h1>
 
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
-            Standard ISO freight containers, proprietary double-stack dwarf containers for
-            electrified rail corridors, heavy-duty coiltainers, tank and hopper containers,
-            CUBOID parcel boxes, and precision ferrous castings.
+          <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/90 sm:text-lg">
+            Explore Kalyani's container range through product photographs, applications and technical details. Standard ISO freight containers, proprietary double-stack dwarf containers for electrified rail corridors, heavy-duty coiltainers, tank and hopper containers, CUBOID parcel boxes, and precision ferrous castings.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
@@ -96,74 +94,113 @@ export function ProductsApplicationsPage() {
 
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         {/* ============================================================ */}
-        {/* Category Jump Cards (8 Anchors across Portfolio)            */}
+        {/* Category Jump Cards (Visual Category Cards)                  */}
         {/* ============================================================ */}
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {[
-            {
-              title: "Cargo & Industry Solutions",
-              desc: "6-Sector commodity matrix matching freight with container & terminal solutions.",
-              anchor: "cargo-solutions",
-              tag: "Commodity Solutions",
-            },
-            {
-              title: "Standard ISO Containers",
-              desc: "20' and 40' GP and High Cube containers tested to ISO 1496.",
-              anchor: "standard-iso",
-              tag: "ISO 1496 Series-1",
-            },
-            {
-              title: "Double-Stack Dwarf Range",
-              desc: "2,600 mm wide x 1,930 mm high for electrified Indian Railways routes.",
-              anchor: "dwarf",
-              tag: "Electrified Corridors",
-            },
-            {
-              title: "Coiltainers & Heavy Cargo",
-              desc: "Heavy-duty open top boxes rated for 36 MT lift-on and 71 MT chassis.",
-              anchor: "coiltainers",
-              tag: "High-Payload Steel",
-            },
-            {
-              title: "Tank & Hopper Series",
-              desc: "31 m³ liquid tanks and 37 m³ gravity discharge hoppers.",
-              anchor: "tank-hopper",
-              tag: "Dry & Liquid Bulk",
-            },
-            {
-              title: "CUBOID Parcel & Auto Boxes",
-              desc: "12.5 m³ boxes carrying 10 motorbikes or 4 three-wheelers per unit.",
-              anchor: "cuboid",
-              tag: "Parcel Logistics",
-            },
-            {
-              title: "Railway Wagons (Rolling Stock)",
-              desc: "Bi-Level auto car carriers, container flat wagons, and heavy steel wagons.",
-              anchor: "wagons",
-              tag: "Under Development",
-            },
-            {
-              title: "Foundry & Railway Castings",
-              desc: "ISO 1161 corner castings and machined railway rolling-stock components.",
-              anchor: "castings",
-              tag: "Class A Castings",
-            },
-          ].map((card) => (
-            <a
-              key={card.anchor}
-              href={`#${card.anchor}`}
-              className="group rounded-xl border border-[#d9dfe6] bg-white p-5 shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md"
-            >
-              <div className="flex items-center justify-between">
-                <span className="font-mono text-xs font-bold text-[#1b4b96]">{card.tag}</span>
-                <ArrowRight className="h-4 w-4 text-[#44505e] transition-transform group-hover:translate-x-1 group-hover:text-[#1b4b96]" />
-              </div>
-              <h3 className="mt-3 font-display text-base font-bold text-[#101820] group-hover:text-[#1b4b96]">
-                {card.title}
-              </h3>
-              <p className="mt-1.5 text-xs leading-relaxed text-[#44505e]">{card.desc}</p>
-            </a>
-          ))}
+        <div className="mt-12">
+          <div className="mb-6 flex flex-wrap items-center justify-between gap-2 border-b border-[#d9dfe6] pb-3">
+            <div>
+              <p className="eyebrow text-[#1b4b96]">Container Categories</p>
+              <h2 className="font-display text-xl font-bold text-[#101820]">
+                Explore by Product Category
+              </h2>
+            </div>
+            <p className="text-xs text-[#44505e]">
+              Visual navigation across Kalyani's engineered freight container and rolling stock range
+            </p>
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              {
+                title: "Standard ISO Containers",
+                desc: "20' and 40' GP and High Cube dry freight containers tested to ISO 1496 Series-1.",
+                anchor: "standard-iso",
+                tag: "ISO 1496 Series-1",
+                img: "/assets/containers/20' ISO Container on rake.png",
+              },
+              {
+                title: "Double-Stack Dwarf Range",
+                desc: "2,600 mm wide × 1,930 mm high for electrified Indian Railways routes beneath 25kV OHE.",
+                anchor: "dwarf",
+                tag: "Electrified Corridors",
+                img: "/assets/containers/Dwarf Container.jpg",
+              },
+              {
+                title: "Coiltainers & Heavy Cargo",
+                desc: "Heavy-duty open top boxes rated for 36 MT lift-on and 71 MT chassis steel transport.",
+                anchor: "coiltainers",
+                tag: "High-Payload Steel",
+                img: "/assets/containers/CJ DARCL42 feet contr.png",
+              },
+              {
+                title: "Tank & Hopper Series",
+                desc: "31 m³ liquid ISO tanks and 37 m³ gravity discharge bulk hoppers for liquid and dry bulk.",
+                anchor: "tank-hopper",
+                tag: "Dry & Liquid Bulk",
+                img: "/assets/containers/model-14-20ft-tank-container.jpg",
+              },
+              {
+                title: "CUBOID Parcel & Auto Boxes",
+                desc: "12.5 m³ boxes carrying 10 motorbikes or 4 three-wheelers per unit on BLC flat wagons.",
+                anchor: "cuboid",
+                tag: "Parcel Logistics",
+                img: "/assets/containers/Three-Tier Motorcycle Transport Container.png",
+              },
+              {
+                title: "Cargo & Industry Solutions",
+                desc: "6-Sector commodity matrix matching freight with container & terminal solutions.",
+                anchor: "cargo-solutions",
+                tag: "Commodity Solutions",
+                img: "/assets/containers/Spl Cont Salt n Steel cargoHD.jpeg",
+              },
+              {
+                title: "Railway Wagons (Rolling Stock)",
+                desc: "Bi-Level auto car carriers, container flat wagons, and heavy steel wagons under development.",
+                anchor: "wagons",
+                tag: "Under Development",
+                img: "/assets/wagons/Next-Generation Container Wagon Design.png",
+              },
+              {
+                title: "Foundry & Railway Castings",
+                desc: "ISO 1161 corner castings and machined railway rolling-stock components to IS 12117.",
+                anchor: "castings",
+                tag: "Class A Castings",
+                img: "/assets/castings/corner-castings-for-containers.png",
+              },
+            ].map((card) => (
+              <a
+                key={card.anchor}
+                href={`#${card.anchor}`}
+                className="group flex flex-col justify-between overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm transition-all duration-300 hover:border-[#1b4b96] hover:shadow-md"
+              >
+                <div>
+                  <div className="aspect-[16/10] w-full overflow-hidden bg-slate-100 relative">
+                    <img
+                      src={card.img}
+                      alt={card.title}
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                    <span className="absolute top-2.5 left-2.5 rounded bg-[#0e2a55]/90 px-2 py-0.5 font-mono text-xs font-bold text-white shadow-xs">
+                      {card.tag}
+                    </span>
+                  </div>
+                  <div className="p-4">
+                    <h3 className="font-display text-base font-bold text-[#101820] group-hover:text-[#1b4b96] transition-colors">
+                      {card.title}
+                    </h3>
+                    <p className="mt-1 text-sm leading-relaxed text-[#44505e]">
+                      {card.desc}
+                    </p>
+                  </div>
+                </div>
+                <div className="px-4 pb-3 pt-1 border-t border-[#f1f4f8] flex items-center justify-between text-sm font-bold text-[#1b4b96]">
+                  <span>Explore Range</span>
+                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                </div>
+              </a>
+            ))}
+          </div>
         </div>
 
         {/* ============================================================ */}
@@ -292,13 +329,13 @@ export function ProductsApplicationsPage() {
                       loading="lazy"
                     />
                   </div>
-                  <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-3.5 py-2 text-[10px] font-mono font-medium text-white/90">
+                  <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-3.5 py-2 text-xs font-mono font-medium text-white/90">
                     {item.spec}
                   </div>
                   <div className="p-4 flex-1 flex flex-col justify-between">
                     <div>
-                      <h4 className="font-display text-sm font-bold text-[#101820]">{item.name}</h4>
-                      <p className="mt-1 text-xs leading-relaxed text-[#44505e]">{item.desc}</p>
+                      <h4 className="font-display text-base font-bold text-[#101820]">{item.name}</h4>
+                      <p className="mt-1 text-sm leading-relaxed text-[#44505e]">{item.desc}</p>
                     </div>
                   </div>
                 </div>
@@ -309,10 +346,10 @@ export function ProductsApplicationsPage() {
           <div className="mt-8 grid gap-6 md:grid-cols-2">
             <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-6">
               <span className="font-mono text-xs font-bold text-[#1b4b96]">ISO 1161 &amp; DWARF CORNER FITTINGS</span>
-              <h3 className="mt-1 font-display text-base font-bold text-[#101820]">
+              <h3 className="mt-1 font-display text-lg font-bold text-[#101820]">
                 Container Corner Fittings (ISO 1161 &amp; Dwarf)
               </h3>
-              <ul className="mt-3 space-y-2 text-xs text-[#44505e]">
+              <ul className="mt-3 space-y-2 text-sm text-[#44505e]">
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600 mt-0.5" />
                   <span>
@@ -332,10 +369,10 @@ export function ProductsApplicationsPage() {
 
             <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-6">
               <span className="font-mono text-xs font-bold text-[#1b4b96]">IS 12117 CLASS A FOUNDRY / RDSO RAILWAY CASTINGS</span>
-              <h3 className="mt-1 font-display text-base font-bold text-[#101820]">
+              <h3 className="mt-1 font-display text-lg font-bold text-[#101820]">
                 Railway Rolling-Stock Castings (20 kg to 2,000 kg)
               </h3>
-              <ul className="mt-3 space-y-2 text-xs text-[#44505e]">
+              <ul className="mt-3 space-y-2 text-sm text-[#44505e]">
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600 mt-0.5" />
                   <span>
@@ -358,39 +395,45 @@ export function ProductsApplicationsPage() {
         {/* ============================================================ */}
         {/* What We Need to Confirm a Configuration                      */}
         {/* ============================================================ */}
+        {/* ============================================================ */}
+        {/* Section 5: Enquiry CTA — Looking for the right container?   */}
+        {/* ============================================================ */}
         <div className="mt-16 rounded-xl border border-[#b8c9e5] bg-gradient-to-r from-[#ebf3fe] via-white to-white p-8 shadow-sm">
           <div className="max-w-3xl">
             <p className="eyebrow text-[#1b4b96]">
-              Engineering Specification &amp; Verification
+              Container Engineering &amp; Commercial Enquiry
             </p>
-            <h3 className="mt-2 font-display text-2xl font-bold text-[#101820]">
-              What We Need to Confirm a Configuration
-            </h3>
-            <p className="mt-2 text-xs leading-relaxed text-[#44505e] sm:text-sm">
-              We specify each container against the cargo rather than forcing cargo into a pre-set
-              box. Share these operating parameters and our technical team will review railway
-              clearances, axle loads, and handling feasibility:
+            <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl">
+              Looking for the right container?
+            </h2>
+            <p className="mt-2 text-sm leading-relaxed text-[#44505e]">
+              Share your cargo and application requirements with our team. We specify each container against the cargo rather than forcing cargo into a pre-set box.
             </p>
 
-            <div className="mt-6 grid gap-3 sm:grid-cols-2 text-xs">
-              {[
-                "Commodity type and bulk density (kg/m³)",
-                "Unit dimensions and total payload weight",
-                "Loading and unloading method (crane, forklift, gravity)",
-                "Handling equipment at both origin and destination",
-                "Route, transport mode and electrified rail clearances",
-                "Target requirement date and annual delivery schedule",
-              ].map((item, idx) => (
-                <div
-                  key={idx}
-                  className="flex items-center gap-2 rounded bg-white p-2.5 border border-[#d9dfe6]"
-                >
-                  <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#1b4b96] font-mono text-[10px] font-bold text-white">
-                    {idx + 1}
-                  </span>
-                  <span className="text-[#101820] font-medium">{item}</span>
-                </div>
-              ))}
+            <div className="mt-6 border-t border-[#b8c9e5] pt-6">
+              <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96] block mb-3">
+                Key Parameters We Review to Confirm a Configuration:
+              </span>
+              <div className="grid gap-3 sm:grid-cols-2 text-xs">
+                {[
+                  "Commodity type and bulk density (kg/m³)",
+                  "Unit dimensions and total payload weight",
+                  "Loading and unloading method (crane, forklift, gravity)",
+                  "Handling equipment at origin and destination",
+                  "Route, transport mode and electrified rail clearances",
+                  "Target requirement date and annual delivery schedule",
+                ].map((item, idx) => (
+                  <div
+                    key={idx}
+                    className="flex items-center gap-2 rounded bg-white p-2.5 border border-[#d9dfe6]"
+                  >
+                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#1b4b96] font-mono text-[10px] font-bold text-white">
+                      {idx + 1}
+                    </span>
+                    <span className="text-[#101820] font-medium">{item}</span>
+                  </div>
+                ))}
+              </div>
             </div>
 
             <div className="mt-8 flex flex-wrap gap-4">
@@ -398,7 +441,9 @@ export function ProductsApplicationsPage() {
                 asChild
                 className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
               >
-                <SiteLink to="/contact#enquiry-form">Submit Engineering Requirement &rarr;</SiteLink>
+                <SiteLink to="/contact#enquiry-form">
+                  Enquire About a Product <ArrowRight className="ml-2 h-4 w-4" />
+                </SiteLink>
               </Button>
               <Button
                 asChild
@@ -406,7 +451,7 @@ export function ProductsApplicationsPage() {
                 className="h-11 rounded-md border-[#d9dfe6] bg-white px-6 text-sm font-semibold text-[#101820] hover:border-[#1b4b96]"
               >
                 <SiteLink to="/engineering-quality">
-                  Engineering &amp; Quality Scope
+                  Engineering &amp; Quality Certifications
                 </SiteLink>
               </Button>
             </div>

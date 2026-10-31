@@ -44,17 +44,17 @@ export function MilestonesLedger2026({ className = "" }: { className?: string })
       <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end border-b border-[#e2e8f0] pb-5">
         <div>
           <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
-            Verified Regulatory &amp; Operational Ledger
+            Corporate &amp; Regulatory Ledger
           </span>
           <h2 className="mt-1 font-display text-2xl font-extrabold text-[#101820]">
             2026 Project &amp; Regulatory Milestones
           </h2>
-          <p className="mt-1 text-xs text-[#556579]">
-            Verified milestones achieved by Kalyani Cast Tech Limited across terminal commissioning, rolling-stock design approvals, and statutory clearances.
+          <p className="mt-1 text-sm text-[#44505e]">
+            Key milestones achieved by Kalyani Cast Tech Limited across terminal commissioning, rolling-stock design approvals, and statutory clearances.
           </p>
         </div>
-        <div className="rounded-md bg-emerald-50 border border-emerald-300 px-3 py-1 font-mono text-[11px] font-bold text-emerald-800 shrink-0">
-          🟢 Operational Terminal + Approved ICD &amp; Wagon Pipeline
+        <div className="rounded-md bg-emerald-50 border border-emerald-300 px-3 py-1 font-mono text-xs font-bold text-emerald-800 shrink-0">
+          🟢 Operational Terminal · Approved ICD &amp; Rolling Stock Designs
         </div>
       </div>
 
@@ -73,19 +73,19 @@ export function MilestonesLedger2026({ className = "" }: { className?: string })
                   </span>
                   <Icon className="h-4 w-4 text-[#1b4b96]" />
                 </div>
-                <h3 className="mt-3 font-display text-sm font-bold text-[#101820]">
+                <h3 className="mt-3 font-display text-base font-bold text-[#101820]">
                   {m.title}
                 </h3>
-                <span className="mt-1 block font-mono text-[10px] text-[#64748b]">
+                <span className="mt-1 block font-mono text-xs text-[#64748b]">
                   {m.authority}
                 </span>
-                <p className="mt-2.5 text-xs leading-relaxed text-[#44505e]">
+                <p className="mt-2.5 text-sm leading-relaxed text-[#44505e]">
                   {m.desc}
                 </p>
               </div>
 
               <div className="mt-4 pt-3 border-t border-[#e2e8f0]">
-                <span className="text-[11px] font-semibold text-[#1b4b96]">
+                <span className="text-xs font-semibold text-[#1b4b96]">
                   {m.status}
                 </span>
               </div>

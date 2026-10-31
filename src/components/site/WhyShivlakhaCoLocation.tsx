@@ -72,7 +72,7 @@ export function WhyShivlakhaCoLocation({
           <h2 className="mt-2 font-display text-2xl font-extrabold text-[#101820] sm:text-3xl">
             Why Shivlakha? &mdash; Co-Located Manufacturing &amp; Rail Economics
           </h2>
-          <p className="mt-2 max-w-3xl text-xs sm:text-sm leading-relaxed text-[#44505e]">
+          <p className="mt-2 max-w-3xl text-sm sm:text-base leading-relaxed text-[#44505e]">
             Cargo owners, CTOs, and shippers face structural haulage dead-loss when containers must
             be trucked empty from distant storage depots. Kalyani Cast Tech resolves this by
             co-locating heavy container fabrication directly on an operational full-rake broad-gauge
@@ -82,7 +82,7 @@ export function WhyShivlakhaCoLocation({
         <div className="shrink-0">
           <SiteLink
             to="/contact?type=cargo#enquiry-form"
-            className="inline-flex items-center gap-2 rounded-md bg-[#1b4b96] px-4 py-2.5 text-xs font-bold text-white shadow-sm transition-all hover:bg-[#143a75]"
+            className="inline-flex items-center gap-2 rounded-md bg-[#1b4b96] px-4 py-2.5 text-sm font-bold text-white shadow-sm transition-all hover:bg-[#143a75]"
           >
             Evaluate Shivlakha Movement &rarr;
           </SiteLink>
@@ -102,21 +102,21 @@ export function WhyShivlakhaCoLocation({
                   <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#ebf3fe] text-[#1b4b96]">
                     <Icon className="h-4 w-4" />
                   </span>
-                  <span className="rounded bg-slate-100 px-2.5 py-1 font-mono text-[10px] font-semibold text-[#1b4b96]">
+                  <span className="rounded bg-slate-100 px-2.5 py-1 font-mono text-xs font-semibold text-[#1b4b96]">
                     {item.tag}
                   </span>
                 </div>
 
-                <h3 className="mt-4 font-display text-sm font-bold leading-snug text-[#101820]">
+                <h3 className="mt-4 font-display text-base font-bold leading-snug text-[#101820]">
                   {item.title}
                 </h3>
 
-                <p className="mt-3 text-xs leading-relaxed text-[#2c3847] font-medium">
+                <p className="mt-3 text-sm leading-relaxed text-[#2c3847] font-medium">
                   {item.summary}
                 </p>
 
                 {!summaryOnly && (
-                  <p className="mt-2 text-[11px] leading-relaxed text-[#556579]">
+                  <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#44505e]">
                     {item.detail}
                   </p>
                 )}
@@ -126,7 +126,7 @@ export function WhyShivlakhaCoLocation({
                 <span className="block font-mono text-sm font-extrabold text-[#1b4b96]">
                   {item.stat}
                 </span>
-                <span className="text-[10px] font-medium text-[#64748b]">
+                <span className="text-xs font-medium text-[#64748b]">
                   {item.statLabel}
                 </span>
               </div>

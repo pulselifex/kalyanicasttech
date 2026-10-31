@@ -27,11 +27,11 @@ export function SiteFooter() {
               </div>
             </div>
 
-            <p className="mt-4 max-w-md text-xs leading-relaxed text-white/75">
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-white/85">
               {SITE_CONFIG.supportingLine}
             </p>
 
-            <div className="mt-4 flex flex-wrap gap-2 text-[11px] font-mono">
+            <div className="mt-4 flex flex-wrap gap-2 text-xs font-mono">
               <span className="rounded bg-white/10 px-2.5 py-1 text-white/90">
                 BSE SME: {SITE_CONFIG.bseCode}
               </span>
@@ -85,7 +85,7 @@ export function SiteFooter() {
               <p className="font-mono text-xs font-bold uppercase tracking-wider text-amber-300">
                 Company &amp; Heritage
               </p>
-              <ul className="mt-3 space-y-2 text-xs">
+              <ul className="mt-3 space-y-2.5 text-sm">
                 <li>
                   <SiteLink to="/about-us" className="text-white/75 hover:text-white">
                     About Kalyani
@@ -119,7 +119,7 @@ export function SiteFooter() {
               <p className="font-mono text-xs font-bold uppercase tracking-wider text-amber-300">
                 Manufacturing &amp; Platform
               </p>
-              <ul className="mt-3 space-y-2 text-xs">
+              <ul className="mt-3 space-y-2.5 text-sm">
                 <li>
                   <SiteLink to="/manufacturing" className="text-white/75 hover:text-white">
                     Manufacturing Overview
@@ -156,7 +156,7 @@ export function SiteFooter() {
               <p className="font-mono text-xs font-bold uppercase tracking-wider text-amber-300">
                 Governance &amp; Contact
               </p>
-              <ul className="mt-3 space-y-2 text-xs">
+              <ul className="mt-3 space-y-2.5 text-sm">
                 <li>
                   <SiteLink to="/investor-relations" className="text-white/75 hover:text-white">
                     Investor Relations

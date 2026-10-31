@@ -245,7 +245,7 @@ export function InvestorRelationsPage() {
           <h1 className="mt-1 font-display text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
             Listed. Disclosed. Audited.
           </h1>
-          <p className="mt-1 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+          <p className="mt-1 max-w-3xl text-base leading-relaxed text-muted-foreground">
             Official financial documents, stock-exchange disclosures, corporate governance policies, committee charters, and statutory shareholder contacts.
           </p>
         </div>
@@ -259,7 +259,7 @@ export function InvestorRelationsPage() {
               <span className="font-mono text-xs font-bold uppercase tracking-wider text-primary">
                 Audited Performance &amp; Shareholder Value
               </span>
-              <h2 id="financial-highlights-heading" className="mt-1 font-display text-xl font-bold text-foreground">
+              <h2 id="financial-highlights-heading" className="mt-1 font-display text-2xl font-bold text-foreground">
                 FY 2025-26 Audited Financial Highlights
               </h2>
             </div>
@@ -276,14 +276,14 @@ export function InvestorRelationsPage() {
                 className="flex flex-col justify-between rounded-xl border border-border bg-card p-5 shadow-xs transition-all hover:border-primary"
               >
                 <div>
-                  <span className="font-mono text-xs text-muted-foreground">{fh.metric}</span>
+                  <span className="font-mono text-sm font-semibold text-muted-foreground">{fh.metric}</span>
                   <div className="mt-2 font-display text-2xl font-extrabold text-foreground">{fh.value}</div>
                 </div>
-                <div className="mt-4 border-t border-border/60 pt-3 flex items-center justify-between text-xs">
+                <div className="mt-4 border-t border-border/60 pt-3 flex items-center justify-between text-xs sm:text-sm">
                   <span className="font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
                     {fh.change}
                   </span>
-                  <span className="text-[11px] text-muted-foreground font-mono">{fh.note}</span>
+                  <span className="text-xs text-muted-foreground font-mono">{fh.note}</span>
                 </div>
               </div>
             ))}
@@ -293,16 +293,16 @@ export function InvestorRelationsPage() {
         {/* Section 1: Corporate and Listing Details */}
         <section aria-labelledby="corporate-details-heading">
           <div className="border-b border-border pb-2">
-            <h2 id="corporate-details-heading" className="font-display text-lg font-bold text-foreground">
+            <h2 id="corporate-details-heading" className="font-display text-xl sm:text-2xl font-bold text-foreground">
               Corporate &amp; Listing Details
             </h2>
-            <p className="text-xs text-muted-foreground">
+            <p className="text-sm text-muted-foreground">
               Authoritative identification records and corporate establishment data registered with the Ministry of Corporate Affairs and BSE.
             </p>
           </div>
           <div className="mt-4 overflow-x-auto border border-border">
-            <table className="w-full border-collapse text-left text-xs sm:text-sm">
-              <thead className="border-b border-border bg-muted/60 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+            <table className="w-full border-collapse text-left text-sm sm:text-base">
+              <thead className="border-b border-border bg-muted/60 text-xs sm:text-sm font-semibold uppercase tracking-wider text-muted-foreground">
                 <tr>
                   <th scope="col" className="w-1/3 border-r border-border p-3">Statutory Item</th>
                   <th scope="col" className="p-3">Official Detail</th>
@@ -327,15 +327,15 @@ export function InvestorRelationsPage() {
         {/* Section 2: Investor Grievance & Shareholder Contacts */}
         <section aria-labelledby="investor-grievance-heading">
           <div className="border-b border-border pb-2">
-            <h2 id="investor-grievance-heading" className="font-display text-lg font-bold text-foreground">
+            <h2 id="investor-grievance-heading" className="font-display text-xl sm:text-2xl font-bold text-foreground">
               Investor Grievance &amp; Registrar Desk
             </h2>
-            <p className="text-xs text-muted-foreground">
+            <p className="text-sm text-muted-foreground">
               Statutory contact channels for shareholder services, grievance resolution, and regulatory oversight.
             </p>
           </div>
 
-          <div className="mt-3 border-l-4 border-l-amber-600 bg-amber-50/70 p-3 text-xs text-amber-950">
+          <div className="mt-3 border-l-4 border-l-amber-600 bg-amber-50/70 p-3.5 text-sm text-amber-950">
             <strong>Statutory Notice:</strong> Investor grievances are handled exclusively through the Company Secretary channel and SEBI SCORES portal, not through the commercial sales enquiry route.
           </div>
 
@@ -382,17 +382,17 @@ export function InvestorRelationsPage() {
         <section id="committees" aria-labelledby="committees-heading" className="scroll-mt-24">
           <div className="border-b border-border pb-2">
             <div className="text-xs font-mono uppercase tracking-wider text-primary">Board Governance</div>
-            <h2 id="committees-heading" className="font-display text-lg font-bold text-foreground">
+            <h2 id="committees-heading" className="font-display text-xl sm:text-2xl font-bold text-foreground">
               Statutory Board Committees
             </h2>
-            <p className="text-xs text-muted-foreground">
+            <p className="text-sm text-muted-foreground">
               Committees constituted under the Companies Act, 2013 and SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.
             </p>
           </div>
 
           <div className="mt-4 overflow-x-auto border border-border">
-            <table className="w-full border-collapse text-left text-xs sm:text-sm">
-              <thead className="border-b border-border bg-muted/60 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+            <table className="w-full border-collapse text-left text-sm sm:text-base">
+              <thead className="border-b border-border bg-muted/60 text-xs sm:text-sm font-semibold uppercase tracking-wider text-muted-foreground">
                 <tr>
                   <th scope="col" className="w-12 border-r border-border p-3 text-center">#</th>
                   <th scope="col" className="w-1/5 border-r border-border p-3">Committee</th>
@@ -430,17 +430,17 @@ export function InvestorRelationsPage() {
         <section id="filings-register" aria-labelledby="filings-heading" className="scroll-mt-24">
           <div className="border-b border-border pb-2">
             <div className="text-xs font-mono uppercase tracking-wider text-primary">SEBI LODR Filings</div>
-            <h2 id="filings-heading" className="font-display text-lg font-bold text-foreground">
+            <h2 id="filings-heading" className="font-display text-xl sm:text-2xl font-bold text-foreground">
               Statutory Filings &amp; Document Categories (SEBI LODR Regulation 46)
             </h2>
-            <p className="text-xs text-muted-foreground">
+            <p className="text-sm text-muted-foreground">
               Filings grouped under Regulation 46 of the SEBI LODR Regulations. Authoritative records submitted to BSE SME.
             </p>
           </div>
 
           <div className="mt-4 overflow-x-auto border border-border">
-            <table className="w-full border-collapse text-left text-xs sm:text-sm">
-              <thead className="border-b border-border bg-muted/60 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+            <table className="w-full border-collapse text-left text-sm sm:text-base">
+              <thead className="border-b border-border bg-muted/60 text-xs sm:text-sm font-semibold uppercase tracking-wider text-muted-foreground">
                 <tr>
                   <th scope="col" className="w-12 border-r border-border p-3 text-center">Cat #</th>
                   <th scope="col" className="w-1/4 border-r border-border p-3">Disclosure Category</th>
@@ -463,7 +463,7 @@ export function InvestorRelationsPage() {
                     <td className="p-3 text-right">
                       <SiteLink
                         to={cat.route}
-                        className="inline-block border border-border bg-muted/40 px-3 py-1.5 text-xs font-medium text-primary hover:bg-primary hover:text-primary-foreground"
+                        className="inline-block border border-border bg-muted/40 px-3 py-1.5 text-xs sm:text-sm font-medium text-primary hover:bg-primary hover:text-primary-foreground"
                       >
                         Access Documents &rarr;
                       </SiteLink>
@@ -483,24 +483,24 @@ export function InvestorRelationsPage() {
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 border-b border-border pb-2">
             <div>
               <div className="text-xs font-mono uppercase tracking-wider text-primary">SEBI LODR Regulation 30</div>
-              <h2 id="material-disclosures-heading" className="font-display text-lg font-bold text-foreground">
+              <h2 id="material-disclosures-heading" className="font-display text-xl sm:text-2xl font-bold text-foreground">
                 Recent Material Corporate &amp; Regulatory Disclosures
               </h2>
-              <p className="text-xs text-muted-foreground">
+              <p className="text-sm text-muted-foreground">
                 Authoritative event-based and price-sensitive disclosures notified to BSE Limited under Regulation 30 of SEBI (LODR) Regulations, 2015.
               </p>
             </div>
             <SiteLink
               to="/investors/stock-exchange-disclosures"
-              className="text-xs font-semibold text-primary hover:underline shrink-0"
+              className="text-sm font-semibold text-primary hover:underline shrink-0"
             >
               All BSE Disclosures &rarr;
             </SiteLink>
           </div>
 
           <div className="mt-4 overflow-x-auto border border-border">
-            <table className="w-full border-collapse text-left text-xs sm:text-sm">
-              <thead className="border-b border-border bg-muted/60 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+            <table className="w-full border-collapse text-left text-sm sm:text-base">
+              <thead className="border-b border-border bg-muted/60 text-xs sm:text-sm font-semibold uppercase tracking-wider text-muted-foreground">
                 <tr>
                   <th scope="col" className="w-28 border-r border-border p-3">Date</th>
                   <th scope="col" className="w-1/4 border-r border-border p-3">Disclosure Title &amp; Regulation</th>
@@ -511,16 +511,16 @@ export function InvestorRelationsPage() {
               <tbody className="divide-y divide-border">
                 {materialDisclosures.map((d, idx) => (
                   <tr key={idx} className={idx % 2 === 0 ? "bg-background" : "bg-muted/20"}>
-                    <td className="border-r border-border p-3 font-mono font-bold text-primary whitespace-nowrap">
+                    <td className="border-r border-border p-3 font-mono font-bold text-primary whitespace-nowrap text-sm">
                       {d.date}
                     </td>
                     <td className="border-r border-border p-3">
                       <div className="font-bold text-foreground leading-snug">{d.title}</div>
-                      <span className="mt-1 inline-block font-mono text-[10px] text-muted-foreground bg-muted px-1.5 py-0.5 rounded">
+                      <span className="mt-1 inline-block font-mono text-xs text-muted-foreground bg-muted px-2 py-0.5 rounded">
                         {d.reg}
                       </span>
                     </td>
-                    <td className="border-r border-border p-3 text-muted-foreground leading-relaxed">
+                    <td className="border-r border-border p-3 text-muted-foreground leading-relaxed text-sm">
                       <div className="font-mono text-xs font-semibold text-foreground mb-1">{d.authority}</div>
                       {d.desc}
                     </td>
@@ -540,17 +540,17 @@ export function InvestorRelationsPage() {
         <section aria-labelledby="policies-heading">
           <div className="border-b border-border pb-2">
             <div className="text-xs font-mono uppercase tracking-wider text-primary">Governance Register</div>
-            <h2 id="policies-heading" className="font-display text-lg font-bold text-foreground">
+            <h2 id="policies-heading" className="font-display text-xl sm:text-2xl font-bold text-foreground">
               19 Governance Policies &amp; Statutory Codes Register
             </h2>
-            <p className="text-xs text-muted-foreground">
+            <p className="text-sm text-muted-foreground">
               Policies approved and adopted by the Board of Directors of Kalyani Cast Tech Limited in compliance with statutory requirements.
             </p>
           </div>
 
           <div className="mt-4 overflow-x-auto border border-border">
-            <table className="w-full border-collapse text-left text-xs sm:text-sm">
-              <thead className="border-b border-border bg-muted/60 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+            <table className="w-full border-collapse text-left text-sm sm:text-base">
+              <thead className="border-b border-border bg-muted/60 text-xs sm:text-sm font-semibold uppercase tracking-wider text-muted-foreground">
                 <tr>
                   <th scope="col" className="w-12 border-r border-border p-3 text-center">#</th>
                   <th scope="col" className="border-r border-border p-3">Policy / Statutory Code Title</th>

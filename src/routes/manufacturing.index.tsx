@@ -44,7 +44,7 @@ const manufacturingDestinations = [
     icon: Lightbulb,
     photo: "/assets/containers/Dwarf Container.jpeg",
     stat: "Commercial & Development",
-    statLabel: "Verified R&D Pipeline",
+    statLabel: "Product Development & Innovation",
   },
   {
     num: "04",
@@ -56,7 +56,7 @@ const manufacturingDestinations = [
     icon: ShieldCheck,
     photo: "/assets/castings/corner-castings-for-containers.png",
     stat: "ISO 1496 & Lloyd's Register",
-    statLabel: "Verified Structural Integrity",
+    statLabel: "Structural Testing & Quality Validation",
   },
 ];
 
@@ -166,10 +166,10 @@ export function ManufacturingLandingPage() {
                     <h3 className="mt-1 font-display text-2xl font-bold text-[#101820] group-hover:text-[#1b4b96]">
                       {dest.title}
                     </h3>
-                    <p className="mt-1 text-xs font-semibold text-gray-700 italic">
+                    <p className="mt-1 text-sm font-semibold text-slate-700 italic">
                       &ldquo;{dest.headline}&rdquo;
                     </p>
-                    <p className="mt-3 text-xs sm:text-sm text-[#44505e] leading-relaxed">
+                    <p className="mt-3 text-sm sm:text-base text-[#44505e] leading-relaxed">
                       {dest.desc}
                     </p>
                   </div>
@@ -182,7 +182,7 @@ export function ManufacturingLandingPage() {
                   >
                     {dest.linkText} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </SiteLink>
-                  <span className="font-mono text-xs font-bold text-[#556579]">{dest.stat}</span>
+                  <span className="font-mono text-sm font-semibold text-[#556579]">{dest.stat}</span>
                 </div>
               </div>
             );
@@ -199,7 +199,7 @@ export function ManufacturingLandingPage() {
               <h3 className="mt-2 font-display text-2xl font-bold">
                 Discuss Your Technical Specifications with Our Engineering Desk
               </h3>
-              <p className="mt-2 max-w-2xl text-xs sm:text-sm text-white/80 leading-relaxed">
+              <p className="mt-2 max-w-2xl text-sm sm:text-base text-white/90 leading-relaxed">
                 Whether you need custom container dimensional alterations, high-volume ISO fleets, or
                 certified railway castings, our engineering team works directly from physical cargo parameters.
               </p>

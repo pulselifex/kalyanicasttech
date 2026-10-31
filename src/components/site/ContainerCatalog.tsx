@@ -416,6 +416,7 @@ export function ContainerCatalog() {
   const [activeCategory, setActiveCategory] = useState<string>("all");
   const [comparedIds, setComparedIds] = useState<number[]>([]);
   const [isCompareOpen, setIsCompareOpen] = useState(false);
+  const [viewMode, setViewMode] = useState<"grid" | "table">("grid");
 
   function toggleCompare(id: number, e?: React.MouseEvent) {
     if (e) e.stopPropagation();
@@ -459,9 +460,9 @@ export function ContainerCatalog() {
   }, [activeCategory, searchQuery]);
 
   return (
-    <div className="space-y-16">
+    <div className="space-y-12">
       {/* ============================================================ */}
-      {/* Layer 1: Category Filter Pills & Search Bar                  */}
+      {/* Layer 1: Category Filter Pills, Search & View Controls       */}
       {/* ============================================================ */}
       <div className="rounded-xl border border-[#d9dfe6] bg-white p-6 shadow-sm">
         <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
@@ -482,21 +483,43 @@ export function ContainerCatalog() {
             ))}
           </div>
 
-          {/* Search Box */}
-          <div className="relative w-full md:w-72">
-            <Search className="absolute left-3 top-2.5 h-4 w-4 text-muted-foreground" />
-            <Input
-              placeholder="Search model, dimension, cargo..."
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              className="pl-9 text-xs"
-            />
+          {/* Search Box & View Mode Toggle */}
+          <div className="flex items-center gap-3 w-full md:w-auto">
+            <div className="relative flex-1 md:w-72">
+              <Search className="absolute left-3 top-2.5 h-4 w-4 text-muted-foreground" />
+              <Input
+                placeholder="Search model, dimension, cargo..."
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                className="pl-9 text-xs"
+              />
+            </div>
+            <div className="hidden sm:flex items-center rounded-lg border border-[#d9dfe6] p-1 bg-[#f8fafc]">
+              <button
+                type="button"
+                onClick={() => setViewMode("grid")}
+                className={`rounded px-3 py-1 text-xs font-semibold transition-colors ${
+                  viewMode === "grid" ? "bg-[#1b4b96] text-white shadow-xs" : "text-[#44505e] hover:text-[#101820]"
+                }`}
+              >
+                Visual Grid
+              </button>
+              <button
+                type="button"
+                onClick={() => setViewMode("table")}
+                className={`rounded px-3 py-1 text-xs font-semibold transition-colors ${
+                  viewMode === "table" ? "bg-[#1b4b96] text-white shadow-xs" : "text-[#44505e] hover:text-[#101820]"
+                }`}
+              >
+                Spec Table
+              </button>
+            </div>
           </div>
         </div>
 
-        <div className="mt-4 flex items-center justify-between border-t border-[#d9dfe6] pt-3 text-xs text-[#44505e]">
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[#d9dfe6] pt-3 text-xs text-[#44505e]">
           <span>
-            Showing <strong>{filteredModels.length}</strong> Container Specifications across Standard, Specialised &amp; Custom Configurations
+            Showing <strong>{filteredModels.length}</strong> Container Models across Standard, Specialised &amp; Custom Configurations
           </span>
           <span className="font-mono text-[11px] text-[#1b4b96]">
             Controlled specifications per ISO 1496 Series-1, CSC 1972 &amp; IRS standards
@@ -504,280 +527,241 @@ export function ContainerCatalog() {
         </div>
       </div>
 
-      {/* ============================================================ */}
-      {/* Layer 2: Engineering Highlight Cards (Dwarf & CUBOID)        */}
-      {/* ============================================================ */}
-      <div className="grid gap-8 lg:grid-cols-2">
-        {/* Highlight 1: Double-Stack Dwarf */}
-        <div
-          id="dwarf"
-          className="scroll-mt-28 flex flex-col justify-between rounded-xl border border-[#b8c9e5] bg-gradient-to-br from-[#ebf3fe] via-white to-white p-7 shadow-sm"
-        >
-          <div>
-            <div className="inline-flex items-center gap-2 rounded-full bg-[#1b4b96] px-3 py-1 text-xs font-bold text-white">
-              <ShieldCheck className="h-3.5 w-3.5" />
-              In-House Developed &middot; FRP Composite Floor &middot; Modified 242&times;115&times;178 mm Corner Castings
-            </div>
-            <h3 className="mt-4 font-display text-2xl font-bold text-[#101820]">
-              Double-Stack Dwarf Container
-            </h3>
-            <p className="mt-1 font-mono text-xs font-semibold text-[#1b4b96]">
-              2,600 mm Wide &times; 1,930 mm High &middot; Double-Stack Under Electrified Wires
-            </p>
-            <p className="mt-4 text-xs leading-relaxed text-[#44505e] sm:text-sm">
-              Shorter and wider than standard containers, engineered specifically to run
-              double-stacked beneath electrified Indian Railways overhead catenary wires. Fitted
-              with in-house variable-thickness FRP composite flooring (reducing floor weight by ~400
-              kg against wood while supporting heavy fork-lift entry) and modified 242 &times; 115
-              &times; 178 mm corner castings.
-            </p>
-
-            <div className="mt-5 grid grid-cols-2 gap-3 rounded-lg border border-[#d9dfe6] bg-white p-4 text-xs">
-              <div>
-                <span className="text-[11px] text-[#44505e]">External Dimensions:</span>
-                <p className="font-mono font-bold text-[#101820]">
-                  12,192 &times; 2,600 &times; 1,930 mm
-                </p>
-              </div>
-              <div>
-                <span className="text-[11px] text-[#44505e]">Max Payload:</span>
-                <p className="font-mono font-bold text-[#101820]">31,700 kg / 69,886 lb</p>
-              </div>
-              <div>
-                <span className="text-[11px] text-[#44505e]">Cubic Volume:</span>
-                <p className="font-mono font-bold text-[#101820]">54.10 m³ / 1,911 cu.ft</p>
-              </div>
-              <div>
-                <span className="text-[11px] text-[#44505e]">Flooring System:</span>
-                <p className="font-mono font-bold text-emerald-700">FRP Composite (-400 kg)</p>
-              </div>
-            </div>
-
-            <div className="mt-4 rounded-lg bg-emerald-50/80 border border-emerald-300/80 p-3 text-xs">
-              <span className="font-mono text-[10px] font-bold uppercase text-emerald-900 block">
-                Commercial &amp; Operational Advantage:
-              </span>
-              <p className="mt-1 text-[11px] text-emerald-950 leading-relaxed font-medium">
-                1,930 mm low-profile height allows double-stack container movement beneath electrified Indian Railways overhead wires (OHE), while the wider 2,600 mm body and in-house variable-thickness FRP composite floor reduce tare weight by ~400 kg vs. wood and support 7,260 kg forklift wheel loads.
-              </p>
-            </div>
-          </div>
-
-          <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[#d9dfe6] pt-4">
-            <Button
-              onClick={() => setSelectedModel(CONTAINER_MODELS[4])}
-              className="h-10 rounded-md bg-[#1b4b96] px-5 text-xs font-bold text-white hover:bg-[#143a75]"
-            >
-              Open Full Dwarf Specification &rarr;
-            </Button>
-            <SiteLink
-              to="/business-enquiry"
-              className="text-xs font-semibold text-[#1b4b96] hover:underline"
-            >
-              Request Controlled Dwarf Datasheet
-            </SiteLink>
-          </div>
-        </div>
-
-        {/* Highlight 2: CUBOID Parcel & Auto Box */}
-        <div
-          id="cuboid"
-          className="scroll-mt-28 flex flex-col justify-between rounded-xl border border-amber-300 bg-gradient-to-br from-amber-50/70 via-white to-white p-7 shadow-sm"
-        >
-          <div>
-            <div className="inline-flex items-center gap-2 rounded-full bg-amber-600 px-3 py-1 text-xs font-bold text-white">
-              <Box className="h-3.5 w-3.5" />
-              LTL &amp; Automotive Logistics &middot; Model 16
-            </div>
-            <h3 className="mt-4 font-display text-2xl font-bold text-[#101820]">
-              CUBOID Parcel &amp; Auto Box
-            </h3>
-            <p className="mt-1 font-mono text-xs font-semibold text-amber-800">
-              2.55 &times; 2.00 &times; 2.73 m &middot; 12.5 m³ Usable Volume &middot; 2.5 MT
-              Payload
-            </p>
-            <p className="mt-4 text-xs leading-relaxed text-[#44505e] sm:text-sm">
-              Modular parcel box handled by standard 5 MT forklifts (1.225 m load centre). Six
-              CUBOIDs fit on one BLC flat wagon (270 per rake), revolutionising supply chain
-              economics for parcels, two-wheelers, three-wheelers, white goods and FMCG cargo.
-            </p>
-
-            <div className="mt-5 grid grid-cols-2 gap-3 rounded-lg border border-amber-200 bg-white p-4 text-xs">
-              <div>
-                <span className="text-[11px] text-[#44505e]">Unit Vehicles:</span>
-                <p className="font-mono font-bold text-[#101820]">10 Motorbikes / 4 Trikes</p>
-              </div>
-              <div>
-                <span className="text-[11px] text-[#44505e]">Per Train Rake:</span>
-                <p className="font-mono font-bold text-[#101820]">2,160 Bikes / 810 Trikes</p>
-              </div>
-              <div>
-                <span className="text-[11px] text-[#44505e]">Parcel Capacity:</span>
-                <p className="font-mono font-bold text-[#101820]">15 MT / Wagon (675 MT / Rake)</p>
-              </div>
-              <div>
-                <span className="text-[11px] text-[#44505e]">Handling Mode:</span>
-                <p className="font-mono font-bold text-amber-700">5 MT Forklift Handling</p>
-              </div>
-            </div>
-
-            <div className="mt-4 rounded-lg bg-amber-100/70 border border-amber-300 p-3 text-xs">
-              <span className="font-mono text-[10px] font-bold uppercase text-amber-900 block">
-                Commercial &amp; Operational Advantage:
-              </span>
-              <p className="mt-1 text-[11px] text-amber-950 leading-relaxed font-medium">
-                Six CUBOID units lock onto a single standard BLC flat wagon (270 boxes per 45-wagon rake), enabling a single train rake to carry 2,160 motorbikes, 810 three-wheelers, or 675 MT of LTL parcels/FMCG with rapid 5 MT forklift side-loading.
-              </p>
-            </div>
-          </div>
-
-          <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-amber-200 pt-4">
-            <Button
-              onClick={() => setSelectedModel(CONTAINER_MODELS[15])}
-              className="h-10 rounded-md bg-[#0e2a55] px-5 text-xs font-bold text-white hover:bg-[#1b4b96]"
-            >
-              Open Full CUBOID Specification &rarr;
-            </Button>
-            <SiteLink
-              to="/business-enquiry"
-              className="text-xs font-semibold text-amber-900 hover:underline"
-            >
-              Evaluate CUBOID Freight Economics
-            </SiteLink>
-          </div>
-        </div>
-      </div>
-
       {/* Category Anchors for direct deep-linking */}
       <div id="standard-iso" className="scroll-mt-28" />
+      <div id="dwarf" className="scroll-mt-28" />
       <div id="coiltainers" className="scroll-mt-28" />
       <div id="tank-hopper" className="scroll-mt-28" />
+      <div id="cuboid" className="scroll-mt-28" />
 
       {/* ============================================================ */}
-      {/* Layer 3: Interactive 16-Model Master Table (§6.2)            */}
+      {/* Layer 2: Visual-First Product Catalogue Grid                 */}
       {/* ============================================================ */}
-      <div className="rounded-xl border border-[#d9dfe6] bg-white shadow-sm overflow-hidden">
-        <div className="border-b border-[#d9dfe6] bg-[#f8fafc] px-6 py-5">
-          <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
-            <div>
-              <p className="eyebrow text-[#1b4b96]">
-                Engineering Specification Master
+      {viewMode === "grid" ? (
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {filteredModels.map((model) => {
+            const asset = CONTAINER_MODEL_ASSETS[model.id];
+            const isCompared = comparedIds.includes(model.id);
+            return (
+              <div
+                key={model.id}
+                className={`group flex flex-col justify-between overflow-hidden rounded-xl border bg-white shadow-sm transition-all duration-300 hover:border-[#1b4b96] hover:shadow-lg ${
+                  isCompared ? "border-[#1b4b96] ring-2 ring-[#1b4b96]/20" : "border-[#d9dfe6]"
+                }`}
+              >
+                {/* 1. Large Authentic Product Photograph */}
+                <div
+                  className="aspect-[3/2] w-full overflow-hidden bg-slate-100 relative cursor-pointer"
+                  onClick={() => setSelectedModel(model)}
+                >
+                  <img
+                    src={asset?.src || "/assets/containers/ISO Container.png"}
+                    alt={asset?.alt || model.name}
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                  {/* Model ID Badge */}
+                  <div className="absolute top-2.5 left-2.5 rounded bg-[#0e2a55]/90 px-2.5 py-1 font-mono text-[11px] font-bold text-white shadow-xs">
+                    Model {String(model.id).padStart(2, "0")}
+                  </div>
+                  {/* Nominal Size Pill */}
+                  <div className="absolute top-2.5 right-2.5 rounded bg-white/95 px-2 py-0.5 font-mono text-[10px] font-bold text-[#1b4b96] border border-[#b8c9e5] shadow-xs">
+                    {model.nominalSize}
+                  </div>
+                  {/* Special Status Highlights */}
+                  {model.id === 4 && (
+                    <div className="absolute bottom-2 left-2 rounded bg-amber-500/95 px-2 py-0.5 font-mono text-[10px] font-bold text-white shadow-xs">
+                      84 m³ Cotton Bale Config
+                    </div>
+                  )}
+                  {model.id === 17 && (
+                    <div className="absolute bottom-2 left-2 rounded bg-blue-600/95 px-2 py-0.5 font-mono text-[10px] font-bold text-white shadow-xs">
+                      Prototype Under Review
+                    </div>
+                  )}
+                </div>
+
+                {/* Card Body */}
+                <div className="p-5 flex-1 flex flex-col justify-between space-y-3">
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#1b4b96]">
+                        {model.categoryLabel}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={(e) => toggleCompare(model.id, e)}
+                        className={`inline-flex items-center gap-1 text-[11px] font-mono transition-colors ${
+                          isCompared ? "text-[#1b4b96] font-bold" : "text-slate-400 hover:text-slate-600"
+                        }`}
+                        title="Add to comparison"
+                      >
+                        {isCompared ? <CheckSquare className="h-3.5 w-3.5 text-[#1b4b96]" /> : <Square className="h-3.5 w-3.5" />}
+                        <span>Compare</span>
+                      </button>
+                    </div>
+
+                    {/* 2. Approved Product / Model Name */}
+                    <h3
+                      onClick={() => setSelectedModel(model)}
+                      className="mt-1 font-display text-lg font-bold text-[#101820] group-hover:text-[#1b4b96] transition-colors cursor-pointer"
+                    >
+                      {model.name}
+                    </h3>
+
+                    {/* 4. One Short Application Description */}
+                    <p className="mt-2 text-sm leading-relaxed text-[#44505e] line-clamp-2">
+                      {model.commercialAdvantage || model.standardRef}
+                    </p>
+                  </div>
+
+                  {/* Certified Metrics Strip */}
+                  <div className="pt-3 border-t border-[#f1f4f8] grid grid-cols-2 gap-2 text-xs font-mono">
+                    <div className="rounded bg-[#f8fafc] p-2 border border-[#e2e8f0]">
+                      <span className="text-xs text-muted-foreground block">Max Payload</span>
+                      <span className="font-bold text-[#101820]">{model.maxPayload.split(" / ")[0]}</span>
+                    </div>
+                    <div className="rounded bg-[#f8fafc] p-2 border border-[#e2e8f0]">
+                      <span className="text-xs text-muted-foreground block">Cubic Volume</span>
+                      <span className="font-bold text-[#101820]">{model.cubicCapacity.split(" (")[0].split(" / ")[0]}</span>
+                    </div>
+                  </div>
+
+                  {/* 5. Simple 'View Details' Action */}
+                  <Button
+                    type="button"
+                    onClick={() => setSelectedModel(model)}
+                    className="w-full h-10 rounded-md bg-[#1b4b96] text-sm font-bold text-white hover:bg-[#143a75] transition-all"
+                  >
+                    View Engineering Details &rarr;
+                  </Button>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      ) : (
+        /* ============================================================ */
+        /* Table View: Engineering Specifications Matrix               */
+        /* ============================================================ */
+        <div className="rounded-xl border border-[#d9dfe6] bg-white shadow-sm overflow-hidden">
+          <div className="border-b border-[#d9dfe6] bg-[#f8fafc] px-6 py-4">
+            <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+              <div>
+                <p className="eyebrow text-[#1b4b96]">
+                  Engineering Specification Master
+                </p>
+                <h3 className="font-display text-lg font-bold text-[#101820]">
+                  Container Specification Table
+                </h3>
+              </div>
+              <p className="text-xs text-[#44505e]">
+                Click any row to open the complete engineering tolerance drawer
               </p>
-              <h3 className="font-display text-xl font-bold text-[#101820]">
-                Container Specification Table
-              </h3>
             </div>
-            <p className="text-xs text-[#44505e]">
-              Click any row to open the complete engineering tolerance drawer
-            </p>
+          </div>
+
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-xs">
+              <thead className="border-b border-[#d9dfe6] bg-[#f1f4f8] text-[#44505e]">
+                <tr>
+                  <th className="py-3.5 pl-4 pr-1 font-mono font-bold uppercase text-center w-12" title="Select up to 3 models to compare">
+                    Compare
+                  </th>
+                  <th className="py-3.5 pl-3 pr-3 font-mono font-bold uppercase">#</th>
+                  <th className="py-3.5 px-3 font-bold uppercase">Model Name</th>
+                  <th className="py-3.5 px-3 font-bold uppercase">Nominal Size</th>
+                  <th className="py-3.5 px-3 font-bold uppercase">External L×W×H</th>
+                  <th className="py-3.5 px-3 font-bold uppercase">Internal L×W×H</th>
+                  <th className="py-3.5 px-3 font-bold uppercase">Gross / Tare / Payload</th>
+                  <th className="py-3.5 px-3 font-bold uppercase">Floor / Stacking</th>
+                  <th className="py-3.5 pl-3 pr-6 text-right font-bold uppercase">Action</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#d9dfe6]">
+                {filteredModels.map((model) => (
+                  <tr
+                    key={model.id}
+                    onClick={() => setSelectedModel(model)}
+                    className={`group cursor-pointer transition-colors ${
+                      comparedIds.includes(model.id) ? "bg-blue-50/60" : "hover:bg-[#f8fafc]"
+                    }`}
+                  >
+                    <td
+                      className="py-4 pl-4 pr-1 text-center"
+                      onClick={(e) => toggleCompare(model.id, e)}
+                    >
+                      <button
+                        type="button"
+                        aria-label={`Compare ${model.name}`}
+                        data-testid={`compare-chk-${model.id}`}
+                        className={`inline-flex items-center justify-center p-1 rounded transition-colors ${
+                          comparedIds.includes(model.id)
+                            ? "text-[#1b4b96]"
+                            : "text-slate-400 hover:text-slate-600"
+                        }`}
+                      >
+                        {comparedIds.includes(model.id) ? (
+                          <CheckSquare className="h-4 w-4 text-[#1b4b96]" />
+                        ) : (
+                          <Square className="h-4 w-4" />
+                        )}
+                      </button>
+                    </td>
+                    <td className="py-4 pl-3 pr-3 font-mono font-bold text-[#1b4b96] text-sm">
+                      {String(model.id).padStart(2, "0")}
+                    </td>
+                    <td className="py-4 px-3">
+                      <span className="font-display font-bold text-base text-[#101820] group-hover:text-[#1b4b96]">
+                        {model.name}
+                      </span>
+                      <span className="block text-xs font-medium text-[#44505e]">
+                        {model.categoryLabel}
+                      </span>
+                      {model.id === 4 && (
+                        <span className="mt-0.5 inline-block rounded bg-amber-100 px-2 py-0.5 text-xs font-bold text-amber-900">
+                          84 m³ Cotton Bale Capacity
+                        </span>
+                      )}
+                    </td>
+                    <td className="py-4 px-3 font-mono text-sm text-[#44505e] [font-variant-numeric:tabular-nums]">{model.nominalSize}</td>
+                    <td className="py-4 px-3 font-mono text-sm text-[#44505e] [font-variant-numeric:tabular-nums]">
+                      {model.externalDim.replace(/ · /g, " ")}
+                    </td>
+                    <td className="py-4 px-3 font-mono text-sm text-[#44505e] [font-variant-numeric:tabular-nums]">
+                      {model.internalDim.replace(/ · /g, " ")}
+                    </td>
+                    <td className="py-4 px-3 font-mono text-sm text-[#101820] [font-variant-numeric:tabular-nums]">
+                      <span className="font-bold">{model.grossWeight.split(" / ")[0]}</span> /{" "}
+                      {model.tareWeight.split(" / ")[0]}
+                      <span className="block text-xs font-semibold text-[#1b4b96]">
+                        Payload: {model.maxPayload.split(" (")[0]}
+                      </span>
+                    </td>
+                    <td className="py-4 px-3 text-sm text-[#44505e] [font-variant-numeric:tabular-nums]">
+                      <span className="block font-semibold text-emerald-700 font-mono">7,260 kg floor</span>
+                      <span className="font-mono">{model.stackingTestLoad.split(" / ")[0]}</span>
+                    </td>
+                    <td className="py-4 pl-3 pr-6 text-right">
+                      <Button
+                        size="sm"
+                        variant="outline"
+                        className="rounded border-[#d9dfe6] text-xs font-semibold text-[#1b4b96] group-hover:border-[#1b4b96] group-hover:bg-[#1b4b96] group-hover:text-white transition-all h-9"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setSelectedModel(model);
+                        }}
+                      >
+                        Spec Drawer &rarr;
+                      </Button>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
         </div>
-
-        <div className="overflow-x-auto">
-          <table className="w-full text-left text-xs">
-            <thead className="border-b border-[#d9dfe6] bg-[#f1f4f8] text-[#44505e]">
-              <tr>
-                <th className="py-3.5 pl-4 pr-1 font-mono font-bold uppercase text-center w-12" title="Select up to 3 models to compare">
-                  Compare
-                </th>
-                <th className="py-3.5 pl-3 pr-3 font-mono font-bold uppercase">#</th>
-                <th className="py-3.5 px-3 font-bold uppercase">Model Name</th>
-                <th className="py-3.5 px-3 font-bold uppercase">Nominal Size</th>
-                <th className="py-3.5 px-3 font-bold uppercase">External L&times;W&times;H</th>
-                <th className="py-3.5 px-3 font-bold uppercase">Internal L&times;W&times;H</th>
-                <th className="py-3.5 px-3 font-bold uppercase">Gross / Tare / Payload</th>
-                <th className="py-3.5 px-3 font-bold uppercase">Floor / Stacking</th>
-                <th className="py-3.5 pl-3 pr-6 text-right font-bold uppercase">Action</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-[#d9dfe6]">
-              {filteredModels.map((model) => (
-                <tr
-                  key={model.id}
-                  onClick={() => setSelectedModel(model)}
-                  className={`group cursor-pointer transition-colors ${
-                    comparedIds.includes(model.id) ? "bg-blue-50/60" : "hover:bg-[#f8fafc]"
-                  }`}
-                >
-                  <td
-                    className="py-4 pl-4 pr-1 text-center"
-                    onClick={(e) => toggleCompare(model.id, e)}
-                  >
-                    <button
-                      type="button"
-                      aria-label={`Compare ${model.name}`}
-                      data-testid={`compare-chk-${model.id}`}
-                      className={`inline-flex items-center justify-center p-1 rounded transition-colors ${
-                        comparedIds.includes(model.id)
-                          ? "text-[#1b4b96]"
-                          : "text-slate-400 hover:text-slate-600"
-                      }`}
-                    >
-                      {comparedIds.includes(model.id) ? (
-                        <CheckSquare className="h-4 w-4 text-[#1b4b96]" />
-                      ) : (
-                        <Square className="h-4 w-4" />
-                      )}
-                    </button>
-                  </td>
-                  <td className="py-4 pl-3 pr-3 font-mono font-bold text-[#1b4b96] text-sm">
-                    {String(model.id).padStart(2, "0")}
-                  </td>
-                  <td className="py-4 px-3">
-                    <span className="font-display font-bold text-base text-[#101820] group-hover:text-[#1b4b96]">
-                      {model.name}
-                    </span>
-                    <span className="block text-xs font-medium text-[#44505e]">
-                      {model.categoryLabel}
-                    </span>
-                    {model.id === 4 && (
-                      <span className="mt-0.5 inline-block rounded bg-amber-100 px-2 py-0.5 text-xs font-bold text-amber-900">
-                        84 m³ (84 Cu.m) Cotton Bale Capacity
-                      </span>
-                    )}
-                    {model.commercialAdvantage && (
-                      <span className="mt-1 block max-w-xs text-xs text-[#556579] line-clamp-2">
-                        <strong className="text-[#1b4b96]">Advantage:</strong> {model.commercialAdvantage}
-                      </span>
-                    )}
-                  </td>
-                  <td className="py-4 px-3 font-mono text-sm text-[#44505e] [font-variant-numeric:tabular-nums]">{model.nominalSize}</td>
-                  <td className="py-4 px-3 font-mono text-sm text-[#44505e] [font-variant-numeric:tabular-nums]">
-                    {model.externalDim.replace(/ · /g, " ")}
-                  </td>
-                  <td className="py-4 px-3 font-mono text-sm text-[#44505e] [font-variant-numeric:tabular-nums]">
-                    {model.internalDim.replace(/ · /g, " ")}
-                  </td>
-                  <td className="py-4 px-3 font-mono text-sm text-[#101820] [font-variant-numeric:tabular-nums]">
-                    <span className="font-bold">{model.grossWeight.split(" / ")[0]}</span> /{" "}
-                    {model.tareWeight.split(" / ")[0]}
-                    <span className="block text-xs font-semibold text-[#1b4b96]">
-                      Payload: {model.maxPayload.split(" (")[0]}
-                    </span>
-                  </td>
-                  <td className="py-4 px-3 text-sm text-[#44505e] [font-variant-numeric:tabular-nums]">
-                    <span className="block font-semibold text-emerald-700 font-mono">7,260 kg floor</span>
-                    <span className="font-mono">{model.stackingTestLoad.split(" / ")[0]}</span>
-                  </td>
-                  <td className="py-4 pl-3 pr-6 text-right">
-                    <Button
-                      size="sm"
-                      variant="outline"
-                      className="rounded border-[#d9dfe6] text-xs font-semibold text-[#1b4b96] group-hover:border-[#1b4b96] group-hover:bg-[#1b4b96] group-hover:text-white transition-all h-9"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        setSelectedModel(model);
-                      }}
-                    >
-                      Spec Drawer &rarr;
-                    </Button>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </div>
+      )}
 
       {/* ============================================================ */}
       {/* Layer 4: Slide-Over Engineering Specification Drawer */}
@@ -808,12 +792,12 @@ export function ContainerCatalog() {
 
               {/* Commercial & Operational Advantage Highlight Box */}
               {selectedModel.commercialAdvantage && (
-                <div className="rounded-lg border border-[#b8c9e5] bg-gradient-to-r from-[#ebf3fe] via-white to-white p-4 shadow-sm text-xs">
-                  <div className="flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-wider text-[#1b4b96]">
+                <div className="rounded-lg border border-[#b8c9e5] bg-gradient-to-r from-[#ebf3fe] via-white to-white p-4 shadow-sm text-sm">
+                  <div className="flex items-center gap-1.5 font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                     <CheckCircle2 className="h-4 w-4 text-emerald-600 shrink-0" />
                     Commercial &amp; Operational Advantage
                   </div>
-                  <p className="mt-2 text-xs leading-relaxed text-[#101820] font-medium">
+                  <p className="mt-2 text-sm leading-relaxed text-[#101820] font-medium">
                     {selectedModel.commercialAdvantage}
                   </p>
                 </div>
@@ -827,7 +811,7 @@ export function ContainerCatalog() {
                     alt={CONTAINER_MODEL_ASSETS[selectedModel.id].alt}
                     className="h-full w-full object-cover"
                   />
-                  <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-3 text-xs text-white">
+                  <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-3 text-xs sm:text-sm text-white">
                     <span className="font-bold">
                       {CONTAINER_MODEL_ASSETS[selectedModel.id].caption}
                     </span>
@@ -842,7 +826,7 @@ export function ContainerCatalog() {
                     <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                       Technical General Arrangement Drawing
                     </span>
-                    <span className="rounded bg-[#1b4b96] px-2 py-0.5 font-mono text-[10px] font-bold text-white">
+                    <span className="rounded bg-[#1b4b96] px-2 py-0.5 font-mono text-xs font-bold text-white">
                       AutoCAD CAD Archive
                     </span>
                   </div>
@@ -862,12 +846,12 @@ export function ContainerCatalog() {
                       loading="lazy"
                     />
                   </div>
-                  <p className="mt-2 text-xs font-semibold text-[#101820]">
+                  <p className="mt-2 text-sm font-semibold text-[#101820]">
                     {selectedModel.id === 7
                       ? "40' HC Open Top Coiltainer Engineering Cross-Section"
                       : "40' Universal Openable Top Engineering Elevation"}
                   </p>
-                  <p className="mt-1 text-[11px] text-[#44505e] leading-relaxed">
+                  <p className="mt-1 text-xs sm:text-sm text-[#44505e] leading-relaxed">
                     {selectedModel.id === 7
                       ? "Engineering drawing cross-section detailing internal coil cradle contours, reinforced floor underframe and removable roof bow clearances."
                       : "Structural engineering CAD elevation drawing illustrating side wall corrugations, corner post connections and top openable door clearance."}

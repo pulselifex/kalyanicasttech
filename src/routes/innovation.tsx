@@ -14,7 +14,7 @@ const innovationCards = [
     id: "dwarf-containers",
     title: "Double-Stack Dwarf Container (1,930 mm Profile)",
     category: "Commercially In-Service",
-    statusBadge: "🟢 Commercially Proven & Operational",
+    statusBadge: "🟢 Commercial In-Service Operation",
     badgeColor: "emerald",
     challenge:
       "Indian Railways trunk routes operating under standard 25 kV AC overhead electric traction (OHE) cannot accommodate double-stacking of standard ISO containers (2,591 mm or 2,896 mm height) due to structural overhead wire clearances.",
@@ -129,7 +129,7 @@ export function InnovationPage() {
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
             Our engineering work begins with the specific physical demands of cargo, railway route
             constraints, and handling realities. Here we present genuine engineering innovations,
-            clearly distinguishing commercially proven hardware from active development projects.
+            clearly distinguishing commercial in-service equipment from active development projects.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
@@ -193,7 +193,7 @@ export function InnovationPage() {
                       {card.category}
                     </span>
                     <span className="text-gray-300">·</span>
-                    <span className="rounded-full border border-gray-200 bg-gray-50 px-2.5 py-0.5 font-mono text-[11px] font-bold text-gray-800">
+                    <span className="rounded-full border border-gray-200 bg-gray-50 px-2.5 py-0.5 font-mono text-xs font-bold text-gray-800">
                       {card.statusBadge}
                     </span>
                   </div>
@@ -202,7 +202,7 @@ export function InnovationPage() {
                     {card.title}
                   </h3>
 
-                  <div className="mt-4 space-y-3 text-xs sm:text-sm text-[#44505e] leading-relaxed">
+                  <div className="mt-4 space-y-3 text-sm sm:text-base text-[#44505e] leading-relaxed">
                     <div>
                       <strong className="font-semibold text-[#101820]">The Freight Challenge:</strong>{" "}
                       {card.challenge}
@@ -217,7 +217,7 @@ export function InnovationPage() {
                     </div>
                   </div>
 
-                  <div className="mt-5 rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-3 font-mono text-[11px] text-[#1b4b96]">
+                  <div className="mt-5 rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-3 font-mono text-xs sm:text-sm text-[#1b4b96]">
                     <span className="font-bold text-[#101820]">Technical Highlights:</span> {card.specs}
                   </div>
                 </div>
@@ -236,7 +236,7 @@ export function InnovationPage() {
               <h3 className="mt-2 font-display text-2xl font-bold">
                 Have a Complex Commodity or Logistics Route Constraint?
               </h3>
-              <p className="mt-2 max-w-2xl text-xs sm:text-sm text-white/80 leading-relaxed">
+              <p className="mt-2 max-w-2xl text-sm sm:text-base text-white/90 leading-relaxed">
                 We review cargo dimensions, density, railway handling requirements, and loading/unloading
                 mechanisms to determine whether a standard box, an existing modified design, or a custom
                 engineering drawing is appropriate.

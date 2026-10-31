@@ -104,9 +104,9 @@ export const PROCESS_STAGES_ASSETS = [
  */
 export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
   1: {
-    src: "/assets/containers/ISO Container.png",
-    alt: "20 Feet GP Standard ISO Container",
-    caption: "Model 01 · 20ft General Purpose Dry Freight Container (30.5T Gross)",
+    src: "/assets/containers/20' ISO Container on rake.png",
+    alt: "20 Feet GP Standard ISO Container on Rail Rake",
+    caption: "Model 01 · 20ft General Purpose Dry Freight Container (30.5T Gross · ISO 1496 Series-1)",
     aspect: "3/2",
   },
   2: {
@@ -128,9 +128,9 @@ export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
     aspect: "3/2",
   },
   5: {
-    src: "/assets/containers/SS Steel  Container.png",
+    src: "/assets/containers/Dwarf Container.jpg",
     alt: "40 Feet Side Access Dwarf Container",
-    caption: "Model 05 · 40' × 8.5' × 6.3' Stainless Steel & FRP Composite Dwarf Container",
+    caption: "Model 05 · 40' × 8.5' × 6.3' Double-Stack Dwarf Container for Electrified Corridors",
     aspect: "3/2",
   },
   6: {
@@ -164,8 +164,8 @@ export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
     aspect: "3/2",
   },
   11: {
-    src: "/assets/containers/Yellow Timber Logistics Yard Montage.png",
-    alt: "42 Feet Dwarf Open Top Container",
+    src: "/assets/containers/40' Dwarf Container Wooden log.png",
+    alt: "42 Feet Dwarf Open Top Container for Timber Logistics",
     caption: "Model 11 · 42ft Low-Height Dwarf Open Top for Heavy Timber & Coil Logistics",
     aspect: "3/2",
   },
@@ -200,9 +200,9 @@ export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
     aspect: "3/2",
   },
   17: {
-    src: "/assets/containers/Salt  n multipurpose Containers.png",
+    src: "/assets/containers/SS Steel  Container.png",
     alt: "20 Feet 304-Grade Stainless Steel Salt Container",
-    caption: "Model 17 · 20ft 304-Grade Stainless Steel Salt Container (2.6 MT Tare · Jindal Stainless / Bhimasar Trialed)",
+    caption: "Model 17 · 20ft 304-Grade Stainless Steel Salt Container (Prototype Under Review · Jindal Stainless Collaboration)",
     aspect: "3/2",
   },
 };

@@ -179,12 +179,12 @@ function ContactPage() {
                       <div className="flex h-10 w-10 items-center justify-center bg-[#0e2a55] text-white">
                         <Icon className="h-5 w-5" />
                       </div>
-                      <h3 className="font-display text-base font-bold text-[#101820]">
+                      <h3 className="font-display text-lg sm:text-xl font-bold text-[#101820]">
                         {rg.title}
                       </h3>
                     </div>
-                    <p className="mt-3 text-xs leading-relaxed text-[#44505e]">{rg.desc}</p>
-                    <div className="mt-4 bg-[#f8fafc] border border-[#e2e8f0] p-3 text-xs">
+                    <p className="mt-3 text-sm leading-relaxed text-[#44505e]">{rg.desc}</p>
+                    <div className="mt-4 bg-[#f8fafc] border border-[#e2e8f0] p-3.5 text-sm">
                       <span className="font-semibold text-[#101820] block">
                         Requirements needed:
                       </span>
@@ -192,7 +192,7 @@ function ContactPage() {
                     </div>
                   </div>
 
-                  <div className="mt-5 border-t border-[#f1f4f8] pt-3 text-xs">
+                  <div className="mt-5 border-t border-[#f1f4f8] pt-3 text-sm">
                     <a
                       href={`mailto:${rg.channel}`}
                       className="font-mono text-[#1b4b96] font-semibold hover:underline"
@@ -265,18 +265,18 @@ function ContactPage() {
                 >
                   <div>
                     <div className="flex items-center justify-between">
-                      <span className="border border-border bg-[#f1f4f8] px-2.5 py-0.5 font-mono text-[10px] font-bold text-[#1b4b96]">
+                      <span className="border border-border bg-[#f1f4f8] px-2.5 py-0.5 font-mono text-xs font-bold text-[#1b4b96]">
                         {loc.badge}
                       </span>
                       <Icon className="h-4 w-4 text-[#44505e]" />
                     </div>
-                    <h3 className="mt-3 font-display text-base font-bold text-[#101820]">
+                    <h3 className="mt-3 font-display text-lg font-bold text-[#101820]">
                       {loc.name}
                     </h3>
-                    <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{loc.address}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-[#44505e]">{loc.address}</p>
                   </div>
 
-                  <div className="mt-6 border-t border-[#f1f4f8] pt-3 text-xs space-y-1">
+                  <div className="mt-6 border-t border-[#f1f4f8] pt-3 text-sm space-y-1">
                     <p className="text-[#44505e]">
                       <span className="font-semibold text-[#101820]">Tel:</span>{" "}
                       {loc.phone.includes("+91") ? (

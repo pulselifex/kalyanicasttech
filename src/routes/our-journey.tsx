@@ -9,7 +9,7 @@ export const Route = createFileRoute("/our-journey")({
   component: OurJourneyPage,
 });
 
-const verifiedMilestones = [
+const companyMilestones = [
   {
     year: "Sept 2012",
     title: "Incorporation & Rewari Works Established",
@@ -94,7 +94,7 @@ export function OurJourneyPage() {
 
           <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
             <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-            2012 to 2026+ · Verified Corporate &amp; Engineering Milestones
+            Company Milestones · Growth &amp; Operational Evolution
           </div>
 
           <h1 className="mt-5 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
@@ -102,9 +102,9 @@ export function OurJourneyPage() {
           </h1>
 
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
-            A chronological timeline of verified technical milestones, from establishing our ferrous
-            foundry and container fabrication lines in Rewari to developing India&apos;s pioneering dwarf
-            container and commissioning the Shivlakha rail platform.
+            A chronological timeline of key milestones in Kalyani&apos;s growth and industrial development,
+            from establishing our ferrous foundry and container fabrication lines in Rewari to developing
+            India&apos;s pioneering dwarf container and commissioning the Shivlakha rail platform.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
@@ -138,14 +138,14 @@ export function OurJourneyPage() {
           <h2 className="mt-2 font-display text-3xl font-bold text-[#101820] sm:text-4xl">
             Key Developments Across 14+ Years
           </h2>
-          <p className="mt-3 text-sm leading-relaxed text-[#44505e]">
-            Every milestone below is grounded in official corporate filings, Western Railway traffic
-            records, Indian Register of Shipping reports, and statutory notifications.
+          <p className="mt-3 text-base leading-relaxed text-[#44505e]">
+            Key milestones in Kalyani&apos;s growth and industrial development, grounded in official corporate filings,
+            Western Railway traffic records, Indian Register of Shipping reports, and statutory notifications.
           </p>
         </div>
 
         <div className="relative border-l-2 border-[#b8c9e5] ml-4 md:ml-32 space-y-12">
-          {verifiedMilestones.map((ms, idx) => (
+          {companyMilestones.map((ms, idx) => (
             <div key={idx} className="relative pl-6 md:pl-10">
               {/* Timeline Indicator Dot */}
               <div className="absolute -left-[9px] top-1.5 h-4 w-4 rounded-full border-2 border-white bg-[#1b4b96] shadow-sm" />
@@ -176,21 +176,21 @@ export function OurJourneyPage() {
                       <span className="md:hidden font-mono text-xs font-bold text-[#1b4b96] bg-[#ebf3fe] px-2 py-0.5 rounded">
                         {ms.year}
                       </span>
-                      <span className="rounded-full border border-emerald-400/40 bg-emerald-50 px-2.5 py-0.5 font-mono text-[11px] font-bold text-emerald-800">
+                      <span className="rounded-full border border-emerald-400/40 bg-emerald-50 px-2.5 py-0.5 font-mono text-xs font-bold text-emerald-800">
                         {ms.badge}
                       </span>
                     </div>
 
-                    <h3 className="mt-2.5 font-display text-xl font-bold text-[#101820]">
+                    <h3 className="mt-2.5 font-display text-xl sm:text-2xl font-bold text-[#101820]">
                       {ms.title}
                     </h3>
 
-                    <p className="mt-2 text-xs leading-relaxed text-[#44505e] sm:text-sm">
+                    <p className="mt-2 text-sm leading-relaxed text-[#44505e] sm:text-base">
                       {ms.desc}
                     </p>
 
-                    <div className="mt-4 rounded bg-[#f8fafc] border border-[#e2e8f0] p-2.5 text-[11px] font-mono text-[#556579]">
-                      <span className="font-bold text-[#1b4b96]">Verification Source:</span>{" "}
+                    <div className="mt-4 rounded bg-[#f8fafc] border border-[#e2e8f0] p-2.5 text-xs font-mono text-[#556579]">
+                      <span className="font-bold text-[#1b4b96]">Document Reference:</span>{" "}
                       {ms.evidence}
                     </div>
                   </div>
@@ -210,7 +210,7 @@ export function OurJourneyPage() {
               <h3 className="mt-2 font-display text-2xl font-bold">
                 Integrating Heavy Manufacturing with Rail Freight Connectivity
               </h3>
-              <p className="mt-2 max-w-2xl text-xs sm:text-sm text-white/80 leading-relaxed">
+              <p className="mt-2 max-w-2xl text-sm sm:text-base text-white/90 leading-relaxed">
                 Kalyani Cast Tech continues to advance from single-location component casting into a
                 vertically integrated multi-modal platform — providing specialized containers,
                 developing rolling-stock wagons, and offering full broad-gauge rake placement directly at

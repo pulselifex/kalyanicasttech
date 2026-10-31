@@ -126,7 +126,7 @@ export const WAGON_MODELS: WagonModel[] = [
     category: "Multimodal Highway-to-Rail",
     headline: "Ultra-Low Bed Rail Platform for Direct Roll-On Commercial Truck Transport",
     description:
-      "A revolutionary highway-to-rail intermodal solution allowing loaded commercial trucks, tractor-trailers, and bulk tankers to drive directly onto the rail rake without crane off-loading. Incorporates small-wheel bogies and ultra-low recessed decks providing vertical clearances compliant with Indian Railways tunnels and overhead electrified structures.",
+      "An intermodal highway-to-rail solution allowing loaded commercial trucks, tractor-trailers, and bulk tankers to drive directly onto the rail rake without crane off-loading. Incorporates small-wheel bogies and ultra-low recessed decks providing vertical clearances compliant with Indian Railways tunnels and overhead electrified structures.",
     payload: "Up to 55.0 Tonnes per wagon (Loaded multi-axle truck or trailer)",
     grossRailLoad: "75.0 Tonnes",
     axleLoad: "18.75 Tonnes",
@@ -215,10 +215,10 @@ export function WagonCatalog() {
                   Target Capacity: ~2,400 Wagons/Annum
                 </span>
               </div>
-              <h3 className="mt-1.5 font-display text-base font-bold text-[#101820]">
-                Next-Generation Specialized Freight Wagons for ISO, Domestic &amp; Dwarf Containers
+              <h3 className="mt-1.5 font-display text-lg sm:text-xl font-bold text-[#101820]">
+                Specialized Freight Wagons for ISO, Domestic &amp; Dwarf Containers
               </h3>
-              <p className="mt-1 text-xs text-[#44505e] leading-relaxed">
+              <p className="mt-1 text-sm text-[#44505e] leading-relaxed">
                 Kalyani Cast Tech Limited achieved formal Stage-I Concept Design Approval from RDSO (Ministry of Railways) on 26 October 2026. Rolling-stock manufacturing is being established at the Shivlakha heavy engineering complex with an annual licensed capacity of ~2,400 specialized railway wagons, directly integrated with the operational 720 m GCT rail sidings.
               </p>
             </div>
@@ -243,31 +243,31 @@ export function WagonCatalog() {
                   className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   loading="lazy"
                 />
-                <div className="absolute top-2.5 left-2.5 rounded bg-[#0e2a55]/90 px-2 py-0.5 font-mono text-[10px] font-bold tracking-wider text-white backdrop-blur-sm">
+                <div className="absolute top-2.5 left-2.5 rounded bg-[#0e2a55]/90 px-2.5 py-1 font-mono text-xs font-bold tracking-wider text-white backdrop-blur-sm">
                   {wagon.typeDesignation}
                 </div>
-                <div className="absolute bottom-2.5 right-2.5 rounded bg-black/75 px-2 py-0.5 text-[10px] font-medium text-white backdrop-blur-xs">
+                <div className="absolute bottom-2.5 right-2.5 rounded bg-black/75 px-2.5 py-1 text-xs font-medium text-white backdrop-blur-xs">
                   {wagon.category}
                 </div>
               </div>
 
               {/* Engineering Header Bar */}
-              <div className="flex items-center justify-between border-t border-[#d9dfe6] bg-[#0a1f3d] px-3.5 py-1.5 text-[10px] font-mono font-medium text-white/90">
+              <div className="flex items-center justify-between border-t border-[#d9dfe6] bg-[#0a1f3d] px-3.5 py-2 text-xs font-mono font-medium text-white/90">
                 <span className="font-bold text-amber-400">{wagon.axleLoad}</span>
                 <span className="text-white/80">{wagon.grossRailLoad} GRL</span>
               </div>
 
               {/* Content Block */}
               <div className="p-5">
-                <h3 className="font-display text-base font-bold text-[#101820] group-hover:text-[#1b4b96] leading-snug">
+                <h3 className="font-display text-lg sm:text-xl font-bold text-[#101820] group-hover:text-[#1b4b96] leading-snug">
                   {wagon.name}
                 </h3>
-                <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
+                <p className="mt-2 text-sm leading-relaxed text-[#44505e]">
                   {wagon.description}
                 </p>
 
                 {/* Key Bullet Callouts */}
-                <ul className="mt-4 space-y-1.5 text-[11px] text-[#44505e]">
+                <ul className="mt-4 space-y-1.5 text-xs sm:text-sm text-[#44505e]">
                   {wagon.features.slice(0, 3).map((feat, idx) => (
                     <li key={idx} className="flex items-start gap-1.5">
                       <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0 mt-0.5" />

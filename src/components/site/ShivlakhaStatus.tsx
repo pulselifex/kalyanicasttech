@@ -8,6 +8,7 @@ export interface ShivlakhaComponent {
   operator: string;
   tagline?: string;
   copy: string;
+  image: string;
   to: string;
 }
 
@@ -18,8 +19,9 @@ const components: ShivlakhaComponent[] = [
     badge: "Operational",
     color: "emerald",
     operator: "KMT Engineering Pvt. Ltd. (Wholly Owned Subsidiary)",
-    tagline: "Expanding Manufacturing Capacity",
-    copy: "Shivlakha currently has a stated container manufacturing capacity of 10,000 containers per year, with planned expansion to 25,000 containers per year by Q4 FY 2026–27.",
+    tagline: "Stated Capacity: 10,000 / yr · Expanding to 25,000 / yr",
+    copy: "Manufacturing facility for freight containers.",
+    image: "/assets/shivlakha/Industrial Container Fabrication Workshop.jpeg",
     to: "/manufacturing",
   },
   {
@@ -28,8 +30,9 @@ const components: ShivlakhaComponent[] = [
     badge: "Operational",
     color: "emerald",
     operator: "KMT Engineering Pvt. Ltd. · Terminal Code: KEGS (08524078)",
-    tagline: "Inaugurated on 15 September 2026",
-    copy: "Inaugurated on 15 September 2026. 720 m × 30 m broad-gauge siding connecting directly to the Indian Railways mainline network.",
+    tagline: "720 m Broad-Gauge Siding · Terminal Code: KEGS",
+    copy: "Rail-linked cargo terminal at Shivlakha.",
+    image: "/assets/shivlakha/Shivlakha GCT Rail Terminal.jpeg",
     to: "/shivlakha-rail-logistics",
   },
   {
@@ -38,8 +41,9 @@ const components: ShivlakhaComponent[] = [
     badge: "Under Development",
     color: "blue",
     operator: "Under Execution by KMT Engineering Pvt. Ltd.",
-    tagline: "Target: Q4 FY 2026–27",
-    copy: "Specialized freight wagon manufacturing facility under development with a management target of Q4 FY 2026–27.",
+    tagline: "Management Target: Q4 FY 2026–27",
+    copy: "Wagon manufacturing facility under development.",
+    image: "/assets/shivlakha/Special Wagon Design3.png",
     to: "/products-applications#wagons",
   },
   {
@@ -48,8 +52,9 @@ const components: ShivlakhaComponent[] = [
     badge: "Under Development",
     color: "amber",
     operator: "Under Execution by KMT Engineering Pvt. Ltd.",
-    tagline: "Target: Q1 FY 2027–28",
-    copy: "Following the Inter-Ministerial Committee review on 25 August 2026, the Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance, issued a Letter of Intent for the proposed 30-acre ICD. The project is being developed against a management target of Q1 FY 2027–28, within the applicable statutory framework.",
+    tagline: "Management Target: Q1 FY 2027–28",
+    copy: "ICD facility under development at Shivlakha.",
+    image: "/assets/shivlakha/Detailed Diagram of KTech Shivlakha Project.jpeg",
     to: "/shivlakha-rail-logistics",
   },
 ];
@@ -75,7 +80,10 @@ const statusStyles = {
   },
 };
 
-/** Shows each Shivlakha component separately with statutory status disclosures and concise descriptions */
+/**
+ * Visual-first Shivlakha components presentation with authentic photographs,
+ * approved statutory status labels, and concise 1-sentence descriptions.
+ */
 export function ShivlakhaStatus({ dark }: { dark?: boolean }) {
   return (
     <div className={`${dark ? "text-white" : "text-[#101820]"}`}>
@@ -106,66 +114,75 @@ export function ShivlakhaStatus({ dark }: { dark?: boolean }) {
             <li key={item.name} className="flex">
               <SiteLink
                 to={item.to}
-                className={`group flex h-full w-full flex-col justify-between rounded-xl border p-4.5 transition-all duration-200 shadow-2xs hover:shadow-md ${
+                className={`group flex h-full w-full flex-col overflow-hidden rounded-xl border transition-all duration-200 shadow-2xs hover:shadow-md ${
                   dark
                     ? `border-white/15 bg-white/5 hover:bg-white/10 ${style.borderHover}`
                     : `border-[#d9dfe6] bg-white hover:border-[#1b4b96] hover:shadow-slate-200`
                 }`}
               >
-                <div className="space-y-2.5">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="font-mono text-[11px] font-bold uppercase tracking-wider opacity-60">
-                      {item.componentId}
-                    </span>
+                {/* 1. Large Relevant Photograph */}
+                <div className="aspect-[16/10] w-full overflow-hidden bg-slate-100 relative">
+                  <img
+                    src={item.image}
+                    alt={item.name}
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                  {/* Status Badge */}
+                  <span
+                    className={`absolute top-2.5 right-2.5 inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-bold shadow-xs ${
+                      dark ? style.badgeDark : style.badge
+                    }`}
+                  >
                     <span
-                      className={`inline-flex items-center gap-1.5 rounded-full border px-2 py-0.5 text-[11px] font-bold leading-tight ${
-                        dark ? style.badgeDark : style.badge
+                      className={`h-1.5 w-1.5 rounded-full shrink-0 ${style.dot} ${
+                        item.color === "emerald" ? "animate-pulse" : ""
                       }`}
-                    >
-                      <span
-                        className={`h-1.5 w-1.5 rounded-full shrink-0 ${style.dot} ${
-                          item.color === "emerald" ? "animate-pulse" : ""
-                        }`}
-                      />
-                      <span>{item.badge}</span>
-                    </span>
-                  </div>
-
-                  <h3 className="font-display text-base font-bold leading-snug tracking-tight text-inherit group-hover:text-[#1b4b96] transition-colors">
-                    {item.name}
-                  </h3>
-
-                  {item.tagline && (
-                    <p className="font-mono text-[11px] font-semibold text-[#1b4b96]">
-                      {item.tagline}
-                    </p>
-                  )}
-
-                  <p className={`text-xs leading-relaxed ${dark ? "text-white/75" : "text-[#44505e]"}`}>
-                    {item.copy}
-                  </p>
+                    />
+                    <span>{item.badge}</span>
+                  </span>
+                  <span className="absolute bottom-2 left-2 rounded bg-black/60 px-2 py-0.5 font-mono text-xs font-bold text-white">
+                    {item.componentId}
+                  </span>
                 </div>
 
-                <div
-                  className={`mt-3.5 pt-2.5 border-t flex items-center justify-between text-xs font-bold transition-colors ${
-                    dark
-                      ? "border-white/10 text-amber-300 group-hover:text-white"
-                      : "border-slate-100 text-[#1b4b96] group-hover:text-[#0e2a55]"
-                  }`}
-                >
-                  <span>Explore Component Details</span>
-                  <span className="transform transition-transform group-hover:translate-x-1">&rarr;</span>
+                <div className="p-4 flex-1 flex flex-col justify-between space-y-2">
+                  <div>
+                    {/* 2. Short Component Name */}
+                    <h3 className="font-display text-base font-bold leading-snug tracking-tight text-inherit group-hover:text-[#1b4b96] transition-colors">
+                      {item.name}
+                    </h3>
+
+                    {/* Operational Caveat / Target */}
+                    {item.tagline && (
+                      <p className="mt-1 font-mono text-xs font-semibold text-[#1b4b96]">
+                        {item.tagline}
+                      </p>
+                    )}
+
+                    {/* 3. One Concise Supporting Sentence */}
+                    <p className={`mt-1.5 text-sm leading-relaxed ${dark ? "text-white/80" : "text-[#44505e]"}`}>
+                      {item.copy}
+                    </p>
+                  </div>
+
+                  {/* 4. Link to further details */}
+                  <div
+                    className={`mt-3 pt-2.5 border-t flex items-center justify-between text-sm font-bold transition-colors ${
+                      dark
+                        ? "border-white/10 text-amber-300 group-hover:text-white"
+                        : "border-slate-100 text-[#1b4b96] group-hover:text-[#0e2a55]"
+                    }`}
+                  >
+                    <span>Explore Details</span>
+                    <span className="transform transition-transform group-hover:translate-x-1">&rarr;</span>
+                  </div>
                 </div>
               </SiteLink>
             </li>
           );
         })}
       </ol>
-      <p
-        className={`mt-4 text-xs leading-relaxed ${dark ? "text-white/60" : "text-muted-foreground"}`}
-      >
-        Operational terminal infrastructure does not confirm availability of every commercial service for every cargo stream. Specific freight movements are evaluated individually.
-      </p>
     </div>
   );
 }
