@@ -22,7 +22,6 @@ import { SectionBody } from "./ContentPage";
 import { HomeIntegratedHero } from "./HomeIntegratedHero";
 import { WhyShivlakhaCoLocation } from "./WhyShivlakhaCoLocation";
 import { QuickCommercialCapture } from "./QuickCommercialCapture";
-import { CargoMatcher } from "./CargoMatcher";
 import { CertificatesGallery } from "./CertificatesGallery";
 
 /* ------------------------------------------------------------------ */
@@ -342,9 +341,6 @@ export function HomePage() {
               </SiteLink>
             ))}
           </div>
-
-          {/* Interactive Cargo Matcher */}
-          <CargoMatcher className="mt-16" />
         </div>
       </section>
 

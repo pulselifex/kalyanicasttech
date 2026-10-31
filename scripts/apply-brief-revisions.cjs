@@ -273,3 +273,4 @@ updateFile('src/routes/resources.index.tsx', (c) => {
 });
 
 console.log('All updates processed.');
+

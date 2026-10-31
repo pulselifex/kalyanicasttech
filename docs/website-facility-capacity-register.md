@@ -54,3 +54,4 @@ Per Section 7 of the Master Brief (30 October 2026):
 | **Expansion Target** | Tooling / Process Upgrades | 25,000 Units/Yr (Q4 FY27) | Verified Management Target |
 | **Wagon Manufacturing** | Component Castings Only | Under Dev (Q4 FY27) | RDSO Concept Approval Verified |
 | **Rail Terminal / Siding** | None (90 km from Delhi) | 720 m × 30 m Broad-Gauge GCT | Commercial Rake Operational |
+

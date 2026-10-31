@@ -40,11 +40,12 @@ describe("Legacy URL Redirects and 410 Spam Purge Router", () => {
   it("redirects core corporate and product URLs with HTTP 301 to canonical routes", () => {
     const testCases: [string, string][] = [
       ["/about-2/", "/about-us"],
-      ["/our-journey/", "/about-us"],
+      ["/company/our-journey/", "/our-journey"],
       ["/manufacturing-facilities/", "/manufacturing"],
       ["/manufacturing-facilities-2/", "/facilities"],
       ["/products/", "/products-applications"],
-      ["/gallery/", "/resources"],
+      ["/media-gallery/", "/gallery"],
+      ["/innovations/", "/innovation"],
     ];
 
     for (const [oldPath, expectedDest] of testCases) {
@@ -100,11 +101,14 @@ describe("Legacy URL Redirects and 410 Spam Purge Router", () => {
   it("normalizes trailing slashes for canonical routes with HTTP 301", () => {
     const trailingSlashPaths: [string, string][] = [
       ["/about-us/", "/about-us"],
+      ["/our-journey/", "/our-journey"],
       ["/leadership/", "/leadership"],
       ["/facilities/", "/facilities"],
       ["/products-applications/", "/products-applications"],
+      ["/innovation/", "/innovation"],
       ["/engineering-quality/", "/engineering-quality"],
       ["/investor-relations/", "/investor-relations"],
+      ["/gallery/", "/gallery"],
       ["/contact/", "/contact"],
       ["/manufacturing/", "/manufacturing"],
       ["/resources/", "/resources"],
@@ -123,12 +127,15 @@ describe("Legacy URL Redirects and 410 Spam Purge Router", () => {
     const validCanonicalPaths = [
       "/",
       "/about-us",
+      "/our-journey",
       "/leadership",
       "/manufacturing",
       "/facilities",
       "/products-applications",
+      "/innovation",
       "/engineering-quality",
       "/shivlakha-rail-logistics",
+      "/gallery",
       "/resources",
       "/investor-relations",
       "/contact",

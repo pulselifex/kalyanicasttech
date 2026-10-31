@@ -162,3 +162,4 @@ if (isCRLF) {
 
 fs.writeFileSync(headerPath, normC, 'utf8');
 console.log('Successfully updated SiteHeader.tsx');
+

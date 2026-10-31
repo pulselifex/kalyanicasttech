@@ -83,17 +83,22 @@ export function SiteFooter() {
             {/* Column 1 */}
             <div>
               <p className="font-mono text-xs font-bold uppercase tracking-wider text-amber-300">
-                Company &amp; Works
+                Company &amp; Heritage
               </p>
               <ul className="mt-3 space-y-2 text-xs">
                 <li>
                   <SiteLink to="/about-us" className="text-white/75 hover:text-white">
-                    About Kalyani Cast Tech
+                    About Kalyani
+                  </SiteLink>
+                </li>
+                <li>
+                  <SiteLink to="/our-journey" className="text-white/75 hover:text-white">
+                    Our Journey
                   </SiteLink>
                 </li>
                 <li>
                   <SiteLink to="/leadership" className="text-white/75 hover:text-white">
-                    Board &amp; Leadership
+                    Board &amp; Management
                   </SiteLink>
                 </li>
                 <li>
@@ -102,16 +107,8 @@ export function SiteFooter() {
                   </SiteLink>
                 </li>
                 <li>
-                  <SiteLink to="/manufacturing" className="text-white/75 hover:text-white">
-                    Rewari Plant Works
-                  </SiteLink>
-                </li>
-                <li>
-                  <SiteLink
-                    to="/engineering-quality"
-                    className="text-white/75 hover:text-white"
-                  >
-                    Quality &amp; Testing Rig
+                  <SiteLink to="/gallery" className="text-white/75 hover:text-white">
+                    Photo &amp; Media Gallery
                   </SiteLink>
                 </li>
               </ul>
@@ -120,36 +117,27 @@ export function SiteFooter() {
             {/* Column 2 */}
             <div>
               <p className="font-mono text-xs font-bold uppercase tracking-wider text-amber-300">
-                Products &amp; Shivlakha
+                Manufacturing &amp; Platform
               </p>
               <ul className="mt-3 space-y-2 text-xs">
                 <li>
+                  <SiteLink to="/manufacturing" className="text-white/75 hover:text-white">
+                    Manufacturing Overview
+                  </SiteLink>
+                </li>
+                <li>
                   <SiteLink to="/products-applications" className="text-white/75 hover:text-white">
-                    Products Portfolio
+                    Capabilities &amp; Products
                   </SiteLink>
                 </li>
                 <li>
-                  <SiteLink
-                    to="/products-applications#containers"
-                    className="text-white/75 hover:text-white"
-                  >
-                    Containers
+                  <SiteLink to="/innovation" className="text-white/75 hover:text-white">
+                    Innovation &amp; R&amp;D
                   </SiteLink>
                 </li>
                 <li>
-                  <SiteLink
-                    to="/products-applications#wagons"
-                    className="text-white/75 hover:text-white"
-                  >
-                    Railway Wagons
-                  </SiteLink>
-                </li>
-                <li>
-                  <SiteLink
-                    to="/products-applications#foundry"
-                    className="text-white/75 hover:text-white"
-                  >
-                    Foundry &amp; Corner Castings
+                  <SiteLink to="/engineering-quality" className="text-white/75 hover:text-white">
+                    Engineering &amp; Quality
                   </SiteLink>
                 </li>
                 <li>
@@ -157,7 +145,7 @@ export function SiteFooter() {
                     to="/shivlakha-rail-logistics"
                     className="text-white/75 hover:text-white"
                   >
-                    Shivlakha Rail Platform
+                    Shivlakha Multimodal Platform
                   </SiteLink>
                 </li>
               </ul>
@@ -166,12 +154,12 @@ export function SiteFooter() {
             {/* Column 3 */}
             <div>
               <p className="font-mono text-xs font-bold uppercase tracking-wider text-amber-300">
-                Governance &amp; Trust
+                Governance &amp; Contact
               </p>
               <ul className="mt-3 space-y-2 text-xs">
                 <li>
                   <SiteLink to="/investor-relations" className="text-white/75 hover:text-white">
-                    Investor Overview
+                    Investor Relations
                   </SiteLink>
                 </li>
                 <li>

@@ -56,3 +56,4 @@ export const investorGroup: NavGroup = {
 c = c.substring(0, startIdx) + newNav + c.substring(endIdx);
 fs.writeFileSync(sitePath, c, 'utf8');
 console.log('Successfully updated site.ts navigation');
+

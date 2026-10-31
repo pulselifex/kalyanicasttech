@@ -36,8 +36,8 @@
 /about-2/                                                              /about-us 301!
 /about                                                                 /about-us 301!
 /about/                                                                /about-us 301!
-/our-journey                                                           /about-us 301!
-/our-journey/                                                          /about-us 301!
+/company/our-journey                                                   /our-journey 301!
+/company/our-journey/                                                  /our-journey 301!
 /mr-naresh-kumar                                                       /leadership 301!
 /mr-naresh-kumar/                                                      /leadership 301!
 /mr-devender-kumar                                                     /leadership 301!
@@ -76,8 +76,8 @@
 /20-feet-tank-containers/                                              /products-applications 301!
 /hopper-container                                                      /products-applications 301!
 /hopper-container/                                                     /products-applications 301!
-/gallery                                                               /resources 301!
-/gallery/                                                              /resources 301!
+/media-gallery                                                         /gallery 301!
+/media-gallery/                                                        /gallery 301!
 /indian-railways-new-dwarf-containers-have-67-more-volume-could-be-a-game-changer-in-capturing-high-end-traffic /products-applications 301!
 /indian-railways-new-dwarf-containers-have-67-more-volume-could-be-a-game-changer-in-capturing-high-end-traffic/ /products-applications 301!
 /how-smaller-containers-could-mean-big-business-for-indian-railways    /products-applications 301!
@@ -94,8 +94,8 @@
 /railways-cube-containers-on-track-to-slash-supply-chain-cost-by-20-25/ /products-applications 301!
 /investor-test                                                         / 301!
 /investor-test/                                                        / 301!
-/innovations                                                           / 301!
-/innovations/                                                          / 301!
+/innovations                                                           /innovation 301!
+/innovations/                                                          /innovation 301!
 /products-old                                                          / 301!
 /products-old/                                                         / 301!
 /products-old-original                                                 / 301!

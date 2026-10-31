@@ -7,23 +7,28 @@
 // Confirmed malicious spam paths from legacy WordPress database breach
 export const SPAM_PATTERNS = [/^\/innovations\/online-casino/i, /^\/online-casino/i, /casino/i];
 
-// Mapping of legacy WordPress and router URLs to the 11 canonical routes
+// Mapping of legacy WordPress and router URLs to the canonical routes
 export const LEGACY_REDIRECT_MAP: Record<string, string> = {
-  // Trailing slash normalizations for 11 canonical routes
+  // Trailing slash normalizations for canonical routes
   "/about-us/": "/about-us",
+  "/our-journey/": "/our-journey",
   "/leadership/": "/leadership",
   "/facilities/": "/facilities",
   "/products-applications/": "/products-applications",
+  "/innovation/": "/innovation",
   "/engineering-quality/": "/engineering-quality",
   "/investor-relations/": "/investor-relations",
+  "/gallery/": "/gallery",
   "/contact/": "/contact",
   "/manufacturing/": "/manufacturing",
   "/resources/": "/resources",
   "/shivlakha-rail-logistics/": "/shivlakha-rail-logistics",
 
-  // Legacy route redirections to 11 Canonical Slugs
+  // Legacy route redirections to Canonical Slugs
   "/company": "/about-us",
   "/company/": "/about-us",
+  "/company/our-journey": "/our-journey",
+  "/company/our-journey/": "/our-journey",
   "/company/leadership": "/leadership",
   "/company/leadership/": "/leadership",
   "/manufacturing/facilities-locations": "/facilities",
@@ -46,8 +51,8 @@ export const LEGACY_REDIRECT_MAP: Record<string, string> = {
   "/about-2/": "/about-us",
   "/about": "/about-us",
   "/about/": "/about-us",
-  "/our-journey": "/about-us",
-  "/our-journey/": "/about-us",
+  "/innovations": "/innovation",
+  "/innovations/": "/innovation",
 
   // Leadership Profiles -> Dedicated Leadership Route
   "/mr-naresh-kumar": "/leadership",
@@ -92,8 +97,8 @@ export const LEGACY_REDIRECT_MAP: Record<string, string> = {
   "/hopper-container/": "/products-applications#tank-hopper",
 
   // Media, Articles & Railway Innovation Posts
-  "/gallery": "/resources",
-  "/gallery/": "/resources",
+  "/media-gallery": "/gallery",
+  "/media-gallery/": "/gallery",
   "/indian-railways-new-dwarf-containers-have-67-more-volume-could-be-a-game-changer-in-capturing-high-end-traffic":
     "/products-applications#dwarf",
   "/indian-railways-new-dwarf-containers-have-67-more-volume-could-be-a-game-changer-in-capturing-high-end-traffic/":
@@ -126,8 +131,6 @@ export const LEGACY_REDIRECT_MAP: Record<string, string> = {
   // Retired / Draft Stubs -> Home
   "/investor-test": "/",
   "/investor-test/": "/",
-  "/innovations": "/",
-  "/innovations/": "/",
   "/products-old": "/",
   "/products-old/": "/",
   "/products-old-original": "/",

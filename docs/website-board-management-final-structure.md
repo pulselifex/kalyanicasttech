@@ -82,3 +82,4 @@ All 5 Board Committees strictly align with statutory disclosures under the Compa
 ## 4. Verification Check
 - **Duplication Audit:** Confirmed 0 duplicate entries for Mr. Naresh Kumar.
 - **Approved Page Headline:** Verified: *"Engineering experience. Industrial leadership. Responsible governance."*
+

@@ -91,3 +91,4 @@ All historical and audit URLs are mapped via 301 redirects to preserve SEO autho
 - Verified against `src/content/site.ts` and `src/content/site-config.ts`.
 - Validated with Vitest automated suite (37/37 tests passing).
 - Zero broken links, zero orphaned routes, and compliant mobile responsive drawer.
+

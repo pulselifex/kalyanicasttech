@@ -6,7 +6,6 @@ import { ShivlakhaInteractiveMasterplan } from "@/components/site/ShivlakhaInter
 import { WhyShivlakhaCoLocation } from "@/components/site/WhyShivlakhaCoLocation";
 import { MilestonesLedger2026 } from "@/components/site/MilestonesLedger2026";
 import { QuickCommercialCapture } from "@/components/site/QuickCommercialCapture";
-import { RakeCalculator } from "@/components/site/RakeCalculator";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 
@@ -357,9 +356,6 @@ function ShivlakhaPage() {
               </div>
             ))}
           </div>
-
-          {/* Interactive Rake & Payload Calculator */}
-          <RakeCalculator className="mt-12" />
 
           <div className="mt-8 rounded-lg bg-[#ebf3fe] border border-[#b8c9e5] p-4 text-xs text-[#101820] leading-relaxed">
             <strong>What an enquiry does and does not do:</strong> Submitting cargo details starts a

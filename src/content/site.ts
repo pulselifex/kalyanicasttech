@@ -47,32 +47,79 @@ export function pageHead(url: string) {
 }
 
 export type NavGroup = { label: string; to: string; children: { label: string; to: string }[] };
+export type NavItem = { label: string; to: string; children?: { label: string; to: string }[] };
 
-const group = (label: string, to: string, prefix: string): NavGroup => ({
-  label,
-  to,
-  children: pages
-    .filter((p) => p.url === to || p.url.startsWith(prefix + "/"))
-    .map((p) => ({ label: p.name, to: p.url })),
-});
+/**
+ * Approved Primary Navigation Hierarchy per Section 2:
+ * 1. About Kalyani
+ * 2. Our Journey
+ * 3. Board & Management
+ * 4. Manufacturing (Dropdown: Facilities, Capabilities & Products, Innovation, Engineering & Quality)
+ * 5. Investors
+ * 6. Gallery
+ * 7. Shivlakha
+ * 8. Contact
+ */
+export const mainNavItems: NavItem[] = [
+  {
+    label: "About Kalyani",
+    to: "/about-us",
+  },
+  {
+    label: "Our Journey",
+    to: "/our-journey",
+  },
+  {
+    label: "Board & Management",
+    to: "/leadership",
+  },
+  {
+    label: "Manufacturing",
+    to: "/manufacturing",
+    children: [
+      { label: "Manufacturing Facilities", to: "/facilities" },
+      { label: "Manufacturing Capabilities & Products", to: "/products-applications" },
+      { label: "Innovation", to: "/innovation" },
+      { label: "Engineering & Quality", to: "/engineering-quality" },
+    ],
+  },
+  {
+    label: "Investors",
+    to: "/investor-relations",
+  },
+  {
+    label: "Gallery",
+    to: "/gallery",
+  },
+  {
+    label: "Shivlakha",
+    to: "/shivlakha-rail-logistics",
+  },
+  {
+    label: "Contact",
+    to: "/contact",
+  },
+];
 
+// Preserved for backwards compatibility with any legacy components/tests
 export const navGroups: NavGroup[] = [
   {
     label: "Company",
     to: "/about-us",
     children: [
-      { label: "About Kalyani Cast Tech", to: "/about-us" },
+      { label: "About Kalyani", to: "/about-us" },
+      { label: "Our Journey", to: "/our-journey" },
       { label: "Board & Management", to: "/leadership" },
-      { label: "Facilities & Locations", to: "/facilities" },
     ],
   },
   {
-    label: "Products",
-    to: "/products-applications",
+    label: "Manufacturing",
+    to: "/manufacturing",
     children: [
-      { label: "Containers", to: "/products-applications#containers" },
-      { label: "Wagons", to: "/products-applications#wagons" },
-      { label: "Foundry (Corner Castings)", to: "/products-applications#foundry" },
+      { label: "Manufacturing Facilities", to: "/facilities" },
+      { label: "Manufacturing Capabilities & Products", to: "/products-applications" },
+      { label: "Innovation", to: "/innovation" },
+      { label: "Engineering & Quality", to: "/engineering-quality" },
     ],
   },
   {
@@ -81,14 +128,14 @@ export const navGroups: NavGroup[] = [
     children: [],
   },
   {
-    label: "Engineering & Quality",
-    to: "/engineering-quality",
+    label: "Gallery",
+    to: "/gallery",
     children: [],
   },
 ];
 
 export const investorGroup: NavGroup = {
-  label: "Investor Relations",
+  label: "Investors",
   to: "/investor-relations",
   children: [
     { label: "Statutory Filings & Governance", to: "/investor-relations" },
@@ -105,7 +152,9 @@ export function ctaTarget(label: string, page: PageContent): string {
   if (match) return match.url;
   if (/container|product/.test(l)) return "/products-applications";
   if (/shivlakha/.test(l)) return "/shivlakha-rail-logistics";
+  if (/journey/.test(l)) return "/our-journey";
   if (/manufactur/.test(l)) return "/manufacturing";
+  if (/gallery/.test(l)) return "/gallery";
   if (/investor/.test(l)) return "/investor-relations";
   return page.links[0]?.to ?? "/contact";
 }

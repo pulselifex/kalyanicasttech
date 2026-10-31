@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ChevronDown, Menu, X, ArrowUpRight } from "lucide-react";
-import { navGroups, investorGroup } from "@/content/site";
+import { mainNavItems } from "@/content/site";
 import { SiteLink } from "./SiteLink";
 import { Button } from "@/components/ui/button";
 import {
@@ -14,18 +14,6 @@ import { ThemeToggle } from "./ThemeToggle";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
-
-  const contactGroup = {
-    label: "Contact",
-    to: "/contact",
-    children: [
-      { label: "Locations & Contact Directory", to: "/contact" },
-      { label: "Commercial Enquiry Form", to: "/contact#enquiry-form" },
-    ],
-  };
-
-  const desktopDropdownGroups = [...navGroups, investorGroup];
-  const allNavCategories = [...navGroups, investorGroup, contactGroup];
 
   return (
     <header
@@ -80,14 +68,14 @@ export function SiteHeader() {
           </span>
         </SiteLink>
 
-        {/* Center: Primary page links (desktop) */}
-        <nav aria-label="Main" className="hidden items-center gap-1 xl:flex">
-          {desktopDropdownGroups.map((g) =>
-            g.children.length === 0 ? (
+        {/* Center: Primary page links (desktop - exact 8-item order) */}
+        <nav aria-label="Main" className="hidden items-center gap-0.5 xl:flex">
+          {mainNavItems.map((g) =>
+            !g.children || g.children.length === 0 ? (
               <SiteLink
                 key={g.to}
                 to={g.to}
-                className="rounded-md px-3 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors"
+                className="rounded-md px-2.5 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors whitespace-nowrap"
               >
                 {g.label}
               </SiteLink>
@@ -96,7 +84,7 @@ export function SiteHeader() {
                 <DropdownMenuTrigger asChild>
                   <Button
                     variant="ghost"
-                    className="h-auto rounded-md px-3 py-2 text-sm font-medium text-foreground hover:text-primary hover:bg-transparent"
+                    className="h-auto rounded-md px-2.5 py-2 text-sm font-medium text-foreground hover:text-primary hover:bg-transparent whitespace-nowrap"
                   >
                     {g.label}
                     <ChevronDown className="ml-1 h-3.5 w-3.5 text-muted-foreground" />
@@ -104,8 +92,14 @@ export function SiteHeader() {
                 </DropdownMenuTrigger>
                 <DropdownMenuContent
                   align="start"
-                  className="w-72 rounded-lg p-2 shadow-lg border border-border"
+                  className="w-80 rounded-lg p-2 shadow-lg border border-border"
                 >
+                  <DropdownMenuItem
+                    asChild
+                    className="rounded-md px-3 py-2 text-xs font-bold uppercase tracking-wider text-[#1b4b96] bg-[#f8fafc] border-b border-[#e2e8f0] mb-1"
+                  >
+                    <SiteLink to={g.to}>Manufacturing Overview &rarr;</SiteLink>
+                  </DropdownMenuItem>
                   {g.children.map((c) => (
                     <DropdownMenuItem
                       key={c.to}
@@ -119,12 +113,6 @@ export function SiteHeader() {
               </DropdownMenu>
             )
           )}
-          <SiteLink
-            to="/contact"
-            className="px-3 py-2 text-sm font-medium text-foreground hover:text-primary"
-          >
-            Contact
-          </SiteLink>
         </nav>
 
         {/* Right: Utilities + CTA */}
@@ -154,15 +142,15 @@ export function SiteHeader() {
         </div>
       </div>
 
-      {/* ── Mobile Drawer (accordion — all categories) ── */}
+      {/* ── Mobile Drawer (accordion — all categories in exact order) ── */}
       {open && (
         <nav
           id="mobile-menu"
           aria-label="Mobile"
           className="max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-border bg-background px-5 pb-6 xl:hidden"
         >
-          {allNavCategories.map((g) =>
-            g.children.length === 0 ? (
+          {mainNavItems.map((g) =>
+            !g.children || g.children.length === 0 ? (
               <SiteLink
                 key={g.to}
                 to={g.to}
@@ -178,6 +166,13 @@ export function SiteHeader() {
                   <ChevronDown className="h-4 w-4 text-muted-foreground" />
                 </summary>
                 <div className="pb-3 pl-3 space-y-1">
+                  <SiteLink
+                    to={g.to}
+                    onClick={() => setOpen(false)}
+                    className="block py-2 text-sm font-bold text-[#1b4b96] hover:underline"
+                  >
+                    Manufacturing Overview &rarr;
+                  </SiteLink>
                   {g.children.map((c) => (
                     <SiteLink
                       key={c.to}

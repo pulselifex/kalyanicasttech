@@ -5,8 +5,6 @@ import { ContainerCatalog } from "@/components/site/ContainerCatalog";
 import { WagonCatalog } from "@/components/site/WagonCatalog";
 import { CargoSolutionsGrid } from "@/components/site/CargoSolutionsGrid";
 import { QuickCommercialCapture } from "@/components/site/QuickCommercialCapture";
-import { CargoMatcher } from "@/components/site/CargoMatcher";
-import { RakeCalculator } from "@/components/site/RakeCalculator";
 import { Button } from "@/components/ui/button";
 import {
   Package,
@@ -173,8 +171,6 @@ export function ProductsApplicationsPage() {
         {/* ============================================================ */}
         <div id="cargo-solutions" className="mt-16 scroll-mt-28">
           <CargoSolutionsGrid />
-          <CargoMatcher className="mt-12" />
-          <RakeCalculator className="mt-16" />
         </div>
 
         {/* ============================================================ */}

@@ -2,89 +2,65 @@ import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
 import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Factory, Boxes, Lightbulb, ShieldCheck } from "lucide-react";
 
 export const Route = createFileRoute("/manufacturing/")({
   head: () => pageHead("/manufacturing"),
-  component: ManufacturingPage,
+  component: ManufacturingLandingPage,
 });
 
-const equipmentGroups = [
+const manufacturingDestinations = [
   {
-    title: "Container Fabrication Jig Line",
-    badge: "Rewari Shed 2",
-    spec: "Rewari Works Shed 2 · Hydraulic Sub-Assembly Jig Line for Base Underframes & Walls",
-    desc: "Dedicated hydraulic fixtures for base underframes, side walls, end walls, roof panels and doors, ensuring millimetre fit-up tolerances (+0/-5 mm).",
-    photo: "/assets/manufacturing/Industrial Container Boxing Process.png",
+    num: "01",
+    title: "Manufacturing Facilities",
+    headline: "Two plants. One engineering standard.",
+    desc: "Our two distinct manufacturing hubs: Rewari Works (Haryana) for ferrous foundry and container assembly, and Shivlakha Platform (Gujarat) for high-capacity container manufacturing and rail logistics.",
+    link: "/facilities",
+    linkText: "Explore Operating Facilities",
+    icon: Factory,
+    photo: "/assets/manufacturing/Rewari Kalyani Casttech.jpeg",
+    stat: "Rewari & Shivlakha",
+    statLabel: "Dual-Plant Infrastructure",
   },
   {
-    title: "Automatic Panel Seam & MIG Welding",
-    badge: "Rewari Shed 3",
-    spec: "Rewari Works Shed 3 · Automatic Corrugation Seam & Certified MIG Welding Stations",
-    desc: "Automatic panel seam welding machines for side-wall, end-wall and roof corrugations; certified MIG welding stations across high-load container underframes.",
-    photo: "/assets/manufacturing/Steel Fabrication Hall in Action.png",
+    num: "02",
+    title: "Capabilities & Products",
+    headline: "The cargo picks the container. We engineer it.",
+    desc: "A data-driven portfolio spanning Standard ISO boxes, High-Cube containers, Double-Stack Dwarf units, heavy-duty Open-Top Coiltainers, special freight wagons (under development), and ISO 1161 corner castings.",
+    link: "/products-applications",
+    linkText: "View Products Portfolio",
+    icon: Boxes,
+    photo: "/assets/containers/Salt  n multipurpose Containers.png",
+    stat: "Containers, Wagons & Castings",
+    statLabel: "Multi-Modal Cargo Hardware",
   },
   {
-    title: "2,000 kg & 1,000 kg Induction Furnaces",
-    badge: "Foundry Melting Shop",
-    spec: "Rewari Foundry Shed 1 · 2,000 kg & 1,000 kg Medium-Frequency Induction Furnaces",
-    desc: "Dual medium-frequency induction melting furnaces delivering high metallurgical purity for structural cast steel, SG iron, and graded grey cast iron from 20 kg to 2,000 kg single pours.",
+    num: "03",
+    title: "Engineering Innovation",
+    headline: "Problem-solving hardware for Indian freight.",
+    desc: "Application-specific developments including India's first commercial double-stack dwarf container, 304-grade stainless steel salt boxes, 12.5 m³ CUBOID parcel boxes, and RDSO concept-approved wagons.",
+    link: "/innovation",
+    linkText: "Explore Innovations",
+    icon: Lightbulb,
+    photo: "/assets/containers/Dwarf Container.jpeg",
+    stat: "Commercial & Development",
+    statLabel: "Verified R&D Pipeline",
+  },
+  {
+    num: "04",
+    title: "Engineering & Quality",
+    headline: "From design to testing — engineering under one roof.",
+    desc: "In-house 3D CAD design, optical emission spectrography, NDT flaw detection, and full-scale ISO 1496 Series-1 physical test rig verifying 9-high stacking compressive loads up to 96,012 kg.",
+    link: "/engineering-quality",
+    linkText: "Review Quality Rig & Testing",
+    icon: ShieldCheck,
     photo: "/assets/castings/corner-castings-for-containers.png",
-  },
-  {
-    title: "In-House Corner Castings & Pattern Shop",
-    badge: "Foundry Range",
-    spec: "Rewari Foundry · ISO 1161 & Dwarf Corner Castings (Lloyd's Register Approved)",
-    desc: "In-house casting of standard ISO 1161 container corner fittings and modified 242 × 115 × 178 mm dwarf fittings, certified by Lloyd's Register under LR Rules for Materials.",
-    photo: "/assets/manufacturing/Precision Metal Fabrication Machines.png",
-  },
-  {
-    title: "1,000 kg Shot Blasting & Covered Paint Booth",
-    badge: "Surface Preparation",
-    spec: "Rewari Works Shed 4 · 1,000 kg Shot Blasting & Enclosed Spray Painting Booth",
-    desc: "Full grit/shot blasting facility for SA 2.5 surface cleanliness; covered environmental paint booth for zinc-rich primer and polyurethane top coat applications with DFT verification.",
-    photo: "/assets/manufacturing/Contrs Coming Out from Paint Booth.jpg",
-  },
-  {
-    title: "ISO 1496 Series-1 Structural Test Rig (Under Load)",
-    badge: "Physical Testing Yard",
-    spec: "Rewari Testing Yard · In-House ISO 1496 Series-1 Structural Rig (Under Load)",
-    desc: "Full physical testing on our Rewari in-house ISO 1496 Series-1 physical test rig under load—verifying 96,000 kg 9-high stacking compressive loads, 7,260 kg forklift floor wheel strength, lifting, and multi-nozzle high-pressure water tightness.",
-    photo: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
+    stat: "ISO 1496 & Lloyd's Register",
+    statLabel: "Verified Structural Integrity",
   },
 ];
 
-const rewariMetrics = [
-  { value: "5 Acres", label: "Land Area", sub: "Industrial manufacturing plant at Rewari" },
-  { value: ">6,000 sq.m", label: "Covered Workshop", sub: "Across 4 fabrication & painting sheds" },
-  { value: "≥1,000 / Yr", label: "IRS Baseline", sub: "Approved tooling baseline under IRS DLH21X014" },
-  { value: "20 kg – 2,000 kg", label: "Class A Castings", sub: "Single pour ferrous casting range" },
-];
-
-const orderSteps = [
-  {
-    step: 1,
-    title: "Share Cargo & Route Details",
-    desc: "The commodity, unit dimensions, weight, loading and unloading method, handling equipment and transport mode.",
-  },
-  {
-    step: 2,
-    title: "Technical Review",
-    desc: "We check the requirement against existing container drawings or assess whether a modified design is needed.",
-  },
-  {
-    step: 3,
-    title: "Written Scope & Test Plan",
-    desc: "Structural parameters, applicable standards and the inspection schedule confirmed in writing.",
-  },
-  {
-    step: 4,
-    title: "Controlled Data Sheet",
-    desc: "Manufacturing proceeds against the current approved data sheet for that exact model and revision.",
-  },
-];
-
-function ManufacturingPage() {
+export function ManufacturingLandingPage() {
   return (
     <div className="min-h-screen bg-[#f8f9fa] pb-24">
       {/* ============================================================ */}
@@ -92,7 +68,7 @@ function ManufacturingPage() {
       {/* ============================================================ */}
       <div className="relative overflow-hidden bg-[#0e2a55] px-5 py-16 text-white sm:py-20 lg:px-8">
         <div
-          className="pointer-events-none absolute inset-0 opacity-[0.05]"
+          className="pointer-events-none absolute inset-0 opacity-[0.06]"
           style={{
             backgroundImage: "radial-gradient(circle, #ffffff 1px, transparent 1px)",
             backgroundSize: "28px 28px",
@@ -107,21 +83,22 @@ function ManufacturingPage() {
               Home
             </SiteLink>
             <span>/</span>
-            <span className="text-amber-300">Manufacturing &amp; Quality</span>
+            <span className="text-amber-300">Manufacturing</span>
           </nav>
 
           <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
             <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-            IS 12117:1996 Class A Foundry &middot; Rewari Works, Haryana
+            Manufacturing Ecosystem · Dual Plants &amp; Integrated Rail Platform
           </div>
 
-          <h1 className="mt-6 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Container &amp; Foundry Manufacturing
+          <h1 className="mt-5 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            Integrated Heavy Manufacturing &amp; Engineering
           </h1>
 
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
-            In-house corner castings, automated panel welding, induction melting furnaces, and
-            full-scale structural load testing on one integrated site at Rewari.
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
+            Kalyani Cast Tech combines heavy structural container fabrication, an IS 12117 Class A
+            ferrous foundry, full-scale ISO load-testing, and direct broad-gauge rail connectivity.
+            Explore our four core manufacturing destinations below.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
@@ -129,144 +106,114 @@ function ManufacturingPage() {
               asChild
               className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
             >
-              <a href="#equipment">
-                Shop-Floor Equipment <ArrowRight className="ml-2 h-4 w-4" />
-              </a>
+              <SiteLink to="/facilities">
+                View Facilities <ArrowRight className="ml-2 h-4 w-4" />
+              </SiteLink>
             </Button>
             <Button
               asChild
               variant="outline"
               className="h-11 rounded-md border-white/30 bg-white/10 px-6 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
             >
-              <SiteLink to="/engineering-quality">Quality &amp; Testing Rig</SiteLink>
+              <SiteLink to="/products-applications">
+                Browse Products
+              </SiteLink>
             </Button>
           </div>
         </div>
       </div>
 
-      <div className="mx-auto max-w-7xl px-5 lg:px-8">
-        {/* ============================================================ */}
-        {/* Rewari Works Core Manufacturing Metrics Stat Strip           */}
-        {/* ============================================================ */}
-        <div className="mt-10 overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm">
-          <div className="border-b border-[#d9dfe6] bg-[#0e2a55] px-6 py-3 text-xs font-mono text-white/90 flex items-center justify-between">
-            <span>Rewari Works Production Scale &middot; Haryana Plant</span>
-            <span className="text-emerald-400 font-bold">Operational Baseline</span>
-          </div>
-          <div className="grid grid-cols-2 divide-x divide-y sm:divide-y-0 sm:grid-cols-4 divide-[#d9dfe6]">
-            {rewariMetrics.map((m) => (
-              <div key={m.label} className="p-5 flex flex-col justify-between">
-                <span className="font-display text-2xl font-extrabold text-[#0e2a55] sm:text-3xl">
-                  {m.value}
-                </span>
-                <div className="mt-1">
-                  <span className="block text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
-                    {m.label}
-                  </span>
-                  <span className="mt-0.5 block text-[11px] text-[#44505e]">{m.sub}</span>
-                </div>
-              </div>
-            ))}
-          </div>
+      {/* ============================================================ */}
+      {/* 4 Image-Led Navigation Destination Cards                     */}
+      {/* ============================================================ */}
+      <div className="mx-auto max-w-7xl px-5 py-16 lg:px-8">
+        <div className="mb-12 max-w-2xl">
+          <p className="eyebrow text-[#1b4b96]">Manufacturing Destinations</p>
+          <h2 className="mt-1 font-display text-3xl font-bold text-[#101820] sm:text-4xl">
+            Explore Our Manufacturing Operations
+          </h2>
+          <p className="mt-3 text-sm leading-relaxed text-[#44505e]">
+            Select a section to inspect detailed facility layouts, product specifications, engineering
+            innovations, or quality test procedures.
+          </p>
         </div>
 
-        {/* ============================================================ */}
-        {/* Shop-Floor Equipment Cards (3:2 Large Feature Visuals)        */}
-        {/* ============================================================ */}
-        <div id="equipment" className="mt-14 scroll-mt-28">
-          <div className="mb-8">
-            <p className="eyebrow text-[#1b4b96]">Production Infrastructure</p>
-            <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
-              Shop-Floor Equipment &amp; Fabrication Lines
-            </h2>
-            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
-              Our Rewari manufacturing works combines container shell fabrication, automated panel
-              welding, a certified Class A ferrous foundry, and a heat-treatment shop.
-            </p>
-          </div>
-
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {equipmentGroups.map((eq, idx) => (
+        <div className="grid gap-8 md:grid-cols-2">
+          {manufacturingDestinations.map((dest) => {
+            const Icon = dest.icon;
+            return (
               <div
-                key={idx}
-                className="flex flex-col justify-between overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-lg"
+                key={dest.num}
+                className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md"
               >
                 <div>
-                  <div className="aspect-[3/2] overflow-hidden bg-slate-100">
+                  <div className="relative aspect-[16/10] overflow-hidden bg-slate-900">
                     <img
-                      src={eq.photo}
-                      alt={eq.title}
-                      className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                      src={dest.photo}
+                      alt={dest.title}
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                       loading="lazy"
                     />
+                    <div className="absolute top-4 left-4 rounded-full border border-white/20 bg-black/60 px-3 py-1 font-mono text-xs font-bold text-white backdrop-blur-xs">
+                      {dest.num} · {dest.title}
+                    </div>
                   </div>
-                  <div className="border-t border-[#d9dfe6] bg-[#0a1f3d] px-3.5 py-2 text-[10px] font-mono font-medium text-white/90">
-                    {eq.spec}
-                  </div>
-                  <div className="p-5">
-                    <span className="font-mono text-xs font-bold text-[#1b4b96]">
-                      {eq.badge}
-                    </span>
-                    <h3 className="mt-1 font-display text-base font-bold text-[#101820]">
-                      {eq.title}
+
+                  <div className="p-6 sm:p-8">
+                    <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
+                      {dest.statLabel}
+                    </p>
+                    <h3 className="mt-1 font-display text-2xl font-bold text-[#101820] group-hover:text-[#1b4b96]">
+                      {dest.title}
                     </h3>
-                    <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{eq.desc}</p>
+                    <p className="mt-1 text-xs font-semibold text-gray-700 italic">
+                      &ldquo;{dest.headline}&rdquo;
+                    </p>
+                    <p className="mt-3 text-xs sm:text-sm text-[#44505e] leading-relaxed">
+                      {dest.desc}
+                    </p>
                   </div>
                 </div>
+
+                <div className="border-t border-[#f1f4f8] bg-[#f8fafc] px-6 py-4 sm:px-8 flex items-center justify-between">
+                  <SiteLink
+                    to={dest.link}
+                    className="inline-flex items-center gap-2 font-display text-sm font-bold text-[#1b4b96] group-hover:text-[#143a75]"
+                  >
+                    {dest.linkText} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                  </SiteLink>
+                  <span className="font-mono text-xs font-bold text-[#556579]">{dest.stat}</span>
+                </div>
               </div>
-            ))}
-          </div>
+            );
+          })}
         </div>
 
-        {/* ============================================================ */}
-        {/* 4-Step Order Confirmation Stepper                            */}
-        {/* ============================================================ */}
-        <div className="mt-20 rounded-xl border border-[#d9dfe6] bg-white p-8 shadow-sm">
-          <div className="border-b border-[#d9dfe6] pb-5">
-            <p className="eyebrow text-[#1b4b96]">Engineering Workflow</p>
-            <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl">
-              How a Container Order is Confirmed
-            </h2>
-            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
-              From cargo details to controlled fabrication drawings, every container is specified
-              against written technical parameters rather than generic catalogue assumptions:
-            </p>
-          </div>
-
-          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {orderSteps.map((st) => (
-              <div
-                key={st.step}
-                className="relative rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-5"
+        {/* Manufacturing Enquiry CTA */}
+        <div className="mt-16 rounded-2xl border border-[#b8c9e5] bg-[#0e2a55] p-8 text-white sm:p-10 shadow-lg">
+          <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+            <div>
+              <span className="font-mono text-xs font-bold uppercase tracking-wider text-amber-300">
+                Direct Engineering Collaboration
+              </span>
+              <h3 className="mt-2 font-display text-2xl font-bold">
+                Discuss Your Technical Specifications with Our Engineering Desk
+              </h3>
+              <p className="mt-2 max-w-2xl text-xs sm:text-sm text-white/80 leading-relaxed">
+                Whether you need custom container dimensional alterations, high-volume ISO fleets, or
+                certified railway castings, our engineering team works directly from physical cargo parameters.
+              </p>
+            </div>
+            <div className="shrink-0">
+              <Button
+                asChild
+                className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
               >
-                <div className="flex items-center justify-between">
-                  <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#1b4b96] font-mono text-xs font-bold text-white">
-                    {st.step}
-                  </span>
-                  <span className="font-mono text-[10px] uppercase font-bold text-[#44505e]">
-                    Step 0{st.step}
-                  </span>
-                </div>
-                <h3 className="mt-3 font-display text-sm font-bold text-[#101820]">{st.title}</h3>
-                <p className="mt-2 text-xs leading-relaxed text-[#44505e]">{st.desc}</p>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-8 flex flex-wrap gap-4 border-t border-[#f1f4f8] pt-5">
-            <Button
-              asChild
-              className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
-            >
-              <SiteLink to="/contact#enquiry-form">Submit Technical Requirements &rarr;</SiteLink>
-            </Button>
-            <Button
-              asChild
-              variant="outline"
-              className="h-11 rounded-md border-[#d9dfe6] px-6 text-sm font-semibold text-[#101820]"
-            >
-              <SiteLink to="/products-applications">View Container Portfolio</SiteLink>
-            </Button>
+                <SiteLink to="/contact#enquiry-form">
+                  Submit Technical Requirement &rarr;
+                </SiteLink>
+              </Button>
+            </div>
           </div>
         </div>
       </div>

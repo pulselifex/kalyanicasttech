@@ -81,3 +81,4 @@ It reconciles discrepancies noted in earlier website audits (including Lloyd's R
 
 ## 5. Verification Sign-off
 All certificate codes, validity horizons, and statutory details in `src/content/site-config.ts` and `src/components/site/CertificatesGallery.tsx` match this register exactly.
+

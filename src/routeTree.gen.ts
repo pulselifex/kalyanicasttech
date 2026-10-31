@@ -15,8 +15,11 @@ import { Route as BusinessEnquiryRouteImport } from './routes/business-enquiry'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as EngineeringQualityRouteImport } from './routes/engineering-quality'
 import { Route as FacilitiesRouteImport } from './routes/facilities'
+import { Route as GalleryRouteImport } from './routes/gallery'
+import { Route as InnovationRouteImport } from './routes/innovation'
 import { Route as InvestorRelationsRouteImport } from './routes/investor-relations'
 import { Route as LeadershipRouteImport } from './routes/leadership'
+import { Route as OurJourneyRouteImport } from './routes/our-journey'
 import { Route as ProductsApplicationsRouteImport } from './routes/products-applications'
 import { Route as CompanyIndexRouteImport } from './routes/company.index'
 import { Route as CompanyLeadershipRouteImport } from './routes/company.leadership'
@@ -81,6 +84,16 @@ const FacilitiesRoute = FacilitiesRouteImport.update({
   path: '/facilities',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GalleryRoute = GalleryRouteImport.update({
+  id: '/gallery',
+  path: '/gallery',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InnovationRoute = InnovationRouteImport.update({
+  id: '/innovation',
+  path: '/innovation',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const InvestorRelationsRoute = InvestorRelationsRouteImport.update({
   id: '/investor-relations',
   path: '/investor-relations',
@@ -89,6 +102,11 @@ const InvestorRelationsRoute = InvestorRelationsRouteImport.update({
 const LeadershipRoute = LeadershipRouteImport.update({
   id: '/leadership',
   path: '/leadership',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OurJourneyRoute = OurJourneyRouteImport.update({
+  id: '/our-journey',
+  path: '/our-journey',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ProductsApplicationsRoute = ProductsApplicationsRouteImport.update({
@@ -288,8 +306,11 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/engineering-quality': typeof EngineeringQualityRoute
   '/facilities': typeof FacilitiesRoute
+  '/gallery': typeof GalleryRoute
+  '/innovation': typeof InnovationRoute
   '/investor-relations': typeof InvestorRelationsRoute
   '/leadership': typeof LeadershipRoute
+  '/our-journey': typeof OurJourneyRoute
   '/products-applications': typeof ProductsApplicationsRoute
   '/company/leadership': typeof CompanyLeadershipRoute
   '/company/our-business': typeof CompanyOurBusinessRoute
@@ -331,8 +352,11 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/engineering-quality': typeof EngineeringQualityRoute
   '/facilities': typeof FacilitiesRoute
+  '/gallery': typeof GalleryRoute
+  '/innovation': typeof InnovationRoute
   '/investor-relations': typeof InvestorRelationsRoute
   '/leadership': typeof LeadershipRoute
+  '/our-journey': typeof OurJourneyRoute
   '/products-applications': typeof ProductsApplicationsRoute
   '/company/leadership': typeof CompanyLeadershipRoute
   '/company/our-business': typeof CompanyOurBusinessRoute
@@ -375,8 +399,11 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/engineering-quality': typeof EngineeringQualityRoute
   '/facilities': typeof FacilitiesRoute
+  '/gallery': typeof GalleryRoute
+  '/innovation': typeof InnovationRoute
   '/investor-relations': typeof InvestorRelationsRoute
   '/leadership': typeof LeadershipRoute
+  '/our-journey': typeof OurJourneyRoute
   '/products-applications': typeof ProductsApplicationsRoute
   '/company/leadership': typeof CompanyLeadershipRoute
   '/company/our-business': typeof CompanyOurBusinessRoute
@@ -420,8 +447,11 @@ export interface FileRouteTypes {
     | '/contact'
     | '/engineering-quality'
     | '/facilities'
+    | '/gallery'
+    | '/innovation'
     | '/investor-relations'
     | '/leadership'
+    | '/our-journey'
     | '/products-applications'
     | '/company/leadership'
     | '/company/our-business'
@@ -463,8 +493,11 @@ export interface FileRouteTypes {
     | '/contact'
     | '/engineering-quality'
     | '/facilities'
+    | '/gallery'
+    | '/innovation'
     | '/investor-relations'
     | '/leadership'
+    | '/our-journey'
     | '/products-applications'
     | '/company/leadership'
     | '/company/our-business'
@@ -506,8 +539,11 @@ export interface FileRouteTypes {
     | '/contact'
     | '/engineering-quality'
     | '/facilities'
+    | '/gallery'
+    | '/innovation'
     | '/investor-relations'
     | '/leadership'
+    | '/our-journey'
     | '/products-applications'
     | '/company/leadership'
     | '/company/our-business'
@@ -550,8 +586,11 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   EngineeringQualityRoute: typeof EngineeringQualityRoute
   FacilitiesRoute: typeof FacilitiesRoute
+  GalleryRoute: typeof GalleryRoute
+  InnovationRoute: typeof InnovationRoute
   InvestorRelationsRoute: typeof InvestorRelationsRoute
   LeadershipRoute: typeof LeadershipRoute
+  OurJourneyRoute: typeof OurJourneyRoute
   ProductsApplicationsRoute: typeof ProductsApplicationsRoute
   CompanyLeadershipRoute: typeof CompanyLeadershipRoute
   CompanyOurBusinessRoute: typeof CompanyOurBusinessRoute
@@ -631,6 +670,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FacilitiesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/gallery': {
+      id: '/gallery'
+      path: '/gallery'
+      fullPath: '/gallery'
+      preLoaderRoute: typeof GalleryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/innovation': {
+      id: '/innovation'
+      path: '/innovation'
+      fullPath: '/innovation'
+      preLoaderRoute: typeof InnovationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/investor-relations': {
       id: '/investor-relations'
       path: '/investor-relations'
@@ -643,6 +696,13 @@ declare module '@tanstack/react-router' {
       path: '/leadership'
       fullPath: '/leadership'
       preLoaderRoute: typeof LeadershipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/our-journey': {
+      id: '/our-journey'
+      path: '/our-journey'
+      fullPath: '/our-journey'
+      preLoaderRoute: typeof OurJourneyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/products-applications': {
@@ -886,8 +946,11 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   EngineeringQualityRoute: EngineeringQualityRoute,
   FacilitiesRoute: FacilitiesRoute,
+  GalleryRoute: GalleryRoute,
+  InnovationRoute: InnovationRoute,
   InvestorRelationsRoute: InvestorRelationsRoute,
   LeadershipRoute: LeadershipRoute,
+  OurJourneyRoute: OurJourneyRoute,
   ProductsApplicationsRoute: ProductsApplicationsRoute,
   CompanyLeadershipRoute: CompanyLeadershipRoute,
   CompanyOurBusinessRoute: CompanyOurBusinessRoute,

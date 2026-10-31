@@ -128,3 +128,4 @@ if (isCRLF) {
 
 fs.writeFileSync(footerPath, normC, 'utf8');
 console.log('Successfully updated SiteFooter.tsx');
+

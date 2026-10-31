@@ -52,3 +52,4 @@ pages.forEach((p) => {
 
 fs.writeFileSync(pagesPath, JSON.stringify(pages, null, 2) + '\n', 'utf8');
 console.log('Successfully updated pages.json');
+

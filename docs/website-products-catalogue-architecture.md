@@ -58,3 +58,4 @@ The container portfolio encompasses verified designs engineered for standard mul
 - Headline applied: *"The cargo picks the container. We engineer it."*
 - Jump anchors verified: `#containers`, `#wagons`, `#foundry` operational.
 - All references to "16 configurations" replaced with dynamic descriptions.
+
