@@ -4,27 +4,27 @@ import { SiteLink } from "./SiteLink";
 export const CO_LOCATION_ADVANTAGES = [
   {
     num: "01",
-    title: "Zero Empty-Container Repositioning (Factory-on-Siding)",
+    title: "Co-Located Container Fabrication & Rail Wharf",
     tag: "Co-Located Production",
     icon: Factory,
     summary:
       "Container fabrication (220 m × 45 m shed) sits directly alongside the 720 m × 30 m GCT rail wharf on the same plot (Khasra No. 438).",
     detail:
-      "Newly built or refurbished containers move straight from the paint booth to the loading platform for first-load dispatch, eliminating empty road haulage from distant yards.",
-    stat: "0 km Haul",
+      "Newly built or refurbished containers move straight from the paint booth to the loading platform for first-load dispatch, reducing road haulage legs from distant storage yards.",
+    stat: "Direct Access",
     statLabel: "Factory to Rail Wharf",
   },
   {
     num: "02",
-    title: "Full-Rake 720 m × 30 m Broad-Gauge Siding & Dual Handling Tracks",
-    tag: "Non-Split Rake Operations",
+    title: "720 m × 30 m Broad-Gauge Siding & Dual Handling Tracks",
+    tag: "Broad-Gauge Rail Siding",
     icon: Train,
     summary:
-      "Designed to handle full broad-gauge freight rakes (45 BLC/BLSS wagons) without splitting rakes.",
+      "Engineered to handle broad-gauge freight rakes directly on the private rail siding.",
     detail:
       "Located 7.33 km from Chitrod junction on the Mundra–Kandla–Palanpur rail corridor and directly on NH-27 (~68 km to Deendayal/Kandla Port, ~132 km to Mundra Port).",
-    stat: "45 Wagons",
-    statLabel: "Single Placement Capacity",
+    stat: "720 Metres",
+    statLabel: "Broad-Gauge Siding Length",
   },
   {
     num: "03",

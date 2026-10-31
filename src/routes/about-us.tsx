@@ -120,7 +120,7 @@ export function AboutUsPage() {
             <div className="flex flex-col justify-between overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md">
               <div className="aspect-[16/10] overflow-hidden bg-slate-100">
                 <img
-                  src="/assets/manufacturing/Rewari Kalyani Casttech.jpeg"
+                  src="/assets/manufacturing/Rewari Kalyani Casttech.png"
                   alt="Rewari Works container manufacturing"
                   className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                   loading="lazy"

@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
+import { InvestorDocumentLibrary } from "@/components/site/InvestorDocumentLibrary";
 import {
   TrendingUp,
   FileText,
@@ -473,6 +474,9 @@ export function InvestorRelationsPage() {
             </table>
           </div>
         </section>
+
+        {/* Section: Public Document Centre (Approved Document Library) */}
+        <InvestorDocumentLibrary className="pt-2" />
 
         {/* Section: Material Regulatory & Corporate Disclosures (Regulation 30 LODR) */}
         <section id="regulation-30" aria-labelledby="material-disclosures-heading" className="scroll-mt-24">

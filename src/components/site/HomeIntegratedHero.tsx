@@ -30,13 +30,7 @@ export function HomeIntegratedHero() {
           {/* LEFT AUTHORITY COLUMN (7 Cols on LG)                      */}
           {/* ========================================================== */}
           <div className="lg:col-span-6 xl:col-span-7">
-            {/* Statutory Pill */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-md">
-              <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>BSE SME: 544023 · Incorporated 2012 · Rewari (Haryana) &amp; Shivlakha (Gujarat)</span>
-            </div>
-
-            <h1 className="mt-5 font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl xl:text-6xl">
+            <h1 className="font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl xl:text-6xl">
               Built for what{" "}
               <br />
               <span className="text-[#5b8def]">India moves.</span>
@@ -46,34 +40,24 @@ export function HomeIntegratedHero() {
               We manufacture standard and special-application freight containers, produce ferrous castings for rail and industry at Rewari Works (Haryana), and operate a rail-linked manufacturing and cargo terminal platform at Shivlakha (Kachchh, Gujarat) through wholly owned subsidiary KMT Engineering Private Limited.
             </p>
 
-            {/* 3 Primary CTAs */}
-            <div className="mt-8 flex flex-wrap items-center gap-3.5">
+            {/* 2 Clear Navigation Actions per Section 7.1 */}
+            <div className="mt-8 flex flex-wrap items-center gap-4">
               <Button
                 asChild
                 size="lg"
-                className="h-12 rounded-lg bg-[#1b4b96] px-6 text-sm font-bold text-white shadow-lg transition-all hover:bg-[#143a75] hover:shadow-xl hover:-translate-y-0.5"
+                className="h-12 rounded-lg bg-[#1b4b96] px-7 text-sm font-bold text-white shadow-lg transition-all hover:bg-[#143a75] hover:shadow-xl hover:-translate-y-0.5"
               >
-                <SiteLink to="/products-applications">
-                  Explore Containers &amp; Castings <ArrowRight className="ml-2 h-4 w-4" />
+                <SiteLink to="/manufacturing">
+                  Explore Manufacturing <ArrowRight className="ml-2 h-4 w-4" />
                 </SiteLink>
               </Button>
               <Button
                 asChild
                 size="lg"
-                className="h-12 rounded-lg border border-white/30 bg-white/10 px-6 text-sm font-bold text-white backdrop-blur-md transition-all hover:bg-white hover:text-[#07162c]"
+                className="h-12 rounded-lg border border-white/30 bg-white/10 px-7 text-sm font-bold text-white backdrop-blur-md transition-all hover:bg-white hover:text-[#07162c]"
               >
                 <SiteLink to="/shivlakha-rail-logistics">
-                  Explore Shivlakha Hub
-                </SiteLink>
-              </Button>
-              <Button
-                asChild
-                variant="ghost"
-                size="lg"
-                className="h-12 rounded-lg text-sm font-semibold text-white/90 hover:bg-white/10 hover:text-white"
-              >
-                <SiteLink to="/contact#enquiry-form">
-                  Business Enquiry &rarr;
+                  Explore Shivlakha
                 </SiteLink>
               </Button>
             </div>

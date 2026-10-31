@@ -72,3 +72,4 @@ newPages.forEach(np => {
 
 fs.writeFileSync(pagesPath, JSON.stringify(pages, null, 2) + '\n', 'utf8');
 console.log('Successfully added our-journey, innovation, and gallery to pages.json');
+

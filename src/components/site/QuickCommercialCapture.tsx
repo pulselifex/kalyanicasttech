@@ -162,14 +162,14 @@ export function QuickCommercialCapture({
       <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end border-b border-white/15 pb-6">
         <div>
           <span className="font-mono text-xs font-bold uppercase tracking-wider text-emerald-400">
-            Quick Commercial Qualification Desk
+            Commercial &amp; Movement Enquiry
           </span>
           <h2 className="mt-1 font-display text-2xl font-extrabold sm:text-3xl text-white">
             Connect with Kalyani Cast Tech Commercial Teams
           </h2>
           <p className="mt-2 text-xs sm:text-sm text-white/80 max-w-2xl leading-relaxed">
-            Submit rapid technical and commercial parameters. Direct routing to designated engineering and
-            terminal officers with guaranteed same-business-day acknowledgement.
+            Submit cargo, product specification or facility visit parameters for review by designated engineering and
+            terminal officers.
           </p>
         </div>
 

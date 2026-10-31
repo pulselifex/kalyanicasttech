@@ -18,7 +18,7 @@ const manufacturingDestinations = [
     link: "/facilities",
     linkText: "Explore Operating Facilities",
     icon: Factory,
-    photo: "/assets/manufacturing/Rewari Kalyani Casttech.jpeg",
+    photo: "/assets/manufacturing/Rewari Kalyani Casttech.png",
     stat: "Rewari & Shivlakha",
     statLabel: "Dual-Plant Infrastructure",
   },

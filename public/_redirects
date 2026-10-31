@@ -125,3 +125,9 @@
 
 # 6. Netlify SPA Rewrite Rule for Direct Deep-Linking & Refresh
 /*                                                                     /index.html 200
+
+/documents/investors/Statment-of-Deviation_31.09.2024.pdf /documents/investors/Statement-of-Deviation_30.09.2024.pdf 301!
+/documents/investors/Statment-of-Deviation_31.03.2025.pdf /documents/investors/Statement-of-Deviation_31.03.2025.pdf 301!
+/documents/investors/C.-Code-of-Practices-and-Procedures-for-Fair-Disclosure-of-UPSI-1.pdf /documents/investors/C.-Code-of-Practices-and-Procedures-for-Fair-Disclosure-of-UPSI.pdf 301!
+/documents/investors/FAMILIARISATION_PROGRAMME_FOR_INDEPENDENT_DIRECTORS-1.pdf /documents/investors/FAMILIARISATION_PROGRAMME_FOR_INDEPENDENT_DIRECTORS.pdf 301!
+/documents/investors/RELATED-PARTY-TRANSACTION-1.pdf /documents/investors/E.-Policy-on-RPTrelated-party-transaction.pdf 301!

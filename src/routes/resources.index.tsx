@@ -23,14 +23,6 @@ export const Route = createFileRoute("/resources/")({
 
 const brochuresAndCerts = [
   {
-    title: "ISO 9001:2015 Quality Management System Certificate",
-    scope: "Certificate documentation is being updated. Quality assurance protocols adhere to ISO 9001 standards; please contact the company for current approved documentation.",
-    type: "Certificate Document",
-    fileSize: "Under Document Update",
-    url: "",
-    badge: "Quality Management",
-  },
-  {
     title: "Lloyd's Register Steel Castings Foundry Approval (LR2489004WA)",
     scope:
       "Approved manufacture of container corner castings in accordance with LR Rules for Materials, Chapter 4, Section 9. Valid 01 July 2024 to 30 June 2027.",
@@ -56,15 +48,6 @@ const brochuresAndCerts = [
     fileSize: "Manufacturer Approval",
     url: "/documents/approvals/Competent-Manufacturer.pdf",
     badge: "Indian Register of Shipping",
-  },
-  {
-    title: "IS 12117:1996 Class A Ferrous Foundry Accreditation",
-    scope:
-      "Certificate documentation is being updated. Class A Ferrous Foundry compliance for steel, SG iron and graded iron castings; please contact the company for current approved documentation.",
-    type: "Certificate Document",
-    fileSize: "Under Document Update",
-    url: "",
-    badge: "BIS Foundry Standard",
   },
   {
     title: "Kalyani Cast Tech Corporate Brochure",

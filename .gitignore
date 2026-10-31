@@ -40,3 +40,6 @@ desktop.ini
 audit_crawler.cjs
 crawl_audit_result.json
 tab_audit_results.json
+
+# Local Backups
+.backup/

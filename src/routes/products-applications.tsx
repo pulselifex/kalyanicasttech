@@ -104,49 +104,49 @@ export function ProductsApplicationsPage() {
               title: "Cargo & Industry Solutions",
               desc: "6-Sector commodity matrix matching freight with container & terminal solutions.",
               anchor: "cargo-solutions",
-              count: "6 Sectors",
+              tag: "Commodity Solutions",
             },
             {
               title: "Standard ISO Containers",
               desc: "20' and 40' GP and High Cube containers tested to ISO 1496.",
               anchor: "standard-iso",
-              count: "4 Models",
+              tag: "ISO 1496 Series-1",
             },
             {
               title: "Double-Stack Dwarf Range",
               desc: "2,600 mm wide x 1,930 mm high for electrified Indian Railways routes.",
               anchor: "dwarf",
-              count: "3 Models",
+              tag: "Electrified Corridors",
             },
             {
               title: "Coiltainers & Heavy Cargo",
               desc: "Heavy-duty open top boxes rated for 36 MT lift-on and 71 MT chassis.",
               anchor: "coiltainers",
-              count: "6 Models",
+              tag: "High-Payload Steel",
             },
             {
               title: "Tank & Hopper Series",
               desc: "31 m³ liquid tanks and 37 m³ gravity discharge hoppers.",
               anchor: "tank-hopper",
-              count: "2 Models",
+              tag: "Dry & Liquid Bulk",
             },
             {
               title: "CUBOID Parcel & Auto Boxes",
               desc: "12.5 m³ boxes carrying 10 motorbikes or 4 three-wheelers per unit.",
               anchor: "cuboid",
-              count: "1 Model",
+              tag: "Parcel Logistics",
             },
             {
               title: "Railway Wagons (Rolling Stock)",
               desc: "Bi-Level auto car carriers, container flat wagons, and heavy steel wagons.",
               anchor: "wagons",
-              count: "4 Configurations",
+              tag: "Under Development",
             },
             {
               title: "Foundry & Railway Castings",
               desc: "ISO 1161 corner castings and machined railway rolling-stock components.",
               anchor: "castings",
-              count: "Foundry Range",
+              tag: "Class A Castings",
             },
           ].map((card) => (
             <a
@@ -155,7 +155,7 @@ export function ProductsApplicationsPage() {
               className="group rounded-xl border border-[#d9dfe6] bg-white p-5 shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md"
             >
               <div className="flex items-center justify-between">
-                <span className="font-mono text-xs font-bold text-[#1b4b96]">{card.count}</span>
+                <span className="font-mono text-xs font-bold text-[#1b4b96]">{card.tag}</span>
                 <ArrowRight className="h-4 w-4 text-[#44505e] transition-transform group-hover:translate-x-1 group-hover:text-[#1b4b96]" />
               </div>
               <h3 className="mt-3 font-display text-base font-bold text-[#101820] group-hover:text-[#1b4b96]">
@@ -405,19 +405,12 @@ export function ProductsApplicationsPage() {
                 variant="outline"
                 className="h-11 rounded-md border-[#d9dfe6] bg-white px-6 text-sm font-semibold text-[#101820] hover:border-[#1b4b96]"
               >
-                <SiteLink to="/resources">
-                  Browse Resources &amp; Specifications
+                <SiteLink to="/engineering-quality">
+                  Engineering &amp; Quality Scope
                 </SiteLink>
               </Button>
             </div>
           </div>
-        </div>
-
-        {/* ============================================================ */}
-        {/* Quick Commercial Qualification Bar                           */}
-        {/* ============================================================ */}
-        <div className="mt-16">
-          <QuickCommercialCapture initialMode="quote" />
         </div>
       </div>
     </div>

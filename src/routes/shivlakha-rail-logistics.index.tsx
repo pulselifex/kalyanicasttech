@@ -369,7 +369,7 @@ function ShivlakhaPage() {
               asChild
               className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
             >
-              <SiteLink to="/business-enquiry">Submit Cargo Movement Details &rarr;</SiteLink>
+              <SiteLink to="/contact#enquiry-form">Submit Cargo Movement Details &rarr;</SiteLink>
             </Button>
             <Button
               asChild
@@ -379,13 +379,6 @@ function ShivlakhaPage() {
               <SiteLink to="/contact">Contact Terminal Operations</SiteLink>
             </Button>
           </div>
-        </div>
-
-        {/* ============================================================ */}
-        {/* Quick Commercial Qualification Bar                           */}
-        {/* ============================================================ */}
-        <div className="mt-16">
-          <QuickCommercialCapture initialMode="cargo" />
         </div>
       </div>
     </div>
