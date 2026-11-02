@@ -43,7 +43,7 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
       render(<ShivlakhaPage />);
       expect(
         screen.getByText(
-          /The Shivlakha Integrated Project is being developed through KMT Engineering Private Limited, the project's working special purpose vehicle \(SPV\), within the Kalyani Cast Tech Limited business framework\./i
+          /The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by SPV KMT Engineering Private Limited/i
         )
       ).toBeInTheDocument();
     });
@@ -92,7 +92,7 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
   describe("Section 4: Distinct Project Components & Status Labels", () => {
     it("renders GCT with 30 acres, 'Infrastructure Ready' badge, and 15 September 2026 inauguration", () => {
       render(<ShivlakhaPage />);
-      expect(screen.getByRole("heading", { level: 3, name: /General Cargo Terminal \(GCT\)/i })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 3, name: /Gati Shakti Terminal \(GCT\)/i })).toBeInTheDocument();
       expect(screen.getByText("Infrastructure Ready")).toBeInTheDocument();
       expect(screen.getByText(/Inaugurated 15 September 2026/i)).toBeInTheDocument();
     });
@@ -108,7 +108,7 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
 
     it("renders ICD with 30 acres, 'Under Construction' badge, and qualified LOI / planning stage", () => {
       render(<ShivlakhaPage />);
-      expect(screen.getByRole("heading", { level: 3, name: /Inland Container Depot \(ICD\)/i })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 3, name: /Inland Container Terminal \(ICT\)/i })).toBeInTheDocument();
       expect(screen.getByText("Under Construction")).toBeInTheDocument();
       expect(screen.getByText(/Qualified LOI \/ In-Principle Planning Stage/i)).toBeInTheDocument();
     });

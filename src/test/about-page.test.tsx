@@ -2,7 +2,7 @@ import { describe, it, expect } from "vitest";
 import { render, screen } from "@testing-library/react";
 import { AboutUsPage } from "@/routes/about-us";
 
-describe("About Kalyani Corporate Profile Page (WP-5B.9)", () => {
+describe("About Kalyani Corporate Profile Page (WP-5B.10 Corporate Architecture & SPV Alignment)", () => {
   describe("Section 1: Corporate Hero & Statutory Identity", () => {
     it("renders the primary H1 corporate headline", () => {
       render(<AboutUsPage />);
@@ -22,35 +22,38 @@ describe("About Kalyani Corporate Profile Page (WP-5B.9)", () => {
       expect(screen.getAllByText(/September 2012/i).length).toBeGreaterThan(0);
     });
 
-    it("provides the primary action CTAs linking to business areas and contact desk", () => {
+    it("provides the primary action CTAs linking to business divisions and contact desk", () => {
       render(<AboutUsPage />);
       const exploreBtn = screen.getByRole("link", { name: /Explore Our Business/i });
-      expect(exploreBtn).toHaveAttribute("href", "#business-areas");
+      expect(exploreBtn).toHaveAttribute("href", "#business-divisions");
 
       const contactBtn = screen.getByRole("link", { name: /Connect with Us/i });
       expect(contactBtn).toHaveAttribute("href", "/contact#enquiry-form");
     });
   });
 
-  describe("Section 2: Who We Are & Dual-Entity SPV Governance", () => {
+  describe("Section 2: Who We Are & Exact KMT SPV Wording", () => {
     it("identifies Kalyani Cast Tech Limited as the principal corporate entity", () => {
       render(<AboutUsPage />);
       expect(screen.getByRole("heading", { level: 2, name: /Who We Are/i })).toBeInTheDocument();
       expect(screen.getByText(/An Industrial Engineering Enterprise Focused on Heavy Cargo Equipment & Infrastructure/i)).toBeInTheDocument();
     });
 
-    it("contains the approved verbatim KMT SPV disclosure card", () => {
+    it("contains the mandatory exact KMT SPV wording seamlessly in narrative", () => {
       render(<AboutUsPage />);
-      const disclosureRegex = /The Shivlakha Integrated Project is being developed through KMT Engineering Private Limited, the project's working special purpose vehicle \(SPV\), within the Kalyani Cast Tech Limited business framework\./i;
-      expect(screen.getByText(disclosureRegex)).toBeInTheDocument();
+      const exactSentence = /The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by SPV KMT Engineering Private Limited/i;
+      expect(screen.getByText(exactSentence)).toBeInTheDocument();
     });
 
-    it("strictly omits standalone KMT navigation items, dropdowns, or secondary branding", () => {
+    it("strictly omits separate KMT disclosure card, hierarchy diagram, and standalone profiles", () => {
       const { container } = render(<AboutUsPage />);
+      // No link pointing to external KMT or standalone KMT profile
       const kmtLinks = Array.from(container.querySelectorAll("a")).filter((a) =>
         a.textContent?.includes("KMT")
       );
       expect(kmtLinks).toHaveLength(0);
+      // No standalone card heading for KMT
+      expect(screen.queryByText(/Corporate Project & Subsidiary Framework/i)).not.toBeInTheDocument();
     });
 
     it("articulates the dual-facility operational model (Rewari Works & Shivlakha)", () => {
@@ -60,23 +63,48 @@ describe("About Kalyani Corporate Profile Page (WP-5B.9)", () => {
     });
   });
 
-  describe("Section 3: Five Core Business Areas", () => {
-    it("renders all five core industrial business areas with titles and descriptions", () => {
+  describe("Section 3: Mandatory Corporate Business Architecture (Exactly Two Divisions)", () => {
+    it("presents exactly two business divisions: Manufacturing and Terminal", () => {
       render(<AboutUsPage />);
-      expect(screen.getByRole("heading", { level: 3, name: /Specialised Container Manufacturing/i })).toBeInTheDocument();
-      expect(screen.getByRole("heading", { level: 3, name: /Precision Castings/i })).toBeInTheDocument();
-      expect(screen.getByRole("heading", { level: 3, name: /Industrial Manufacturing Facilities/i })).toBeInTheDocument();
-      expect(screen.getByRole("heading", { level: 3, name: /Engineering & Quality Capabilities/i })).toBeInTheDocument();
-      expect(screen.getByRole("heading", { level: 3, name: /Integrated Shivlakha Project Development/i })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 2, name: /Our Business/i })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 3, name: /Manufacturing Division/i })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 3, name: /Terminal Division/i })).toBeInTheDocument();
     });
 
-    it("provides verified internal links from business cards to detailed pages", () => {
+    it("ensures NO five-business-area or five-pillar structure exists on the page", () => {
+      const { container } = render(<AboutUsPage />);
+      expect(container.innerHTML).not.toMatch(/five\s+business\s+areas/i);
+      expect(container.innerHTML).not.toMatch(/five\s+industrial\s+pillars/i);
+      expect(container.innerHTML).not.toMatch(/five\s+core\s+business/i);
+    });
+
+    it("structures Manufacturing Division into Container Mfg, Wagon Mfg, and Foundry Unit", () => {
+      render(<AboutUsPage />);
+      expect(screen.getByRole("heading", { level: 4, name: /Container Manufacturing/i })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 4, name: /Wagon Manufacturing/i })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 4, name: /Foundry Unit/i })).toBeInTheDocument();
+      // Verifies Corner Castings and Other Engineering Equipment are under Foundry Unit
+      expect(screen.getByText(/Corner Castings:/i)).toBeInTheDocument();
+      expect(screen.getByText(/Other Engineering Equipment:/i)).toBeInTheDocument();
+    });
+
+    it("structures Terminal Division into Gati Shakti Terminal and Inland Container Terminal", () => {
+      render(<AboutUsPage />);
+      expect(screen.getByRole("heading", { level: 4, name: /Gati Shakti Terminal/i })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 4, name: /Inland Container Terminal/i })).toBeInTheDocument();
+      expect(screen.getByText(/Inaugurated 15 September 2026/i)).toBeInTheDocument();
+      expect(screen.getByText(/Qualified LOI \/ In-Principle Planning Stage/i)).toBeInTheDocument();
+    });
+
+    it("provides verified internal links from divisions to detailed pages", () => {
       render(<AboutUsPage />);
       expect(screen.getByRole("link", { name: /Explore Container Products/i })).toHaveAttribute("href", "/products-applications");
+      expect(screen.getByRole("link", { name: /Review Wagon Capabilities/i })).toHaveAttribute("href", "/products-applications");
       expect(screen.getByRole("link", { name: /View Precision Castings/i })).toHaveAttribute("href", "/products-applications");
-      expect(screen.getByRole("link", { name: /Inspect Manufacturing Works/i })).toHaveAttribute("href", "/facilities");
-      expect(screen.getByRole("link", { name: /Review Quality & Test Rig/i })).toHaveAttribute("href", "/engineering-quality");
-      expect(screen.getByRole("link", { name: /Explore Shivlakha Integrated Project/i })).toHaveAttribute("href", "/shivlakha-rail-logistics");
+      expect(screen.getByRole("link", { name: /Explore Gati Shakti Terminal/i })).toHaveAttribute("href", "/shivlakha-rail-logistics");
+      expect(screen.getByRole("link", { name: /Review Terminal Development/i })).toHaveAttribute("href", "/shivlakha-rail-logistics");
+      expect(screen.getByRole("link", { name: /Inspect Manufacturing Facilities/i })).toHaveAttribute("href", "/facilities");
+      expect(screen.getByRole("link", { name: /Engineering & Quality Rig/i })).toHaveAttribute("href", "/engineering-quality");
     });
   });
 
@@ -101,18 +129,15 @@ describe("About Kalyani Corporate Profile Page (WP-5B.9)", () => {
 
     it("accurately maintains Shivlakha 150-acre master plan component descriptions", () => {
       render(<AboutUsPage />);
-      // GCT 30 acres, ready / inaugurated 15 Sept 2026
-      expect(screen.getAllByText(/General Cargo Terminal \(GCT, 30 acres, ready\)/i).length).toBeGreaterThan(0);
-      // ICD 30 acres under construction
-      expect(screen.getAllByText(/Inland Container Depot \(ICD, 30 acres, under construction\)/i).length).toBeGreaterThan(0);
-      // Manufacturing shed 5 acres & 85-acre land bank
+      expect(screen.getAllByText(/Gati Shakti Terminal \(30 acres, ready\)/i).length).toBeGreaterThan(0);
+      expect(screen.getAllByText(/Inland Container Terminal \(30 acres, under construction\)/i).length).toBeGreaterThan(0);
       expect(screen.getAllByText(/manufacturing shed \(5 acres\), and 85-acre land bank/i).length).toBeGreaterThan(0);
     });
 
     it("displays the operational scope disclaimer for rail siding and commercial movements", () => {
       render(<AboutUsPage />);
       expect(
-        screen.getByText(/Siding completion and infrastructure readiness at the Shivlakha GCT do not constitute regular commercial schedules or published tariffs/i)
+        screen.getByText(/Siding completion and infrastructure readiness at the Gati Shakti Terminal do not constitute regular commercial schedules or published tariffs/i)
       ).toBeInTheDocument();
     });
   });
@@ -137,19 +162,19 @@ describe("About Kalyani Corporate Profile Page (WP-5B.9)", () => {
       expect(section7).toBeInTheDocument();
 
       const expectedLinks = [
-        { label: /Our Journey/i, href: "/our-journey" },
-        { label: /Board & Management/i, href: "/leadership" },
-        { label: /Manufacturing/i, href: "/facilities" },
-        { label: /Products & Applications/i, href: "/products-applications" },
-        { label: /Engineering & Quality/i, href: "/engineering-quality" },
-        { label: /Shivlakha Project/i, href: "/shivlakha-rail-logistics" },
-        { label: /Investor Relations/i, href: "/investor-relations" },
-        { label: /Contact Desk/i, href: "/contact" },
+        { label: "Our Journey", href: "/our-journey" },
+        { label: "Board & Management", href: "/leadership" },
+        { label: "Manufacturing", href: "/facilities" },
+        { label: "Products & Applications", href: "/products-applications" },
+        { label: "Engineering & Quality", href: "/engineering-quality" },
+        { label: "Shivlakha Project", href: "/shivlakha-rail-logistics" },
+        { label: "Investor Relations", href: "/investor-relations" },
+        { label: "Contact Desk", href: "/contact" },
       ];
 
       for (const linkItem of expectedLinks) {
         const linkElem = Array.from(section7!.querySelectorAll("a")).find((a) =>
-          linkItem.label.test(a.textContent || "")
+          a.textContent?.includes(linkItem.label)
         );
         expect(linkElem).toBeDefined();
         expect(linkElem).toHaveAttribute("href", linkItem.href);

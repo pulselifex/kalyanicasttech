@@ -16,8 +16,6 @@ import {
   Compass,
   FileCheck,
   TrendingUp,
-  AlertCircle,
-  ExternalLink,
 } from "lucide-react";
 
 export const Route = createFileRoute("/about-us")({
@@ -89,7 +87,7 @@ export function AboutUsPage() {
               asChild
               className="h-11 rounded-md bg-blue-600 px-6 text-sm font-semibold text-white shadow-sm hover:bg-blue-500 transition-colors"
             >
-              <a href="#business-areas">
+              <a href="#business-divisions">
                 Explore Our Business <ArrowRight className="ml-2 h-4 w-4" />
               </a>
             </Button>
@@ -140,32 +138,16 @@ export function AboutUsPage() {
                   <strong className="text-slate-200">Kalyani Cast Tech Limited</strong> is an Indian listed
                   industrial engineering company incorporated in September 2012 (BSE SME: 544023, CIN:
                   L26990DL2012PLC242760). The company develops, fabricates, and supplies specialised freight
-                  containers, precision ferrous castings, and heavy engineering components designed to meet the
+                  containers, precision ferrous castings, and heavy engineering equipment designed to meet the
                   rigorous operating standards of rail logistics and industrial bulk transport.
                 </p>
                 <p>
                   Our operations are structured around a disciplined, dual-location industrial framework:
                   an established manufacturing and foundry base at <strong className="text-slate-200">Rewari Works</strong> (Haryana),
-                  coupled with an ongoing rail-linked multimodal logistics and manufacturing development at{" "}
+                  coupled with an ongoing rail-linked multimodal development at{" "}
                   <strong className="text-slate-200">Shivlakha</strong> (Kachchh, Gujarat).
+                  The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by SPV KMT Engineering Private Limited.
                 </p>
-              </div>
-
-              {/* Statutory SPV Disclosure Card */}
-              <div className="rounded-xl border border-blue-900/60 bg-blue-950/30 p-5 backdrop-blur-sm">
-                <div className="flex items-start gap-3">
-                  <ShieldCheck className="h-5 w-5 text-blue-400 shrink-0 mt-0.5" />
-                  <div>
-                    <h3 className="text-xs font-mono uppercase tracking-wider text-blue-300 font-semibold">
-                      Corporate Project &amp; Subsidiary Framework
-                    </h3>
-                    <p className="mt-1.5 text-xs sm:text-sm leading-relaxed text-blue-100">
-                      The Shivlakha Integrated Project is being developed through KMT Engineering Private Limited,
-                      the project&apos;s working special purpose vehicle (SPV), within the Kalyani Cast Tech Limited
-                      business framework.
-                    </p>
-                  </div>
-                </div>
               </div>
             </div>
 
@@ -206,10 +188,6 @@ export function AboutUsPage() {
                     <dt className="text-slate-400">Foundry Standard</dt>
                     <dd className="font-mono text-slate-200">IS 12117 Class A (Rewari)</dd>
                   </div>
-                  <div className="py-2.5 flex justify-between items-center">
-                    <dt className="text-slate-400">Project Execution SPV</dt>
-                    <dd className="text-slate-300 text-right">KMT Engineering Pvt. Ltd.</dd>
-                  </div>
                 </dl>
               </div>
             </div>
@@ -217,191 +195,244 @@ export function AboutUsPage() {
         </section>
 
         {/* ============================================================ */}
-        {/* 3. SECTION 3 — OUR BUSINESS (FIVE INDUSTRIAL PILLARS)        */}
+        {/* 3. SECTION 3 — OUR BUSINESS (EXACTLY TWO DIVISIONS)          */}
         {/* ============================================================ */}
-        <section id="business-areas" aria-labelledby="our-business-heading" className="scroll-mt-24">
+        <section id="business-divisions" aria-labelledby="our-business-heading" className="scroll-mt-24">
           <div className="max-w-3xl">
             <p className="text-xs font-mono font-semibold uppercase tracking-wider text-blue-400">
-              Section 03 · Industrial Operations
+              Section 03 · Corporate Business Architecture
             </p>
             <h2 id="our-business-heading" className="mt-1 text-2xl font-bold tracking-tight text-white sm:text-3xl">
               Our Business
             </h2>
             <p className="mt-2 text-sm sm:text-base text-slate-400">
-              Kalyani Cast Tech Limited focuses on five coordinated industrial areas, combining specialised container
-              fabrication and precision ferrous castings with heavy engineering infrastructure and rail logistics development.
+              Kalyani Cast Tech Limited operates through exactly two core business divisions: the{" "}
+              <strong className="text-slate-200">Manufacturing Division</strong> and the{" "}
+              <strong className="text-slate-200">Terminal Division</strong>.
             </p>
           </div>
 
-          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {/* Business Area 1: Specialised Container Manufacturing */}
-            <div className="group rounded-xl border border-slate-800 bg-slate-900/60 overflow-hidden shadow-sm hover:border-slate-700 transition-all flex flex-col justify-between">
-              <div className="aspect-[16/10] overflow-hidden bg-slate-950">
-                <img
-                  src="/assets/containers/Salt  n multipurpose Containers.png"
-                  alt="Specialised freight containers in assembly yard at Kalyani Cast Tech"
-                  className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
+          <div className="mt-10 space-y-12">
+            {/* ── DIVISION 1: MANUFACTURING ── */}
+            <div className="rounded-2xl border border-blue-900/50 bg-slate-900/60 p-6 sm:p-8">
+              <div className="border-b border-slate-800 pb-5">
+                <div className="inline-flex items-center gap-2 rounded-full border border-blue-700/50 bg-blue-950/60 px-3 py-1 text-xs font-mono font-semibold uppercase tracking-wider text-blue-300">
+                  <Factory className="h-3.5 w-3.5" />
+                  Division 1
+                </div>
+                <h3 className="mt-2 text-xl sm:text-2xl font-bold text-white">
+                  Manufacturing Division
+                </h3>
+                <p className="mt-1 text-xs sm:text-sm text-slate-400 max-w-3xl">
+                  Encompasses heavy industrial container fabrication, railway wagon manufacturing, and the
+                  dedicated Foundry Unit producing certified container corner castings and engineering components.
+                </p>
               </div>
-              <div className="p-6 flex flex-1 flex-col justify-between">
-                <div>
-                  <span className="font-mono text-xs font-semibold uppercase tracking-wider text-blue-400">
-                    Business Area 01
-                  </span>
-                  <h3 className="mt-1 text-lg font-bold text-white">
-                    Specialised Container Manufacturing
-                  </h3>
-                  <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
-                    Engineering and fabrication of ISO standard intermodal containers, heavy open-top coiltainers,
-                    bulk mineral containers, and application-specific boxes tailored to customer cargo load limits.
-                  </p>
+
+              {/* Three Manufacturing Activities */}
+              <div className="mt-6 grid gap-6 md:grid-cols-3">
+                {/* Activity A: Container Manufacturing */}
+                <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-5 flex flex-col justify-between">
+                  <div>
+                    <div className="aspect-[16/10] overflow-hidden rounded-lg bg-slate-900 mb-4">
+                      <img
+                        src="/assets/containers/Salt  n multipurpose Containers.png"
+                        alt="Specialised freight containers in assembly yard at Kalyani Cast Tech"
+                        className="h-full w-full object-cover"
+                        loading="lazy"
+                      />
+                    </div>
+                    <span className="font-mono text-xs font-semibold uppercase text-blue-400">Activity A</span>
+                    <h4 className="mt-1 text-base font-bold text-white">
+                      Container Manufacturing
+                    </h4>
+                    <p className="mt-2 text-xs text-slate-400 leading-relaxed">
+                      Engineering and fabrication of ISO standard intermodal containers, heavy open-top coiltainers,
+                      bulk mineral containers, and application-specific boxes tailored to customer cargo load limits.
+                    </p>
+                  </div>
+                  <div className="mt-4 pt-3 border-t border-slate-800">
+                    <SiteLink
+                      to="/products-applications"
+                      className="inline-flex items-center text-xs font-semibold text-blue-400 hover:text-blue-300"
+                    >
+                      Explore Container Products <ArrowRight className="ml-1 h-3 w-3" />
+                    </SiteLink>
+                  </div>
                 </div>
-                <div className="mt-6 pt-4 border-t border-slate-800">
-                  <SiteLink
-                    to="/products-applications"
-                    className="inline-flex items-center text-xs font-semibold text-blue-400 hover:text-blue-300"
-                  >
-                    Explore Container Products <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
-                  </SiteLink>
+
+                {/* Activity B: Wagon Manufacturing */}
+                <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-5 flex flex-col justify-between">
+                  <div>
+                    <div className="aspect-[16/10] overflow-hidden rounded-lg bg-slate-900 mb-4">
+                      <img
+                        src="/assets/containers/Next-Generation Container Wagon Design.png"
+                        alt="Railway wagon concept and structural design"
+                        className="h-full w-full object-cover"
+                        loading="lazy"
+                      />
+                    </div>
+                    <span className="font-mono text-xs font-semibold uppercase text-blue-400">Activity B</span>
+                    <h4 className="mt-1 text-base font-bold text-white">
+                      Wagon Manufacturing
+                    </h4>
+                    <p className="mt-2 text-xs text-slate-400 leading-relaxed">
+                      Manufacturing of railway wagons. Development of specialized freight rolling stock designed for
+                      intermodal and bulk rail transit, with manufacturing bays co-located with rail access.
+                    </p>
+                  </div>
+                  <div className="mt-4 pt-3 border-t border-slate-800">
+                    <SiteLink
+                      to="/products-applications"
+                      className="inline-flex items-center text-xs font-semibold text-blue-400 hover:text-blue-300"
+                    >
+                      Review Wagon Capabilities <ArrowRight className="ml-1 h-3 w-3" />
+                    </SiteLink>
+                  </div>
                 </div>
+
+                {/* Activity C: Foundry Unit */}
+                <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-5 flex flex-col justify-between">
+                  <div>
+                    <div className="aspect-[16/10] overflow-hidden rounded-lg bg-slate-900 mb-4 flex items-center justify-center p-3">
+                      <img
+                        src="/assets/castings/corner-castings-for-containers.png"
+                        alt="Certified container corner castings manufactured by Kalyani Cast Tech"
+                        className="h-full w-full object-contain"
+                        loading="lazy"
+                      />
+                    </div>
+                    <span className="font-mono text-xs font-semibold uppercase text-blue-400">Activity C</span>
+                    <h4 className="mt-1 text-base font-bold text-white">
+                      Foundry Unit
+                    </h4>
+                    <div className="mt-2 space-y-2 text-xs text-slate-400 leading-relaxed">
+                      <p>
+                        <strong className="text-slate-300">Corner Castings:</strong> Certified high-grade ferrous corner
+                        castings manufactured to international dimensional and metallurgical tolerances.
+                      </p>
+                      <p>
+                        <strong className="text-slate-300">Other Engineering Equipment:</strong> Locomotive brake blocks,
+                        bearing housings, and railway structural equipment under IS 12117 Class A.
+                      </p>
+                    </div>
+                  </div>
+                  <div className="mt-4 pt-3 border-t border-slate-800">
+                    <SiteLink
+                      to="/products-applications"
+                      className="inline-flex items-center text-xs font-semibold text-blue-400 hover:text-blue-300"
+                    >
+                      View Precision Castings <ArrowRight className="ml-1 h-3 w-3" />
+                    </SiteLink>
+                  </div>
+                </div>
+              </div>
+
+              {/* Manufacturing Cross-Links */}
+              <div className="mt-6 flex flex-wrap items-center gap-4 border-t border-slate-800/80 pt-4 text-xs font-mono">
+                <span className="text-slate-400">Supporting Facilities:</span>
+                <SiteLink to="/facilities" className="text-blue-400 hover:underline">
+                  Inspect Manufacturing Facilities &rarr;
+                </SiteLink>
+                <span className="text-slate-600">&middot;</span>
+                <SiteLink to="/engineering-quality" className="text-blue-400 hover:underline">
+                  Engineering &amp; Quality Rig &rarr;
+                </SiteLink>
               </div>
             </div>
 
-            {/* Business Area 2: Precision Castings */}
-            <div className="group rounded-xl border border-slate-800 bg-slate-900/60 overflow-hidden shadow-sm hover:border-slate-700 transition-all flex flex-col justify-between">
-              <div className="aspect-[16/10] overflow-hidden bg-slate-950 flex items-center justify-center p-4">
-                <img
-                  src="/assets/castings/corner-castings-for-containers.png"
-                  alt="Certified container corner castings manufactured by Kalyani Cast Tech"
-                  className="h-full w-full object-contain group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-              </div>
-              <div className="p-6 flex flex-1 flex-col justify-between">
-                <div>
-                  <span className="font-mono text-xs font-semibold uppercase tracking-wider text-blue-400">
-                    Business Area 02
-                  </span>
-                  <h3 className="mt-1 text-lg font-bold text-white">
-                    Precision Castings
-                  </h3>
-                  <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
-                    Production of high-integrity ferrous castings including certified container corner castings,
-                    locomotive brake blocks, bearing housings, and structural railway equipment.
-                  </p>
+            {/* ── DIVISION 2: TERMINAL ── */}
+            <div className="rounded-2xl border border-emerald-900/50 bg-slate-900/60 p-6 sm:p-8">
+              <div className="border-b border-slate-800 pb-5">
+                <div className="inline-flex items-center gap-2 rounded-full border border-emerald-700/50 bg-emerald-950/60 px-3 py-1 text-xs font-mono font-semibold uppercase tracking-wider text-emerald-300">
+                  <Train className="h-3.5 w-3.5" />
+                  Division 2
                 </div>
-                <div className="mt-6 pt-4 border-t border-slate-800">
-                  <SiteLink
-                    to="/products-applications"
-                    className="inline-flex items-center text-xs font-semibold text-blue-400 hover:text-blue-300"
-                  >
-                    View Precision Castings <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
-                  </SiteLink>
-                </div>
+                <h3 className="mt-2 text-xl sm:text-2xl font-bold text-white">
+                  Terminal Division
+                </h3>
+                <p className="mt-1 text-xs sm:text-sm text-slate-400 max-w-3xl">
+                  Encompasses integrated rail-linked multimodal cargo terminals co-located with manufacturing at
+                  Shivlakha, Kachchh, Gujarat.
+                </p>
               </div>
-            </div>
 
-            {/* Business Area 3: Industrial Manufacturing Facilities */}
-            <div className="group rounded-xl border border-slate-800 bg-slate-900/60 overflow-hidden shadow-sm hover:border-slate-700 transition-all flex flex-col justify-between">
-              <div className="aspect-[16/10] overflow-hidden bg-slate-950">
-                <img
-                  src="/assets/manufacturing/Rewari Kalyani Casttech.png"
-                  alt="Rewari Works heavy fabrication bay and foundry facilities"
-                  className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-              </div>
-              <div className="p-6 flex flex-1 flex-col justify-between">
-                <div>
-                  <span className="font-mono text-xs font-semibold uppercase tracking-wider text-blue-400">
-                    Business Area 03
-                  </span>
-                  <h3 className="mt-1 text-lg font-bold text-white">
-                    Industrial Manufacturing Facilities
-                  </h3>
-                  <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
-                    Foundry casting, automated plasma cutting, hydraulic forming, structural boxing, shot-blasting,
-                    and climate-controlled industrial coating at our established Rewari Works in Haryana.
-                  </p>
+              {/* Two Terminal Components */}
+              <div className="mt-6 grid gap-6 md:grid-cols-2">
+                {/* Facility 1: Gati Shakti Terminal */}
+                <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-5 flex flex-col justify-between">
+                  <div>
+                    <div className="flex items-center justify-between mb-2">
+                      <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-800/60 bg-emerald-950/40 px-2.5 py-0.5 text-xs font-mono font-semibold text-emerald-300">
+                        <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                        Infrastructure Ready
+                      </span>
+                      <span className="font-mono text-xs font-bold text-slate-300">30 Acres</span>
+                    </div>
+                    <h4 className="mt-1 text-base font-bold text-white">
+                      Gati Shakti Terminal
+                    </h4>
+                    <p className="mt-1 text-xs font-mono text-emerald-400">
+                      Inaugurated 15 September 2026
+                    </p>
+                    <p className="mt-2 text-xs text-slate-400 leading-relaxed">
+                      30-acre dedicated rail-linked cargo terminal equipped with private broad-gauge railway siding
+                      connected directly to the Indian Railways network, high-mast illumination, and heavy loading apron.
+                    </p>
+                  </div>
+                  <div className="mt-4 pt-3 border-t border-slate-800">
+                    <SiteLink
+                      to="/shivlakha-rail-logistics"
+                      className="inline-flex items-center text-xs font-semibold text-blue-400 hover:text-blue-300"
+                    >
+                      Explore Gati Shakti Terminal <ArrowRight className="ml-1 h-3 w-3" />
+                    </SiteLink>
+                  </div>
                 </div>
-                <div className="mt-6 pt-4 border-t border-slate-800">
-                  <SiteLink
-                    to="/facilities"
-                    className="inline-flex items-center text-xs font-semibold text-blue-400 hover:text-blue-300"
-                  >
-                    Inspect Manufacturing Works <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
-                  </SiteLink>
-                </div>
-              </div>
-            </div>
 
-            {/* Business Area 4: Engineering & Quality Verification */}
-            <div className="group rounded-xl border border-slate-800 bg-slate-900/60 overflow-hidden shadow-sm hover:border-slate-700 transition-all flex flex-col justify-between">
-              <div className="aspect-[16/10] overflow-hidden bg-slate-950">
-                <img
-                  src="/assets/manufacturing/Container Welding Process after Boxing.jpg"
-                  alt="Container structural welding and quality testing verification"
-                  className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-              </div>
-              <div className="p-6 flex flex-1 flex-col justify-between">
-                <div>
-                  <span className="font-mono text-xs font-semibold uppercase tracking-wider text-blue-400">
-                    Business Area 04
-                  </span>
-                  <h3 className="mt-1 text-lg font-bold text-white">
-                    Engineering &amp; Quality Capabilities
-                  </h3>
-                  <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
-                    In-house 3D CAD design analysis, metallurgical laboratory testing, spectrometer chemical audits,
-                    and a full-scale ISO 1496 Series-1 container structural test rig verifying loads up to 96,012 kg.
-                  </p>
+                {/* Facility 2: Inland Container Terminal */}
+                <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-5 flex flex-col justify-between">
+                  <div>
+                    <div className="flex items-center justify-between mb-2">
+                      <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-800/60 bg-amber-950/40 px-2.5 py-0.5 text-xs font-mono font-semibold text-amber-300">
+                        <span className="h-1.5 w-1.5 rounded-full bg-amber-400" />
+                        Under Construction
+                      </span>
+                      <span className="font-mono text-xs font-bold text-slate-300">30 Acres</span>
+                    </div>
+                    <h4 className="mt-1 text-base font-bold text-white">
+                      Inland Container Terminal
+                    </h4>
+                    <p className="mt-1 text-xs font-mono text-amber-400">
+                      Qualified LOI / In-Principle Planning Stage
+                    </p>
+                    <p className="mt-2 text-xs text-slate-400 leading-relaxed">
+                      30-acre planned facility currently under construction to provide container yard staging, customs
+                      examination, and multimodal container handling. (Not operational / not commissioned for commercial bookings).
+                    </p>
+                  </div>
+                  <div className="mt-4 pt-3 border-t border-slate-800">
+                    <SiteLink
+                      to="/shivlakha-rail-logistics"
+                      className="inline-flex items-center text-xs font-semibold text-blue-400 hover:text-blue-300"
+                    >
+                      Review Terminal Development <ArrowRight className="ml-1 h-3 w-3" />
+                    </SiteLink>
+                  </div>
                 </div>
-                <div className="mt-6 pt-4 border-t border-slate-800">
-                  <SiteLink
-                    to="/engineering-quality"
-                    className="inline-flex items-center text-xs font-semibold text-blue-400 hover:text-blue-300"
-                  >
-                    Review Quality &amp; Test Rig <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
-                  </SiteLink>
-                </div>
               </div>
-            </div>
 
-            {/* Business Area 5: Integrated Shivlakha Multimodal Project */}
-            <div className="group rounded-xl border border-slate-800 bg-slate-900/60 overflow-hidden shadow-sm hover:border-slate-700 transition-all flex flex-col justify-between md:col-span-2 lg:col-span-2">
-              <div className="aspect-[21/9] overflow-hidden bg-slate-950">
-                <img
-                  src="/assets/shivlakha/Shivlakha GCT Rail Terminal.png"
-                  alt="Shivlakha General Cargo Terminal rail siding and infrastructure"
-                  className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-              </div>
-              <div className="p-6 flex flex-1 flex-col justify-between">
-                <div>
-                  <span className="font-mono text-xs font-semibold uppercase tracking-wider text-blue-400">
-                    Business Area 05 · Multimodal Rail Platform
-                  </span>
-                  <h3 className="mt-1 text-lg font-bold text-white">
-                    Integrated Shivlakha Project Development
-                  </h3>
-                  <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
-                    A contiguous 150-acre integrated development in Kachchh, Gujarat co-locating container and wagon
-                    manufacturing with a private broad-gauge rail cargo terminal (GCT, inaugurated 15 September 2026),
-                    planned inland container depot (ICD under construction), and future expansion land bank.
-                  </p>
+              {/* 150-Acre Master Allocation & Operational Disclaimer */}
+              <div className="mt-6 rounded-xl border border-slate-800 bg-slate-950/50 p-4 space-y-2">
+                <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-slate-300">
+                  <span className="font-bold">Shivlakha Project Master Land Allocation: Exactly 150 Acres</span>
+                  <span className="text-slate-400">30A Terminal + 30A ICT + 5A Shed + 85A Expansion</span>
                 </div>
-                <div className="mt-6 pt-4 border-t border-slate-800">
-                  <SiteLink
-                    to="/shivlakha-rail-logistics"
-                    className="inline-flex items-center text-xs font-semibold text-blue-400 hover:text-blue-300"
-                  >
-                    Explore Shivlakha Integrated Project <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
-                  </SiteLink>
-                </div>
+                <p className="text-xs text-slate-400 leading-relaxed">
+                  <strong className="text-slate-300">Operational Clarity Note:</strong> Siding inauguration and infrastructure
+                  readiness at the Gati Shakti Terminal do not constitute regular scheduled rake movements or published tariffs.
+                  Commercial movements, terminal access, and siding operations are governed by railway operating rules and bilateral terms.
+                </p>
               </div>
             </div>
           </div>
@@ -589,8 +620,8 @@ export function AboutUsPage() {
                 Shivlakha Integrated Project &rarr;
               </h3>
               <p className="mt-1 text-xs text-slate-400 leading-relaxed">
-                Explore the master development combining an operational General Cargo Terminal (GCT, 30 acres, ready),
-                Inland Container Depot (ICD, 30 acres, under construction), manufacturing shed (5 acres), and 85-acre land bank.
+                Explore the master development combining the operational Gati Shakti Terminal (30 acres, ready),
+                Inland Container Terminal (30 acres, under construction), manufacturing shed (5 acres), and 85-acre land bank.
               </p>
             </SiteLink>
           </div>
@@ -598,7 +629,7 @@ export function AboutUsPage() {
           {/* Shivlakha Operational Status Clarity Callout */}
           <div className="mt-6 rounded-xl border border-slate-800 bg-slate-900/40 p-4 text-xs text-slate-400 leading-relaxed">
             <span className="font-semibold text-slate-300">Status Clarity Note:</span> Siding completion and infrastructure
-            readiness at the Shivlakha GCT do not constitute regular commercial schedules or published tariffs. Siding access,
+            readiness at the Gati Shakti Terminal do not constitute regular commercial schedules or published tariffs. Siding access,
             container handling, and commercial operations are subject to railway operating rules, bilateral agreements, and
             statutory clearances.
           </div>
@@ -759,7 +790,7 @@ export function AboutUsPage() {
                 Shivlakha Project &rarr;
               </h3>
               <p className="mt-1 text-xs text-slate-400 leading-relaxed">
-                150-acre multimodal development combining GCT rail terminal, ICD under construction, and expansion land.
+                150-acre multimodal development combining Gati Shakti Terminal, Inland Container Terminal, and expansion land.
               </p>
             </SiteLink>
 

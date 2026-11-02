@@ -2677,26 +2677,30 @@
     "name": "Our Journey",
     "url": "/our-journey",
     "seoTitle": "Our Journey | Kalyani Cast Tech Limited",
-    "meta": "Chronological timeline of key milestones in Kalyani's growth and industrial development from 2012 Rewari Works incorporation to 2026 Shivlakha GCT terminal operations and rolling stock development.",
-    "h1": "Our Journey: From Foundry to Rail-Linked Logistics",
-    "hero": "14+ years of industrial evolution, from specialized freight container manufacturing to public BSE SME listing and multi-modal terminal commissioning.",
+    "meta": "Verified corporate timeline of Kalyani Cast Tech Limited, charting the company's evolution in industrial manufacturing, specialised products, and terminal infrastructure development.",
+    "h1": "Our Journey",
+    "hero": "An evolving journey in industrial manufacturing, specialised products and terminal infrastructure development.",
     "sections": [
       {
-        "heading": "Chronological Development Ledger",
+        "heading": "Verified Corporate Milestones",
         "body": [
           {
-            "p": "Key corporate and operational milestones across 14+ years of industrial development."
+            "p": "Key corporate and industrial milestones grounded in statutory records, audited filings, and verified operational developments."
           }
         ]
       }
     ],
     "links": [
       {
-        "label": "Manufacturing",
-        "to": "/manufacturing"
+        "label": "Facilities",
+        "to": "/facilities"
       },
       {
-        "label": "Shivlakha Platform",
+        "label": "Products & Applications",
+        "to": "/products-applications"
+      },
+      {
+        "label": "Shivlakha Project",
         "to": "/shivlakha-rail-logistics"
       }
     ]

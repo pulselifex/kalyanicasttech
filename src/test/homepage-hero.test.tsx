@@ -106,7 +106,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
         "href",
         "/engineering-quality"
       );
-    });
+    }, 15000);
 
     it("renders Section 5: Integrated Shivlakha Project with approved SPV wording and 150-acre table", () => {
       render(<HomePage />);

@@ -26,7 +26,7 @@ export const Route = createFileRoute("/shivlakha-rail-logistics/")({
 const landAllocations = [
   {
     id: "gct",
-    name: "General Cargo Terminal (GCT)",
+    name: "Gati Shakti Terminal (GCT)",
     acres: 30,
     pct: "20.0%",
     status: "Infrastructure Ready",
@@ -40,7 +40,7 @@ const landAllocations = [
   },
   {
     id: "icd",
-    name: "Inland Container Depot (ICD)",
+    name: "Inland Container Terminal (ICT)",
     acres: 30,
     pct: "20.0%",
     status: "Under Construction",
@@ -236,7 +236,7 @@ function ShivlakhaPage() {
                   The Shivlakha Integrated Project is located at Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat. The development is planned as a multimodal industrial platform that combines heavy freight container and rolling-stock manufacturing with direct broad-gauge rail connectivity.
                 </p>
                 <p className="border-l-2 border-[#1b4b96] pl-4 font-medium text-[#101820]">
-                  The Shivlakha Integrated Project is being developed through KMT Engineering Private Limited, the project&apos;s working special purpose vehicle (SPV), within the Kalyani Cast Tech Limited business framework.
+                  The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by SPV KMT Engineering Private Limited.
                 </p>
                 <p>
                   Kalyani Cast Tech Limited is the listed parent company and principal corporate entity. The Shivlakha development extends the company&apos;s established manufacturing capabilities at Rewari Works (Haryana) into Gujarat&apos;s strategic maritime and industrial freight belt.
