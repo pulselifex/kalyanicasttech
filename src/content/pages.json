@@ -2295,28 +2295,44 @@
     "area": "Company",
     "name": "About Us",
     "url": "/about-us",
-    "seoTitle": "About Us | Kalyani Cast Tech Limited",
-    "meta": "Kalyani Cast Tech Limited (BSE SME: 544023), incorporated 2012, manufactures freight containers and railway castings at Rewari, Haryana.",
-    "h1": "One company. Two plants. A rail-linked cargo story still being written.",
-    "hero": "From a ferrous foundry and container plant at Rewari to a rail-linked manufacturing and terminal platform at Shivlakha.",
-    "primaryCta": "Explore Containers & Castings",
-    "secondaryCta": "Business Enquiry",
+    "seoTitle": "About Kalyani Cast Tech Limited | Corporate Profile",
+    "meta": "Learn about Kalyani Cast Tech Limited (BSE SME: 544023), its Rewari manufacturing works, precision castings, specialized freight containers, and the integrated Shivlakha development.",
+    "h1": "Kalyani Cast Tech Limited",
+    "hero": "Engineering and manufacturing capabilities supporting specialised industrial and infrastructure applications.",
+    "primaryCta": "Explore Our Business",
+    "secondaryCta": "Connect with Us",
     "links": [
       {
-        "label": "Leadership",
+        "label": "Our Journey",
+        "to": "/our-journey"
+      },
+      {
+        "label": "Board & Management",
         "to": "/leadership"
       },
       {
-        "label": "Manufacturing",
-        "to": "/manufacturing"
+        "label": "Manufacturing Facilities",
+        "to": "/facilities"
       },
       {
-        "label": "Facilities & Locations",
-        "to": "/facilities"
+        "label": "Products & Applications",
+        "to": "/products-applications"
+      },
+      {
+        "label": "Engineering & Quality",
+        "to": "/engineering-quality"
+      },
+      {
+        "label": "Shivlakha Integrated Project",
+        "to": "/shivlakha-rail-logistics"
       },
       {
         "label": "Investor Relations",
         "to": "/investor-relations"
+      },
+      {
+        "label": "Contact",
+        "to": "/contact"
       }
     ],
     "sections": [
