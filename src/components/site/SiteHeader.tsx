@@ -91,7 +91,7 @@ export function SiteHeader() {
               to="/shivlakha-rail-logistics"
               className="text-machined-slate transition-colors hover:text-steel-cobalt"
             >
-              Shivlakha Platform (KMT Engineering SPV)
+              Shivlakha Multimodal Platform
             </SiteLink>
           </div>
         </div>
@@ -311,7 +311,7 @@ export function SiteHeader() {
                 Kalyani Cast Tech Limited (Parent, BSE SME: 544023)
               </p>
               <p className="mt-1">
-                Wholly Owned Subsidiary: KMT Engineering Pvt Ltd (Shivlakha Platform)
+                Shivlakha Multimodal Platform (Kachchh, Gujarat)
               </p>
             </div>
           </div>

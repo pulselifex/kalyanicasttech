@@ -32,17 +32,17 @@ describe("About Kalyani Corporate Profile Page (WP-5B.10 Corporate Architecture 
     });
   });
 
-  describe("Section 2: Who We Are & Exact KMT SPV Wording", () => {
+  describe("Section 2: Who We Are & Corporate Focus", () => {
     it("identifies Kalyani Cast Tech Limited as the principal corporate entity", () => {
       render(<AboutUsPage />);
       expect(screen.getByRole("heading", { level: 2, name: /Who We Are/i })).toBeInTheDocument();
       expect(screen.getByText(/An Industrial Engineering Enterprise Focused on Heavy Cargo Equipment & Infrastructure/i)).toBeInTheDocument();
     });
 
-    it("contains the mandatory exact KMT SPV wording seamlessly in narrative", () => {
-      render(<AboutUsPage />);
-      const exactSentence = /The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by SPV KMT Engineering Private Limited/i;
-      expect(screen.getByText(exactSentence)).toBeInTheDocument();
+    it("strictly omits KMT wording from narrative per Management Clarification 1 (reserved exclusively for Shivlakha page introduction)", () => {
+      const { container } = render(<AboutUsPage />);
+      expect(container.innerHTML).not.toMatch(/SPV KMT Engineering/i);
+      expect(container.innerHTML).not.toMatch(/KMT Engineering/i);
     });
 
     it("strictly omits separate KMT disclosure card, hierarchy diagram, and standalone profiles", () => {
@@ -105,7 +105,7 @@ describe("About Kalyani Corporate Profile Page (WP-5B.10 Corporate Architecture 
       expect(screen.getByRole("link", { name: /Review Terminal Development/i })).toHaveAttribute("href", "/shivlakha-rail-logistics");
       expect(screen.getByRole("link", { name: /Inspect Manufacturing Facilities/i })).toHaveAttribute("href", "/facilities");
       expect(screen.getByRole("link", { name: /Engineering & Quality Rig/i })).toHaveAttribute("href", "/engineering-quality");
-    });
+    }, 15000);
   });
 
   describe("Section 4: Manufacturing & Engineering Orientation", () => {

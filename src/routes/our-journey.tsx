@@ -58,22 +58,32 @@ const companyMilestones = [
     caption: "Corporate Governance & Industry Engagement",
   },
   {
-    year: "Sept 2026",
+    year: "10 Sept 2026",
+    title: "Inland Container Terminal CBIC Approval",
+    badge: "Regulatory Approval",
+    division: "Division 2 — Terminal",
+    desc: "Central Board of Indirect Taxes and Customs (CBIC) issued formal Letter of Intent (LOI) on 10 September 2026 for the 30-acre Inland Container Terminal at Shivlakha. The facility is under construction and advancing through statutory planning permissions; approval does not constitute operational commissioning or commercial bonded cargo availability.",
+    evidence: "CBIC Letter of Intent · Inter-Ministerial Committee (IMC) Clearance",
+    photo: "/assets/shivlakha/Admin Shivlakha.jpeg",
+    caption: "Shivlakha Inland Container Terminal Development Site — Administration & Yard Staging Area",
+  },
+  {
+    year: "15 Sept 2026",
     title: "Gati Shakti Terminal Infrastructure Completion",
     badge: "Terminal Infrastructure",
     division: "Division 2 — Terminal",
-    desc: "Completion and formal inauguration on 15 September 2026 of the 30-acre Gati Shakti Terminal at Village Shivlakha, Kachchh, Gujarat. Equipped with dedicated broad-gauge railway siding connected directly to the Indian Railways network. The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by SPV KMT Engineering Private Limited.",
+    desc: "Completion and formal inauguration on 15 September 2026 of the 30-acre Gati Shakti Terminal at Village Shivlakha, Kachchh, Gujarat. Equipped with dedicated broad-gauge railway siding connected directly to the Indian Railways network.",
     evidence: "Shivlakha Terminal Infrastructure Handover & Inauguration Record",
     photo: "/assets/shivlakha/Shivlakha GCT Rail Terminal.jpeg",
     caption: "Gati Shakti Terminal (30 Acres) — Rail Infrastructure Ready at Shivlakha",
   },
   {
     year: "Oct 2026",
-    title: "Regulatory Approvals & Stage-I Concept Rolling Stock",
+    title: "RDSO Stage-I Concept Approval for New Wagon Design",
     badge: "Advanced Engineering",
-    division: "Manufacturing & Terminal",
-    desc: "Receipt of qualified Letter of Intent (LOI) from the Central Board of Indirect Taxes and Customs (CBIC) for the 30-acre Inland Container Terminal (under construction / planning stage). Receipt of Stage-I Concept Design Approval from RDSO (Ministry of Railways) for specialised freight wagons engineered to carry ISO, domestic, and dwarf containers.",
-    evidence: "CBIC Letter of Intent · RDSO Stage-I Concept Approval Notification",
+    division: "Division 1 — Manufacturing",
+    desc: "Research Designs & Standards Organisation (RDSO, Ministry of Railways) granted Stage-I Concept Design Approval for new specialized freight wagons engineered to carry ISO, domestic, and dwarf containers. Stage-I approval represents preliminary concept validation and does not constitute commercial production clearance or rolling-stock availability.",
+    evidence: "RDSO Stage-I Concept Approval Notification · Ministry of Railways",
     photo: "/assets/containers/Next-Generation Container Wagon Design.png",
     caption: "Specialized Freight Wagon Rolling Stock Design Concept",
   },
@@ -154,12 +164,6 @@ export function OurJourneyPage() {
             <span className="text-amber-300 font-semibold">Our Journey</span>
           </nav>
 
-          {/* Mandatory Internal Draft Verification Badge */}
-          <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/40 bg-amber-400/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-amber-200 backdrop-blur-sm">
-            <span className="h-2 w-2 rounded-full bg-amber-400 animate-pulse" />
-            Internal draft — verify/approve before publication
-          </div>
-
           <h1
             id="our-journey-hero-heading"
             className="mt-6 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl"
@@ -228,9 +232,6 @@ export function OurJourneyPage() {
                     rail transport. Today, Kalyani Cast Tech Limited operates through a clear, two-division structure:
                     <strong className="text-[#101820]"> Division 1 — Manufacturing</strong> and
                     <strong className="text-[#101820]"> Division 2 — Terminal</strong>.
-                  </p>
-                  <p>
-                    The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by SPV KMT Engineering Private Limited.
                   </p>
                 </div>
               </div>
@@ -479,7 +480,7 @@ export function OurJourneyPage() {
                   Terminal Division Infrastructure Development
                 </h2>
                 <p className="mt-2 text-sm text-[#44505e]">
-                  The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by SPV KMT Engineering Private Limited.
+                  Multimodal terminal infrastructure combining direct broad-gauge rail connectivity with container and rolling-stock facilities.
                 </p>
               </div>
               <Button asChild className="bg-blue-600 hover:bg-blue-500 text-white shrink-0">

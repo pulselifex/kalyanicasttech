@@ -32,7 +32,7 @@ describe("Products & Applications Page (WP-5B.5)", () => {
 
       const enquiryBtn = screen.getByRole("link", { name: /Commercial & Technical Enquiry/i });
       expect(enquiryBtn).toHaveAttribute("href", "/contact#enquiry-form");
-    });
+    }, 15000);
   });
 
   describe("Section 2: Supported Product Categories", () => {

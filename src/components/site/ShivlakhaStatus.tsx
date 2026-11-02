@@ -18,8 +18,8 @@ const components: ShivlakhaComponent[] = [
     name: "Container Manufacturing",
     badge: "Operational",
     color: "emerald",
-    operator: "KMT Engineering Pvt. Ltd. (Wholly Owned Subsidiary)",
-    tagline: "Stated Capacity: 10,000 / yr · Expanding to 25,000 / yr",
+    operator: "Manufacturing Division · Covered Structural Shed",
+    tagline: "Manufacturing Infrastructure · Rewari & Shivlakha",
     copy: "Manufacturing facility for freight containers.",
     image: "/assets/shivlakha/Industrial Container Fabrication Workshop.jpeg",
     to: "/manufacturing",
@@ -29,8 +29,8 @@ const components: ShivlakhaComponent[] = [
     name: "Gati Shakti Cargo Terminal (GCT)",
     badge: "Operational",
     color: "emerald",
-    operator: "KMT Engineering Pvt. Ltd. · Terminal Code: KEGS (08524078)",
-    tagline: "720 m Broad-Gauge Siding · Terminal Code: KEGS",
+    operator: "Terminal Division · Broad-Gauge Railway Siding",
+    tagline: "Dedicated Broad-Gauge Rail Siding · Ready",
     copy: "Rail-linked cargo terminal at Shivlakha.",
     image: "/assets/shivlakha/Shivlakha GCT Rail Terminal.jpeg",
     to: "/shivlakha-rail-logistics",
@@ -40,8 +40,8 @@ const components: ShivlakhaComponent[] = [
     name: "Railway Wagon Manufacturing",
     badge: "Under Development",
     color: "blue",
-    operator: "Under Execution by KMT Engineering Pvt. Ltd.",
-    tagline: "Management Target: Q4 FY 2026–27",
+    operator: "Manufacturing Division · RDSO Concept Stage",
+    tagline: "Stage-I Concept Validation",
     copy: "Wagon manufacturing facility under development.",
     image: "/assets/shivlakha/Special Wagon Design3.png",
     to: "/products-applications#wagons",
@@ -51,8 +51,8 @@ const components: ShivlakhaComponent[] = [
     name: "Inland Container Depot (ICD)",
     badge: "Under Development",
     color: "amber",
-    operator: "Under Execution by KMT Engineering Pvt. Ltd.",
-    tagline: "Management Target: Q1 FY 2027–28",
+    operator: "Terminal Division · Under Construction",
+    tagline: "CBIC Letter of Intent Received",
     copy: "ICD facility under development at Shivlakha.",
     image: "/assets/shivlakha/Detailed Diagram of KTech Shivlakha Project.jpeg",
     to: "/shivlakha-rail-logistics",
@@ -102,7 +102,7 @@ export function ShivlakhaStatus({ dark }: { dark?: boolean }) {
               dark ? "text-white/70" : "text-[#44505e]"
             }`}
           >
-            Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145 · KMT Engineering Pvt. Ltd. (Wholly Owned Subsidiary)
+            Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145
           </p>
         </div>
       </div>

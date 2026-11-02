@@ -146,7 +146,6 @@ export function AboutUsPage() {
                   an established manufacturing and foundry base at <strong className="text-slate-200">Rewari Works</strong> (Haryana),
                   coupled with an ongoing rail-linked multimodal development at{" "}
                   <strong className="text-slate-200">Shivlakha</strong> (Kachchh, Gujarat).
-                  The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by SPV KMT Engineering Private Limited.
                 </p>
               </div>
             </div>

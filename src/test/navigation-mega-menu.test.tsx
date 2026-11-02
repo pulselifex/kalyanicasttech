@@ -65,7 +65,7 @@ describe("SiteHeader & Manufacturing Mega-Menu (WP-5B.2)", () => {
       expect(screen.getByText("BSE SME: 544023")).toBeDefined();
     });
 
-    it("explicitly distinguishes parent Rewari Works from subsidiary Shivlakha Platform (KMT Engineering SPV)", () => {
+    it("renders dual operating locations in header utility bar and omits KMT naming per Management Clarification 1", () => {
       render(<SiteHeader />);
 
       const rewariLink = screen.getByRole("link", {
@@ -74,7 +74,7 @@ describe("SiteHeader & Manufacturing Mega-Menu (WP-5B.2)", () => {
       expect(rewariLink.getAttribute("href")).toBe("/facilities");
 
       const shivlakhaLink = screen.getByRole("link", {
-        name: /Shivlakha Platform \(KMT Engineering SPV\)/i,
+        name: /Shivlakha Multimodal Platform/i,
       });
       expect(shivlakhaLink.getAttribute("href")).toBe("/shivlakha-rail-logistics");
     });

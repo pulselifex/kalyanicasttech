@@ -80,16 +80,13 @@ describe("WP-5B.4 — Manufacturing Facilities & Capabilities Page (/facilities)
   });
 
   describe("Section 4: Integrated Shivlakha Platform & Authorised Land Allocation", () => {
-    it("renders mandatory management-approved SPV disclosure statement", () => {
+    it("strictly omits KMT wording per Management Clarification 1 (reserved exclusively for Shivlakha introduction)", () => {
       render(<FacilitiesPage />);
       expect(
         screen.getByRole("heading", { name: /The Integrated Shivlakha Platform/i })
       ).toBeInTheDocument();
 
-      const spvNotice = screen.getByText(
-        /The Integrated Shivlakha Project is being developed through KMT Engineering Private Limited, the working Special Purpose Vehicle \(SPV\) for the project\./i
-      );
-      expect(spvNotice).toBeInTheDocument();
+      expect(screen.queryByText(/KMT Engineering/i)).not.toBeInTheDocument();
     });
 
     it("renders the 150-acre allocation table and adheres to strict prompt safeguards", () => {

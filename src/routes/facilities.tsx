@@ -548,13 +548,6 @@ export function FacilitiesPage() {
                 The Integrated Shivlakha Platform
               </h2>
 
-              {/* Mandatory Management Authorised SPV Disclosure */}
-              <div className="mt-4 rounded-lg border border-emerald-400/30 bg-emerald-950/40 p-4 backdrop-blur-xs">
-                <p className="text-sm font-semibold text-emerald-300">
-                  The Integrated Shivlakha Project is being developed through KMT Engineering Private Limited, the working Special Purpose Vehicle (SPV) for the project.
-                </p>
-              </div>
-
               <p className="mt-4 text-base leading-relaxed text-white/80">
                 Located at Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat (Khasra No. 438), the 150-acre platform is positioned adjacent to National Highway 41, providing multimodal rail connectivity towards Kandla and Mundra maritime gateways and the Western Dedicated Freight Corridor network.
               </p>

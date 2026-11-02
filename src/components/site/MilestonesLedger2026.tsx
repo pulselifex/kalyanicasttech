@@ -5,7 +5,7 @@ export const MILESTONES_2026 = [
     date: "19 August 2026",
     title: "GCT Statutory Registration & Terminal Code",
     authority: "Western Railway (Terminal Code: KEGS / 08524078, Track Capacity: CC+8)",
-    desc: "Kalyani Cast Tech Limited secured statutory terminal registration and commercial code notification from Western Railway for the Shivlakha Gati Shakti Cargo Terminal, commissioned via subsidiary KMT Engineering Pvt. Ltd.",
+    desc: "Kalyani Cast Tech Limited secured statutory terminal registration and commercial code notification from Western Railway for the Shivlakha Gati Shakti Cargo Terminal.",
     status: "🟢 Commissioned & Coded",
     icon: CalendarCheck2,
   },

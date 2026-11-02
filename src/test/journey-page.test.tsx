@@ -21,11 +21,11 @@ describe("Our Journey Page (WP-5B.10)", () => {
       ).toBeInTheDocument();
     });
 
-    it("renders the mandatory internal draft verification badge", () => {
+    it("confirms complete removal of the internal draft verification badge per Management Clarification 5", () => {
       render(<OurJourneyPage />);
       expect(
-        screen.getByText(/Internal draft — verify\/approve before publication/i)
-      ).toBeInTheDocument();
+        screen.queryByText(/Internal draft — verify\/approve before publication/i)
+      ).not.toBeInTheDocument();
     });
 
     it("renders breadcrumb navigation linking to Home", () => {
@@ -62,18 +62,15 @@ describe("Our Journey Page (WP-5B.10)", () => {
       expect(screen.getByText("Two Business Divisions")).toBeInTheDocument();
     });
 
-    it("uses the verbatim approved sentence for the KMT SPV relationship", () => {
-      render(<OurJourneyPage />);
-      expect(
-        screen.getAllByText(
-          /The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by SPV KMT Engineering Private Limited/i
-        ).length
-      ).toBeGreaterThanOrEqual(1);
+    it("strictly omits KMT wording from narrative per Management Clarification 1 (reserved exclusively for Shivlakha introduction)", () => {
+      const { container } = render(<OurJourneyPage />);
+      expect(container.innerHTML).not.toMatch(/SPV KMT Engineering Private Limited/i);
+      expect(container.innerHTML).not.toMatch(/KMT Engineering/i);
     });
   });
 
   describe("Section 3: Corporate Timeline (Chronological Ledger)", () => {
-    it("renders Section 3 heading and all 6 verified chronological milestones", () => {
+    it("renders Section 3 heading and all 7 verified chronological milestones", () => {
       render(<OurJourneyPage />);
       expect(
         screen.getByRole("heading", { level: 2, name: /Chronological Development Ledger/i })
@@ -84,8 +81,9 @@ describe("Our Journey Page (WP-5B.10)", () => {
         "Commercial Production & Facility Trial",
         "Commercial Double-Stack Dwarf Container Run",
         "BSE SME Public Listing",
+        "Inland Container Terminal CBIC Approval",
         "Gati Shakti Terminal Infrastructure Completion",
-        "Regulatory Approvals & Stage-I Concept Rolling Stock",
+        "RDSO Stage-I Concept Approval for New Wagon Design",
       ];
 
       for (const title of expectedMilestones) {
@@ -93,15 +91,27 @@ describe("Our Journey Page (WP-5B.10)", () => {
       }
     });
 
-    it("displays authentic photography and document reference evidence for milestones", () => {
+    it("ensures CBIC approval milestone (10 Sept 2026) precedes Gati Shakti Terminal inauguration (15 Sept 2026) chronologically", () => {
+      const { container } = render(<OurJourneyPage />);
+      const timelineText = container.querySelector("#corporate-timeline")?.textContent || "";
+      const cbicIndex = timelineText.indexOf("10 Sept 2026");
+      const gatiShaktiIndex = timelineText.indexOf("15 Sept 2026");
+
+      expect(cbicIndex).toBeGreaterThan(-1);
+      expect(gatiShaktiIndex).toBeGreaterThan(-1);
+      expect(cbicIndex).toBeLessThan(gatiShaktiIndex);
+    });
+
+    it("displays authentic photography and document reference evidence for all 7 milestones", () => {
       const { container } = render(<OurJourneyPage />);
       const timelineImages = container.querySelectorAll("#corporate-timeline img");
-      expect(timelineImages.length).toBe(6);
+      expect(timelineImages.length).toBe(7);
 
-      expect(screen.getAllByText(/Document Reference:/i).length).toBe(6);
+      expect(screen.getAllByText(/Document Reference:/i).length).toBe(7);
       expect(screen.getByText(/Certificate of Incorporation · RoC Delhi & Haryana/i)).toBeInTheDocument();
       expect(screen.getByText(/BSE SME Listing Confirmation · Scrip Code: 544023/i)).toBeInTheDocument();
-      expect(screen.getByText(/CBIC Letter of Intent · RDSO Stage-I Concept Approval Notification/i)).toBeInTheDocument();
+      expect(screen.getByText(/CBIC Letter of Intent · Inter-Ministerial Committee \(IMC\) Clearance/i)).toBeInTheDocument();
+      expect(screen.getByText(/RDSO Stage-I Concept Approval Notification · Ministry of Railways/i)).toBeInTheDocument();
     });
   });
 

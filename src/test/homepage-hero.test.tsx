@@ -108,17 +108,14 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       );
     }, 15000);
 
-    it("renders Section 5: Integrated Shivlakha Project with approved SPV wording and 150-acre table", () => {
+    it("renders Section 5: Integrated Shivlakha Project with 150-acre table and strictly omits KMT wording per Management Clarification 1", () => {
       render(<HomePage />);
       expect(
         screen.getByRole("heading", { name: /The Integrated Shivlakha Project/i })
       ).toBeInTheDocument();
 
-      // Mandatory SPV wording
-      const spvNotice = screen.getByText(
-        /The Integrated Shivlakha Project is being developed through KMT Engineering Private Limited, the working Special Purpose Vehicle \(SPV\) for the project\./i
-      );
-      expect(spvNotice).toBeInTheDocument();
+      // KMT omitted per Management Clarification 1 (reserved exclusively for Shivlakha page introduction)
+      expect(screen.queryByText(/KMT Engineering/i)).not.toBeInTheDocument();
 
       // 150-Acre Land Allocation Table
       expect(
