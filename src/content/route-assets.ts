@@ -200,9 +200,9 @@ export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
     aspect: "3/2",
   },
   17: {
-    src: "/assets/containers/SS Steel  Container.png",
-    alt: "20 Feet 304-Grade Stainless Steel Salt Container",
-    caption: "Model 17 · 20ft 304-Grade Stainless Steel Salt Container (Prototype Under Review · Jindal Stainless Collaboration)",
+    src: "",
+    alt: "20 Feet 304-Grade Stainless Steel Salt Container (Specifications Available · Image Pending)",
+    caption: "Model 17 · 20ft 304-Grade Stainless Steel Salt Container (Specifications Available · Production Image Pending Engineering Release)",
     aspect: "3/2",
   },
 };

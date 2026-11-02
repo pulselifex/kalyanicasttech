@@ -56,6 +56,8 @@ export interface ContainerModelSpec {
   standardRef: string;
   featured?: boolean;
   commercialAdvantage?: string;
+  specificationsOnly?: boolean;
+  imagePending?: boolean;
 }
 
 export const CONTAINER_MODELS: ContainerModelSpec[] = [
@@ -405,8 +407,10 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     stackingTestLoad: "96,012 kg / 211,670 lb",
     standardRef: "ISO 1496 Series-1 · CSC 1972 · IRS Certified · Lloyd's Register",
     featured: true,
+    specificationsOnly: true,
+    imagePending: true,
     commercialAdvantage:
-      "Developed in strategic collaboration with Jindal Stainless and rigorously field-trialed at Bhimasar, Gandhidham. Constructed with 304-grade stainless steel to resist severe saline corrosion from raw marine salt while maintaining an ultra-light 2.6 MT tare weight (2,600 kg). Certified strictly to ISO 1496 Series-1, CSC 1972, IRS, and Lloyd's Register.",
+      "Specifications-only record: Developed for marine salt transport in strategic collaboration with Jindal Stainless and rigorously field-trialed at Bhimasar, Gandhidham. Constructed with 304-grade stainless steel to resist severe saline corrosion from raw marine salt while maintaining an ultra-light 2.6 MT tare weight (2,600 kg). Certified strictly to ISO 1496 Series-1, CSC 1972, IRS, and Lloyd's Register. Authentic production photography pending engineering release.",
   },
 ];
 
@@ -451,6 +455,8 @@ export function ContainerCatalog() {
       const matchQuery =
         !q ||
         m.name.toLowerCase().includes(q) ||
+        `model ${m.id}`.includes(q) ||
+        `model ${String(m.id).padStart(2, "0")}`.toLowerCase().includes(q) ||
         m.nominalSize.toLowerCase().includes(q) ||
         m.categoryLabel.toLowerCase().includes(q) ||
         m.grossWeight.toLowerCase().includes(q) ||
@@ -519,7 +525,7 @@ export function ContainerCatalog() {
 
         <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[#d9dfe6] pt-3 text-xs text-[#44505e]">
           <span>
-            Showing <strong>{filteredModels.length}</strong> Container Models across Standard, Specialised &amp; Custom Configurations
+            Showing <strong>{filteredModels.length}</strong> Container Configurations across Specialised &amp; Heavy Logistics Range
           </span>
           <span className="font-mono text-[11px] text-[#1b4b96]">
             Controlled specifications per ISO 1496 Series-1, CSC 1972 &amp; IRS standards
@@ -549,37 +555,60 @@ export function ContainerCatalog() {
                   isCompared ? "border-[#1b4b96] ring-2 ring-[#1b4b96]/20" : "border-[#d9dfe6]"
                 }`}
               >
-                {/* 1. Large Authentic Product Photograph */}
-                <div
-                  className="aspect-[3/2] w-full overflow-hidden bg-slate-100 relative cursor-pointer"
-                  onClick={() => setSelectedModel(model)}
-                >
-                  <img
-                    src={asset?.src || "/assets/containers/ISO Container.png"}
-                    alt={asset?.alt || model.name}
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy"
-                  />
-                  {/* Model ID Badge */}
-                  <div className="absolute top-2.5 left-2.5 rounded bg-[#0e2a55]/90 px-2.5 py-1 font-mono text-[11px] font-bold text-white shadow-xs">
-                    Model {String(model.id).padStart(2, "0")}
-                  </div>
-                  {/* Nominal Size Pill */}
-                  <div className="absolute top-2.5 right-2.5 rounded bg-white/95 px-2 py-0.5 font-mono text-[10px] font-bold text-[#1b4b96] border border-[#b8c9e5] shadow-xs">
-                    {model.nominalSize}
-                  </div>
-                  {/* Special Status Highlights */}
-                  {model.id === 4 && (
-                    <div className="absolute bottom-2 left-2 rounded bg-amber-500/95 px-2 py-0.5 font-mono text-[10px] font-bold text-white shadow-xs">
-                      84 m³ Cotton Bale Config
+                {/* 1. Large Authentic Product Photograph or Clean Spec-Only Box */}
+                {model.specificationsOnly || model.imagePending ? (
+                  <div
+                    className="aspect-[3/2] w-full bg-[#0a1f3d] flex flex-col items-center justify-center p-6 text-center text-white relative cursor-pointer"
+                    onClick={() => setSelectedModel(model)}
+                    data-testid={`model-card-spec-only-${model.id}`}
+                  >
+                    <div className="rounded-full bg-amber-500/20 p-3 border border-amber-500/40 text-amber-300 mb-2">
+                      <FileSpreadsheet className="h-6 w-6" />
                     </div>
-                  )}
-                  {model.id === 17 && (
-                    <div className="absolute bottom-2 left-2 rounded bg-blue-600/95 px-2 py-0.5 font-mono text-[10px] font-bold text-white shadow-xs">
-                      Prototype Under Review
+                    <span className="font-mono text-xs font-bold uppercase tracking-wider text-amber-300">
+                      Specifications Available &middot; Image Pending
+                    </span>
+                    <p className="mt-1.5 text-[11px] text-white/80 max-w-[260px] leading-relaxed">
+                      Engineering design &amp; metallurgical parameters verified. Authentic photography pending final engineering release.
+                    </p>
+                    <div className="absolute top-2.5 left-2.5 rounded bg-[#0e2a55] border border-white/20 px-2.5 py-1 font-mono text-[11px] font-bold text-white shadow-xs">
+                      Model {String(model.id).padStart(2, "0")}
                     </div>
-                  )}
-                </div>
+                    <div className="absolute top-2.5 right-2.5 rounded bg-white/95 px-2 py-0.5 font-mono text-[10px] font-bold text-[#1b4b96] border border-[#b8c9e5] shadow-xs">
+                      {model.nominalSize}
+                    </div>
+                    <div className="absolute bottom-2 left-2 rounded bg-amber-500/90 px-2 py-0.5 font-mono text-[10px] font-bold text-white shadow-xs">
+                      Specs-Only Record
+                    </div>
+                  </div>
+                ) : (
+                  <div
+                    className="aspect-[3/2] w-full overflow-hidden bg-slate-100 relative cursor-pointer"
+                    onClick={() => setSelectedModel(model)}
+                    data-testid={`model-card-img-${model.id}`}
+                  >
+                    <img
+                      src={asset?.src || "/assets/containers/ISO Container.png"}
+                      alt={asset?.alt || model.name}
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                    {/* Model ID Badge */}
+                    <div className="absolute top-2.5 left-2.5 rounded bg-[#0e2a55]/90 px-2.5 py-1 font-mono text-[11px] font-bold text-white shadow-xs">
+                      Model {String(model.id).padStart(2, "0")}
+                    </div>
+                    {/* Nominal Size Pill */}
+                    <div className="absolute top-2.5 right-2.5 rounded bg-white/95 px-2 py-0.5 font-mono text-[10px] font-bold text-[#1b4b96] border border-[#b8c9e5] shadow-xs">
+                      {model.nominalSize}
+                    </div>
+                    {/* Special Status Highlights */}
+                    {model.id === 4 && (
+                      <div className="absolute bottom-2 left-2 rounded bg-amber-500/95 px-2 py-0.5 font-mono text-[10px] font-bold text-white shadow-xs">
+                        84 m³ Cotton Bale Config
+                      </div>
+                    )}
+                  </div>
+                )}
 
                 {/* Card Body */}
                 <div className="p-5 flex-1 flex flex-col justify-between space-y-3">
@@ -803,8 +832,21 @@ export function ContainerCatalog() {
                 </div>
               )}
 
-              {/* Authentic Model Visual Story Image Banner */}
-              {CONTAINER_MODEL_ASSETS[selectedModel.id] && (
+              {/* Authentic Model Visual Story Image Banner or Clean Spec Notice */}
+              {selectedModel.specificationsOnly || selectedModel.imagePending ? (
+                <div
+                  className="rounded-lg border border-amber-300 bg-amber-50/90 p-5 text-amber-900"
+                  data-testid="drawer-spec-only-banner"
+                >
+                  <div className="flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-wider text-amber-800">
+                    <FileSpreadsheet className="h-4 w-4 text-amber-700 shrink-0" />
+                    Specifications Available &middot; Authentic Image Pending Engineering Release
+                  </div>
+                  <p className="mt-2 text-xs sm:text-sm text-amber-950/80 leading-relaxed">
+                    Engineering design, material specifications, and load ratings are verified and listed below. Authentic production photographs and verified GA drawings will be published following final engineering release.
+                  </p>
+                </div>
+              ) : CONTAINER_MODEL_ASSETS[selectedModel.id] ? (
                 <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg border border-[#d9dfe6] bg-[#f1f4f8]">
                   <img
                     src={CONTAINER_MODEL_ASSETS[selectedModel.id].src}
@@ -817,17 +859,17 @@ export function ContainerCatalog() {
                     </span>
                   </div>
                 </div>
-              )}
+              ) : null}
 
-              {/* Technical General Arrangement Drawing (Dedicated Engineering CAD Section) */}
+              {/* Technical General Arrangement Drawing (Sanitised GA Diagram per Policy) */}
               {(selectedModel.id === 7 || selectedModel.id === 9) && (
                 <div className="rounded-lg border border-[#b8c9e5] bg-[#ebf3fe]/50 p-4">
                   <div className="flex items-center justify-between mb-2">
                     <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
-                      Technical General Arrangement Drawing
+                      Simplified General Arrangement Diagram
                     </span>
                     <span className="rounded bg-[#1b4b96] px-2 py-0.5 font-mono text-xs font-bold text-white">
-                      AutoCAD CAD Archive
+                      Sanitised GA Line Diagram
                     </span>
                   </div>
                   <div className="overflow-hidden rounded border border-[#d9dfe6] bg-white p-3">
@@ -853,8 +895,14 @@ export function ContainerCatalog() {
                   </p>
                   <p className="mt-1 text-xs sm:text-sm text-[#44505e] leading-relaxed">
                     {selectedModel.id === 7
-                      ? "Engineering drawing cross-section detailing internal coil cradle contours, reinforced floor underframe and removable roof bow clearances."
-                      : "Structural engineering CAD elevation drawing illustrating side wall corrugations, corner post connections and top openable door clearance."}
+                      ? "Simplified engineering cross-section illustrating internal coil cradle contours, reinforced floor underframe and removable roof bow clearances."
+                      : "Simplified structural CAD elevation diagram illustrating side wall corrugations, corner post connections and top openable door clearance."}
+                  </p>
+                  <p className="mt-3 text-xs text-[#44505e] italic border-t border-[#b8c9e5]/60 pt-2">
+                    Confidentiality Notice: Detailed component-level manufacturing prints and proprietary tooling dimensions are strictly confidential. Complete GA drawing packages are available for verified engineering enquiries via{" "}
+                    <SiteLink to="/contact#enquiry-form" className="text-[#1b4b96] underline font-semibold">
+                      formal technical enquiry
+                    </SiteLink>.
                   </p>
                 </div>
               )}

@@ -2,9 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
 import { ContainerCatalog } from "@/components/site/ContainerCatalog";
-import { WagonCatalog } from "@/components/site/WagonCatalog";
 import { CargoSolutionsGrid } from "@/components/site/CargoSolutionsGrid";
-import { QuickCommercialCapture } from "@/components/site/QuickCommercialCapture";
 import { Button } from "@/components/ui/button";
 import {
   Package,
@@ -16,6 +14,9 @@ import {
   Cog,
   Train,
   Factory,
+  FileText,
+  Lock,
+  ExternalLink,
 } from "lucide-react";
 
 export const Route = createFileRoute("/products-applications")({
@@ -27,7 +28,7 @@ export function ProductsApplicationsPage() {
   return (
     <div className="min-h-screen bg-[#f8f9fa] pb-24">
       {/* ============================================================ */}
-      {/* Hero Banner                                                  */}
+      {/* Section 1: Product Hero Banner                               */}
       {/* ============================================================ */}
       <div className="relative overflow-hidden bg-[#0e2a55] px-5 py-16 text-white sm:py-20 lg:px-8">
         <div
@@ -51,18 +52,18 @@ export function ProductsApplicationsPage() {
 
           <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
             <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-            Engineered Container Specifications &middot; ISO 1496 Series-1 Tested
+            Engineered Freight Containers &middot; ISO 1496 Series-1 Rig Tested
           </div>
 
           <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">
-            Products &amp; Applications
+            Kalyani Cast Tech Limited &middot; Manufacturing Capabilities &amp; Product Catalogue
           </p>
           <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
             The cargo picks the container. We engineer it.
           </h1>
 
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/90 sm:text-lg">
-            Explore Kalyani's container range through product photographs, applications and technical details. Standard ISO freight containers, proprietary double-stack dwarf containers for electrified rail corridors, heavy-duty coiltainers, tank and hopper containers, CUBOID parcel boxes, and precision ferrous castings.
+            Explore Kalyani Cast Tech Limited&apos;s specialised freight container range, heavy-payload steel coiltainers, double-stack dwarf solutions, and precision ferrous castings. Designed to international standards (ISO 1496 Series-1, CSC 1972) and verified through in-house structural load testing at Rewari Works.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
@@ -70,8 +71,8 @@ export function ProductsApplicationsPage() {
               asChild
               className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
             >
-              <a href="#cargo-solutions">
-                Solutions by Cargo <ArrowRight className="ml-2 h-4 w-4" />
+              <a href="#catalogue">
+                Explore Product Catalogue <ArrowRight className="ml-2 h-4 w-4" />
               </a>
             </Button>
             <Button
@@ -79,14 +80,14 @@ export function ProductsApplicationsPage() {
               variant="outline"
               className="h-11 rounded-md border-white/30 bg-white/10 px-6 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
             >
-              <a href="#containers">Browse Container Catalogue</a>
+              <a href="#cargo-solutions">Solutions by Cargo</a>
             </Button>
             <Button
               asChild
               variant="ghost"
               className="h-11 rounded-md text-sm font-semibold text-white/90 hover:bg-white/10 hover:text-white"
             >
-              <SiteLink to="/contact#enquiry-form">Request Controlled Datasheet</SiteLink>
+              <SiteLink to="/contact#enquiry-form">Commercial &amp; Technical Enquiry</SiteLink>
             </Button>
           </div>
         </div>
@@ -94,77 +95,63 @@ export function ProductsApplicationsPage() {
 
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         {/* ============================================================ */}
-        {/* Category Jump Cards (Visual Category Cards)                  */}
+        {/* Section 2: Supported Product Categories                      */}
         {/* ============================================================ */}
         <div className="mt-12">
           <div className="mb-6 flex flex-wrap items-center justify-between gap-2 border-b border-[#d9dfe6] pb-3">
             <div>
-              <p className="eyebrow text-[#1b4b96]">Container Categories</p>
+              <p className="eyebrow text-[#1b4b96]">Supported Product Categories</p>
               <h2 className="font-display text-xl font-bold text-[#101820]">
-                Explore by Product Category
+                Explore by Equipment &amp; Component Range
               </h2>
             </div>
             <p className="text-xs text-[#44505e]">
-              Visual navigation across Kalyani's engineered freight container and rolling stock range
+              Categorised freight equipment verified through engineering documentation and authentic production records
             </p>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {[
               {
-                title: "Standard ISO Containers",
-                desc: "20' and 40' GP and High Cube dry freight containers tested to ISO 1496 Series-1.",
-                anchor: "standard-iso",
+                title: "Specialised High-Cube & Bulk",
+                desc: "High volumetric efficiency containers engineered for low-density bulk cargo, including 84 m³ yarn/cotton configurations and multi-commodity units.",
+                anchor: "catalogue",
                 tag: "ISO 1496 Series-1",
-                img: "/assets/containers/20' ISO Container on rake.png",
+                img: "/assets/containers/20 HC SuperHigh Volume Container.png",
               },
               {
                 title: "Double-Stack Dwarf Range",
-                desc: "2,600 mm wide × 1,930 mm high for electrified Indian Railways routes beneath 25kV OHE.",
+                desc: "2,600 mm wide × 1,930 mm low-profile profile engineered for double-stack rail operations beneath 25 kV AC electrified overhead equipment (OHE).",
                 anchor: "dwarf",
                 tag: "Electrified Corridors",
                 img: "/assets/containers/Dwarf Container.jpg",
               },
               {
-                title: "Coiltainers & Heavy Cargo",
-                desc: "Heavy-duty open top boxes rated for 36 MT lift-on and 71 MT chassis steel transport.",
+                title: "Heavy Coiltainers & Steel Freight",
+                desc: "Open-top heavy units rated for 36 MT lift-on and 71 MT chassis operation, designed for heavy hot-rolled coils and 12-meter TMT rebar bundles.",
                 anchor: "coiltainers",
-                tag: "High-Payload Steel",
+                tag: "71 MT Chassis Protocol",
                 img: "/assets/containers/CJ DARCL42 feet contr.png",
               },
               {
-                title: "Tank & Hopper Series",
-                desc: "31 m³ liquid ISO tanks and 37 m³ gravity discharge bulk hoppers for liquid and dry bulk.",
-                anchor: "tank-hopper",
-                tag: "Dry & Liquid Bulk",
-                img: "/assets/containers/model-14-20ft-tank-container.jpg",
-              },
-              {
-                title: "CUBOID Parcel & Auto Boxes",
-                desc: "12.5 m³ boxes carrying 10 motorbikes or 4 three-wheelers per unit on BLC flat wagons.",
+                title: "CUBOID Parcel & Automotive Boxes",
+                desc: "12.5 m³ modular intermodal boxes carrying 10 motorbikes or 4 three-wheelers per unit, engineered for standard BLC rail flat wagons.",
                 anchor: "cuboid",
-                tag: "Parcel Logistics",
+                tag: "Parcel & Auto Logistics",
                 img: "/assets/containers/Three-Tier Motorcycle Transport Container.png",
               },
               {
                 title: "Cargo & Industry Solutions",
-                desc: "6-Sector commodity matrix matching freight with container & terminal solutions.",
+                desc: "6-Sector commodity matching matrix aligning cargo characteristics with verified container designs and terminal transshipment methods.",
                 anchor: "cargo-solutions",
-                tag: "Commodity Solutions",
+                tag: "Commodity Matching",
                 img: "/assets/containers/Spl Cont Salt n Steel cargoHD.jpeg",
               },
               {
-                title: "Railway Wagons (Rolling Stock)",
-                desc: "Bi-Level auto car carriers, container flat wagons, and heavy steel wagons under development.",
-                anchor: "wagons",
-                tag: "Under Development",
-                img: "/assets/wagons/Next-Generation Container Wagon Design.png",
-              },
-              {
-                title: "Foundry & Railway Castings",
-                desc: "ISO 1161 corner castings and machined railway rolling-stock components to IS 12117.",
+                title: "Precision Foundry & Rail Castings",
+                desc: "Lloyd's Register certified ISO 1161 container corner fittings and locomotive components cast at our Rewari Class A foundry (IS 12117:1996).",
                 anchor: "castings",
-                tag: "Class A Castings",
+                tag: "IS 12117 Class A",
                 img: "/assets/castings/corner-castings-for-containers.png",
               },
             ].map((card) => (
@@ -195,37 +182,45 @@ export function ProductsApplicationsPage() {
                   </div>
                 </div>
                 <div className="px-4 pb-3 pt-1 border-t border-[#f1f4f8] flex items-center justify-between text-sm font-bold text-[#1b4b96]">
-                  <span>Explore Range</span>
+                  <span>Explore Equipment Range</span>
                   <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                 </div>
               </a>
             ))}
           </div>
+
+          {/* Rolling Stock & Innovation Callout Note */}
+          <div className="mt-6 rounded-lg border border-[#b8c9e5] bg-gradient-to-r from-[#ebf3fe] via-white to-white p-4 text-xs sm:text-sm text-[#44505e] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+            <div className="flex items-center gap-2">
+              <Train className="h-4 w-4 text-[#1b4b96] shrink-0" />
+              <span>
+                <strong>Looking for Railway Rolling Stock Concepts?</strong> Rolling stock R&amp;D concepts (bi-level auto car carriers and special container flat wagons) belong strictly in our separate Innovation section.
+              </span>
+            </div>
+            <SiteLink
+              to="/innovation"
+              className="inline-flex items-center gap-1 font-bold text-[#1b4b96] hover:underline shrink-0"
+            >
+              <span>Explore Innovation R&amp;D</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </SiteLink>
+          </div>
         </div>
 
         {/* ============================================================ */}
-        {/* 6-Sector Cargo & Industry Solutions Grid                     */}
-        {/* ============================================================ */}
-        <div id="cargo-solutions" className="mt-16 scroll-mt-28">
-          <CargoSolutionsGrid />
-        </div>
-
-        {/* ============================================================ */}
-        {/* Interactive 16-Model Catalogue with Spec Drawer              */}
+        {/* Section 3: Visual-First Product Catalogue                    */}
         {/* ============================================================ */}
         <div id="containers" className="scroll-mt-28" />
         <div id="catalogue" className="mt-16 scroll-mt-28">
           <div className="mb-8">
             <p className="eyebrow text-[#1b4b96]">
-              Interactive Engineering Master
+              Interactive Engineering Catalogue
             </p>
             <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
-              Complete Container Range &amp; Custom Specifications
+              Container Range &amp; Verified Configurations
             </h2>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
-              Filter by container category, search by dimensional parameters, or click any model to
-              view the complete approved engineering specification drawer with
-              millimetre tolerances and structural load limits.
+              Filter by category, search by dimensional parameters, or select any container to inspect the certified engineering drawer with verified tolerances, gross weight limits, and floor load ratings.
             </p>
           </div>
 
@@ -233,32 +228,118 @@ export function ProductsApplicationsPage() {
         </div>
 
         {/* ============================================================ */}
-        {/* Railway Wagons & Rolling Stock Section (#wagons)             */}
+        {/* Section 4: 6-Sector Cargo & Industry Solutions Grid          */}
         {/* ============================================================ */}
-        <div id="wagons" className="mt-20 scroll-mt-28">
-          <div className="mb-8">
-            <div className="flex items-center gap-2">
-              <span className="flex h-2 w-2 rounded-full bg-amber-500 animate-pulse" />
-              <p className="eyebrow text-[#1b4b96]">
-                Railway Rolling Stock &amp; Wagons
-              </p>
-            </div>
-            <h2 className="mt-2 font-display text-3xl font-bold text-[#101820]">
-              Railway Wagons &amp; Special Freight Rolling Stock
-            </h2>
-            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
-              Engineered rolling stock for container transport, automotive distribution, heavy steel coil logistics,
-              and multimodal road-to-rail operations. Fabrication and rolling stock maintenance scheduled for
-              commissioning at Shivlakha Works (Target Q4 FY 2026-27), integrated directly with our operational 720 m
-              broad-gauge sidings.
-            </p>
-          </div>
-
-          <WagonCatalog />
+        <div id="cargo-solutions" className="mt-20 scroll-mt-28">
+          <CargoSolutionsGrid />
         </div>
 
         {/* ============================================================ */}
-        {/* Foundry & Railway Castings Section (#castings)               */}
+        {/* Section 5: Technical Documentation & Drawing Policy          */}
+        {/* ============================================================ */}
+        <div className="mt-20 rounded-xl border border-[#b8c9e5] bg-white p-8 shadow-sm">
+          <div className="border-b border-[#d9dfe6] pb-6">
+            <div className="flex items-center gap-2">
+              <ShieldCheck className="h-5 w-5 text-[#1b4b96]" />
+              <p className="eyebrow text-[#1b4b96]">
+                Drawing Security &amp; Documentation Policy
+              </p>
+            </div>
+            <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl">
+              Technical Documentation &amp; Engineering Drawing Governance
+            </h2>
+            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
+              Kalyani Cast Tech Limited protects its engineering intellectual property, proprietary structural profiles, and customer-specific designs through strict document access controls.
+            </p>
+          </div>
+
+          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-5">
+              <div className="flex items-center gap-2 font-mono text-xs font-bold text-[#1b4b96]">
+                <Lock className="h-4 w-4 text-[#1b4b96]" />
+                <span>CONFIDENTIAL DRAWINGS</span>
+              </div>
+              <h3 className="mt-2 font-display text-base font-bold text-[#101820]">
+                Manufacturing Prints
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
+                Detailed component-level fabrication drawings, internal weld schedules, and toolroom fixtures are strictly confidential and protected against public disclosure.
+              </p>
+            </div>
+
+            <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-5">
+              <div className="flex items-center gap-2 font-mono text-xs font-bold text-[#1b4b96]">
+                <FileText className="h-4 w-4 text-[#1b4b96]" />
+                <span>CONTROLLED GA DRAWINGS</span>
+              </div>
+              <h3 className="mt-2 font-display text-base font-bold text-[#101820]">
+                General Arrangement
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
+                Full General Arrangement (GA) drawing packages are released strictly under verified engineering enquiries following file-specific Engineering and IP review.
+              </p>
+            </div>
+
+            <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-5">
+              <div className="flex items-center gap-2 font-mono text-xs font-bold text-[#1b4b96]">
+                <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+                <span>PUBLIC DIAGRAMS</span>
+              </div>
+              <h3 className="mt-2 font-display text-base font-bold text-[#101820]">
+                Sanitised Schematics
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
+                Only sanitised line drawings illustrating overall exterior envelopes and principal dimensions are published on public-facing digital channels.
+              </p>
+            </div>
+
+            <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-5">
+              <div className="flex items-center gap-2 font-mono text-xs font-bold text-[#1b4b96]">
+                <Cog className="h-4 w-4 text-[#1b4b96]" />
+                <span>METADATA GOVERNANCE</span>
+              </div>
+              <h3 className="mt-2 font-display text-base font-bold text-[#101820]">
+                CAD Layer Sanitisation
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
+                All technical visuals undergo metadata scrubbing and CAD layer stripping to ensure proprietary design tolerances and customer details remain secure.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-lg border border-[#b8c9e5] bg-[#ebf3fe]/60 p-5">
+            <div>
+              <h4 className="font-display text-base font-bold text-[#101820]">
+                Require Controlled Engineering Datasheets or GA Drawings?
+              </h4>
+              <p className="mt-1 text-xs text-[#44505e]">
+                Verified engineering and procurement teams can request official documentation packages directly from our design team.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3">
+              <Button
+                asChild
+                className="h-10 rounded-md bg-[#1b4b96] px-5 text-xs font-bold text-white hover:bg-[#143a75]"
+              >
+                <SiteLink to="/contact#enquiry-form">
+                  Request Technical Datasheet / GA Drawing &rarr;
+                </SiteLink>
+              </Button>
+              <Button
+                asChild
+                variant="outline"
+                className="h-10 rounded-md border-[#d9dfe6] bg-white px-5 text-xs font-semibold text-[#101820] hover:border-[#1b4b96]"
+              >
+                <SiteLink to="/engineering-quality">
+                  Testing Rig &amp; Certifications
+                </SiteLink>
+              </Button>
+            </div>
+          </div>
+        </div>
+
+        {/* ============================================================ */}
+        {/* Section 6A: Foundry & Railway Castings Section (#castings)   */}
         {/* ============================================================ */}
         <div id="foundry" className="scroll-mt-28" />
         <div
@@ -279,7 +360,7 @@ export function ProductsApplicationsPage() {
             </p>
           </div>
 
-          {/* 5-Photo Foundry & Component Showcase Grid with High-Contrast Technical Captions */}
+          {/* 5-Photo Foundry & Component Showcase Grid */}
           <div className="mt-8">
             <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96] block mb-4">
               Authentic Production Component Photography (Rewari Works)
@@ -393,21 +474,18 @@ export function ProductsApplicationsPage() {
         </div>
 
         {/* ============================================================ */}
-        {/* What We Need to Confirm a Configuration                      */}
-        {/* ============================================================ */}
-        {/* ============================================================ */}
-        {/* Section 5: Enquiry CTA — Looking for the right container?   */}
+        {/* Section 6B: Custom Engineering & Commercial Enquiry          */}
         {/* ============================================================ */}
         <div className="mt-16 rounded-xl border border-[#b8c9e5] bg-gradient-to-r from-[#ebf3fe] via-white to-white p-8 shadow-sm">
           <div className="max-w-3xl">
             <p className="eyebrow text-[#1b4b96]">
-              Container Engineering &amp; Commercial Enquiry
+              Custom Engineering &amp; Commercial Enquiry
             </p>
             <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl">
-              Looking for the right container?
+              Looking for the Right Container Configuration?
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-[#44505e]">
-              Share your cargo and application requirements with our team. We specify each container against the cargo rather than forcing cargo into a pre-set box.
+              Share your cargo, bulk density, and transit route constraints with our engineering team. We engineer each container around the cargo rather than forcing cargo into a generic box.
             </p>
 
             <div className="mt-6 border-t border-[#b8c9e5] pt-6">
@@ -436,13 +514,20 @@ export function ProductsApplicationsPage() {
               </div>
             </div>
 
+            {/* Governance Disclaimer on Timelines & Quotations */}
+            <div className="mt-6 rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-4 text-xs text-[#44505e]">
+              <p className="leading-relaxed">
+                <strong>Commercial Notice:</strong> Production slots, custom design feasibility, minimum order quantities (MOQ), and delivery timelines are subject to formal commercial and engineering evaluation. Formal quotations are issued upon technical parameter confirmation.
+              </p>
+            </div>
+
             <div className="mt-8 flex flex-wrap gap-4">
               <Button
                 asChild
                 className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
               >
                 <SiteLink to="/contact#enquiry-form">
-                  Enquire About a Product <ArrowRight className="ml-2 h-4 w-4" />
+                  Enquire About a Product Configuration <ArrowRight className="ml-2 h-4 w-4" />
                 </SiteLink>
               </Button>
               <Button
@@ -450,8 +535,8 @@ export function ProductsApplicationsPage() {
                 variant="outline"
                 className="h-11 rounded-md border-[#d9dfe6] bg-white px-6 text-sm font-semibold text-[#101820] hover:border-[#1b4b96]"
               >
-                <SiteLink to="/engineering-quality">
-                  Engineering &amp; Quality Certifications
+                <SiteLink to="/contact">
+                  Corporate Directory &amp; Plant Enquiries
                 </SiteLink>
               </Button>
             </div>

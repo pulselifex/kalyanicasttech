@@ -30,7 +30,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     icon: Waves,
     hardware: "20' SS Salt Container (2.6 MT tare · Jindal Stainless / Bhimasar trialed), 20' Hopper (Model 15) & 40' Dwarf Open-Top (Model 08)",
     terminalSolution:
-      "Direct bulk rake loading and containerized dispatch at Shivlakha GCT 720 m × 30 m North Platform, connecting coastal Kachchh salt works to pan-India rail corridors.",
+      "Direct bulk rake loading and containerized dispatch at the Shivlakha GCT cargo platform, connecting coastal Kachchh salt works to pan-India rail corridors.",
     roiCallout: "Eliminates spillage and dual handling; 2.6 MT SS tare weight maximizes payload per wagon with zero marine corrosion.",
     enquiryType: "cargo",
   },
@@ -41,7 +41,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     icon: Layers,
     hardware: "40' & 42' Heavy Open-Top Coiltainers (Models 06–13 · up to 80T gross / 71T chassis rating)",
     terminalSolution:
-      "720 m full-rake handling siding with dual tracks; overhead crane and heavy forklift staging on the reinforced 720 m × 30 m GCT wharf.",
+      "Full-rake handling siding with dual tracks; overhead crane and heavy forklift staging on the reinforced GCT cargo wharf.",
     roiCallout: "71 MT chassis operation and 36 MT lift rating allow overhead EOT loading of 12m bundles and heavy coils without end-wall damage.",
     enquiryType: "container",
   },
