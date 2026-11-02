@@ -162,9 +162,36 @@ describe("Products & Applications Page (WP-5B.5)", () => {
     });
   });
 
-  describe("Section 6: Precision Castings & Custom Engineering Consultation", () => {
-    it("renders the 5 authentic Rewari Works casting items with high-contrast captions", () => {
+  describe("Sub-Navigation & Products Refinement (WP-5B.6 Objective A)", () => {
+    it("renders product sub-navigation tabs distinguishing Containers from Precision Castings", () => {
       render(<ProductsApplicationsPage />);
+      const tablist = screen.getByRole("tablist", { name: /Product Divisions Sub-Navigation/i });
+      expect(tablist).toBeInTheDocument();
+
+      const containersTab = within(tablist).getByRole("tab", { name: /Containers & Specialised Products/i });
+      const castingsTab = within(tablist).getByRole("tab", { name: /Precision Castings/i });
+
+      expect(containersTab).toHaveAttribute("aria-selected", "true");
+      expect(castingsTab).toHaveAttribute("aria-selected", "false");
+    });
+
+    it("switches to Precision Castings division when clicking the tab", () => {
+      render(<ProductsApplicationsPage />);
+      const castingsTab = screen.getByRole("tab", { name: /Precision Castings/i });
+      fireEvent.click(castingsTab);
+
+      expect(castingsTab).toHaveAttribute("aria-selected", "true");
+      expect(screen.getByText(/Kalyani Cast Tech Limited · Precision Castings Division/i)).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 4, name: /Container Corner Castings/i })).toBeInTheDocument();
+    });
+  });
+
+  describe("Section 6: Precision Castings Division (WP-5B.6)", () => {
+    it("renders the 5 authentic Rewari Works casting items with high-contrast captions when Castings tab is selected", () => {
+      render(<ProductsApplicationsPage />);
+      const castingsTab = screen.getByRole("tab", { name: /Precision Castings/i });
+      fireEvent.click(castingsTab);
+
       expect(screen.getByText(/Precision Ferrous Castings for Rail & Core Industry/i)).toBeInTheDocument();
       expect(screen.getByRole("heading", { level: 4, name: /Container Corner Castings/i })).toBeInTheDocument();
       expect(screen.getByRole("heading", { level: 4, name: /WDG4 Locomotive Adapter/i })).toBeInTheDocument();
@@ -173,7 +200,32 @@ describe("Products & Applications Page (WP-5B.5)", () => {
       expect(screen.getByRole("heading", { level: 4, name: /Electrical Loco End Covers & Plungers/i })).toBeInTheDocument();
     });
 
-    it("renders the 6-parameter custom engineering checklist and commercial disclaimer", () => {
+    it("presents Container Corner Castings prominently as a featured core casting product with Lloyd's and IRS badges", () => {
+      render(<ProductsApplicationsPage />);
+      const castingsTab = screen.getByRole("tab", { name: /Precision Castings/i });
+      fireEvent.click(castingsTab);
+
+      expect(screen.getByText(/Featured Core Casting Product/i)).toBeInTheDocument();
+      expect(screen.getByText(/Lloyd's Register & IRS Approved/i)).toBeInTheDocument();
+      expect(screen.getByRole("link", { name: /Enquire About Corner Castings/i })).toHaveAttribute(
+        "href",
+        "/contact?product=Corner%20Castings#enquiry-form"
+      );
+    });
+
+    it("renders the 4-point foundry infrastructure and quality parameters strip", () => {
+      render(<ProductsApplicationsPage />);
+      const castingsTab = screen.getByRole("tab", { name: /Precision Castings/i });
+      fireEvent.click(castingsTab);
+
+      expect(screen.getByText(/Foundry Infrastructure & Quality Parameters/i)).toBeInTheDocument();
+      expect(screen.getByText(/Melting Capacity/i)).toBeInTheDocument();
+      expect(screen.getByText(/No-Bake Moulding/i)).toBeInTheDocument();
+      expect(screen.getByText(/Spectrometry & NDT Lab/i)).toBeInTheDocument();
+      expect(screen.getAllByText(/Heat Treatment/i).length).toBeGreaterThan(0);
+    });
+
+    it("renders the 6-parameter custom engineering checklist and commercial disclaimer on containers tab", () => {
       render(<ProductsApplicationsPage />);
       expect(screen.getByText(/Looking for the Right Container Configuration\?/i)).toBeInTheDocument();
       expect(screen.getByText(/Key Parameters We Review to Confirm a Configuration:/i)).toBeInTheDocument();
