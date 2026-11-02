@@ -130,7 +130,7 @@ export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
   5: {
     src: "/assets/containers/Dwarf Container.jpg",
     alt: "40 Feet Side Access Dwarf Container",
-    caption: "Model 05 · 40' × 8.5' × 6.3' Double-Stack Dwarf Container for Electrified Corridors",
+    caption: "Model 05 · 40′ × 8′6″ × 6′3″ Double-Stack Dwarf Container for Electrified Corridors",
     aspect: "3/2",
   },
   6: {
@@ -159,8 +159,8 @@ export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
   },
   10: {
     src: "/assets/containers/model-10-42ft-hc-open-coiltainer-8-5w.jpg",
-    alt: "42 Feet HC Open Coiltainer (8.5' Wide)",
-    caption: "Model 10 · 42ft HC Open Coiltainer (8.5' Wide) (70T Gross, 62,100 kg Payload)",
+    alt: "42 Feet HC Open Coiltainer (8′6″ Wide)",
+    caption: "Model 10 · 42ft HC Open Coiltainer (8′6″ Wide) (70T Gross, 62,100 kg Payload)",
     aspect: "3/2",
   },
   11: {
@@ -347,9 +347,9 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
   },
   "/containers-solutions/specialised-containers": {
     src: "/assets/containers/model-10-42ft-hc-open-coiltainer-8-5w.jpg",
-    alt: "42 Feet HC Open Coiltainer (8.5' Wide)",
+    alt: "42 Feet HC Open Coiltainer (8′6″ Wide)",
     caption:
-      "42 Feet HC Open Coiltainer (8.5' Wide) engineered for heavy industrial cargo and steel coils.",
+      "42 Feet HC Open Coiltainer (8′6″ Wide) engineered for heavy industrial cargo and steel coils.",
     aspect: "16/10",
   },
   "/containers-solutions/rail-parcel-vehicle-cargo": {

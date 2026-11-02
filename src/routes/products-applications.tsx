@@ -10,13 +10,9 @@ import {
   Layers,
   ArrowRight,
   ShieldCheck,
-  CheckCircle2,
   FileSpreadsheet,
-  Cog,
   Train,
   Factory,
-  FileText,
-  Lock,
   ExternalLink,
   Award,
   ChevronRight,
@@ -418,109 +414,7 @@ export function ProductsApplicationsPage() {
             <CargoSolutionsGrid />
           </div>
 
-          {/* Section 5: Technical Documentation & Drawing Policy */}
-          <div className="mt-20 rounded-xl border border-[#b8c9e5] bg-white p-8 shadow-sm">
-            <div className="border-b border-[#d9dfe6] pb-6">
-              <div className="flex items-center gap-2">
-                <ShieldCheck className="h-5 w-5 text-[#1b4b96]" />
-                <p className="eyebrow text-[#1b4b96]">
-                  Drawing Security &amp; Documentation Policy
-                </p>
-              </div>
-              <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl">
-                Technical Documentation &amp; Engineering Drawing Governance
-              </h2>
-              <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
-                Kalyani Cast Tech Limited protects its engineering intellectual property, proprietary structural profiles, and customer-specific designs through strict document access controls.
-              </p>
-            </div>
-
-            <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-5">
-                <div className="flex items-center gap-2 font-mono text-xs font-bold text-[#1b4b96]">
-                  <Lock className="h-4 w-4 text-[#1b4b96]" />
-                  <span>CONFIDENTIAL DRAWINGS</span>
-                </div>
-                <h3 className="mt-2 font-display text-base font-bold text-[#101820]">
-                  Manufacturing Prints
-                </h3>
-                <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
-                  Detailed component-level fabrication drawings, internal weld schedules, and toolroom fixtures are strictly confidential and protected against public disclosure.
-                </p>
-              </div>
-
-              <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-5">
-                <div className="flex items-center gap-2 font-mono text-xs font-bold text-[#1b4b96]">
-                  <FileText className="h-4 w-4 text-[#1b4b96]" />
-                  <span>CONTROLLED GA DRAWINGS</span>
-                </div>
-                <h3 className="mt-2 font-display text-base font-bold text-[#101820]">
-                  General Arrangement
-                </h3>
-                <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
-                  Full General Arrangement (GA) drawing packages are released strictly under verified engineering enquiries following file-specific Engineering and IP review.
-                </p>
-              </div>
-
-              <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-5">
-                <div className="flex items-center gap-2 font-mono text-xs font-bold text-emerald-600">
-                  <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                  <span>PUBLIC DIAGRAMS</span>
-                </div>
-                <h3 className="mt-2 font-display text-base font-bold text-[#101820]">
-                  Sanitised Schematics
-                </h3>
-                <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
-                  Only sanitised line drawings illustrating overall exterior envelopes and principal dimensions are published on public-facing digital channels.
-                </p>
-              </div>
-
-              <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-5">
-                <div className="flex items-center gap-2 font-mono text-xs font-bold text-[#1b4b96]">
-                  <Cog className="h-4 w-4 text-[#1b4b96]" />
-                  <span>METADATA GOVERNANCE</span>
-                </div>
-                <h3 className="mt-2 font-display text-base font-bold text-[#101820]">
-                  CAD Layer Sanitisation
-                </h3>
-                <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
-                  All technical visuals undergo metadata scrubbing and CAD layer stripping to ensure proprietary design tolerances and customer details remain secure.
-                </p>
-              </div>
-            </div>
-
-            <div className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-lg border border-[#b8c9e5] bg-[#ebf3fe]/60 p-5">
-              <div>
-                <h4 className="font-display text-base font-bold text-[#101820]">
-                  Require Controlled Engineering Datasheets or GA Drawings?
-                </h4>
-                <p className="mt-1 text-xs text-[#44505e]">
-                  Verified engineering and procurement teams can request official documentation packages directly from our design team.
-                </p>
-              </div>
-              <div className="flex flex-wrap gap-3">
-                <Button
-                  asChild
-                  className="h-10 rounded-md bg-[#1b4b96] px-5 text-xs font-bold text-white hover:bg-[#143a75]"
-                >
-                  <SiteLink to="/contact#enquiry-form">
-                    Request Technical Datasheet / GA Drawing &rarr;
-                  </SiteLink>
-                </Button>
-                <Button
-                  asChild
-                  variant="outline"
-                  className="h-10 rounded-md border-[#d9dfe6] bg-white px-5 text-xs font-semibold text-[#101820] hover:border-[#1b4b96]"
-                >
-                  <SiteLink to="/engineering-quality">
-                    Testing Rig &amp; Certifications
-                  </SiteLink>
-                </Button>
-              </div>
-            </div>
-          </div>
-
-          {/* Section 6: Custom Container Engineering & Commercial Enquiry */}
+          {/* Section 5: Custom Container Engineering & Commercial Enquiry */}
           <div className="mt-16 rounded-xl border border-[#b8c9e5] bg-gradient-to-r from-[#ebf3fe] via-white to-white p-8 shadow-sm">
             <div className="max-w-3xl">
               <p className="eyebrow text-[#1b4b96]">

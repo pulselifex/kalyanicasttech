@@ -64,7 +64,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 1,
     name: "20 Feet GP Container",
-    nominalSize: "20' x 8' x 8.5'",
+    nominalSize: "20′ × 8′ × 8′6″",
     category: "standard-iso",
     categoryLabel: "Standard ISO",
     externalDim: "6058 +0/-6 × 2438 +0/-5 × 2590 +0/-5 mm",
@@ -83,7 +83,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 2,
     name: "20 Feet HC Container",
-    nominalSize: "20' x 8' x 9.6'",
+    nominalSize: "20′ × 8′ × 9′6″",
     category: "standard-iso",
     categoryLabel: "Standard ISO",
     externalDim: "6058 +0/-6 × 2438 +0/-5 × 2896 +0/-5 mm",
@@ -102,7 +102,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 3,
     name: "20 Feet HC Side Access Container",
-    nominalSize: "20' x 8' x 9.5'",
+    nominalSize: "20′ × 8′ × 9′6″",
     category: "standard-iso",
     categoryLabel: "Standard ISO",
     externalDim: "6058 +0/-6 × 2438 +0/-5 × 2896 +0/-5 mm",
@@ -122,7 +122,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 4,
     name: "40 Feet HC Container",
-    nominalSize: "40' x 8' x 9.5'",
+    nominalSize: "40′ × 8′ × 9′6″",
     category: "standard-iso",
     categoryLabel: "Standard ISO",
     externalDim: "12192 +0/-10 × 2438 +0/-5 × 2896 +0/-5 mm",
@@ -141,7 +141,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 5,
     name: "40 Feet Side Access Dwarf Container",
-    nominalSize: "40' x 8.5' x 6.3'",
+    nominalSize: "40′ × 8′6″ × 6′3″",
     category: "dwarf",
     categoryLabel: "Dwarf Containers",
     externalDim: "12192 +0/-10 × 2600 +0/-5 × 1930 +0/-5 mm",
@@ -163,7 +163,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 6,
     name: "40 Feet Open Top Coiltainer",
-    nominalSize: "40' x 8' x 8.5'",
+    nominalSize: "40′ × 8′ × 8′6″",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
     externalDim: "12192 +0/-10 × 2438 +0/-5 × 2591 +0/-5 mm",
@@ -184,7 +184,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 7,
     name: "40 Feet HC Open Top Coiltainer",
-    nominalSize: "40' x 8' x 9.5'",
+    nominalSize: "40′ × 8′ × 9′6″",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
     externalDim: "12192 × 2438 × 2896 mm",
@@ -197,7 +197,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     cubicCapacity: "69.54 m³ / 2,456 cu.ft",
     floorStrength: "7,260 kg / 16,006 lb",
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
-    stackingTestLoad: "Per approved model datasheet",
+    stackingTestLoad: "Per engineering specification",
     standardRef: "High-Cube Open-Top Coiltainer · 71 MT Chassis Protocol",
     commercialAdvantage:
       "Engineered for extreme payload density (74,500 kg max payload; 80.0T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. High-cube open-top with 1,510 mm mid-side doors enables overhead crane loading of heavy coils and 12-meter TMT bar bundles.",
@@ -205,7 +205,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 8,
     name: "40 Feet Dwarf Open Top Coiltainer",
-    nominalSize: "40'×8.5'×6.3'",
+    nominalSize: "40′ × 8′6″ × 6′3″",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
     externalDim: "12192 × 2600 × 1930 mm",
@@ -226,7 +226,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 9,
     name: "40 Feet Universal Container, Openable Top",
-    nominalSize: "40' x 8' x 9.5'",
+    nominalSize: "40′ × 8′ × 9′6″",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
     externalDim: "12192 × 2438 × 2896 mm",
@@ -239,15 +239,15 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     cubicCapacity: "68.62 m³ / 2,423 cu.ft",
     floorStrength: "7,260 kg / 16,006 lb",
     handlingRating: "Lift-On & Lift-Off: 36 MT · Chassis: 71 MT",
-    stackingTestLoad: "Per approved model datasheet",
+    stackingTestLoad: "Per engineering specification",
     standardRef: "Universal Openable Top · Removable Roof Bow Clearances",
     commercialAdvantage:
       "Engineered for extreme payload density (66,500 kg max payload; 72.0T gross rating) with 71 MT chassis operation and 36 MT lift-on/lift-off ratings. Universal openable top and side doors enable overhead crane loading of steel coils and structural profiles.",
   },
   {
     id: 10,
-    name: "42 Feet HC Open Coiltainer (8.5' Wide)",
-    nominalSize: "42'×8.5'×9.5'",
+    name: "42 Feet HC Open Coiltainer (8′6″ Wide)",
+    nominalSize: "42′ × 8′6″ × 9′6″",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
     externalDim: "12802 × 2600 × 2896 mm",
@@ -268,7 +268,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 11,
     name: "42 Feet Dwarf Open Top Container",
-    nominalSize: "42'×8.5'×6.3'",
+    nominalSize: "42′ × 8′6″ × 6′3″",
     category: "dwarf",
     categoryLabel: "Dwarf Containers",
     externalDim: "12802 × 2600 × 1930 mm",
@@ -288,8 +288,8 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   },
   {
     id: 12,
-    name: "42 Feet HC Open Top Coiltainer (8' Wide)",
-    nominalSize: "42'×8'×9.5'",
+    name: "42 Feet HC Open Top Coiltainer (8′ Wide)",
+    nominalSize: "42′ × 8′ × 9′6″",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
     externalDim: "12802 × 2438 × 2896 mm",
@@ -310,7 +310,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 13,
     name: "42 Feet HC for Coil and TMT Bars",
-    nominalSize: "42'×8'×9.5'",
+    nominalSize: "42′ × 8′ × 9′6″",
     category: "coiltainers",
     categoryLabel: "Coiltainers & Heavy Cargo",
     externalDim: "12802 × 2438 × 2896 mm",
@@ -331,7 +331,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 14,
     name: "20 Feet Tank Container",
-    nominalSize: "20'×8.5'×9.5'",
+    nominalSize: "20′ × 8′6″ × 9′6″",
     category: "tank-hopper",
     categoryLabel: "Tank & Hopper",
     externalDim: "6058 +0/-6 × 2600 +0/-5 × 2896 +0/-5 mm",
@@ -349,7 +349,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 15,
     name: "20 Feet Hopper Container",
-    nominalSize: "20'×8.5'×9.6'",
+    nominalSize: "20′ × 8′6″ × 9′6″",
     category: "tank-hopper",
     categoryLabel: "Tank & Hopper",
     externalDim: "6058 +0/-6 × 2600 +0/-5 × 2956 +0/-5 mm",
@@ -393,7 +393,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
   {
     id: 17,
     name: "20 Feet 304-Grade Stainless Steel Salt Container",
-    nominalSize: "20' x 8' x 8.5'",
+    nominalSize: "20′ × 8′ × 8′6″",
     category: "tank-hopper",
     categoryLabel: "Stainless Steel Salt & Marine Cargo",
     externalDim: "6058 +0/-6 × 2438 +0/-5 × 2590 +0/-5 mm",
@@ -843,7 +843,7 @@ export function ContainerCatalog() {
                     Specifications Available &middot; Authentic Image Pending Engineering Release
                   </div>
                   <p className="mt-2 text-xs sm:text-sm text-amber-950/80 leading-relaxed">
-                    Engineering design, material specifications, and load ratings are verified and listed below. Authentic production photographs and verified GA drawings will be published following final engineering release.
+                    Engineering design, material specifications, and load ratings are verified and listed below. Authentic production photographs will be published following final production release.
                   </p>
                 </div>
               ) : CONTAINER_MODEL_ASSETS[selectedModel.id] ? (
@@ -861,7 +861,7 @@ export function ContainerCatalog() {
                 </div>
               ) : null}
 
-              {/* Technical General Arrangement Drawing (Sanitised GA Diagram per Policy) */}
+              {/* Technical General Arrangement Drawing */}
               {(selectedModel.id === 7 || selectedModel.id === 9) && (
                 <div className="rounded-lg border border-[#b8c9e5] bg-[#ebf3fe]/50 p-4">
                   <div className="flex items-center justify-between mb-2">
@@ -869,7 +869,7 @@ export function ContainerCatalog() {
                       Simplified General Arrangement Diagram
                     </span>
                     <span className="rounded bg-[#1b4b96] px-2 py-0.5 font-mono text-xs font-bold text-white">
-                      Sanitised GA Line Diagram
+                      General Arrangement Diagram
                     </span>
                   </div>
                   <div className="overflow-hidden rounded border border-[#d9dfe6] bg-white p-3">
@@ -897,12 +897,6 @@ export function ContainerCatalog() {
                     {selectedModel.id === 7
                       ? "Simplified engineering cross-section illustrating internal coil cradle contours, reinforced floor underframe and removable roof bow clearances."
                       : "Simplified structural CAD elevation diagram illustrating side wall corrugations, corner post connections and top openable door clearance."}
-                  </p>
-                  <p className="mt-3 text-xs text-[#44505e] italic border-t border-[#b8c9e5]/60 pt-2">
-                    Confidentiality Notice: Detailed component-level manufacturing prints and proprietary tooling dimensions are strictly confidential. Complete GA drawing packages are available for verified engineering enquiries via{" "}
-                    <SiteLink to="/contact#enquiry-form" className="text-[#1b4b96] underline font-semibold">
-                      formal technical enquiry
-                    </SiteLink>.
                   </p>
                 </div>
               )}
@@ -1156,7 +1150,7 @@ export function ContainerCatalog() {
                   <SiteLink
                     to={`/contact?product=${encodeURIComponent(selectedModel.name)}#enquiry-form`}
                   >
-                    Request Controlled Datasheet for This Model &rarr;
+                    Enquire About This Configuration &rarr;
                   </SiteLink>
                 </Button>
                 <Button

@@ -118,7 +118,7 @@ describe("Products & Applications Page (WP-5B.5)", () => {
       expect(screen.getByText(/Applicable Approved Engineering Standards/i)).toBeInTheDocument();
     });
 
-    it("displays the drawing confidentiality notice on models with simplified GA diagrams", () => {
+    it("displays the general arrangement diagram and diagram badge on models with diagrams without confidentiality notice", () => {
       render(<ContainerCatalog />);
       // Filter or find Model 7 (HC Open Top Coiltainer)
       const searchInput = screen.getByPlaceholderText(/Search model, dimension, cargo\.\.\./i);
@@ -127,10 +127,13 @@ describe("Products & Applications Page (WP-5B.5)", () => {
       const model7Btn = screen.getByRole("button", { name: /View Engineering Details/i });
       fireEvent.click(model7Btn);
 
-      // Verify drawing section exists with sanitised GA line diagram badge
+      // Verify drawing section exists with General Arrangement Diagram badge
       expect(screen.getByText(/Simplified General Arrangement Diagram/i)).toBeInTheDocument();
-      expect(screen.getByText(/Sanitised GA Line Diagram/i)).toBeInTheDocument();
-      expect(screen.getByText(/Confidentiality Notice: Detailed component-level manufacturing prints/i)).toBeInTheDocument();
+      expect(screen.getAllByText(/General Arrangement Diagram/i).length).toBeGreaterThanOrEqual(1);
+      // Verify confidentiality notice has been removed per Objective B
+      expect(screen.queryByText(/Confidentiality Notice: Detailed component-level manufacturing prints/i)).not.toBeInTheDocument();
+      // Verify button CTA says "Enquire About This Configuration"
+      expect(screen.getByRole("link", { name: /Enquire About This Configuration/i })).toBeInTheDocument();
     });
 
     it("displays the specifications-only banner in the drawer for Model 17", () => {
@@ -147,18 +150,40 @@ describe("Products & Applications Page (WP-5B.5)", () => {
     });
   });
 
-  describe("Section 5: Technical Documentation & Drawing Policy", () => {
-    it("renders the 4-point drawing governance policy and GA request route", () => {
+  describe("WP-5B.7 Objective B: Drawing Policy Content Removal", () => {
+    it("confirms public-facing drawing policy and documentation governance section has been removed", () => {
       render(<ProductsApplicationsPage />);
-      expect(screen.getByText(/Drawing Security & Documentation Policy/i)).toBeInTheDocument();
-      expect(screen.getByText(/Technical Documentation & Engineering Drawing Governance/i)).toBeInTheDocument();
-      expect(screen.getByRole("heading", { level: 3, name: /Manufacturing Prints/i })).toBeInTheDocument();
-      expect(screen.getByRole("heading", { level: 3, name: /General Arrangement/i })).toBeInTheDocument();
-      expect(screen.getByRole("heading", { level: 3, name: /Sanitised Schematics/i })).toBeInTheDocument();
-      expect(screen.getByRole("heading", { level: 3, name: /CAD Layer Sanitisation/i })).toBeInTheDocument();
+      expect(screen.queryByText(/Drawing Security & Documentation Policy/i)).not.toBeInTheDocument();
+      expect(screen.queryByText(/Technical Documentation & Engineering Drawing Governance/i)).not.toBeInTheDocument();
+      expect(screen.queryByRole("heading", { level: 3, name: /Manufacturing Prints/i })).not.toBeInTheDocument();
+      expect(screen.queryByRole("heading", { level: 3, name: /General Arrangement/i })).not.toBeInTheDocument();
+      expect(screen.queryByRole("heading", { level: 3, name: /Sanitised Schematics/i })).not.toBeInTheDocument();
+      expect(screen.queryByRole("heading", { level: 3, name: /CAD Layer Sanitisation/i })).not.toBeInTheDocument();
+      expect(screen.queryByRole("link", { name: /Request Technical Datasheet \/ GA Drawing/i })).not.toBeInTheDocument();
+    });
+  });
 
-      const gaRequestBtn = screen.getByRole("link", { name: /Request Technical Datasheet \/ GA Drawing/i });
-      expect(gaRequestBtn).toHaveAttribute("href", "/contact#enquiry-form");
+  describe("WP-5B.7 Objective A: Website-Wide Dimensional Notation", () => {
+    it("renders feet-and-inches prime/double-prime notation across container models", () => {
+      render(<ContainerCatalog />);
+      // Standard ISO models
+      expect(screen.getAllByText(/20′ × 8′ × 8′6″/i).length).toBeGreaterThan(0);
+      expect(screen.getAllByText(/20′ × 8′ × 9′6″/i).length).toBeGreaterThan(0);
+      expect(screen.getAllByText(/40′ × 8′ × 9′6″/i).length).toBeGreaterThan(0);
+      // Dwarf container exception: height strictly 6′3″
+      expect(screen.getAllByText(/40′ × 8′6″ × 6′3″/i).length).toBeGreaterThan(0);
+      expect(screen.getAllByText(/42′ × 8′6″ × 6′3″/i).length).toBeGreaterThan(0);
+    });
+
+    it("ensures no legacy decimal feet notation exists in container nominal sizes", () => {
+      render(<ContainerCatalog />);
+      CONTAINER_MODELS.forEach((m) => {
+        expect(m.nominalSize).not.toMatch(/8\.5'/);
+        expect(m.nominalSize).not.toMatch(/8\.6'/);
+        expect(m.nominalSize).not.toMatch(/9\.5'/);
+        expect(m.nominalSize).not.toMatch(/9\.6'/);
+        expect(m.nominalSize).not.toMatch(/6\.3'/);
+      });
     });
   });
 
