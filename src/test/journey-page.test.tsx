@@ -81,9 +81,9 @@ describe("Our Journey Page (WP-5B.10)", () => {
         "Commercial Production & Facility Trial",
         "Commercial Double-Stack Dwarf Container Run",
         "BSE SME Public Listing",
-        "Inland Container Terminal CBIC Approval",
+        "CBIC Approval Received",
         "Gati Shakti Terminal Infrastructure Completion",
-        "RDSO Stage-I Concept Approval for New Wagon Design",
+        "RDSO Stage-I Approval for New Wagon Design",
       ];
 
       for (const title of expectedMilestones) {

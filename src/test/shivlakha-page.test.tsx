@@ -92,7 +92,7 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
   describe("Section 4: Distinct Project Components & Status Labels", () => {
     it("renders GCT with 30 acres, 'Infrastructure Ready' badge, and 15 September 2026 inauguration", () => {
       render(<ShivlakhaPage />);
-      expect(screen.getByRole("heading", { level: 3, name: /Gati Shakti Terminal \(GCT\)/i })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 3, name: /^Gati Shakti Terminal$/i })).toBeInTheDocument();
       expect(screen.getByText("Infrastructure Ready")).toBeInTheDocument();
       expect(screen.getByText(/Inaugurated 15 September 2026/i)).toBeInTheDocument();
     });
@@ -108,9 +108,9 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
 
     it("renders ICD with 30 acres, 'Under Construction' badge, and qualified LOI / planning stage", () => {
       render(<ShivlakhaPage />);
-      expect(screen.getByRole("heading", { level: 3, name: /Inland Container Terminal \(ICT\)/i })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 3, name: /^Inland Container Terminal$/i })).toBeInTheDocument();
       expect(screen.getByText("Under Construction")).toBeInTheDocument();
-      expect(screen.getByText(/Qualified LOI \/ In-Principle Planning Stage/i)).toBeInTheDocument();
+      expect(screen.getByText(/CBIC Approval Received \(10 Sept 2026\) · Planning Stage/i)).toBeInTheDocument();
     });
 
     it("ensures ICD is not represented as operational, commissioned, or open for commercial bookings", () => {
@@ -124,17 +124,17 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
 
     it("renders Manufacturing Shed with 5 acres and 'Manufacturing Infrastructure' status", () => {
       render(<ShivlakhaPage />);
-      expect(screen.getByRole("heading", { level: 3, name: /Container & Wagon Manufacturing Shed/i })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 3, name: /Container and wagon manufacturing shed/i })).toBeInTheDocument();
       expect(screen.getByText("Manufacturing Infrastructure")).toBeInTheDocument();
     });
 
     it("renders Future Expansion with 85 acres and 'Future Expansion' status", () => {
       render(<ShivlakhaPage />);
-      expect(screen.getByRole("heading", { level: 3, name: /Future Expansion Allocation/i })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 3, name: /^Future expansion$/i })).toBeInTheDocument();
       expect(screen.getByText("Future Expansion")).toBeInTheDocument();
       expect(
         screen.getByText(
-          /Proposed future facilities are not represented as committed or operational infrastructure\./i
+          /Not represented as committed or operational infrastructure\./i
         )
       ).toBeInTheDocument();
     });

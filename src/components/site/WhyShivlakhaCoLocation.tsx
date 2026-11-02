@@ -44,9 +44,9 @@ export const CO_LOCATION_ADVANTAGES = [
     tag: "CBIC LoI Approved",
     icon: Building,
     summary:
-      "Operational domestic Gati Shakti Cargo Terminal (GCT) today, with customs-bonded ICD commissioning underway.",
+      "Gati Shakti Terminal ready today, with Inland Container Terminal planning underway.",
     detail:
-      "Backed by CBIC Letter of Intent (10 September 2026) to commission a 30-acre Inland Container Depot (Target Operational Date: April 2027 / Q1 FY 2027-28; statutory backstop 10 September 2027) for integrated EXIM customs clearance, stuffing, de-stuffing, and bonded storage.",
+      "Backed by CBIC Letter of Intent (10 September 2026) for a 30-acre Inland Container Terminal under construction and planning for integrated customs clearance, stuffing, de-stuffing, and container handling.",
     stat: "30 Acres",
     statLabel: "Customs-Bonded Enclosure",
   },

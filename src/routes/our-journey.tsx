@@ -59,10 +59,10 @@ const companyMilestones = [
   },
   {
     year: "10 Sept 2026",
-    title: "Inland Container Terminal CBIC Approval",
+    title: "CBIC Approval Received",
     badge: "Regulatory Approval",
     division: "Division 2 — Terminal",
-    desc: "Central Board of Indirect Taxes and Customs (CBIC) issued formal Letter of Intent (LOI) on 10 September 2026 for the 30-acre Inland Container Terminal at Shivlakha. The facility is under construction and advancing through statutory planning permissions; approval does not constitute operational commissioning or commercial bonded cargo availability.",
+    desc: "Central Board of Indirect Taxes and Customs (CBIC) approval received on 10 September 2026 for the Inland Container Terminal at Shivlakha. The facility is under construction and planning; approval does not constitute operational commissioning or commercial bonded cargo availability.",
     evidence: "CBIC Letter of Intent · Inter-Ministerial Committee (IMC) Clearance",
     photo: "/assets/shivlakha/Admin Shivlakha.jpeg",
     caption: "Shivlakha Inland Container Terminal Development Site — Administration & Yard Staging Area",
@@ -79,10 +79,10 @@ const companyMilestones = [
   },
   {
     year: "Oct 2026",
-    title: "RDSO Stage-I Concept Approval for New Wagon Design",
+    title: "RDSO Stage-I Approval for New Wagon Design",
     badge: "Advanced Engineering",
     division: "Division 1 — Manufacturing",
-    desc: "Research Designs & Standards Organisation (RDSO, Ministry of Railways) granted Stage-I Concept Design Approval for new specialized freight wagons engineered to carry ISO, domestic, and dwarf containers. Stage-I approval represents preliminary concept validation and does not constitute commercial production clearance or rolling-stock availability.",
+    desc: "Receipt of Stage-I approval from the Research Designs and Standards Organisation (RDSO, Ministry of Railways) for the new wagon design. Stage-I approval represents preliminary concept validation and does not constitute commercial production clearance or rolling-stock availability.",
     evidence: "RDSO Stage-I Concept Approval Notification · Ministry of Railways",
     photo: "/assets/containers/Next-Generation Container Wagon Design.png",
     caption: "Specialized Freight Wagon Rolling Stock Design Concept",
@@ -503,7 +503,7 @@ export function OurJourneyPage() {
                   Gati Shakti Terminal
                 </h3>
                 <p className="mt-2 text-xs sm:text-sm text-[#44505e] leading-relaxed">
-                  Dedicated 30-acre rail-linked cargo terminal equipped with private broad-gauge railway siding
+                  Dedicated 30-acre rail-linked terminal equipped with private broad-gauge railway siding
                   connecting directly to the Indian Railways network. Formal infrastructure inauguration conducted
                   on 15 September 2026.
                 </p>

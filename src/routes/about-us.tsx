@@ -425,7 +425,7 @@ export function AboutUsPage() {
               <div className="mt-6 rounded-xl border border-slate-800 bg-slate-950/50 p-4 space-y-2">
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-slate-300">
                   <span className="font-bold">Shivlakha Project Master Land Allocation: Exactly 150 Acres</span>
-                  <span className="text-slate-400">30A Terminal + 30A ICT + 5A Shed + 85A Expansion</span>
+                  <span className="text-slate-400">30A Gati Shakti Terminal + 30A Inland Container Terminal + 5A Manufacturing Shed + 85A Future Expansion</span>
                 </div>
                 <p className="text-xs text-slate-400 leading-relaxed">
                   <strong className="text-slate-300">Operational Clarity Note:</strong> Siding inauguration and infrastructure
@@ -619,8 +619,8 @@ export function AboutUsPage() {
                 Shivlakha Integrated Project &rarr;
               </h3>
               <p className="mt-1 text-xs text-slate-400 leading-relaxed">
-                Explore the master development combining the operational Gati Shakti Terminal (30 acres, ready),
-                Inland Container Terminal (30 acres, under construction), manufacturing shed (5 acres), and 85-acre land bank.
+                Explore the master development combining the Gati Shakti Terminal (30 acres, ready),
+                Inland Container Terminal (30 acres, under construction), container and wagon manufacturing shed (5 acres), and 85-acre future expansion.
               </p>
             </SiteLink>
           </div>

@@ -263,7 +263,7 @@ export const FACILITY_ASSETS = {
   shivlakhaGct: {
     src: "/assets/shivlakha/Shivlakha GCT Rail Terminal.png",
     alt: "Shivlakha Rail Siding and Terminal, Kachchh",
-    caption: "Shivlakha Hub: Operational Gati Shakti Cargo Terminal (GCT) rail siding.",
+    caption: "Shivlakha Hub: Gati Shakti Terminal rail siding.",
     aspect: "2/1",
   },
   shivlakhaAdmin: {
@@ -406,7 +406,7 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
   },
   "/shivlakha-rail-logistics/gati-shakti-cargo-terminal": {
     src: "/assets/shivlakha/Ktech Rail Siding2.jpg",
-    alt: "Gati Shakti Cargo Terminal siding and rail track layout",
+    alt: "Gati Shakti Terminal siding and rail track layout",
     caption: "Private railway track layout supporting broad-gauge rake movement at Shivlakha GCT.",
     aspect: "16/10",
   },

@@ -110,7 +110,7 @@ export function CargoSolutionsGrid({ className = "" }: { className?: string }) {
           </h2>
           <p className="mt-2 max-w-3xl text-sm sm:text-base leading-relaxed text-[#44505e]">
             Kalyani Cast Tech pairs purpose-built container and rolling-stock engineering with our
-            operational Gati Shakti Cargo Terminal (GCT) at Shivlakha. Select your cargo stream to see
+            Gati Shakti Terminal at Shivlakha. Select your cargo stream to see
             the matched hardware and logistics architecture.
           </p>
         </div>

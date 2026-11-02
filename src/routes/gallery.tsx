@@ -162,7 +162,7 @@ const galleryItems: GalleryItem[] = [
     title: "Shivlakha Platform Administration & Operations Centre",
     category: "Shivlakha Rail & Logistics",
     src: "/assets/shivlakha/Admin Shivlakha.png",
-    caption: "Central operations administration building and heavy vehicle staging apron at the 114-acre Shivlakha multimodal platform.",
+    caption: "Central operations administration building and vehicle staging apron at the 150-acre Shivlakha multimodal platform.",
     location: "Shivlakha Platform, Gujarat",
   },
   {
@@ -170,8 +170,8 @@ const galleryItems: GalleryItem[] = [
     title: "Shivlakha Private Broad-Gauge Railway Siding & GCT Yard",
     category: "Shivlakha Rail & Logistics",
     src: "/assets/shivlakha/Shivlakha GCT Rail Terminal.png",
-    caption: "Full-rake 720 m private broad-gauge railway siding connected directly to the Western Railway mainline network.",
-    location: "Shivlakha GCT Terminal",
+    caption: "Private broad-gauge railway siding at the Gati Shakti Terminal connected directly to the Western Railway mainline network.",
+    location: "Shivlakha Gati Shakti Terminal",
   },
   {
     id: "shiv-3",

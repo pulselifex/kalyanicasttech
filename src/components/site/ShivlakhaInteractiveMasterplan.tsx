@@ -48,7 +48,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     num: "01",
     name: "North Platform: 720 m (L) × 30 m (W)",
     filterCategory: "operational",
-    statusBadge: "Operational · Gati Shakti Cargo Terminal (GCT)",
+    statusBadge: "Operational · Gati Shakti Terminal",
     readiness: "operational",
     dimBadge: "720 m (L) × 30 m (W)",
     headline: "Heavy-Duty Paved Rail Wharf for Full-Rake Staging",
@@ -58,7 +58,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
       { label: "Platform Dimensions", value: "720 m (L) × 30 m (W)" },
       { label: "Rake Capacity", value: "Full 45-Wagon Train Rake" },
       { label: "Pavement Rating", value: "Heavy-Duty Reinforced Concrete Wharf" },
-      { label: "Terminal Status", value: "Operational Gati Shakti Cargo Terminal (GCT)" },
+      { label: "Terminal Status", value: "Operational Gati Shakti Terminal" },
     ],
     hotspot: { x: 164, y: 245 },
     groundPhoto: {
@@ -72,7 +72,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     num: "02",
     name: "South Platform: 720 m (L) × 20 m (W)",
     filterCategory: "operational",
-    statusBadge: "Operational · Gati Shakti Cargo Terminal (GCT)",
+    statusBadge: "Operational · Gati Shakti Terminal",
     readiness: "operational",
     dimBadge: "720 m (L) × 20 m (W)",
     headline: "Simultaneous Rake Loading & Cross-Docking Terminal",
@@ -96,7 +96,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     num: "03",
     name: "Two Rail Lines Between Platforms",
     filterCategory: "operational",
-    statusBadge: "Operational · Gati Shakti Cargo Terminal (GCT)",
+    statusBadge: "Operational · Gati Shakti Terminal",
     readiness: "operational",
     dimBadge: "Dual Broad-Gauge Internal Tracks",
     headline: "Private Broad-Gauge Railway Siding with Direct Line Interlocking",
@@ -976,7 +976,7 @@ export function ShivlakhaInteractiveMasterplan() {
         <p className="mt-1.5 leading-relaxed text-amber-900">
           The isometric key plan illustrates the overall master layout and phased development plan at
           Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India. Today, Container
-          Manufacturing and the Gati Shakti Cargo Terminal (GCT) are operational; Railway Wagon
+          Manufacturing and the Gati Shakti Terminal are operational; Railway Wagon
           Manufacturing (Target Q4 FY 2026-27), the Inland Container Depot (Target Q1 FY 2027-28 · CBIC LoI dated 10 September 2026; Target Operational Date April 2027), and
           proposed expansion zones are under phased development. Specific rail cargo movements are
           evaluated individually against commodity permissions, route availability, and commercial

@@ -26,7 +26,7 @@ const components: ShivlakhaComponent[] = [
   },
   {
     componentId: "02",
-    name: "Gati Shakti Cargo Terminal (GCT)",
+    name: "Gati Shakti Terminal",
     badge: "Operational",
     color: "emerald",
     operator: "Terminal Division · Broad-Gauge Railway Siding",
@@ -48,11 +48,11 @@ const components: ShivlakhaComponent[] = [
   },
   {
     componentId: "04",
-    name: "Inland Container Depot (ICD)",
+    name: "Inland Container Terminal",
     badge: "Under Development",
     color: "amber",
     operator: "Terminal Division · Under Construction",
-    tagline: "CBIC Letter of Intent Received",
+    tagline: "CBIC Approval Received",
     copy: "ICD facility under development at Shivlakha.",
     image: "/assets/shivlakha/Detailed Diagram of KTech Shivlakha Project.jpeg",
     to: "/shivlakha-rail-logistics",

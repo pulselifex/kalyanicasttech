@@ -131,7 +131,7 @@ describe("About Kalyani Corporate Profile Page (WP-5B.10 Corporate Architecture 
       render(<AboutUsPage />);
       expect(screen.getAllByText(/Gati Shakti Terminal \(30 acres, ready\)/i).length).toBeGreaterThan(0);
       expect(screen.getAllByText(/Inland Container Terminal \(30 acres, under construction\)/i).length).toBeGreaterThan(0);
-      expect(screen.getAllByText(/manufacturing shed \(5 acres\), and 85-acre land bank/i).length).toBeGreaterThan(0);
+      expect(screen.getAllByText(/manufacturing shed \(5 acres\), and 85-acre future expansion/i).length).toBeGreaterThan(0);
     });
 
     it("displays the operational scope disclaimer for rail siding and commercial movements", () => {

@@ -26,7 +26,7 @@ export const Route = createFileRoute("/shivlakha-rail-logistics/")({
 const landAllocations = [
   {
     id: "gct",
-    name: "Gati Shakti Terminal (GCT)",
+    name: "Gati Shakti Terminal",
     acres: 30,
     pct: "20.0%",
     status: "Infrastructure Ready",
@@ -34,19 +34,19 @@ const landAllocations = [
     dotColor: "bg-emerald-500",
     inauguration: "Inaugurated 15 September 2026",
     summary:
-      "Dedicated 30-acre rail-linked cargo terminal equipped with private broad-gauge railway siding connecting directly to the Indian Railways network.",
+      "Dedicated 30-acre rail-linked terminal equipped with private broad-gauge railway siding connecting directly to the Indian Railways network.",
     governanceNote:
       "Rail infrastructure ready. Inauguration and readiness do not imply regular scheduled rake operations or published commercial tariffs; specific cargo movements are evaluated on bilateral feasibility.",
   },
   {
     id: "icd",
-    name: "Inland Container Terminal (ICT)",
+    name: "Inland Container Terminal",
     acres: 30,
     pct: "20.0%",
     status: "Under Construction",
     statusBadgeColor: "bg-blue-50 text-blue-800 border-blue-300",
     dotColor: "bg-blue-500",
-    inauguration: "Qualified LOI / In-Principle Planning Stage",
+    inauguration: "CBIC Approval Received (10 Sept 2026) · Planning Stage",
     summary:
       "30-acre planned facility currently under construction to provide container yard staging, customs examination, and multimodal container handling.",
     governanceNote:
@@ -54,7 +54,7 @@ const landAllocations = [
   },
   {
     id: "mfg",
-    name: "Container & Wagon Manufacturing Shed",
+    name: "Container and wagon manufacturing shed",
     acres: 5,
     pct: "3.3%",
     status: "Manufacturing Infrastructure",
@@ -68,7 +68,7 @@ const landAllocations = [
   },
   {
     id: "expansion",
-    name: "Future Expansion Allocation",
+    name: "Future expansion",
     acres: 85,
     pct: "56.7%",
     status: "Future Expansion",
@@ -76,9 +76,9 @@ const landAllocations = [
     dotColor: "bg-slate-400",
     inauguration: "Available / Reserved Land Bank",
     summary:
-      "Contiguous 85-acre land parcel reserved for long-term expansion of logistics parks, industrial warehousing, and additional rail spur lines as regional cargo volumes scale.",
+      "Contiguous 85-acre land parcel reserved for future expansion.",
     governanceNote:
-      "Reserved land allocation supporting long-term project vision. Proposed future facilities are not represented as committed or operational infrastructure.",
+      "Reserved land allocation supporting future project development. Not represented as committed or operational infrastructure.",
   },
 ];
 
@@ -290,17 +290,17 @@ function ShivlakhaPage() {
               <div
                 className="bg-emerald-600 transition-all"
                 style={{ width: "20.0%" }}
-                title="General Cargo Terminal: 30 Acres (20.0%)"
+                title="Gati Shakti Terminal: 30 Acres (20.0%)"
               />
               <div
                 className="bg-blue-600 transition-all"
                 style={{ width: "20.0%" }}
-                title="Inland Container Depot: 30 Acres (20.0%)"
+                title="Inland Container Terminal: 30 Acres (20.0%)"
               />
               <div
                 className="bg-amber-500 transition-all"
                 style={{ width: "3.3%" }}
-                title="Manufacturing Shed: 5 Acres (3.3%)"
+                title="Container and Wagon Manufacturing Shed: 5 Acres (3.3%)"
               />
               <div
                 className="bg-slate-400 transition-all"
@@ -312,11 +312,11 @@ function ShivlakhaPage() {
             <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4 text-xs font-mono">
               <div className="flex items-center gap-2">
                 <span className="h-3 w-3 rounded-sm bg-emerald-600 shrink-0" />
-                <span>GCT: 30 Acres (20.0%)</span>
+                <span>Gati Shakti Terminal: 30 Acres (20.0%)</span>
               </div>
               <div className="flex items-center gap-2">
                 <span className="h-3 w-3 rounded-sm bg-blue-600 shrink-0" />
-                <span>ICD: 30 Acres (20.0%)</span>
+                <span>Inland Container Terminal: 30 Acres (20.0%)</span>
               </div>
               <div className="flex items-center gap-2">
                 <span className="h-3 w-3 rounded-sm bg-amber-500 shrink-0" />
@@ -324,7 +324,7 @@ function ShivlakhaPage() {
               </div>
               <div className="flex items-center gap-2">
                 <span className="h-3 w-3 rounded-sm bg-slate-400 shrink-0" />
-                <span>Expansion: 85 Acres (56.7%)</span>
+                <span>Future Expansion: 85 Acres (56.7%)</span>
               </div>
             </div>
 

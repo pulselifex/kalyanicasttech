@@ -3,33 +3,33 @@ import { CalendarCheck2, ShieldCheck, Train, CheckCircle2 } from "lucide-react";
 export const MILESTONES_2026 = [
   {
     date: "19 August 2026",
-    title: "GCT Statutory Registration & Terminal Code",
-    authority: "Western Railway (Terminal Code: KEGS / 08524078, Track Capacity: CC+8)",
-    desc: "Kalyani Cast Tech Limited secured statutory terminal registration and commercial code notification from Western Railway for the Shivlakha Gati Shakti Cargo Terminal.",
-    status: "🟢 Commissioned & Coded",
+    title: "Terminal Registration & Railway Integration",
+    authority: "Western Railway, Ministry of Railways",
+    desc: "Kalyani Cast Tech Limited secured statutory terminal registration and railway integration notification from Western Railway for the Shivlakha Gati Shakti Terminal.",
+    status: "🟢 Terminal Registration Completed",
     icon: CalendarCheck2,
   },
   {
     date: "10 September 2026",
-    title: "CBIC Letter of Intent (LoI) for 30-Acre ICD",
+    title: "CBIC Approval Received",
     authority: "Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance",
-    desc: "Following the Inter-Ministerial Committee review on 25 August 2026, the Central Board of Indirect Taxes and Customs (CBIC), Ministry of Finance, issued a Letter of Intent for the proposed 30-acre ICD. The project is being developed against a management target of Q1 FY 2027–28, within the applicable statutory framework.",
-    status: "🟡 CBIC LoI Issued · Target Q1 FY 2027–28",
+    desc: "Central Board of Indirect Taxes and Customs (CBIC) approval received on 10 September 2026 for the Inland Container Terminal at Shivlakha. The facility is under construction and planning.",
+    status: "🟡 CBIC Approval Issued · Planning Stage",
     icon: ShieldCheck,
   },
   {
     date: "15 September 2026",
-    title: "First Commercial Rake Inauguration",
+    title: "Gati Shakti Terminal Infrastructure Completion",
     authority: "Hon'ble Minister of Railways Shri Ashwini Vaishnaw",
-    desc: "Inaugurated on 15 September 2026. First commercial freight train rake officially inaugurated and flagged off by Hon'ble Minister of Railways Shri Ashwini Vaishnaw at the 720 m × 30 m GCT siding.",
-    status: "🟢 Inaugurated & Operational",
+    desc: "Inaugurated on 15 September 2026. Completion and formal infrastructure inauguration of the 30-acre Gati Shakti Terminal siding at Shivlakha.",
+    status: "🟢 Infrastructure Ready",
     icon: CheckCircle2,
   },
   {
-    date: "26 October 2026",
-    title: "RDSO Stage-I Wagon Concept Design Approval",
+    date: "October 2026",
+    title: "RDSO Stage-I Approval for New Wagon Design",
     authority: "RDSO, Ministry of Railways",
-    desc: "Secured RDSO Stage-I Concept Design Approval for next-generation specialized freight railway wagons engineered to carry ISO, domestic, and dwarf containers (backed by ~2,400 wagons/annum Shivlakha capacity target).",
+    desc: "Receipt of Stage-I approval from the Research Designs and Standards Organisation (RDSO, Ministry of Railways) for the new wagon design.",
     status: "🟢 Stage-I Approved",
     icon: ShieldCheck,
   },
@@ -54,7 +54,7 @@ export function MilestonesLedger2026({ className = "" }: { className?: string })
           </p>
         </div>
         <div className="rounded-md bg-emerald-50 border border-emerald-300 px-3 py-1 font-mono text-xs font-bold text-emerald-800 shrink-0">
-          🟢 Operational Terminal · Approved ICD &amp; Rolling Stock Designs
+          🟢 Infrastructure Ready Terminal · Approved Designs
         </div>
       </div>
 

@@ -95,32 +95,32 @@ const manufacturingDestinations = [
 /* ------------------------------------------------------------------ */
 const shivlakhaAllocations = [
   {
-    zone: "Gati Shakti Cargo Terminal (GCT)",
+    zone: "Gati Shakti Terminal",
     acres: "30 Acres",
-    status: "Operational Rail Siding",
+    status: "Rail Infrastructure Ready",
     statusColor: "text-emerald-700 bg-emerald-50 border-emerald-200",
-    notes: "Inaugurated 15 September 2026. 720 m broad-gauge siding connecting to Western Railway network. Terminal Code: KEGS (08524078). Commercial freight movement subject to railway scheduling.",
+    notes: "Inaugurated 15 September 2026. Broad-gauge siding connecting to Western Railway network. Commercial freight movement subject to railway operating arrangements and scheduling.",
   },
   {
-    zone: "Inland Container Depot (ICD)",
+    zone: "Inland Container Terminal",
     acres: "30 Acres",
     status: "Under Construction",
     statusColor: "text-amber-700 bg-amber-50 border-amber-200",
-    notes: "Qualified LOI / In-Principle approval stage. Dedicated customs-bonded import/export container handling yard and administrative facility under development.",
+    notes: "CBIC approval received 10 September 2026. Dedicated container handling yard and administrative facility under planning and construction.",
   },
   {
-    zone: "Container & Wagon Manufacturing Shed",
+    zone: "Container and wagon manufacturing shed",
     acres: "5 Acres",
     status: "Manufacturing Infrastructure",
     statusColor: "text-blue-700 bg-blue-50 border-blue-200",
-    notes: "Heavy fabrication and assembly shed infrastructure co-located with the rail siding. High-capacity manufacturing operations subject to scheduled commissioning.",
+    notes: "Fabrication and assembly shed infrastructure co-located with the rail siding. Commissioning and operational status to be verified prior to commercial production.",
   },
   {
-    zone: "Strategic Future Expansion",
+    zone: "Future expansion",
     acres: "85 Acres",
     status: "Available for Expansion",
     statusColor: "text-slate-700 bg-slate-50 border-slate-200",
-    notes: "Allocated land bank for planned multimodal warehousing, bonded logistics parks, liquid cargo storage, and allied industrial freight development.",
+    notes: "Allocated land bank for future expansion.",
   },
 ];
 

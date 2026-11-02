@@ -32,32 +32,32 @@ export const Route = createFileRoute("/facilities")({
 /* ------------------------------------------------------------------ */
 const shivlakhaAllocations = [
   {
-    zone: "Gati Shakti Cargo Terminal (GCT)",
+    zone: "Gati Shakti Terminal",
     acres: "30 Acres",
     status: "Rail Infrastructure Ready",
     statusColor: "text-emerald-700 bg-emerald-50 border-emerald-200",
     notes: "Inaugurated 15 September 2026. Broad-gauge rail siding connecting to the Western Railway network. Commercial freight movement subject to railway operating arrangements and scheduling.",
   },
   {
-    zone: "Inland Container Depot (ICD)",
+    zone: "Inland Container Terminal",
     acres: "30 Acres",
     status: "Under Construction",
     statusColor: "text-amber-700 bg-amber-50 border-amber-200",
-    notes: "Qualified LOI / In-Principle approval stage. Dedicated customs-bonded import/export container handling yard and administrative facility under development.",
+    notes: "CBIC approval received 10 September 2026. Dedicated container handling yard and administrative facility under planning and construction.",
   },
   {
-    zone: "Container & Wagon Manufacturing Shed",
+    zone: "Container and wagon manufacturing shed",
     acres: "5 Acres",
     status: "Manufacturing Infrastructure",
     statusColor: "text-blue-700 bg-blue-50 border-blue-200",
     notes: "Fabrication and assembly shed infrastructure co-located with the rail siding. Commissioning and operational status to be verified prior to commercial production.",
   },
   {
-    zone: "Future Expansion",
+    zone: "Future expansion",
     acres: "85 Acres",
     status: "Allocated for Future Expansion",
     statusColor: "text-slate-700 bg-slate-50 border-slate-200",
-    notes: "Allocated land bank for planned multimodal warehousing, bonded logistics parks, liquid cargo storage, and allied industrial freight development.",
+    notes: "Allocated land bank for future expansion.",
   },
 ];
 
@@ -178,10 +178,10 @@ const galleryItems: GalleryItem[] = [
     id: "shivlakha-gct-terminal",
     category: "shivlakha",
     categoryLabel: "Shivlakha Development",
-    title: "Gati Shakti Cargo Terminal (GCT) Rail Siding",
+    title: "Gati Shakti Terminal Rail Siding",
     caption: "Broad-gauge rail siding infrastructure at Shivlakha, inaugurated on 15 September 2026.",
     image: "/assets/shivlakha/Shivlakha GCT Rail Terminal.jpeg",
-    alt: "Broad gauge rail siding at the Shivlakha Gati Shakti Cargo Terminal",
+    alt: "Broad gauge rail siding at the Shivlakha Gati Shakti Terminal",
   },
   {
     id: "shivlakha-rail-access",
@@ -581,7 +581,7 @@ export function FacilitiesPage() {
                 <div className="aspect-[16/10] w-full overflow-hidden bg-slate-950 relative">
                   <img
                     src="/assets/shivlakha/Shivlakha GCT Rail Terminal.jpeg"
-                    alt="Shivlakha Gati Shakti Cargo Terminal rail siding"
+                    alt="Shivlakha Gati Shakti Terminal rail siding"
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                     loading="lazy"
                   />

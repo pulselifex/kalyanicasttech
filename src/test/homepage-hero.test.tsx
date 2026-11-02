@@ -128,18 +128,18 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       expect(table).toBeInTheDocument();
 
       // Row checks
-      expect(within(table).getByText("Gati Shakti Cargo Terminal (GCT)")).toBeInTheDocument();
-      expect(within(table).getAllByText("30 Acres").length).toBe(2); // GCT and ICD both 30 Acres
-      expect(within(table).getByText("Operational Rail Siding")).toBeInTheDocument();
+      expect(within(table).getByText("Gati Shakti Terminal")).toBeInTheDocument();
+      expect(within(table).getAllByText("30 Acres").length).toBe(2); // GCT and ICT both 30 Acres
+      expect(within(table).getByText("Rail Infrastructure Ready")).toBeInTheDocument();
 
-      expect(within(table).getByText("Inland Container Depot (ICD)")).toBeInTheDocument();
+      expect(within(table).getByText("Inland Container Terminal")).toBeInTheDocument();
       expect(within(table).getByText("Under Construction")).toBeInTheDocument();
 
-      expect(within(table).getByText("Container & Wagon Manufacturing Shed")).toBeInTheDocument();
+      expect(within(table).getByText("Container and wagon manufacturing shed")).toBeInTheDocument();
       expect(within(table).getByText("5 Acres")).toBeInTheDocument();
       expect(within(table).getByText("Manufacturing Infrastructure")).toBeInTheDocument();
 
-      expect(within(table).getByText("Strategic Future Expansion")).toBeInTheDocument();
+      expect(within(table).getByText("Future expansion")).toBeInTheDocument();
       expect(within(table).getByText("85 Acres")).toBeInTheDocument();
       expect(within(table).getByText("Available for Expansion")).toBeInTheDocument();
 

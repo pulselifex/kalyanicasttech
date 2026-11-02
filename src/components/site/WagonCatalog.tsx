@@ -152,7 +152,7 @@ export const WAGON_MODELS: WagonModel[] = [
       { label: "Payload Capacity", value: "55.0 Metric Tons per Loaded Truck/Trailer" },
       { label: "Tie-Down Architecture", value: "Continuous ratchet lashing & automatic wheel chocks" },
       { label: "Loading Method", value: "Direct drive-through end-to-end rake roll-on" },
-      { label: "Terminal Compatibility", value: "Operational at Shivlakha 720m Paved GCT Platforms" },
+      { label: "Terminal Compatibility", value: "Operational at Shivlakha Paved GCT Platforms" },
       { label: "Readiness Horizon", value: "Target Q4 FY 2026-27 (Shivlakha Expansion)" },
     ],
   },
@@ -219,7 +219,7 @@ export function WagonCatalog() {
                 Specialized Freight Wagons for ISO, Domestic &amp; Dwarf Containers
               </h3>
               <p className="mt-1 text-sm text-[#44505e] leading-relaxed">
-                Kalyani Cast Tech Limited achieved formal Stage-I Concept Design Approval from RDSO (Ministry of Railways) on 26 October 2026. Rolling-stock manufacturing is being established at the Shivlakha heavy engineering complex with an annual licensed capacity of ~2,400 specialized railway wagons, directly integrated with the operational 720 m GCT rail sidings.
+                Kalyani Cast Tech Limited achieved formal Stage-I Concept Design Approval from RDSO (Ministry of Railways) in October 2026. Rolling-stock manufacturing is being established at the Shivlakha engineering complex, directly integrated with the Gati Shakti Terminal rail sidings.
               </p>
             </div>
           </div>
@@ -450,7 +450,7 @@ export function WagonCatalog() {
                 <p className="mt-1.5 leading-relaxed text-amber-900">
                   Wagon fabrication and assembly is scheduled for commissioning at our 220 m × 45 m
                   heavy manufacturing shed and 5-acre wagon maintenance bay at Shivlakha (Target Q4 FY 2026-27),
-                  integrated directly with the operational 720 m Gati Shakti Cargo Terminal sidings.
+                  integrated directly with the Gati Shakti Terminal sidings.
                 </p>
               </div>
 

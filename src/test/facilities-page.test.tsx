@@ -95,23 +95,23 @@ describe("WP-5B.4 — Manufacturing Facilities & Capabilities Page (/facilities)
       expect(table).toBeInTheDocument();
 
       // Row 1: GCT 30 Acres
-      expect(within(table).getByText("Gati Shakti Cargo Terminal (GCT)")).toBeInTheDocument();
+      expect(within(table).getByText("Gati Shakti Terminal")).toBeInTheDocument();
       expect(within(table).getAllByText("30 Acres").length).toBe(2);
       expect(within(table).getByText("Rail Infrastructure Ready")).toBeInTheDocument();
       expect(within(table).getByText(/Inaugurated 15 September 2026/i)).toBeInTheDocument();
 
       // Row 2: ICD 30 Acres
-      expect(within(table).getByText("Inland Container Depot (ICD)")).toBeInTheDocument();
+      expect(within(table).getByText("Inland Container Terminal")).toBeInTheDocument();
       expect(within(table).getByText("Under Construction")).toBeInTheDocument();
-      expect(within(table).getByText(/Qualified LOI \/ In-Principle approval stage/i)).toBeInTheDocument();
+      expect(within(table).getByText(/CBIC approval received 10 September 2026/i)).toBeInTheDocument();
 
       // Row 3: Shed 5 Acres
-      expect(within(table).getByText("Container & Wagon Manufacturing Shed")).toBeInTheDocument();
+      expect(within(table).getByText("Container and wagon manufacturing shed")).toBeInTheDocument();
       expect(within(table).getByText("5 Acres")).toBeInTheDocument();
       expect(within(table).getByText("Manufacturing Infrastructure")).toBeInTheDocument();
 
       // Row 4: Future Expansion 85 Acres
-      expect(within(table).getByText("Future Expansion")).toBeInTheDocument();
+      expect(within(table).getByText("Future expansion")).toBeInTheDocument();
       expect(within(table).getByText("85 Acres")).toBeInTheDocument();
       expect(within(table).getByText("Allocated for Future Expansion")).toBeInTheDocument();
 
@@ -169,17 +169,17 @@ describe("WP-5B.4 — Manufacturing Facilities & Capabilities Page (/facilities)
       // Click "Rewari Works" tab
       fireEvent.click(rewariBtn);
       expect(screen.getByText(/Rewari Works Main Plant Facade/i)).toBeInTheDocument();
-      expect(screen.queryByText(/Gati Shakti Cargo Terminal \(GCT\) Rail Siding/i)).not.toBeInTheDocument();
+      expect(screen.queryByText(/Gati Shakti Terminal Rail Siding/i)).not.toBeInTheDocument();
 
       // Click "Shivlakha Development" tab
       fireEvent.click(shivlakhaBtn);
-      expect(screen.getByText(/Gati Shakti Cargo Terminal \(GCT\) Rail Siding/i)).toBeInTheDocument();
+      expect(screen.getByText(/Gati Shakti Terminal Rail Siding/i)).toBeInTheDocument();
       expect(screen.queryByText(/Rewari Works Main Plant Facade/i)).not.toBeInTheDocument();
 
       // Click "All Facilities" tab
       fireEvent.click(allBtn);
       expect(screen.getByText(/Rewari Works Main Plant Facade/i)).toBeInTheDocument();
-      expect(screen.getByText(/Gati Shakti Cargo Terminal \(GCT\) Rail Siding/i)).toBeInTheDocument();
+      expect(screen.getByText(/Gati Shakti Terminal Rail Siding/i)).toBeInTheDocument();
     });
   });
 

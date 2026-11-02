@@ -158,7 +158,7 @@ export function RakeCalculator({ className = "" }: { className?: string }) {
             ))}
           </div>
           <p className="mt-2 text-[11px] text-[#556579]">
-            1 standard broad-gauge rake accommodates 45 BLC container flat wagons (720 m siding length).
+            1 standard broad-gauge rake accommodates 45 BLC container flat wagons (standard broad-gauge train rake).
           </p>
         </div>
 
@@ -188,7 +188,7 @@ export function RakeCalculator({ className = "" }: { className?: string }) {
             ))}
           </div>
           <p className="mt-2 text-[11px] text-[#556579]">
-            Full 45-wagon placement matches the operational 720 m × 30 m North Platform at Shivlakha.
+            Full 45-wagon placement matches the broad-gauge siding at the Gati Shakti Terminal, Shivlakha.
           </p>
         </div>
       </div>

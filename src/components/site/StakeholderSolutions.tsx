@@ -47,7 +47,7 @@ const stakeholders: StakeholderGroup[] = [
     painPoint:
       "Terminal congestion, delayed rake placement, and lack of dedicated broad-gauge handling sidings in proximity to major Gujarat ports.",
     solution:
-      "Active Gati Shakti Cargo Terminal (GCT) at Shivlakha with dual 720 m broad-gauge sidings, full-rake handling, and 720 m × 30 m cargo staging wharves.",
+      "Gati Shakti Terminal at Shivlakha with dedicated broad-gauge sidings and full-rake cargo staging wharves.",
     features: [
       "Direct broad-gauge mainline connectivity (Western Railway)",
       "Approx. 68 km to Deendayal (Kandla) Port and approx. 132 km to Mundra Port",
