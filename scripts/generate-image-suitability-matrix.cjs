@@ -199,3 +199,4 @@ matrix.forEach(m => {
 const outPath = path.join('..', '04_WEBSITE_DOCUMENTATION', 'step5b15_visual_experience_audit', '07_IMAGE_ASSET_SUITABILITY_AND_GAPS.csv');
 fs.writeFileSync(outPath, rows.join('\n'), 'utf8');
 console.log('Successfully generated:', outPath, 'with', matrix.length, 'records.');
+

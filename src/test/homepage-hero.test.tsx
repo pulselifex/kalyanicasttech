@@ -58,112 +58,64 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
   });
 
   describe("Complete Homepage Section Architecture (8 Approved Sections)", () => {
-    it("renders Section 2: Corporate Transformation with 3 chronological stages", () => {
+    it("renders Section 2: Two Business Divisions Architecture Showcase", () => {
       render(<HomePage />);
       expect(
         screen.getByRole("heading", {
-          name: /Corporate Transformation: From Foundry Heritage to Integrated Logistics/i,
+          name: /Two Synergistic Business Divisions: Manufacturing & Terminal Operations/i,
         })
       ).toBeInTheDocument();
 
-      expect(screen.getByText(/Stage 01 · Foundry & Metallurgical Engineering/i)).toBeInTheDocument();
-      expect(screen.getByText(/Stage 02 · Freight Container Manufacturing/i)).toBeInTheDocument();
-      expect(screen.getByText(/Stage 03 · Multimodal Rail Logistics Platform/i)).toBeInTheDocument();
+      expect(screen.getByText(/Corporate Architecture · BSE SME: 544023/i)).toBeInTheDocument();
+      expect(screen.getByText("Manufacturing Division")).toBeInTheDocument();
+      expect(screen.getByText("Terminal Division")).toBeInTheDocument();
 
-      expect(screen.getByText(/IS 12117:1996 Class A ferrous foundry at Rewari Works/i)).toBeInTheDocument();
-      expect(screen.getByText(/16 specialised container designs/i)).toBeInTheDocument();
-      expect(screen.getByText(/150-acre Integrated Shivlakha Project/i)).toBeInTheDocument();
-    });
+      expect(screen.getByText(/Rewari Manufacturing Works · Haryana/i)).toBeInTheDocument();
+      expect(screen.getByText(/Shivlakha Integrated Platform · Kachchh, Gujarat/i)).toBeInTheDocument();
 
-    it("renders Section 3: About Kalyani Cast Tech Limited corporate profile and metrics", () => {
-      render(<HomePage />);
       expect(
-        screen.getByRole("heading", { name: /^About Kalyani Cast Tech Limited$/i })
-      ).toBeInTheDocument();
-      expect(screen.getByText(/Corporate Profile · BSE SME: 544023/i)).toBeInTheDocument();
-      expect(screen.getByRole("link", { name: /Read Corporate Profile/i })).toHaveAttribute(
-        "href",
-        "/about-us"
-      );
-
-      // Key metrics
-      expect(screen.getByText("16+")).toBeInTheDocument();
-      expect(screen.getByText("Class A")).toBeInTheDocument();
-      expect(screen.getByText("80T Rig")).toBeInTheDocument();
-      expect(screen.getAllByText("150 Acres").length).toBeGreaterThanOrEqual(1);
-    });
-
-    it("renders Section 4: Manufacturing Capabilities with 4 destination cards", () => {
-      render(<HomePage />);
+        screen.getByRole("link", { name: /Explore Manufacturing Capabilities/i })
+      ).toHaveAttribute("href", "/manufacturing");
       expect(
-        screen.getByRole("heading", { name: /Integrated Facilities & Production Infrastructure/i })
-      ).toBeInTheDocument();
+        screen.getByRole("link", { name: /Explore Terminal Infrastructure/i })
+      ).toHaveAttribute("href", "/shivlakha-rail-logistics");
 
-      expect(screen.getByRole("link", { name: /View Operating Facilities/i })).toHaveAttribute(
-        "href",
-        "/facilities"
-      );
-      expect(screen.getByRole("link", { name: /View Products Catalogue/i })).toHaveAttribute(
-        "href",
-        "/products-applications"
-      );
-      const innovationLinks = screen.getAllByRole("link", { name: /Explore Innovations/i });
-      expect(innovationLinks[0]).toHaveAttribute("href", "/innovation");
-      expect(screen.getByRole("link", { name: /Review Quality Rig & Testing/i })).toHaveAttribute(
-        "href",
-        "/engineering-quality"
-      );
-    }, 15000);
-
-    it("renders Section 5: Integrated Shivlakha Project with 150-acre table and strictly omits KMT wording per Management Clarification 1", () => {
-      render(<HomePage />);
-      expect(
-        screen.getByRole("heading", { name: /The Integrated Shivlakha Project/i })
-      ).toBeInTheDocument();
-
-      // KMT omitted per Management Clarification 1 (reserved exclusively for Shivlakha page introduction)
+      // Strict single-sentence KMT rule: KMT is NEVER mentioned on Homepage
       expect(screen.queryByText(/KMT Engineering/i)).not.toBeInTheDocument();
-
-      // 150-Acre Land Allocation Table
-      expect(
-        screen.getByRole("heading", {
-          name: /Authorised 150-Acre Platform Allocation & Operational Status/i,
-        })
-      ).toBeInTheDocument();
-
-      const table = screen.getByRole("table");
-      expect(table).toBeInTheDocument();
-
-      // Row checks
-      expect(within(table).getByText("Gati Shakti Terminal")).toBeInTheDocument();
-      expect(within(table).getAllByText("30 Acres").length).toBe(2); // GCT and ICT both 30 Acres
-      expect(within(table).getByText("Rail Infrastructure Ready")).toBeInTheDocument();
-
-      expect(within(table).getByText("Inland Container Terminal")).toBeInTheDocument();
-      expect(within(table).getByText("Under Construction")).toBeInTheDocument();
-
-      expect(within(table).getByText("Container and wagon manufacturing shed")).toBeInTheDocument();
-      expect(within(table).getByText("5 Acres")).toBeInTheDocument();
-      expect(within(table).getByText("Manufacturing Infrastructure")).toBeInTheDocument();
-
-      expect(within(table).getByText("Future expansion")).toBeInTheDocument();
-      expect(within(table).getByText("85 Acres")).toBeInTheDocument();
-      expect(within(table).getByText("Available for Expansion")).toBeInTheDocument();
-
-      expect(within(table).getByText("Total Master Plan Allocation")).toBeInTheDocument();
-      expect(within(table).getByText("150 Acres")).toBeInTheDocument();
     });
 
-    it("renders Section 6: Innovation & Specialized Concepts with authentic imagery", () => {
+    it("renders Section 3: Enterprise Scale & Quality Highlight Strip", () => {
+      render(<HomePage />);
+      // Key scale metrics
+      expect(screen.getByText("16+")).toBeInTheDocument();
+      expect(screen.getByText("Certified Container Models")).toBeInTheDocument();
+
+      expect(screen.getByText("Class A")).toBeInTheDocument();
+      expect(screen.getByText("Ferrous Foundry")).toBeInTheDocument();
+
+      expect(screen.getByText("80T Rig")).toBeInTheDocument();
+      expect(screen.getByText("Physical Proof Load Testing")).toBeInTheDocument();
+
+      expect(screen.getAllByText("150 Acres").length).toBeGreaterThanOrEqual(1);
+      expect(screen.getByText("Shivlakha Multimodal Hub")).toBeInTheDocument();
+    });
+
+    it("renders Section 4: Selected Flagship Product Families Showcase with interactive tabs", () => {
       render(<HomePage />);
       expect(
-        screen.getByRole("heading", { name: /Engineered for Physical Freight Challenges/i })
+        screen.getByRole("heading", { name: /Engineered for Physical Freight Demands/i })
       ).toBeInTheDocument();
 
-      expect(screen.getByText("Double-Stack Dwarf Containers")).toBeInTheDocument();
-      expect(screen.getByText("304-Grade Stainless Steel Salt Containers")).toBeInTheDocument();
-      expect(screen.getByText("Heavy Open-Top Coiltainers")).toBeInTheDocument();
-      expect(screen.getByText("CUBOID Parcel & Automotive Boxes")).toBeInTheDocument();
+      // Product category tabs
+      expect(screen.getByRole("button", { name: "Standard ISO Containers" })).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: "Specialised Industrial Freight" })).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: "Electrified Rail Logistics" })).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: "Precision Castings & Foundry" })).toBeInTheDocument();
+
+      // Link to catalogue
+      expect(
+        screen.getByRole("link", { name: /Explore Full 16\+ Model Catalogue/i })
+      ).toHaveAttribute("href", "/products-applications");
 
       // Caveat note
       expect(
@@ -171,7 +123,38 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       ).toBeInTheDocument();
     });
 
-    it("renders Section 7: Corporate Trust, Quality Accreditations & Statutory Governance", () => {
+    it("renders Section 5: Dual Operating Locations & Terminal Footprint with 150-acre allocation", () => {
+      render(<HomePage />);
+      expect(
+        screen.getByRole("heading", { name: /The Integrated Shivlakha Project & Rewari Works/i })
+      ).toBeInTheDocument();
+
+      // KMT omitted per Management Clarification 1 (reserved exclusively for Shivlakha page introduction)
+      expect(screen.queryByText(/KMT Engineering/i)).not.toBeInTheDocument();
+
+      // 150-Acre Land Allocation highlights
+      expect(screen.getByText(/30 Acres: Gati Shakti Terminal \(Rail Infrastructure Ready\)/i)).toBeInTheDocument();
+      expect(screen.getByText(/30 Acres: Inland Container Terminal \(CBIC LoI · Under Development\)/i)).toBeInTheDocument();
+      expect(screen.getByText(/5 Acres: Container and wagon manufacturing shed/i)).toBeInTheDocument();
+      expect(screen.getByText(/85 Acres: Future expansion reserve \(150 Acres Master Plan\)/i)).toBeInTheDocument();
+
+      // Location links
+      expect(screen.getByRole("link", { name: /View Rewari Works Details/i })).toHaveAttribute(
+        "href",
+        "/facilities#rewari"
+      );
+      expect(screen.getByRole("link", { name: /Explore Shivlakha Platform/i })).toHaveAttribute(
+        "href",
+        "/shivlakha-rail-logistics"
+      );
+
+      // Operational status note
+      expect(
+        screen.getByText(/Commercial freight movement at the Gati Shakti Terminal is subject to railway operating arrangements/i)
+      ).toBeInTheDocument();
+    });
+
+    it("renders Section 6: Engineering Rigor, Testing Rig & Certifications", () => {
       render(<HomePage />);
       expect(
         screen.getByRole("heading", {
@@ -179,13 +162,40 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
         })
       ).toBeInTheDocument();
 
+      expect(screen.getByText("Lloyd's Register EMEA Approved Foundry")).toBeInTheDocument();
       expect(screen.getByText("Triple ISO Management Accreditations")).toBeInTheDocument();
       expect(screen.getByText("In-House Metallurgical & NDT Labs")).toBeInTheDocument();
-      expect(screen.getByText("Full-Scale ISO 1496 Series-1 Load Rig")).toBeInTheDocument();
       expect(screen.getByText("Listed Corporate Governance & Transparency")).toBeInTheDocument();
+
+      expect(screen.getByRole("link", { name: /Review Quality Rig & Testing/i })).toHaveAttribute(
+        "href",
+        "/engineering-quality"
+      );
+      expect(screen.getByRole("link", { name: /Investor Portal/i })).toHaveAttribute(
+        "href",
+        "/investor-relations"
+      );
     });
 
-    it("renders Section 8: Commercial Business Enquiry with direct enquiry and directory buttons", () => {
+    it("renders Section 7: Listed Corporate Governance & Investor Gateway with direct disclosures", () => {
+      render(<HomePage />);
+      expect(
+        screen.getByRole("heading", {
+          name: /Public Governance, Audited Disclosures & Shareholder Resources/i,
+        })
+      ).toBeInTheDocument();
+
+      expect(screen.getByText("13th Annual Report (FY 2024-25)")).toBeInTheDocument();
+      expect(screen.getByText("Financial Results (Half-Year ended 30.09.2025)")).toBeInTheDocument();
+      expect(screen.getByText("Shareholding Pattern (Quarter ended 31.03.2025)")).toBeInTheDocument();
+      expect(screen.getByText("Code of Conduct & Corporate Governance Policies")).toBeInTheDocument();
+
+      expect(
+        screen.getByRole("link", { name: /Access Investor Relations Portal/i })
+      ).toHaveAttribute("href", "/investor-relations");
+    });
+
+    it("renders Section 8: Targeted B2B Commercial Enquiry Desk with 3 persona pathways", () => {
       render(<HomePage />);
       expect(
         screen.getByRole("heading", {
@@ -193,9 +203,17 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
         })
       ).toBeInTheDocument();
 
-      const enquiryLink = screen.getByRole("link", { name: /Commercial Enquiry Form/i });
-      expect(enquiryLink).toBeInTheDocument();
-      expect(enquiryLink).toHaveAttribute("href", "/contact#enquiry-form");
+      const containerInquiry = screen.getByRole("link", { name: /Inquire Container Fleet/i });
+      expect(containerInquiry).toBeInTheDocument();
+      expect(containerInquiry).toHaveAttribute("href", "/contact#enquiry-form");
+
+      const castingsInquiry = screen.getByRole("link", { name: /Inquire Castings Supply/i });
+      expect(castingsInquiry).toBeInTheDocument();
+      expect(castingsInquiry).toHaveAttribute("href", "/contact#enquiry-form");
+
+      const railInquiry = screen.getByRole("link", { name: /Inquire Rail Siding Access/i });
+      expect(railInquiry).toBeInTheDocument();
+      expect(railInquiry).toHaveAttribute("href", "/contact#enquiry-form");
 
       const directoryLink = screen.getByRole("link", { name: /Corporate Directory & Offices/i });
       expect(directoryLink).toBeInTheDocument();
