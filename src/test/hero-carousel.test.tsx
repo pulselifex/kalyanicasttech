@@ -229,3 +229,4 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     ).toBeInTheDocument();
   });
 });
+

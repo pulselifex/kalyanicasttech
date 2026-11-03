@@ -35,3 +35,4 @@ if (sedPage && sedPage.sections && sedPage.sections[0] && sedPage.sections[0].bo
 // Write back formatted JSON
 fs.writeFileSync(pagesPath, JSON.stringify(pages, null, 2) + '\n', 'utf8');
 console.log('Successfully updated pages.json');
+

@@ -179,7 +179,7 @@ export function OurJourneyPage() {
               </h1>
 
               <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
-                An evolving journey in industrial manufacturing, specialised products and terminal infrastructure development across 14 years of disciplined growth.
+                An evolving journey in industrial manufacturing, specialised products and terminal infrastructure development from 2012 to 2026.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-4">

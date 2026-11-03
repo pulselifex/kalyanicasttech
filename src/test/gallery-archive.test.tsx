@@ -11,11 +11,11 @@ describe("Historical Gallery & Corporate Archive (WP-5B.13 Workstream B)", () =>
     expect(APPROVED_NEWS_UPDATES).toHaveLength(10);
 
     const titles = APPROVED_NEWS_UPDATES.map((n) => n.title);
-    expect(titles).toContain("RDSO Stage-I Approval Received for New Wagon Design");
+    expect(titles).toContain("RDSO Stage-I Approval for New Wagon Design");
     expect(titles).toContain("Gati Shakti Terminal Rail Infrastructure Inaugurated at Shivlakha");
-    expect(titles).toContain("CBIC Approval Received for Inland Container Terminal at Shivlakha");
+    expect(titles).toContain("CBIC Approval Received");
     expect(titles).toContain("Kalyani Cast Tech Limited Successfully Lists on BSE SME Platform");
-    expect(titles).toContain("First Commercial Double-Stack Dwarf Container Run on Western Railway");
+    expect(titles).toContain("Commercial Double-Stack Dwarf Container Run — July 2018");
     expect(titles).toContain("Kalyani Cast Tech Limited Incorporated & Rewari Works Founded");
   });
 
@@ -45,7 +45,7 @@ describe("Historical Gallery & Corporate Archive (WP-5B.13 Workstream B)", () =>
       screen.getByRole("heading", { name: /Company News & Updates \(2012–2026\)/i })
     ).toBeInTheDocument();
     expect(
-      screen.getByText(/RDSO Stage-I Approval Received for New Wagon Design/i)
+      screen.getByText(/RDSO Stage-I Approval for New Wagon Design/i)
     ).toBeInTheDocument();
 
     // Switch to Photo Gallery

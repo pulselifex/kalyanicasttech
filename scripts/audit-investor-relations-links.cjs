@@ -8,3 +8,4 @@ while ((m = regex.exec(content)) !== null) {
   docLinks.push(m[1]);
 }
 console.log('Direct doc links in investor-relations.tsx:', docLinks);
+

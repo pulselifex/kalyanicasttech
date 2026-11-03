@@ -26,11 +26,11 @@ describe("ShivlakhaInteractiveMasterplan Component", () => {
     // Default active zone is Zone 01
     expect(screen.getByTestId("inspector-title")).toHaveTextContent("North Platform");
 
-    // Click Zone 05 (ICD)
+    // Click Zone 05 (ICT)
     const zone05Btn = screen.getByTestId("quick-jump-zone-05");
     fireEvent.click(zone05Btn);
 
-    expect(screen.getByTestId("inspector-title")).toHaveTextContent("Proposed Inland Container Depot (ICD)");
+    expect(screen.getByTestId("inspector-title")).toHaveTextContent("Proposed Inland Container Terminal: 30 Acres");
     expect(screen.getByTestId("inspector-spec-badge")).toHaveTextContent("30 Acres");
     expect(screen.getByTestId("inspector-status-badge")).toHaveTextContent("Under Development · Target Q1 FY 2027-28");
 
@@ -95,7 +95,7 @@ describe("ShivlakhaInteractiveMasterplan Component", () => {
     expect(disclaimer).toHaveTextContent("Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat");
     expect(disclaimer).toHaveTextContent("Container Manufacturing and the Gati Shakti Terminal are operational");
     expect(disclaimer).toHaveTextContent("Railway Wagon Manufacturing (Target Q4 FY 2026-27)");
-    expect(disclaimer).toHaveTextContent("Inland Container Depot (Target Q1 FY 2027-28 · CBIC LoI dated 10 September 2026; Target Operational Date April 2027)");
+    expect(disclaimer).toHaveTextContent("Inland Container Terminal (Target Q1 FY 2027-28 · CBIC LoI dated 10 September 2026; Target Operational Date April 2027)");
     expect(disclaimer).toHaveTextContent("Specific rail cargo movements are evaluated individually against commodity permissions, route availability, and commercial agreement.");
   });
 

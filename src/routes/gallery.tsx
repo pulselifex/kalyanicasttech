@@ -52,7 +52,7 @@ export const APPROVED_NEWS_UPDATES: NewsUpdateItem[] = [
     id: "news-2026-10",
     date: "October 2026",
     year: 2026,
-    title: "RDSO Stage-I Approval Received for New Wagon Design",
+    title: "RDSO Stage-I Approval for New Wagon Design",
     summary:
       "Research Designs and Standards Organisation (RDSO, Ministry of Railways) granted Stage-I concept validation for Kalyani Cast Tech Limited's new container freight wagon design. Engineering evaluation phase continues prior to prototype fabrication.",
     category: "Regulatory Approval",
@@ -78,9 +78,9 @@ export const APPROVED_NEWS_UPDATES: NewsUpdateItem[] = [
     id: "news-2026-09-10",
     date: "10 September 2026",
     year: 2026,
-    title: "CBIC Approval Received for Inland Container Terminal at Shivlakha",
+    title: "CBIC Approval Received",
     summary:
-      "Central Board of Indirect Taxes and Customs (CBIC) approval received under Section 7 of the Customs Act for the Inland Container Terminal at Shivlakha. Dedicated customs area, container handling yard, and administrative center are currently under construction and planning.",
+      "Central Board of Indirect Taxes and Customs (CBIC) approval received for the Inland Container Terminal at Shivlakha. Dedicated customs area, container handling yard, and administrative center are currently under construction and planning.",
     category: "Regulatory Approval",
     source: "CBIC Notification · Inter-Ministerial Committee",
     image: "/assets/shivlakha/Admin Shivlakha.jpeg",
@@ -96,7 +96,7 @@ export const APPROVED_NEWS_UPDATES: NewsUpdateItem[] = [
       "Kalyani Cast Tech Limited successfully held its 12th AGM, approving audited annual accounts, director appointments, and corporate disclosures following its institutional listing on the BSE SME platform.",
     category: "Corporate Announcement",
     source: "BSE SME Statutory Filing · Scrip 544023",
-    image: "/assets/manufacturing/DSC_1604.JPG.jpeg",
+    image: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
     linkText: "Access Investor Filings",
     linkHref: "/investor-relations",
   },
@@ -130,7 +130,7 @@ export const APPROVED_NEWS_UPDATES: NewsUpdateItem[] = [
     id: "news-2018-07",
     date: "July 2018",
     year: 2018,
-    title: "First Commercial Double-Stack Dwarf Container Run on Western Railway",
+    title: "Commercial Double-Stack Dwarf Container Run — July 2018",
     summary:
       "Managing Director Shri Naresh Kumar's patented 1,930 mm low-profile dwarf container entered commercial service on the Western Railway network from Kanalus to Rewari, proving double-stack freight movement under 25 kV AC electrified wires.",
     category: "Manufacturing Milestone",
@@ -263,7 +263,7 @@ export const HISTORICAL_PHOTO_GALLERY: HistoricalGalleryItem[] = [
     category: "Company History & Milestones",
     yearPeriod: "2023–2024",
     approxYear: 2023,
-    src: "/assets/manufacturing/DSC_1604.JPG.jpeg",
+    src: "/assets/manufacturing/Steel Fabrication Hall in Action.png",
     caption: "Transition into an institutionally listed public company on the BSE SME platform under Scrip Code 544023.",
     location: "BSE SME Platform",
     sourceRef: "BSE SME Scrip Code: 544023 Record",
@@ -552,7 +552,7 @@ export const HISTORICAL_PHOTO_GALLERY: HistoricalGalleryItem[] = [
     category: "Engineering & Quality",
     yearPeriod: "2020–2022",
     approxYear: 2021,
-    src: "/assets/manufacturing/DSC_1603.JPG.jpeg",
+    src: "/assets/manufacturing/Container Welding Process after Boxing.jpg",
     caption: "Full-scale structural proof load testing rig verifying 96,012 kg stacking test loads and roof/floor rigidity per ISO 1496-1.",
     location: "Rewari Testing Rig Facility",
     sourceRef: "IRS Certificate Report DLH21X014",
@@ -804,7 +804,7 @@ export function GalleryPage() {
             <div className="lg:col-span-8">
               <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3.5 py-1 text-xs font-mono font-medium text-blue-300 backdrop-blur-sm">
                 <span className="h-1.5 w-1.5 rounded-full bg-blue-400 animate-pulse" />
-                <span>14 Years of Industrial Engineering &amp; Operations (2012–2026)</span>
+                <span>Documented Milestones &amp; Industrial Operations (2012–2026)</span>
               </div>
 
               <h1 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">

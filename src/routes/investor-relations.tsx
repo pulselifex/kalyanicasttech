@@ -51,10 +51,10 @@ const materialDisclosures = [
   },
   {
     date: "10 September 2026",
-    title: "CBIC Letter of Intent (LoI) for 30-Acre Inland Container Depot (ICD)",
+    title: "CBIC Letter of Intent (LoI) for 30-Acre Inland Container Terminal",
     reg: "Regulation 30 (LODR)",
     authority: "CBIC, Ministry of Finance",
-    desc: "Received formal approval / LoI from the Central Board of Indirect Taxes and Customs (CBIC) following Inter-Ministerial Committee (IMC) review on 25 August 2026 to set up an Inland Container Depot at Shivlakha. Target operational Q1 FY 2027-28 on NA-approved layout (30-acre terminal footprint within the 150-acre platform).",
+    desc: "Received formal approval / LoI from the Central Board of Indirect Taxes and Customs (CBIC) following Inter-Ministerial Committee (IMC) review on 25 August 2026 to set up an Inland Container Terminal at Shivlakha. Target operational Q1 FY 2027-28 on NA-approved layout (30-acre terminal footprint within the 150-acre platform).",
     status: "🟡 LoI Granted · Commissioning Active",
   },
   {
@@ -258,7 +258,7 @@ export function InvestorRelationsPage() {
               <div className="relative overflow-hidden rounded-xl border border-border bg-card shadow-sm">
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-muted">
                   <img
-                    src="/assets/manufacturing/DSC_1604.JPG.jpeg"
+                    src="/assets/manufacturing/Industrial Container Fabrication Workshop.png"
                     alt="Kalyani Cast Tech manufacturing facility and heavy industrial asset base"
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                     loading="eager"

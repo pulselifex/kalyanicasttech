@@ -66,10 +66,10 @@ const horizons: HorizonItem[] = [
     facility: "Shivlakha Rail & Logistics Platform, Bhachau, Kachchh",
     icon: Train,
     summary:
-      "Development of high-capacity railway wagon manufacturing lines and an Inland Container Depot (ICD) with EXIM clearance at the Shivlakha hub.",
+      "Development of high-capacity railway wagon manufacturing lines and an Inland Container Terminal with EXIM clearance at the Shivlakha hub.",
     points: [
       "Specialised railway wagon manufacturing facility (car carriers, container flats, Ro-Ro rakes; Target Q4 FY 2026-27)",
-      "30-Acre Inland Container Depot (ICD) under CBIC LoI dated 10 Sept 2026 (Target: April 2027 / Q1 FY 2027-28)",
+      "30-Acre Inland Container Terminal under CBIC LoI dated 10 Sept 2026 (Target: April 2027 / Q1 FY 2027-28)",
       "South Handling Platform: dedicated to container and bulk transshipment",
       "Full-rake broad-gauge handling with approx. 68 km to Deendayal (Kandla) Port and approx. 132 km to Mundra Port",
       "Rail & logistics platform integration with warehousing and industrial cargo consolidation",

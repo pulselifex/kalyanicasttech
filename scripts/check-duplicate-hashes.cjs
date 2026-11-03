@@ -34,3 +34,4 @@ for (const [h, fileList] of Object.entries(hashMap)) {
     fileList.forEach(f => console.log('  ' + f));
   }
 }
+
