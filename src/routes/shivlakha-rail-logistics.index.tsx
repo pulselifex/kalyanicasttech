@@ -171,10 +171,10 @@ function ShivlakhaPage() {
             <span className="text-amber-300">Shivlakha Integrated Project</span>
           </nav>
 
-          {/* Mandatory Internal Draft Label */}
-          <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/40 bg-amber-950/60 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-amber-200 backdrop-blur-sm">
-            <span className="h-2 w-2 rounded-full bg-amber-400 animate-pulse" />
-            Internal draft — verify/approve before publication
+          {/* Terminal Infrastructure Ready Badge */}
+          <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-blue-300 backdrop-blur-sm">
+            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+            150-Acre Multimodal Platform &middot; Gati Shakti Terminal Infrastructure Ready
           </div>
 
           <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">

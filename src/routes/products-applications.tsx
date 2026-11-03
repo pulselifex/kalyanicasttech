@@ -87,61 +87,90 @@ export function ProductsApplicationsPage() {
             <span className="text-amber-300">Products &amp; Applications</span>
           </nav>
 
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
-            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-            Engineered Freight Containers &middot; ISO 1496 Series-1 Rig Tested
-          </div>
+          <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-7">
+              <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
+                <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+                Engineered Freight Containers &middot; ISO 1496 Series-1 Rig Tested
+              </div>
 
-          <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">
-            Kalyani Cast Tech Limited &middot; Manufacturing Capabilities &amp; Product Catalogue
-          </p>
-          <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            The cargo picks the container. We engineer it.
-          </h1>
+              <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">
+                Kalyani Cast Tech Limited &middot; Manufacturing Capabilities &amp; Product Catalogue
+              </p>
+              <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+                The cargo picks the container. We engineer it.
+              </h1>
 
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/90 sm:text-lg">
-            Explore Kalyani Cast Tech Limited&apos;s specialised freight container range, heavy-payload steel coiltainers, double-stack dwarf solutions, and precision ferrous castings. Designed to international standards (ISO 1496 Series-1, CSC 1972) and verified through in-house structural load testing at Rewari Works.
-          </p>
+              <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/90 sm:text-lg">
+                Explore Kalyani Cast Tech Limited&apos;s specialised freight container range, heavy-payload steel coiltainers, double-stack dwarf solutions, and precision ferrous castings. Designed to international standards (ISO 1496 Series-1, CSC 1972) and verified through in-house structural load testing at Rewari Works.
+              </p>
 
-          <div className="mt-8 flex flex-wrap gap-4">
-            <Button
-              asChild
-              className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
-            >
-              <a
-                href="#catalogue"
-                onClick={() => {
-                  if (activeTab !== "containers") {
-                    setActiveTab("containers");
-                  }
-                }}
-              >
-                Explore Product Catalogue <ArrowRight className="ml-2 h-4 w-4" />
-              </a>
-            </Button>
-            <Button
-              asChild
-              variant="outline"
-              className="h-11 rounded-md border-white/30 bg-white/10 px-6 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
-            >
-              <a
-                href="#cargo-solutions"
-                onClick={() => {
-                  if (activeTab !== "containers") {
-                    setActiveTab("containers");
-                  }
-                }}
-              >
-                Solutions by Cargo
-              </a>
-            </Button>
-            <Button
-              asChild
-              variant="ghost"
-              className="h-11 rounded-md text-sm font-semibold text-white/90 hover:bg-white/10 hover:text-white"
-            >
-              <SiteLink to="/contact#enquiry-form">Commercial &amp; Technical Enquiry</SiteLink>
-            </Button>
+              <div className="mt-8 flex flex-wrap gap-4">
+                <Button
+                  asChild
+                  className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
+                >
+                  <a
+                    href="#catalogue"
+                    onClick={() => {
+                      if (activeTab !== "containers") {
+                        setActiveTab("containers");
+                      }
+                    }}
+                  >
+                    Explore Product Catalogue <ArrowRight className="ml-2 h-4 w-4" />
+                  </a>
+                </Button>
+                <Button
+                  asChild
+                  variant="outline"
+                  className="h-11 rounded-md border-white/30 bg-white/10 px-6 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
+                >
+                  <a
+                    href="#cargo-solutions"
+                    onClick={() => {
+                      if (activeTab !== "containers") {
+                        setActiveTab("containers");
+                      }
+                    }}
+                  >
+                    Solutions by Cargo
+                  </a>
+                </Button>
+                <Button
+                  asChild
+                  variant="ghost"
+                  className="h-11 rounded-md text-sm font-semibold text-white/90 hover:bg-white/10 hover:text-white"
+                >
+                  <SiteLink to="/contact#enquiry-form">Commercial &amp; Technical Enquiry</SiteLink>
+                </Button>
+              </div>
+            </div>
+
+            {/* Right Column: Authentic Container Product Visual */}
+            <div className="lg:col-span-5">
+              <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
+                  <img
+                    src="/assets/containers/Salt  n multipurpose Containers.png"
+                    alt="Kalyani Cast Tech specialized containers in assembly staging yard"
+                    className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                    loading="eager"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
+
+                  <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-emerald-400/40 bg-[#07162c]/85 px-3 py-1 font-mono text-xs font-bold text-emerald-300 backdrop-blur-md shadow-lg">
+                    <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+                    <span>Specialised Containers</span>
+                  </div>
+
+                  <div className="absolute inset-x-0 bottom-0 z-10 border-t border-white/10 bg-[#07162c]/90 px-4 py-2.5 backdrop-blur-md flex items-center justify-between text-xs font-mono text-white/80">
+                    <span className="font-semibold text-white">Staging Yard Logistics</span>
+                    <span className="text-white/60">ISO 1496 Series-1</span>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>

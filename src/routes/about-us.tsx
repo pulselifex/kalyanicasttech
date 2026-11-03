@@ -39,7 +39,7 @@ export function AboutUsPage() {
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/90 to-slate-900/80" />
         </div>
 
-        <div className="relative z-10 mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
           {/* Breadcrumb Navigation */}
           <nav aria-label="Breadcrumb" className="mb-6 flex flex-wrap items-center gap-2 text-xs font-mono text-slate-400">
             <SiteLink to="/" className="hover:text-blue-400 transition-colors">
@@ -49,66 +49,92 @@ export function AboutUsPage() {
             <span className="text-blue-300 font-semibold">About Kalyani</span>
           </nav>
 
-          {/* Draft Status Badge & Statutory Strip */}
-          <div className="flex flex-wrap items-center gap-3 mb-4">
-            <div className="inline-flex items-center gap-2 rounded-full border border-amber-600/50 bg-amber-950/60 px-3.5 py-1 text-xs font-mono font-medium text-amber-300 backdrop-blur-sm">
-              <span className="h-2 w-2 rounded-full bg-amber-400 animate-pulse" />
-              Internal draft — verify/approve before publication
+          <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-7">
+              {/* Statutory Credentials Strip */}
+              <div className="flex flex-wrap items-center gap-2 mb-4">
+                <div className="inline-flex items-center gap-2 rounded-full border border-blue-500/30 bg-blue-500/10 px-3.5 py-1 text-xs font-mono text-blue-300 backdrop-blur-sm">
+                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                  <span className="font-semibold text-white">BSE SME: 544023</span>
+                  <span className="text-white/40">&middot;</span>
+                  <span>CIN: L26990DL2012PLC242760</span>
+                  <span className="text-white/40">&middot;</span>
+                  <span>Inc. Sep 2012</span>
+                </div>
+              </div>
+
+              <p className="text-sm font-semibold uppercase tracking-wider text-blue-400 font-mono">
+                Corporate Profile &amp; Business Overview
+              </p>
+
+              <h1
+                id="about-kalyani-heading"
+                className="mt-3 text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl"
+              >
+                Kalyani Cast Tech Limited
+              </h1>
+
+              <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+                Engineering and manufacturing capabilities supporting specialised industrial and
+                infrastructure applications across freight container fabrication, precision railway
+                castings, and multimodal logistics development.
+              </p>
+
+              {/* Action CTAs */}
+              <div className="mt-8 flex flex-wrap items-center gap-4">
+                <Button
+                  asChild
+                  className="h-11 rounded-md bg-blue-600 px-6 text-sm font-semibold text-white shadow-sm hover:bg-blue-500 transition-colors"
+                >
+                  <a href="#business-divisions">
+                    Explore Our Business <ArrowRight className="ml-2 h-4 w-4" />
+                  </a>
+                </Button>
+                <Button
+                  asChild
+                  variant="outline"
+                  className="h-11 rounded-md border-slate-700 bg-slate-900/80 px-6 text-sm font-semibold text-slate-200 hover:bg-slate-800 hover:text-white"
+                >
+                  <SiteLink to="/contact#enquiry-form">
+                    Connect with Us
+                  </SiteLink>
+                </Button>
+                <Button
+                  asChild
+                  variant="ghost"
+                  className="h-11 rounded-md text-sm font-semibold text-slate-400 hover:bg-slate-900 hover:text-white"
+                >
+                  <SiteLink to="/contact">
+                    Corporate Directory &rarr;
+                  </SiteLink>
+                </Button>
+              </div>
             </div>
-            <div className="hidden sm:inline-flex items-center gap-2 rounded-full border border-slate-800 bg-slate-900/80 px-3.5 py-1 text-xs font-mono text-slate-300">
-              <span className="font-semibold text-white">BSE SME: 544023</span>
-              <span className="text-slate-600">&middot;</span>
-              <span>CIN: L26990DL2012PLC242760</span>
-              <span className="text-slate-600">&middot;</span>
-              <span>Inc. Sep 2012</span>
+
+            {/* Right Column: Authentic Corporate & Industrial Hero Visual */}
+            <div className="lg:col-span-5">
+              <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
+                  <img
+                    src="/assets/company/Kalyani Team.JPG"
+                    alt="Kalyani Cast Tech engineering, manufacturing and operations workforce at Rewari Works"
+                    className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                    loading="eager"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
+
+                  <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-blue-400/40 bg-[#07162c]/85 px-3 py-1 font-mono text-xs font-bold text-blue-300 backdrop-blur-md shadow-lg">
+                    <span className="h-2 w-2 rounded-full bg-blue-400 animate-pulse" />
+                    <span>Industrial Engineering Team</span>
+                  </div>
+
+                  <div className="absolute inset-x-0 bottom-0 z-10 border-t border-white/10 bg-[#07162c]/90 px-4 py-2.5 backdrop-blur-md flex items-center justify-between text-xs font-mono text-white/80">
+                    <span className="font-semibold text-white">Rewari Works Workforce</span>
+                    <span className="text-white/60">Haryana, India</span>
+                  </div>
+                </div>
+              </div>
             </div>
-          </div>
-
-          <p className="text-sm font-semibold uppercase tracking-wider text-blue-400 font-mono">
-            Corporate Profile &amp; Business Overview
-          </p>
-
-          <h1
-            id="about-kalyani-heading"
-            className="mt-3 text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl"
-          >
-            Kalyani Cast Tech Limited
-          </h1>
-
-          <p className="mt-4 max-w-3xl text-base leading-relaxed text-slate-300 sm:text-lg">
-            Engineering and manufacturing capabilities supporting specialised industrial and
-            infrastructure applications across freight container fabrication, precision railway
-            castings, and multimodal logistics development.
-          </p>
-
-          {/* Action CTAs */}
-          <div className="mt-8 flex flex-wrap items-center gap-4">
-            <Button
-              asChild
-              className="h-11 rounded-md bg-blue-600 px-6 text-sm font-semibold text-white shadow-sm hover:bg-blue-500 transition-colors"
-            >
-              <a href="#business-divisions">
-                Explore Our Business <ArrowRight className="ml-2 h-4 w-4" />
-              </a>
-            </Button>
-            <Button
-              asChild
-              variant="outline"
-              className="h-11 rounded-md border-slate-700 bg-slate-900/80 px-6 text-sm font-semibold text-slate-200 hover:bg-slate-800 hover:text-white"
-            >
-              <SiteLink to="/contact#enquiry-form">
-                Connect with Us
-              </SiteLink>
-            </Button>
-            <Button
-              asChild
-              variant="ghost"
-              className="h-11 rounded-md text-sm font-semibold text-slate-400 hover:bg-slate-900 hover:text-white"
-            >
-              <SiteLink to="/contact">
-                Corporate Directory &rarr;
-              </SiteLink>
-            </Button>
           </div>
         </div>
       </header>

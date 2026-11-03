@@ -135,22 +135,45 @@ function ContactPage() {
             <span className="text-amber-300">Contact &amp; Enquiry</span>
           </nav>
 
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
-            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-            Direct Commercial &amp; Operational Routing
+          <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-8">
+              <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
+                <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+                Direct Commercial &amp; Operational Routing
+              </div>
+
+              <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">
+                Contact &amp; Enquiry Directory
+              </p>
+              <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+                Tell us what you are moving. We&apos;ll route it to the right desk.
+              </h1>
+
+              <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">
+                Reach the right team for your freight container specification, casting requirements,
+                Shivlakha cargo rail evaluation, or shareholder compliance matters.
+              </p>
+            </div>
+
+            {/* Right Column: Authentic Industrial Visual */}
+            <div className="lg:col-span-4 hidden sm:block">
+              <div className="relative overflow-hidden rounded-xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
+                  <img
+                    src="/assets/manufacturing/Rewari Factory.jpg"
+                    alt="Kalyani Cast Tech Rewari Works manufacturing plant and administrative entrance"
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    loading="eager"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
+                  <div className="absolute bottom-2.5 left-3 right-3 flex items-center justify-between text-[11px] font-mono text-white/90">
+                    <span className="font-semibold text-white">Commercial Enquiry Desk</span>
+                    <span className="text-white/70">Rewari Works, Haryana</span>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
-
-          <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">
-            Contact &amp; Enquiry Directory
-          </p>
-          <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Tell us what you are moving. We&apos;ll route it to the right desk.
-          </h1>
-
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
-            Reach the right team for your freight container specification, casting requirements,
-            Shivlakha cargo rail evaluation, or shareholder compliance matters.
-          </p>
         </div>
       </div>
 

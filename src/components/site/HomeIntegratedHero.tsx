@@ -1,6 +1,7 @@
-import { ArrowRight, Award, ShieldCheck } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteLink } from "./SiteLink";
+import { HomeHeroCarousel } from "./HomeHeroCarousel";
 
 export function HomeIntegratedHero() {
   return (
@@ -73,43 +74,10 @@ export function HomeIntegratedHero() {
           </div>
 
           {/* ========================================================== */}
-          {/* RIGHT COLUMN: CLEAN LARGE-FORMAT VISUAL SHOWCASE           */}
+          {/* RIGHT COLUMN: DYNAMIC PRODUCT & WAGON CAROUSEL             */}
           {/* ========================================================== */}
           <div className="lg:col-span-6 xl:col-span-5">
-            <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
-              {/* Large-format framing aspect-[16/10] */}
-              <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
-                <img
-                  src="/assets/containers/Salt  n multipurpose Containers.png"
-                  alt="Kalyani Cast Tech specialized freight containers in assembly yard"
-                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
-                  loading="eager"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
-
-                {/* Floating Engineering Badge 1 (Top-Left) */}
-                <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-emerald-400/40 bg-[#07162c]/85 px-3.5 py-1.5 font-mono text-xs font-bold uppercase tracking-wider text-emerald-300 backdrop-blur-md shadow-lg">
-                  <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-                  <span>Engineered Container Solutions</span>
-                </div>
-
-                {/* Floating Engineering Badge 2 (Top-Right) */}
-                <div className="absolute top-4 right-4 z-10 flex items-center gap-2 rounded-full border border-amber-400/40 bg-[#07162c]/85 px-3.5 py-1.5 font-mono text-xs font-bold uppercase tracking-wider text-amber-300 backdrop-blur-md shadow-lg">
-                  <Award className="h-3.5 w-3.5 text-amber-400" />
-                  <span>Up to 80T Gross Rating</span>
-                </div>
-
-                {/* Subtle Industrial Caption Bar */}
-                <div className="absolute inset-x-0 bottom-0 z-10 border-t border-white/10 bg-[#07162c]/90 px-5 py-3 backdrop-blur-md flex items-center justify-between text-xs font-mono text-white/80">
-                  <div className="flex items-center gap-2">
-                    <span className="font-semibold text-white">Specialized Freight Containers</span>
-                    <span className="text-white/40">·</span>
-                    <span className="text-white/70">Rewari Works (Haryana)</span>
-                  </div>
-                  <span className="text-emerald-400 font-semibold text-xs">ISO 1496 Series-1</span>
-                </div>
-              </div>
-            </div>
+            <HomeHeroCarousel />
           </div>
         </div>
       </div>

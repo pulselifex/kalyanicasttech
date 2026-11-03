@@ -16,9 +16,9 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
       ).toBeInTheDocument();
     });
 
-    it("renders the mandatory internal draft verification badge", () => {
+    it("ensures public internal draft verification badge is eradicated per WP-5B.13", () => {
       render(<ShivlakhaPage />);
-      expect(screen.getByText(/Internal draft — verify\/approve before publication/i)).toBeInTheDocument();
+      expect(screen.queryByText(/Internal draft — verify\/approve before publication/i)).not.toBeInTheDocument();
     });
 
     it("renders breadcrumb navigation linking to Home", () => {

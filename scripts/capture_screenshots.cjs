@@ -3,8 +3,8 @@ const cp = require('child_process');
 const path = require('path');
 
 const chromePath = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
-const baseStagingUrl = 'https://6ae8aa8ecbca96f7f9b079ee--kalyanicasttech.netlify.app';
-const outDir = path.resolve('04_WEBSITE_DOCUMENTATION/step5b12_staging_qa/screenshots');
+const baseStagingUrl = 'https://6ae961f7e6584c279970b315--kalyanicasttech.netlify.app';
+const outDir = path.resolve(__dirname, '../../04_WEBSITE_DOCUMENTATION/step5b13_website_experience/screenshots');
 
 if (!fs.existsSync(outDir)) {
   fs.mkdirSync(outDir, { recursive: true });
@@ -32,7 +32,7 @@ const viewports = [
   { label: 'narrow_360', width: 360, height: 780 }
 ];
 
-console.log('Beginning browser screenshot captures for ' + keyPages.length + ' pages across viewports...');
+console.log('Beginning browser screenshot captures for ' + keyPages.length + ' pages across viewports against: ' + baseStagingUrl);
 
 const results = [];
 
@@ -44,11 +44,14 @@ const tasks = [
   { page: keyPages[2], vp: viewports[1] },
   { page: keyPages[4], vp: viewports[1] },
   { page: keyPages[7], vp: viewports[1] },
+  { page: keyPages[8], vp: viewports[1] },
+  { page: keyPages[9], vp: viewports[1] },
   // 768 Tablet
   { page: keyPages[0], vp: viewports[2] },
   { page: keyPages[2], vp: viewports[2] },
   { page: keyPages[3], vp: viewports[2] },
   { page: keyPages[7], vp: viewports[2] },
+  { page: keyPages[9], vp: viewports[2] },
   // 390 Mobile
   { page: keyPages[0], vp: viewports[3] },
   { page: keyPages[1], vp: viewports[3] },
@@ -56,11 +59,14 @@ const tasks = [
   { page: keyPages[3], vp: viewports[3] },
   { page: keyPages[4], vp: viewports[3] },
   { page: keyPages[7], vp: viewports[3] },
+  { page: keyPages[8], vp: viewports[3] },
+  { page: keyPages[9], vp: viewports[3] },
   { page: keyPages[10], vp: viewports[3] },
   // 360 Narrow Mobile
   { page: keyPages[0], vp: viewports[4] },
   { page: keyPages[2], vp: viewports[4] },
-  { page: keyPages[7], vp: viewports[4] }
+  { page: keyPages[7], vp: viewports[4] },
+  { page: keyPages[9], vp: viewports[4] }
 ];
 
 tasks.forEach((t, i) => {
@@ -73,11 +79,11 @@ tasks.forEach((t, i) => {
       '--headless=new',
       '--disable-gpu',
       '--no-sandbox',
-      '--virtual-time-budget=3000',
+      '--virtual-time-budget=4000',
       '--window-size=' + t.vp.width + ',' + t.vp.height,
       '--screenshot=' + filePath,
       targetUrl
-    ], { timeout: 20000 });
+    ], { timeout: 25000 });
     const stat = fs.statSync(filePath);
     console.log('[' + (i+1) + '/' + tasks.length + '] Captured ' + fileName + ' (' + (stat.size/1024).toFixed(1) + ' KB) from ' + t.page.path);
     results.push({ file: fileName, page: t.page.name, path: t.page.path, vp: t.vp.label, size: stat.size, status: 'PASS' });

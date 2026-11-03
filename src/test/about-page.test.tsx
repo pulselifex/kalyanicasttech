@@ -10,9 +10,9 @@ describe("About Kalyani Corporate Profile Page (WP-5B.10 Corporate Architecture 
       expect(heading).toBeInTheDocument();
     });
 
-    it("displays the mandatory internal draft watermark badge", () => {
+    it("ensures public internal draft watermark badge is eradicated per WP-5B.13", () => {
       render(<AboutUsPage />);
-      expect(screen.getByText(/Internal draft — verify\/approve before publication/i)).toBeInTheDocument();
+      expect(screen.queryByText(/Internal draft — verify\/approve before publication/i)).not.toBeInTheDocument();
     });
 
     it("displays statutory identity parameters (BSE SME, CIN, Incorporation)", () => {

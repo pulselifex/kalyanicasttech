@@ -38,15 +38,22 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       expect(discoverShivlakha).toHaveAttribute("href", "/shivlakha-rail-logistics");
     });
 
-    it("renders authentic container visual with proper alt text and engineering badges", () => {
+    it("renders dynamic container and wagon carousel with authentic slides and controls", () => {
       render(<HomeIntegratedHero />);
-      const image = screen.getByAltText(/Kalyani Cast Tech specialized freight containers in assembly yard/i);
-      expect(image).toBeInTheDocument();
-      expect(image).toHaveAttribute("src", "/assets/containers/Salt  n multipurpose Containers.png");
+      const carousel = screen.getByRole("region", {
+        name: /Kalyani Cast Tech Container and Wagon Product Showcase/i,
+      });
+      expect(carousel).toBeInTheDocument();
 
-      expect(screen.getByText(/Engineered Container Solutions/i)).toBeInTheDocument();
-      expect(screen.getByText(/Up to 80T Gross Rating/i)).toBeInTheDocument();
-      expect(screen.getByText(/ISO 1496 Series-1/i)).toBeInTheDocument();
+      // Verified first container slide
+      const firstImage = screen.getByAltText(/20 Feet GP Standard ISO Container on Rail Rake/i);
+      expect(firstImage).toBeInTheDocument();
+      expect(firstImage).toHaveAttribute("src", "/assets/containers/20' ISO Container on rake.png");
+
+      // Controls present
+      expect(screen.getByRole("button", { name: /Previous product slide/i })).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: /Next product slide/i })).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: /Pause automatic carousel rotation/i })).toBeInTheDocument();
     });
   });
 

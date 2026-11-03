@@ -225,29 +225,53 @@ export function InvestorRelationsPage() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* Header Bar */}
-      <header className="border-b border-border bg-muted/40 py-8">
+      <header className="border-b border-border bg-muted/40 py-10 sm:py-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <nav aria-label="Breadcrumb" className="mb-2 text-xs font-mono text-muted-foreground">
+          <nav aria-label="Breadcrumb" className="mb-4 text-xs font-mono text-muted-foreground">
             <SiteLink to="/" className="hover:text-foreground">Home</SiteLink>
             <span className="mx-1.5">/</span>
             <span className="text-foreground">Investor Relations</span>
           </nav>
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-mono font-medium text-muted-foreground">
-            <span>BSE SME: <strong className="text-foreground">544023</strong></span>
-            <span>&middot;</span>
-            <span>CIN: <strong className="text-foreground">L26990DL2012PLC242760</strong></span>
-            <span>&middot;</span>
-            <span>ISIN: <strong className="text-foreground">INE0N6U01018</strong></span>
+
+          <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-8">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-mono font-medium text-muted-foreground">
+                <span>BSE SME: <strong className="text-foreground">544023</strong></span>
+                <span>&middot;</span>
+                <span>CIN: <strong className="text-foreground">L26990DL2012PLC242760</strong></span>
+                <span>&middot;</span>
+                <span>ISIN: <strong className="text-foreground">INE0N6U01018</strong></span>
+              </div>
+              <p className="mt-3 text-xs font-mono font-bold uppercase tracking-wider text-primary">
+                Investor Relations &amp; Statutory Governance
+              </p>
+              <h1 className="mt-1 font-display text-2xl font-bold tracking-tight text-foreground sm:text-3xl lg:text-4xl">
+                Listed. Disclosed. Audited.
+              </h1>
+              <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">
+                Official financial documents, stock-exchange disclosures, corporate governance policies, committee charters, and statutory shareholder contacts for Kalyani Cast Tech Limited.
+              </p>
+            </div>
+
+            {/* Right Column: Clean Corporate / Financial Identity Visual */}
+            <div className="lg:col-span-4 hidden sm:block">
+              <div className="relative overflow-hidden rounded-xl border border-border bg-card shadow-sm">
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-muted">
+                  <img
+                    src="/assets/manufacturing/DSC_1604.JPG.jpeg"
+                    alt="Kalyani Cast Tech manufacturing facility and heavy industrial asset base"
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    loading="eager"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
+                  <div className="absolute bottom-2.5 left-3 right-3 flex items-center justify-between text-[11px] font-mono text-white/90">
+                    <span className="font-semibold">BSE SME: 544023</span>
+                    <span className="text-white/70">Rewari Works Asset Base</span>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
-          <p className="mt-3 text-xs font-mono font-bold uppercase tracking-wider text-primary">
-            Investor Relations &amp; Statutory Governance
-          </p>
-          <h1 className="mt-1 font-display text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
-            Listed. Disclosed. Audited.
-          </h1>
-          <p className="mt-1 max-w-3xl text-base leading-relaxed text-muted-foreground">
-            Official financial documents, stock-exchange disclosures, corporate governance policies, committee charters, and statutory shareholder contacts.
-          </p>
         </div>
       </header>
 

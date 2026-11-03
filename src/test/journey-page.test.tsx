@@ -16,7 +16,7 @@ describe("Our Journey Page (WP-5B.10)", () => {
       render(<OurJourneyPage />);
       expect(
         screen.getByText(
-          /An evolving journey in industrial manufacturing, specialised products and terminal infrastructure development\./i
+          /An evolving journey in industrial manufacturing, specialised products and terminal infrastructure development/i
         )
       ).toBeInTheDocument();
     });
