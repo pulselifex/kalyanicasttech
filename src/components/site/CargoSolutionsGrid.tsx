@@ -28,7 +28,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     title: "Industrial Salt, Soda Ash & Marine Chemicals",
     tag: "Bulk & Coastal Catchment",
     icon: Waves,
-    hardware: "20' SS Salt Container (2.6 MT tare · Jindal Stainless / Bhimasar trialed), 20' Hopper (Model 15) & 40' Dwarf Open-Top (Model 08)",
+    hardware: "20' SS Salt Container (2.6 MT tare · Jindal Stainless / Bhimasar trialed), 20' Gravity Hopper & 40' Dwarf Open-Top Container",
     terminalSolution:
       "Direct bulk rake loading and containerized dispatch at the Shivlakha GCT cargo platform, connecting coastal Kachchh salt works to pan-India rail corridors.",
     roiCallout: "Eliminates spillage and dual handling; 2.6 MT SS tare weight maximizes payload per wagon with zero marine corrosion.",
@@ -39,7 +39,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     title: "Hot-Rolled Steel Coils, Plates & 12m TMT Bars",
     tag: "Heavy Density Freight",
     icon: Layers,
-    hardware: "40' & 42' Heavy Open-Top Coiltainers (Models 06–13 · up to 80T gross / 71T chassis rating)",
+    hardware: "40' & 42' Heavy Open-Top Coiltainers (up to 80T gross / 71T chassis rating with integral cradle wells)",
     terminalSolution:
       "Full-rake handling siding with dual tracks; overhead crane and heavy forklift staging on the reinforced GCT cargo wharf.",
     roiCallout: "71 MT chassis operation and 36 MT lift rating allow overhead EOT loading of 12m bundles and heavy coils without end-wall damage.",
@@ -50,7 +50,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     title: "Cotton Bales, Textiles & Light-Density FMCG",
     tag: "High-Cube Volume Maximisation",
     icon: Sparkles,
-    hardware: "40' HC 84 Cu.m Container (Model 04 · 84.00 m³ / 34 MT payload rating) & 40' Side-Access Dwarf (Model 05 · 54.1 m³)",
+    hardware: "40' HC 84 Cu.m Cotton Bale Container (84.00 m³ / 34 MT payload rating) & 40' Side-Access Dwarf Container (54.1 m³)",
     terminalSolution:
       "Double-stack rail clearance under electrified overhead catenary (OHE) wires via Chitrod Junction on the Mundra–Kandla–Palanpur corridor.",
     roiCallout: "+10.4% more internal volume vs. standard 76.09 m³ ISO boxes; maximizes bale count per wagon under 34 MT payload limits.",
@@ -61,7 +61,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     title: "Ceramics, Vitrified Tiles & Sanitaryware",
     tag: "Morbi–Kachchh Industrial Belt",
     icon: Boxes,
-    hardware: "20' HC (34.05T payload, Model 02) & 20' HC Side-Access (Model 03) with 7,260 kg forklift floor rating",
+    hardware: "20' HC Container (34.05T payload) & 20' HC Side-Access Container with 7,260 kg forklift floor rating",
     terminalSolution:
       "Co-located container dispatch ~68 km to Deendayal (Kandla) Port and ~132 km to Mundra Port, offering rail-intermodal feeder transit.",
     roiCallout: "1,510 × 2,480 mm side door allows rapid forklift pallet loading in tight bays with zero tile breakage and high axle load resistance.",
@@ -72,7 +72,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     title: "Two-Wheelers, Three-Wheelers & Express Parcels",
     tag: "Automotive OEM Transit",
     icon: Bike,
-    hardware: "CUBOID 3-Tier Modular Box (Model 16 · 12.50 m³ · 2.5 MT payload · 270 boxes per 45-wagon rake)",
+    hardware: "CUBOID 3-Tier Modular Box (12.50 m³ · 2.5 MT payload · 270 boxes per 45-wagon rake)",
     terminalSolution:
       "Dedicated unit train handling at Shivlakha GCT, with rapid 5 MT forklift loading and staging alongside Rewari fabrication lines.",
     roiCallout: "Carries 2,160 motorbikes, 810 three-wheelers, or 675 MT parcels per single rake with zero transit abrasion.",
@@ -83,7 +83,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     title: "Bulk Cement, Clinker, Flyash & Fertiliser",
     tag: "Pneumatic & Gravity Discharge",
     icon: Building2,
-    hardware: "20' Bottom-Discharge Hopper Container (Model 15 · 37.00 m³ / 32.7T payload) & specialized bulk wagons",
+    hardware: "20' Bottom-Discharge Hopper Container (37.00 m³ / 32.7T payload) & specialized bulk wagons",
     terminalSolution:
       "Full 45-wagon placement at Shivlakha GCT rail siding with rapid bottom-discharge pit transfer and Silo integration.",
     roiCallout: "Eliminates bag tear, moisture contamination, and manual labour; delivers high-throughput mechanical transfer from plant to rail.",

@@ -447,7 +447,7 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
                     });
                   }
                 }}
-                placeholder="e.g. Steel Coils / Model 08 Dwarf Open Top Coiltainer / Side Bearer Casting"
+                placeholder="e.g. Steel Coils / Dwarf Open Top Coiltainer / Side Bearer Casting"
                 className="h-11 rounded-none"
                 aria-required="true"
                 aria-invalid={!!errors["cargo"]}

@@ -351,7 +351,7 @@ export function QuickCommercialCapture({
                   <Input
                     value={categoryModel}
                     onChange={(e) => setCategoryModel(e.target.value)}
-                    placeholder="e.g. 40' Dwarf (Model 05) / Heavy Coiltainer"
+                    placeholder="e.g. 40' Side Access Dwarf Container / Heavy Coiltainer"
                     className="mt-1.5 h-10 border-white/20 bg-white/10 text-white placeholder:text-white/40 focus:border-emerald-400"
                     required
                   />

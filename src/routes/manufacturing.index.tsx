@@ -64,9 +64,9 @@ export function ManufacturingLandingPage() {
   return (
     <div className="min-h-screen bg-[#f8f9fa] pb-24">
       {/* ============================================================ */}
-      {/* Hero Banner                                                  */}
+      {/* Hero Banner — 7:5 Image-Dominant Proportion                  */}
       {/* ============================================================ */}
-      <div className="relative overflow-hidden bg-[#0e2a55] px-5 py-16 text-white sm:py-20 lg:px-8">
+      <div className="relative overflow-hidden bg-[#0e2a55] px-5 py-12 text-white sm:py-16 lg:px-8">
         <div
           className="pointer-events-none absolute inset-0 opacity-[0.06]"
           style={{
@@ -86,40 +86,214 @@ export function ManufacturingLandingPage() {
             <span className="text-amber-300">Manufacturing</span>
           </nav>
 
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
-            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-            Manufacturing Ecosystem · Dual Plants &amp; Integrated Rail Platform
+          <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
+            {/* Left 5 Cols: Narrative & Actions */}
+            <div className="lg:col-span-5">
+              <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
+                <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+                Manufacturing Division · Dual Facilities
+              </div>
+
+              <h1 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl xl:text-5xl">
+                Integrated Heavy Manufacturing &amp; Engineering
+              </h1>
+
+              <p className="mt-3 text-sm leading-relaxed text-white/80 sm:text-base">
+                Kalyani Cast Tech combines heavy structural container fabrication, an IS 12117 Class A
+                ferrous foundry, full-scale ISO load-testing, and direct broad-gauge rail connectivity across our Rewari and Shivlakha hubs.
+              </p>
+
+              <div className="mt-6 flex flex-wrap gap-3">
+                <Button
+                  asChild
+                  className="h-10 rounded-md bg-[#1b4b96] px-5 text-sm font-bold text-white hover:bg-[#143a75]"
+                >
+                  <SiteLink to="/facilities">
+                    View Facilities <ArrowRight className="ml-2 h-4 w-4" />
+                  </SiteLink>
+                </Button>
+                <Button
+                  asChild
+                  variant="outline"
+                  className="h-10 rounded-md border-white/30 bg-white/10 px-5 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
+                >
+                  <SiteLink to="/products-applications">
+                    Browse Products
+                  </SiteLink>
+                </Button>
+              </div>
+            </div>
+
+            {/* Right 7 Cols: Dominant Authentic Photography */}
+            <div className="lg:col-span-7">
+              <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-slate-900 shadow-2xl">
+                <div className="aspect-[16/10] w-full">
+                  <img
+                    src="/assets/manufacturing/Steel Fabrication Hall in Action.png"
+                    alt="Kalyani Cast Tech Heavy Fabrication Hall"
+                    className="h-full w-full object-cover"
+                    loading="eager"
+                  />
+                </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 text-xs text-white">
+                  <div>
+                    <span className="font-mono font-bold uppercase text-amber-300">
+                      Heavy Structural Assembly
+                    </span>
+                    <p className="text-white/80 font-medium">
+                      Automated welding fixtures, ISO jigs &amp; Class A ferrous foundry operations
+                    </p>
+                  </div>
+                  <span className="rounded-full bg-black/60 px-3 py-1 font-mono text-[11px] text-white/90 backdrop-blur-sm border border-white/20">
+                    Dual Plants · Unified Standard
+                  </span>
+                </div>
+              </div>
+            </div>
           </div>
+        </div>
+      </div>
 
-          <h1 className="mt-5 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Integrated Heavy Manufacturing &amp; Engineering
-          </h1>
-
-          <p className="mt-4 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
-            Kalyani Cast Tech combines heavy structural container fabrication, an IS 12117 Class A
-            ferrous foundry, full-scale ISO load-testing, and direct broad-gauge rail connectivity.
-            Explore our four core manufacturing destinations below.
+      {/* ============================================================ */}
+      {/* Dual Manufacturing Locations Showcase                        */}
+      {/* ============================================================ */}
+      <div className="mx-auto max-w-7xl px-5 pt-16 lg:px-8">
+        <div className="mb-10 max-w-3xl">
+          <p className="eyebrow text-[#1b4b96]">Unified Manufacturing Division</p>
+          <h2 className="mt-1 font-display text-3xl font-bold text-[#101820] sm:text-4xl">
+            Two Strategic Manufacturing Hubs
+          </h2>
+          <p className="mt-3 text-sm sm:text-base leading-relaxed text-[#44505e]">
+            Kalyani Cast Tech Limited operates its primary manufacturing infrastructure across two strategically positioned locations under a single, unified Manufacturing Division.
           </p>
+        </div>
 
-          <div className="mt-8 flex flex-wrap gap-4">
-            <Button
-              asChild
-              className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
-            >
-              <SiteLink to="/facilities">
-                View Facilities <ArrowRight className="ml-2 h-4 w-4" />
+        <div className="grid gap-8 lg:grid-cols-2">
+          {/* Location 1: Rewari Works */}
+          <div className="flex flex-col justify-between overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md">
+            <div>
+              <div className="relative aspect-[16/10] overflow-hidden bg-slate-900">
+                <img
+                  src="/assets/manufacturing/Rewari Kalyani Casttech.png"
+                  alt="Rewari Works Haryana Manufacturing Facility"
+                  className="h-full w-full object-cover"
+                  loading="lazy"
+                />
+                <div className="absolute top-4 left-4 rounded-full border border-emerald-500/30 bg-emerald-950/80 px-3 py-1 font-mono text-xs font-bold text-emerald-300 backdrop-blur-xs flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-full bg-emerald-400" />
+                  Operational Hub · Haryana
+                </div>
+              </div>
+
+              <div className="p-6 sm:p-8">
+                <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
+                  Ferrous Foundry &amp; ISO Container Works
+                </p>
+                <h3 className="mt-1 font-display text-2xl font-bold text-[#101820]">
+                  Rewari Works — Haryana
+                </h3>
+                <p className="mt-2 text-sm text-[#44505e] leading-relaxed">
+                  Established heavy engineering and metallurgical foundry facility executing specialized container fabrication and certified railway casting programs.
+                </p>
+
+                <ul className="mt-4 space-y-2.5 border-t border-slate-100 pt-4 text-xs sm:text-sm text-[#44505e]">
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold text-[#1b4b96]">•</span>
+                    <span><strong>Class A Ferrous Foundry (IS 12117):</strong> Lloyd&apos;s Register approved manufacturer of ISO 1161 corner castings and specialized rail components.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold text-[#1b4b96]">•</span>
+                    <span><strong>Container Fabrication:</strong> Heavy assembly jigs for Standard ISO boxes, High-Cube units, Open-Top Coiltainers, and Dwarf containers.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold text-[#1b4b96]">•</span>
+                    <span><strong>In-House Testing Rig:</strong> 80-tonne physical test frame verified under IRS DLH21X014 for 9-high stacking compressive loads up to 96,012 kg.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold text-[#1b4b96]">•</span>
+                    <span><strong>Metallurgical Laboratory:</strong> Optical emission spectrometer, ultrasonic flaw detection, and tensile verification suites.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="border-t border-[#f1f4f8] bg-[#f8fafc] px-6 py-4 sm:px-8 flex items-center justify-between">
+              <SiteLink
+                to="/facilities"
+                className="inline-flex items-center gap-2 font-display text-sm font-bold text-[#1b4b96] hover:text-[#143a75]"
+              >
+                Inspect Rewari Facilities <ArrowRight className="h-4 w-4" />
               </SiteLink>
-            </Button>
-            <Button
-              asChild
-              variant="outline"
-              className="h-11 rounded-md border-white/30 bg-white/10 px-6 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
-            >
-              <SiteLink to="/products-applications">
-                Browse Products
-              </SiteLink>
-            </Button>
+              <span className="font-mono text-xs font-semibold text-[#556579]">Foundry &amp; Containers</span>
+            </div>
           </div>
+
+          {/* Location 2: Shivlakha */}
+          <div className="flex flex-col justify-between overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md">
+            <div>
+              <div className="relative aspect-[16/10] overflow-hidden bg-slate-900">
+                <img
+                  src="/assets/shivlakha/Shivlakha GCT Rail Terminal.png"
+                  alt="Shivlakha Gujarat Manufacturing Shed and Rail Siding"
+                  className="h-full w-full object-cover"
+                  loading="lazy"
+                />
+                <div className="absolute top-4 left-4 rounded-full border border-sky-500/30 bg-sky-950/80 px-3 py-1 font-mono text-xs font-bold text-sky-300 backdrop-blur-xs flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-full bg-sky-400" />
+                  Infrastructure Ready · Gujarat
+                </div>
+              </div>
+
+              <div className="p-6 sm:p-8">
+                <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
+                  Container &amp; Wagon Manufacturing Shed
+                </p>
+                <h3 className="mt-1 font-display text-2xl font-bold text-[#101820]">
+                  Shivlakha Platform — Gujarat
+                </h3>
+                <p className="mt-2 text-sm text-[#44505e] leading-relaxed">
+                  High-capacity 5-acre covered manufacturing shed co-located with private rail siding infrastructure, engineered for high-throughput container and rolling-stock manufacturing.
+                </p>
+
+                <ul className="mt-4 space-y-2.5 border-t border-slate-100 pt-4 text-xs sm:text-sm text-[#44505e]">
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold text-[#1b4b96]">•</span>
+                    <span><strong>5-Acre Covered Manufacturing Shed:</strong> Heavy-bay fabrication layout co-located with dedicated broad-gauge rail siding for rapid dispatch.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold text-[#1b4b96]">•</span>
+                    <span><strong>Next-Generation Wagon Development:</strong> Production staging for RDSO Stage-I concept-approved specialized freight rolling stock.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold text-[#1b4b96]">•</span>
+                    <span><strong>High-Throughput Container Output:</strong> Engineered to support large-scale fleet builds adjacent to western maritime freight corridors.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="font-bold text-[#1b4b96]">•</span>
+                    <span><strong>Distinct Manufacturing Footprint:</strong> Specifically delineated 5-acre manufacturing zone, distinct from the co-located 30A Gati Shakti Terminal and 30A Inland Container Terminal.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="border-t border-[#f1f4f8] bg-[#f8fafc] px-6 py-4 sm:px-8 flex items-center justify-between">
+              <SiteLink
+                to="/facilities"
+                className="inline-flex items-center gap-2 font-display text-sm font-bold text-[#1b4b96] hover:text-[#143a75]"
+              >
+                Inspect Shivlakha Shed <ArrowRight className="h-4 w-4" />
+              </SiteLink>
+              <span className="font-mono text-xs font-semibold text-[#556579]">5-Acre Covered Shed</span>
+            </div>
+          </div>
+        </div>
+
+        {/* Corporate Architecture Clarification Banner */}
+        <div className="mt-8 rounded-xl border border-blue-200 bg-blue-50/70 p-4 text-xs sm:text-sm text-blue-950">
+          <p>
+            <strong>Corporate Architecture Note:</strong> Both Rewari Works and the Shivlakha manufacturing shed operate under the single, unified <strong>Manufacturing Division</strong> of Kalyani Cast Tech Limited. The adjacent 30-acre Gati Shakti Terminal and 30-acre Inland Container Terminal at Shivlakha operate under the <strong>Terminal Division</strong>.
+          </p>
         </div>
       </div>
 

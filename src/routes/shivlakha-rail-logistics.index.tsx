@@ -140,26 +140,18 @@ function ShivlakhaPage() {
   return (
     <div className="min-h-screen bg-[#f8f9fa] pb-24">
       {/* ============================================================ */}
-      {/* Section 1: Hero Banner                                       */}
+      {/* Section 1: Hero Banner — 7:5 Image-Dominant Proportion       */}
       {/* ============================================================ */}
-      <section className="relative overflow-hidden bg-[#0e2a55] text-white">
-        <div className="pointer-events-none absolute inset-0">
-          <img
-            src="/assets/shivlakha/Shivlakha GCT Rail Terminal.png"
-            alt="Shivlakha Rail Siding and Terminal Infrastructure"
-            className="h-full w-full object-cover object-center"
-            style={{ filter: "brightness(0.28) saturate(0.8)" }}
-          />
-          <div
-            className="absolute inset-0"
-            style={{
-              background:
-                "radial-gradient(ellipse at 35% 50%, rgba(14,42,85,0.94) 0%, rgba(10,31,61,0.88) 100%)",
-            }}
-          />
-        </div>
+      <section className="relative overflow-hidden bg-[#07162c] text-white">
+        <div
+          className="pointer-events-none absolute inset-0 opacity-[0.06]"
+          style={{
+            backgroundImage: "radial-gradient(circle, #ffffff 1px, transparent 1px)",
+            backgroundSize: "28px 28px",
+          }}
+        />
 
-        <div className="relative mx-auto max-w-7xl px-5 py-16 sm:py-20 lg:px-8">
+        <div className="relative mx-auto max-w-7xl px-5 py-12 sm:py-16 lg:px-8">
           <nav
             aria-label="Breadcrumb"
             className="mb-4 flex flex-wrap items-center gap-2 text-xs font-mono text-white/70"
@@ -171,39 +163,73 @@ function ShivlakhaPage() {
             <span className="text-amber-300">Shivlakha Integrated Project</span>
           </nav>
 
-          {/* Terminal Infrastructure Ready Badge */}
-          <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-blue-300 backdrop-blur-sm">
-            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-            150-Acre Multimodal Platform &middot; Gati Shakti Terminal Infrastructure Ready
-          </div>
+          <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
+            {/* Left 5 Cols: Narrative & Actions */}
+            <div className="lg:col-span-5">
+              {/* Terminal Infrastructure Ready Badge */}
+              <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-blue-300 backdrop-blur-sm">
+                <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+                150-Acre Multimodal Platform
+              </div>
 
-          <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">
-            Integrated Multimodal Logistics &amp; Manufacturing Development
-          </p>
-          <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Shivlakha — An Integrated Multimodal Development
-          </h1>
+              <p className="mt-3 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">
+                Integrated Multimodal Logistics &amp; Manufacturing
+              </p>
+              <h1 className="mt-2 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl xl:text-5xl">
+                Shivlakha — An Integrated Multimodal Development
+              </h1>
 
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/85 sm:text-lg">
-            An integrated infrastructure development combining rail-linked logistics planning, container and wagon manufacturing infrastructure, and future expansion in Kachchh, Gujarat.
-          </p>
+              <p className="mt-3 text-sm leading-relaxed text-white/85 sm:text-base">
+                An integrated infrastructure development combining rail-linked logistics planning, container and wagon manufacturing infrastructure, and future expansion in Kachchh, Gujarat.
+              </p>
 
-          <div className="mt-8 flex flex-wrap gap-4">
-            <Button
-              asChild
-              className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-bold text-white hover:bg-[#143a75]"
-            >
-              <SiteLink to="/contact#enquiry-form">
-                Discuss a Business Requirement <ArrowRight className="ml-2 h-4 w-4" />
-              </SiteLink>
-            </Button>
-            <Button
-              asChild
-              variant="outline"
-              className="h-11 rounded-md border-white/30 bg-white/10 px-6 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
-            >
-              <a href="#introduction">Explore the Project</a>
-            </Button>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <Button
+                  asChild
+                  className="h-10 rounded-md bg-[#1b4b96] px-5 text-sm font-bold text-white hover:bg-[#143a75]"
+                >
+                  <SiteLink to="/contact#enquiry-form">
+                    Discuss a Business Requirement <ArrowRight className="ml-2 h-4 w-4" />
+                  </SiteLink>
+                </Button>
+                <Button
+                  asChild
+                  variant="outline"
+                  className="h-10 rounded-md border-white/30 bg-white/10 px-5 text-sm font-bold text-white hover:bg-white hover:text-[#0e2a55]"
+                >
+                  <a href="#introduction">Explore the Project</a>
+                </Button>
+              </div>
+            </div>
+
+            {/* Right 7 Cols: Dominant Authentic Photography */}
+            <div className="lg:col-span-7">
+              <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-slate-900 shadow-2xl">
+                <div className="aspect-[16/10] w-full">
+                  <img
+                    src="/assets/shivlakha/Shivlakha GCT Rail Terminal.png"
+                    alt="Shivlakha Rail Siding and Terminal Infrastructure"
+                    className="h-full w-full object-cover"
+                    loading="eager"
+                  />
+                </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 text-xs text-white">
+                  <div>
+                    <span className="font-mono font-bold uppercase text-amber-300">
+                      Gati Shakti Terminal &amp; Private Rail Siding
+                    </span>
+                    <p className="text-white/80 font-medium">
+                      Direct broad-gauge rail connectivity linked to Indian Railways network
+                    </p>
+                  </div>
+                  <span className="rounded-full bg-emerald-950/80 px-3 py-1 font-mono text-[11px] text-emerald-300 backdrop-blur-sm border border-emerald-400/30 flex items-center gap-1.5">
+                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                    Rail Connectivity Ready
+                  </span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 

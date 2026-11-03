@@ -164,28 +164,29 @@ export function OurJourneyPage() {
             <span className="text-amber-300 font-semibold">Our Journey</span>
           </nav>
 
-          <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-7">
+          <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
+            {/* Left 5 cols: Narrative & CTAs */}
+            <div className="lg:col-span-5">
               <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3.5 py-1 text-xs font-mono font-medium text-blue-300 backdrop-blur-sm">
                 <span className="h-1.5 w-1.5 rounded-full bg-blue-400 animate-pulse" />
-                <span>Over a Decade of Engineering Milestones (2012–2026)</span>
+                <span>Over a Decade of Milestones (2012–2026)</span>
               </div>
 
               <h1
                 id="our-journey-hero-heading"
-                className="mt-4 font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl"
+                className="mt-4 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl xl:text-5xl"
               >
                 Our Journey
               </h1>
 
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
+              <p className="mt-4 text-sm leading-relaxed text-slate-200 sm:text-base">
                 An evolving journey in industrial manufacturing, specialised products and terminal infrastructure development from 2012 to 2026.
               </p>
 
-              <div className="mt-8 flex flex-wrap gap-4">
+              <div className="mt-6 flex flex-wrap gap-3">
                 <Button
                   asChild
-                  className="h-11 rounded-md bg-blue-600 px-6 text-sm font-semibold text-white shadow-sm hover:bg-blue-500 transition-colors"
+                  className="h-10 rounded-md bg-blue-600 px-5 text-sm font-semibold text-white shadow-sm hover:bg-blue-500 transition-colors"
                 >
                   <SiteLink to="/facilities">
                     Explore Manufacturing <ArrowRight className="ml-2 h-4 w-4" />
@@ -194,7 +195,7 @@ export function OurJourneyPage() {
                 <Button
                   asChild
                   variant="outline"
-                  className="h-11 rounded-md border-white/30 bg-white/5 px-6 text-sm font-semibold text-white hover:bg-white/10 hover:text-white transition-colors"
+                  className="h-10 rounded-md border-white/30 bg-white/5 px-5 text-sm font-semibold text-white hover:bg-white/10 hover:text-white transition-colors"
                 >
                   <SiteLink to="/shivlakha-rail-logistics">
                     Review Terminal Development
@@ -203,8 +204,8 @@ export function OurJourneyPage() {
               </div>
             </div>
 
-            {/* Right Column: Authentic Historical Hero Visual */}
-            <div className="lg:col-span-5">
+            {/* Right 7 cols: Authentic Historical Hero Visual */}
+            <div className="lg:col-span-7">
               <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
                   <img
@@ -222,7 +223,7 @@ export function OurJourneyPage() {
 
                   <div className="absolute inset-x-0 bottom-0 z-10 border-t border-white/10 bg-[#07162c]/90 px-4 py-2.5 backdrop-blur-md flex items-center justify-between text-xs font-mono text-white/80">
                     <span className="font-semibold text-white">National Launch Service</span>
-                    <span className="text-white/60">Ministry of Railways</span>
+                    <span className="text-white/60">Ministry of Railways Flag-off</span>
                   </div>
                 </div>
               </div>
@@ -383,6 +384,77 @@ export function OurJourneyPage() {
                 </div>
               </div>
             ))}
+          </div>
+        </section>
+
+        {/* ============================================================ */}
+        {/* Visual Documentary & Motion Media Concept                    */}
+        {/* ============================================================ */}
+        <section
+          id="documentary-concept"
+          aria-labelledby="documentary-concept-heading"
+          className="mt-20 scroll-mt-28"
+        >
+          <div className="overflow-hidden rounded-2xl border border-[#b8c9e5] bg-gradient-to-br from-[#0a1f3d] via-[#0e2a55] to-[#143a75] p-8 text-white shadow-xl sm:p-10">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/15 pb-5">
+              <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 font-mono text-xs font-semibold uppercase tracking-wider text-amber-300">
+                <span className="h-1.5 w-1.5 rounded-full bg-amber-400 animate-pulse" />
+                Media Roadmap · In Production Planning
+              </div>
+              <span className="font-mono text-xs text-white/70">
+                Format: 16:9 4K UHD · Planned Runtime: 2.5–3.5 Minutes
+              </span>
+            </div>
+
+            <div className="mt-6 max-w-3xl">
+              <h2
+                id="documentary-concept-heading"
+                className="font-display text-2xl font-bold sm:text-3xl"
+              >
+                Corporate Documentary &amp; Engineering Showcase Concept
+              </h2>
+              <p className="mt-3 text-sm sm:text-base leading-relaxed text-white/85">
+                To complement static corporate milestones with authentic industrial motion, a four-movement corporate documentary is structured for future digital publication:
+              </p>
+            </div>
+
+            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="rounded-xl border border-white/15 bg-white/5 p-5 backdrop-blur-xs">
+                <span className="font-mono text-xs font-bold text-amber-300">Movement 01</span>
+                <h3 className="mt-2 font-display text-base font-bold text-white">Foundry Melt &amp; Metallurgy</h3>
+                <p className="mt-2 text-xs leading-relaxed text-white/75">
+                  Induction furnace melt streams, optical emission spectroscopy, and precision pouring of Lloyd&apos;s Register approved ISO 1161 container corner castings at Rewari Works.
+                </p>
+              </div>
+
+              <div className="rounded-xl border border-white/15 bg-white/5 p-5 backdrop-blur-xs">
+                <span className="font-mono text-xs font-bold text-amber-300">Movement 02</span>
+                <h3 className="mt-2 font-display text-base font-bold text-white">Structural Fabrication &amp; Rig</h3>
+                <p className="mt-2 text-xs leading-relaxed text-white/75">
+                  High-cube and dwarf container assembly in specialized boxing jigs, GMAW welding passes, and full-scale 80T ISO 1496 load-testing rig verifying 9-high stacking rigidity.
+                </p>
+              </div>
+
+              <div className="rounded-xl border border-white/15 bg-white/5 p-5 backdrop-blur-xs">
+                <span className="font-mono text-xs font-bold text-amber-300">Movement 03</span>
+                <h3 className="mt-2 font-display text-base font-bold text-white">July 2018 Dwarf Milestone</h3>
+                <p className="mt-2 text-xs leading-relaxed text-white/75">
+                  Archival documentary video of the maiden double-stack dwarf container rake movement under 25 kV AC overhead electric traction on Western Railway (Kanalus to Rewari).
+                </p>
+              </div>
+
+              <div className="rounded-xl border border-white/15 bg-white/5 p-5 backdrop-blur-xs">
+                <span className="font-mono text-xs font-bold text-amber-300">Movement 04</span>
+                <h3 className="mt-2 font-display text-base font-bold text-white">Shivlakha Multimodal Platform</h3>
+                <p className="mt-2 text-xs leading-relaxed text-white/75">
+                  Cinematic 4K drone cinematography showcasing the 150-acre contiguous land bank, private broad-gauge railway siding, and 5-acre covered rolling-stock fabrication shed in Gujarat.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-6 rounded-lg border border-white/10 bg-black/30 p-3.5 text-xs text-white/70">
+              <strong className="text-white">Directorial Status Note:</strong> Archival footage master compilation and site cinematography coordination are underway. Video player container scheduled for deployment upon final editorial sign-off.
+            </div>
           </div>
         </section>
 

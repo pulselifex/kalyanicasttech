@@ -254,7 +254,7 @@ export function FacilitiesPage() {
           </nav>
 
           <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-7">
+            <div className="lg:col-span-5">
               {/* Supporting Brand Line Badge */}
               <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-blue-300">
                 <span className="h-1.5 w-1.5 rounded-full bg-blue-400 animate-pulse" />
@@ -262,16 +262,16 @@ export function FacilitiesPage() {
               </div>
 
               {/* Main H1 Headline */}
-              <h1 className="mt-4 font-display text-3xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-4xl lg:text-5xl xl:text-6xl">
+              <h1 className="mt-4 font-display text-3xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-4xl xl:text-5xl">
                 Manufacturing Facilities &amp;{" "}
                 <span className="text-[#5b8def]">Industrial Infrastructure</span>
               </h1>
 
               {/* Central Core Statement */}
-              <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
+              <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
                 Manufacturing heritage supported by specialised industrial infrastructure and an expanding integrated platform.
               </p>
-              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/75 sm:text-base">
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/75">
                 Kalyani Cast Tech Limited operates established casting and container fabrication facilities at Rewari Works (Haryana), with strategic multimodal infrastructure development underway at the Integrated Shivlakha Project (Kachchh, Gujarat).
               </p>
 
@@ -296,7 +296,7 @@ export function FacilitiesPage() {
               </div>
             </div>
 
-            <div className="lg:col-span-5">
+            <div className="lg:col-span-7">
               <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
                   <img

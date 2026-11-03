@@ -359,10 +359,6 @@ export function InvestorRelationsPage() {
             </p>
           </div>
 
-          <div className="mt-3 border-l-4 border-l-amber-600 bg-amber-50/70 p-3.5 text-sm text-amber-950">
-            <strong>Statutory Notice:</strong> Investor grievances are handled exclusively through the Company Secretary channel and SEBI SCORES portal, not through the commercial sales enquiry route.
-          </div>
-
           <div className="mt-4 overflow-x-auto border border-border">
             <table className="w-full border-collapse text-left text-xs sm:text-sm">
               <thead className="border-b border-border bg-muted/60 text-xs font-semibold uppercase tracking-wider text-muted-foreground">

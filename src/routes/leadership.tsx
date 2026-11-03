@@ -21,7 +21,7 @@ interface LeadershipMember {
   statutoryNote?: string;
 }
 
-// 1. Senior Leadership & Promoter Profiles (Sequence: 1. Naresh Kumar, 2. Javed Aslam, 3. Jay Bhagnani)
+// 1. Senior Leadership & Promoter Profiles (Sequence: 1. Naresh Kumar, 2. Javed Aslam, 3. Jai Bangani)
 const seniorLeadershipMembers: LeadershipMember[] = [
   {
     name: "Mr. Naresh Kumar",
@@ -40,12 +40,10 @@ const seniorLeadershipMembers: LeadershipMember[] = [
     bio: "A Civil Engineer and real estate entrepreneur with business interests in India and overseas, Javed Aslam advises the Company on strategically important matters.",
   },
   {
-    name: "Mr. Jay Bhagnani",
+    name: "Mr. Jai Bangani",
     role: "Promoter Group & Strategic Advisor",
     category: "Promoter Group & Advisory",
-    bio: "An entrepreneur based in Kolkata with experience in running an NBFC, Jay Bhagnani advises the Company on strategic planning and financial matters.",
-    statutoryNote:
-      "Statutory Note: Name recorded as Jai Prakash Bangani in earlier corporate filings; under formal review against statutory registers.",
+    bio: "An entrepreneur based in Kolkata with experience in running an NBFC, Jai Bangani advises the Company on strategic planning and financial matters.",
   },
 ];
 
