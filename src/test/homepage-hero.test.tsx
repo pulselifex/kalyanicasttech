@@ -9,8 +9,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       render(<HomeIntegratedHero />);
       const heading = screen.getByRole("heading", { level: 1 });
       expect(heading).toBeInTheDocument();
-      expect(heading.textContent).toMatch(/Engineering India's Industrial Freight/i);
-      expect(heading.textContent).toMatch(/From Foundry Heritage to Integrated Multimodal Logistics/i);
+      expect(heading.textContent).toMatch(/Engineering Solutions for Freight and Industry/i);
     });
 
     it("displays the approved supporting brand line", () => {
@@ -21,7 +20,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
     it("presents Kalyani Cast Tech Limited as the sole corporate identity in the hero", () => {
       render(<HomeIntegratedHero />);
       expect(
-        screen.getByText(/Kalyani Cast Tech Limited designs and manufactures specialised freight containers/i)
+        screen.getByText(/Kalyani Cast Tech manufactures freight containers and precision castings/i)
       ).toBeInTheDocument();
       // Ensure KMT is NOT mentioned in the hero section
       expect(screen.queryByText(/KMT Engineering/i)).not.toBeInTheDocument();
@@ -62,7 +61,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       render(<HomePage />);
       expect(
         screen.getByRole("heading", {
-          name: /Two Synergistic Business Divisions: Manufacturing & Terminal Operations/i,
+          name: /Two Business Divisions\. One Integrated Vision\./i,
         })
       ).toBeInTheDocument();
 
@@ -87,23 +86,23 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
     it("renders Section 3: Enterprise Scale & Quality Highlight Strip", () => {
       render(<HomePage />);
       // Key scale metrics
-      expect(screen.getByText("16+")).toBeInTheDocument();
-      expect(screen.getByText("Certified Container Models")).toBeInTheDocument();
+      expect(screen.getByText("Containers")).toBeInTheDocument();
+      expect(screen.getByText("Freight Solutions")).toBeInTheDocument();
 
-      expect(screen.getByText("Class A")).toBeInTheDocument();
-      expect(screen.getByText("Ferrous Foundry")).toBeInTheDocument();
+      expect(screen.getByText("Foundry")).toBeInTheDocument();
+      expect(screen.getByText("Ferrous Castings")).toBeInTheDocument();
 
-      expect(screen.getByText("80T Rig")).toBeInTheDocument();
-      expect(screen.getByText("Physical Proof Load Testing")).toBeInTheDocument();
+      expect(screen.getByText("Testing")).toBeInTheDocument();
+      expect(screen.getAllByText("Structural Load Testing").length).toBeGreaterThanOrEqual(1);
 
       expect(screen.getAllByText("150 Acres").length).toBeGreaterThanOrEqual(1);
-      expect(screen.getByText("Shivlakha Multimodal Hub")).toBeInTheDocument();
+      expect(screen.getByText("Shivlakha Platform")).toBeInTheDocument();
     });
 
     it("renders Section 4: Selected Flagship Product Families Showcase with interactive tabs", () => {
       render(<HomePage />);
       expect(
-        screen.getByRole("heading", { name: /Engineered for Physical Freight Demands/i })
+        screen.getByRole("heading", { name: /Container Manufacturing & Rolling Stock/i })
       ).toBeInTheDocument();
 
       // Product category tabs
@@ -114,7 +113,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
 
       // Link to catalogue
       expect(
-        screen.getByRole("link", { name: /Explore Full 16\+ Model Catalogue/i })
+        screen.getByRole("link", { name: /Explore Product Catalogue/i })
       ).toHaveAttribute("href", "/products-applications");
 
       // Caveat note
@@ -158,7 +157,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       render(<HomePage />);
       expect(
         screen.getByRole("heading", {
-          name: /Engineering Discipline, Certifications & Corporate Governance/i,
+          name: /Engineering, Quality & Governance/i,
         })
       ).toBeInTheDocument();
 
@@ -181,7 +180,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       render(<HomePage />);
       expect(
         screen.getByRole("heading", {
-          name: /Public Governance, Audited Disclosures & Shareholder Resources/i,
+          name: /Investor Information & Disclosures/i,
         })
       ).toBeInTheDocument();
 
@@ -199,7 +198,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       render(<HomePage />);
       expect(
         screen.getByRole("heading", {
-          name: /Discuss Your Cargo Movement & Container Requirements/i,
+          name: /Discuss Your Business Requirements/i,
         })
       ).toBeInTheDocument();
 

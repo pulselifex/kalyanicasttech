@@ -406,9 +406,9 @@ export function HomeHeroCarousel() {
                 className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
               />
 
-              {/* Contrast Gradient Overlays */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#07162c] via-[#07162c]/35 to-transparent pointer-events-none" />
-              <div className="absolute inset-0 bg-gradient-to-b from-[#07162c]/60 via-transparent to-transparent pointer-events-none" />
+              {/* Subtle Gradient Overlays for Text Contrast without Obscuring Images */}
+              <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/85 via-transparent to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-b from-[#07162c]/40 via-transparent to-transparent pointer-events-none" />
 
               {/* Floating Top Category Badge */}
               <div className="absolute top-3.5 left-3.5 z-20 flex items-center gap-2 rounded-full border border-blue-400/40 bg-[#07162c]/90 px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-blue-300 backdrop-blur-md shadow-md">

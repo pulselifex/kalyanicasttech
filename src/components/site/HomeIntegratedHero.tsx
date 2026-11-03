@@ -37,17 +37,14 @@ export function HomeIntegratedHero() {
               <span>Built for what India moves.</span>
             </div>
 
-            {/* Strategic Transformation Headline */}
-            <h1 className="mt-3.5 font-display text-2xl font-extrabold leading-[1.14] tracking-tight text-white sm:text-3xl lg:text-4xl xl:text-[2.65rem]">
-              Engineering India&apos;s Industrial Freight:{" "}
-              <span className="text-[#5b8def]">
-                From Foundry Heritage to Integrated Multimodal Logistics
-              </span>
+            {/* Approved Executive Headline */}
+            <h1 className="mt-3.5 font-display text-2xl font-extrabold leading-[1.15] tracking-tight text-white sm:text-3xl lg:text-4xl xl:text-[2.65rem]">
+              Engineering Solutions for Freight and Industry
             </h1>
 
-            {/* Factual Supporting Statement */}
+            {/* Approved Supporting Paragraph */}
             <p className="mt-3.5 max-w-xl text-sm leading-relaxed text-white/85 sm:text-base">
-              Kalyani Cast Tech Limited designs and manufactures specialised freight containers and railway castings at Rewari Works (Haryana), expanding into rail-linked multimodal terminal infrastructure at the Integrated Shivlakha Project (Kachchh, Gujarat).
+              Kalyani Cast Tech manufactures freight containers and precision castings, while developing rail-linked logistics infrastructure at Shivlakha, Gujarat.
             </p>
 
             {/* 2 Clear Primary Navigation Actions */}

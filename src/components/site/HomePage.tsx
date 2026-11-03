@@ -25,23 +25,23 @@ const businessDivisions = [
   {
     id: "mfg-division",
     title: "Manufacturing Division",
-    subtitle: "Heavy Industrial Engineering & Casting Craftsmanship",
+    subtitle: "Container Manufacturing, Railway Equipment & Precision Castings",
     location: "Rewari Manufacturing Works · Haryana",
     img: "/assets/manufacturing/Rewari Kalyani Casttech.png",
     imgAlt: "Kalyani Cast Tech Rewari Works manufacturing plant and fabrication bays",
-    desc: "Established production infrastructure combining certified container fabrication, railway rolling-stock development, and an accredited ferrous foundry under one roof.",
+    desc: "Rewari Works brings together container manufacturing, railway equipment development and ferrous foundry operations.",
     capabilities: [
       {
         title: "Freight Container Manufacturing",
-        desc: "16+ certified designs including ISO standard, high-cube, open-top coiltainer, and bespoke industrial boxes.",
+        desc: "ISO standard, high-cube, open-top coiltainers and custom freight containers.",
       },
       {
-        title: "Railway Wagon Manufacturing",
-        desc: "RDSO Stage-I concept validated freight wagons, car carriers, and container flatcars.",
+        title: "Railway Equipment & Rolling Stock",
+        desc: "RDSO Stage-I concept validation for new freight wagons and railway components.",
       },
       {
         title: "Foundry Unit & Precision Castings",
-        desc: "IS 12117:1996 Class A ferrous foundry producing Lloyd's Register approved ISO 1161 corner castings.",
+        desc: "Ferrous foundry producing certified ISO 1161 container corner castings and railway components.",
       },
     ],
     link: "/manufacturing",
@@ -52,23 +52,23 @@ const businessDivisions = [
   {
     id: "terminal-division",
     title: "Terminal Division",
-    subtitle: "Strategic Rail-Linked Multimodal Infrastructure",
+    subtitle: "Rail-Linked Logistics Infrastructure",
     location: "Shivlakha Integrated Platform · Kachchh, Gujarat",
     img: "/assets/shivlakha/Shivlakha GCT Rail Terminal.png",
     imgAlt: "Gati Shakti Terminal broad-gauge railway siding at Shivlakha, Kachchh",
-    desc: "150-acre multimodal logistics platform strategically located near NH-41, providing direct broad-gauge rail connectivity to Western Railway and major maritime ports.",
+    desc: "A 150-acre integrated development at Shivlakha, Kachchh, combining rail infrastructure, terminal development and manufacturing facilities.",
     capabilities: [
       {
         title: "Gati Shakti Terminal (30 Acres)",
-        desc: "Dedicated broad-gauge railway siding connecting directly to Western Railway mainline. Rail infrastructure ready.",
+        desc: "Dedicated broad-gauge railway siding connected directly to the Indian Railways network. Rail infrastructure ready.",
       },
       {
         title: "Inland Container Terminal (30 Acres)",
-        desc: "Customs-bonded container handling yard and CFS backed by CBIC approval dated 10 September 2026. Under development.",
+        desc: "Planned customs-bonded terminal facility. CBIC approval received 10 September 2026. Under development.",
       },
       {
-        title: "Port & Industrial Corridor Connectivity",
-        desc: "Direct arterial rail links to Deendayal (Kandla) Port (~68 km) and Mundra Port (~132 km).",
+        title: "Port & Rail Siding Connectivity",
+        desc: "Direct rail siding connectivity towards Gujarat maritime ports and national freight routes.",
       },
     ],
     link: "/shivlakha-rail-logistics",
@@ -83,23 +83,23 @@ const businessDivisions = [
 /* ------------------------------------------------------------------ */
 const scaleMetrics = [
   {
-    stat: "16+",
-    label: "Certified Container Models",
-    context: "ISO standard, dwarf, coiltainer & custom designs",
+    stat: "Containers",
+    label: "Freight Solutions",
+    context: "ISO standard, dwarf, coiltainer and custom configurations",
   },
   {
-    stat: "Class A",
-    label: "Ferrous Foundry",
-    context: "IS 12117:1996 accredited heavy casting facility",
+    stat: "Foundry",
+    label: "Ferrous Castings",
+    context: "Container corner castings and industrial railway components",
   },
   {
-    stat: "80T Rig",
-    label: "Physical Proof Load Testing",
-    context: "Full-scale ISO 1496 Series-1 structural test rig",
+    stat: "Testing",
+    label: "Structural Load Testing",
+    context: "In-house physical test rig for ISO container testing",
   },
   {
     stat: "150 Acres",
-    label: "Shivlakha Multimodal Hub",
+    label: "Shivlakha Platform",
     context: "Rail-linked platform in Kachchh, Gujarat",
   },
 ];
@@ -112,16 +112,16 @@ const productFamilies = {
     id: "standard",
     name: "Standard ISO Containers",
     tag: "ISO 1496 Series-1 Certified",
-    title: "20' & 40' High Cube Dry Cargo Freight Containers",
-    desc: "Heavy-duty intermodal freight containers engineered for domestic and international multimodal rail, road, and maritime logistics.",
+    title: "20' GP & High Cube ISO Freight Containers",
+    desc: "General purpose and high-cube containers engineered for domestic and international multimodal rail, road and maritime transport.",
     specs: [
-      "Heavy Corten steel weather-resistant body",
-      "Robotic GMAW / FCAW continuous seam welding",
-      "86,400 kg per post 9-high stacking load verified",
-      "Payload capacity up to 28,280 kg with verified tare weight",
+      "Weather-resistant Corten steel body and structural corner posts",
+      "Continuous seam welding and certified weld integrity",
+      "9-high container stacking load verified on in-house test rig",
+      "Standard 20' GP payload capacity up to 28,250 kg (30,500 kg gross)",
     ],
-    img: "/assets/containers/20' High Cube Dry Cargo Container.png",
-    imgAlt: "20 Feet High Cube Dry Cargo Container manufactured by Kalyani Cast Tech",
+    img: "/assets/containers/20' ISO Container on rake.png",
+    imgAlt: "20 Feet GP Standard ISO Container on Rail Rake",
     link: "/products-applications#standard-containers",
   },
   specialised: {
@@ -299,10 +299,10 @@ export function HomePage() {
               Corporate Architecture · BSE SME: 544023
             </span>
             <h2 className="mt-3 font-display text-2xl font-bold text-[#101820] sm:text-3xl lg:text-4xl leading-tight">
-              Two Synergistic Business Divisions: Manufacturing &amp; Terminal Operations
+              Two Business Divisions. One Integrated Vision.
             </h2>
             <p className="mt-4 text-base text-[#44505e] leading-relaxed">
-              Kalyani Cast Tech Limited integrates heavy industrial equipment manufacturing at Rewari Works with strategic rail-linked multimodal terminal operations at Shivlakha under one listed corporate umbrella.
+              Kalyani Cast Tech Limited combines industrial manufacturing at Rewari Works with rail-linked infrastructure at Shivlakha.
             </p>
           </div>
 
@@ -422,10 +422,10 @@ export function HomePage() {
                 Capabilities &amp; Products
               </span>
               <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl lg:text-4xl">
-                Engineered for Physical Freight Demands
+                Container Manufacturing &amp; Rolling Stock
               </h2>
               <p className="mt-3 max-w-2xl text-base text-[#44505e] leading-relaxed">
-                From standard ISO dry freight containers to low-profile double-stack rail boxes, heavy coiltainers, and precision corner castings.
+                From standard ISO dry freight containers to low-profile dwarf containers, heavy coiltainers, and precision corner castings.
               </p>
             </div>
             <Button
@@ -434,7 +434,7 @@ export function HomePage() {
               className="h-11 shrink-0 border-[#d9dfe6] bg-white text-[#101820] hover:border-[#1b4b96] hover:bg-slate-50 font-semibold"
             >
               <SiteLink to="/products-applications">
-                Explore Full 16+ Model Catalogue <ArrowRight className="ml-2 h-4 w-4" />
+                Explore Product Catalogue <ArrowRight className="ml-2 h-4 w-4" />
               </SiteLink>
             </Button>
           </div>
@@ -629,10 +629,10 @@ export function HomePage() {
                 />
                 <div className="absolute bottom-4 left-4 right-4 rounded-xl border border-white/20 bg-[#07162c]/90 p-4 text-white backdrop-blur-md">
                   <span className="font-mono text-xs font-bold text-blue-300">
-                    Physical Proof Load Rigor
+                    Structural Load Testing
                   </span>
                   <p className="mt-1 text-xs sm:text-sm font-semibold text-white/90">
-                    Full-Scale ISO 1496 Series-1 Testing Rig · 86,400 kg Corner Post Stacking Proof Load Validated In-House.
+                    Full-Scale ISO 1496 Series-1 Testing Rig · Corner post stacking proof load validated in-house.
                   </p>
                 </div>
               </div>
@@ -644,10 +644,10 @@ export function HomePage() {
                 Industrial Discipline &amp; Compliance
               </span>
               <h2 className="mt-3 font-display text-2xl font-bold text-[#101820] sm:text-3xl lg:text-4xl leading-tight">
-                Engineering Discipline, Certifications &amp; Corporate Governance
+                Engineering, Quality &amp; Governance
               </h2>
               <p className="mt-4 text-sm sm:text-base text-[#44505e] leading-relaxed">
-                Every container design, precision casting, and terminal operation adheres to rigorous quality control frameworks, documented testing regimes, and the governance expectations of a publicly listed enterprise.
+                Quality systems, testing and corporate governance support our manufacturing and infrastructure activities.
               </p>
 
               <div className="mt-8 space-y-4">
@@ -736,10 +736,10 @@ export function HomePage() {
                 Investor Relations · BSE SME: 544023
               </span>
               <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl">
-                Public Governance, Audited Disclosures &amp; Shareholder Resources
+                Investor Information &amp; Disclosures
               </h2>
               <p className="mt-2 text-sm text-[#44505e] max-w-2xl leading-relaxed">
-                Complying with SEBI LODR Regulation 46 disclosures, audited financial accounts, and timely stock exchange intimations.
+                Statutory disclosures, financial reports and stock exchange communications for Kalyani Cast Tech Limited (BSE SME: 544023).
               </p>
             </div>
             <Button
@@ -797,13 +797,13 @@ export function HomePage() {
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <span className="font-mono text-xs font-bold uppercase tracking-wider text-blue-300">
-              Commercial &amp; Technical Consultation
+              Business Enquiries
             </span>
             <h2 className="mt-2 font-display text-2xl font-bold sm:text-3xl lg:text-4xl text-white">
-              Discuss Your Cargo Movement &amp; Container Requirements
+              Discuss Your Business Requirements
             </h2>
             <p className="mt-3 text-sm sm:text-base leading-relaxed text-white/80">
-              Submit technical container specifications, request custom casting details, or evaluate rail transshipment access at our Shivlakha terminal.
+              Connect with our commercial team to discuss freight containers, precision castings, or rail-linked logistics at Shivlakha.
             </p>
           </div>
 
