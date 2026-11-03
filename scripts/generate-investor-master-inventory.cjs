@@ -262,3 +262,4 @@ inventoryRows.forEach(r => {
 const outPath = path.join('..', '04_WEBSITE_DOCUMENTATION', 'step5b14_management_acceptance', '07_INVESTOR_DOCUMENT_MASTER_INVENTORY.csv');
 fs.writeFileSync(outPath, csvLines.join('\n'), 'utf8');
 console.log(`Successfully generated master inventory: ${outPath} with ${inventoryRows.length} items.`);
+

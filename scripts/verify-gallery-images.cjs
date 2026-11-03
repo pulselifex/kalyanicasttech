@@ -22,3 +22,4 @@ while ((m = regex.exec(photoSection)) !== null) {
 }
 
 console.log(`\nTotal gallery photos checked: ${total}, Missing: ${missing}`);
+

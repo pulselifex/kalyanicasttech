@@ -53,3 +53,4 @@ for (const [p, list] of Object.entries(res)) {
   console.log(`\n=== Pattern: "${p}" (${list.length} matches) ===`);
   list.slice(0, 10).forEach(m => console.log(`  ${m.file}:${m.line} - ${m.text.slice(0, 120)}`));
 }
+

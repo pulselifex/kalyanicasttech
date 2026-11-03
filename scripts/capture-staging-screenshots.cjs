@@ -53,3 +53,4 @@ for (const vp of viewports) {
 }
 
 console.log('Staging screenshot capture complete.');
+
