@@ -246,7 +246,7 @@ export function EngineeringQualityPage() {
 
           <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
             <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-            In-House ISO 1496 Series-1 Test Rig &middot; Optical Emission Spectrometer &middot; Certified NDT
+            In-House ISO 1496 Series-1 Test Rig &middot; Optical Emission Spectrometer &middot; Non-Destructive Testing (NDT)
           </div>
 
           <p className="mt-4 text-xs font-mono font-bold uppercase tracking-widest text-[#5b8def]">

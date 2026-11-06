@@ -4,12 +4,17 @@
  * 
  * Enforces strict canonicalization to https://kalyanicasttech.com, comprehensive Open Graph &
  * Twitter cards, valid JSON-LD schemas (Corporation, WebSite, BreadcrumbList, ManufacturingPlant),
- * and precise robots indexability directives.
+ * and precise robots indexability directives based on genuine content and search intent.
  */
 
 export const CANONICAL_DOMAIN = "https://kalyanicasttech.com";
 
+/**
+ * Exactly 27 verified, high-value indexable canonical routes with unique content,
+ * distinct search intent, and self-referencing canonical URLs.
+ */
 export const PRIMARY_CANONICAL_ROUTES = [
+  // Primary Corporate & Division Hubs
   "/",
   "/about-us",
   "/our-journey",
@@ -21,24 +26,37 @@ export const PRIMARY_CANONICAL_ROUTES = [
   "/engineering-quality",
   "/investor-relations",
   "/gallery",
+  "/contact",
+  "/resources",
+
+  // Shivlakha Multimodal Platform & Logistics Services
   "/shivlakha-rail-logistics",
   "/shivlakha-rail-logistics/gati-shakti-terminal",
   "/shivlakha-rail-logistics/inland-container-terminal",
-  "/contact",
-  "/resources",
+  "/shivlakha-rail-logistics/cargo-opportunities",
+
+  // Resources Dedicated Verification Hubs
+  "/resources/quality-certifications",
+  "/resources/corporate-profile-brochures",
+  "/resources/news-media",
+
+  // Statutory Investor Relations Subpages
+  "/investors/financial-information",
+  "/investors/stock-exchange-disclosures",
+  "/investors/corporate-governance",
+  "/investors/shareholder-information",
+  "/investors/ipo-corporate-actions",
+  "/investors/investor-grievance-contact",
+  "/investors/meetings-presentations",
 ] as const;
 
 export type PrimaryCanonicalRoute = typeof PRIMARY_CANONICAL_ROUTES[number];
 
-/** Maps legacy or secondary subpages to their primary canonical destination */
+/** Maps duplicate subpages or 301 redirects to their primary canonical destination */
 export const CANONICAL_TARGET_MAP: Record<string, string> = {
+  // Legacy / Duplicate subpages consolidated to primary canonical pages
   "/company/our-journey": "/our-journey",
   "/company/our-business": "/about-us",
-  "/company": "/about-us",
-  "/company/": "/about-us",
-  "/company/leadership": "/leadership",
-  "/containers-solutions": "/products-applications",
-  "/containers-solutions/": "/products-applications",
   "/containers-solutions/standard-containers": "/products-applications",
   "/containers-solutions/specialised-containers": "/products-applications",
   "/containers-solutions/rail-parcel-vehicle-cargo": "/products-applications",
@@ -46,25 +64,23 @@ export const CANONICAL_TARGET_MAP: Record<string, string> = {
   "/containers-solutions/technical-data-sheets": "/products-applications",
   "/manufacturing/container-manufacturing": "/manufacturing",
   "/manufacturing/design-engineering": "/engineering-quality",
+
+  // 301 Server Redirects
+  "/company": "/about-us",
+  "/company/": "/about-us",
+  "/company/leadership": "/leadership",
+  "/containers-solutions": "/products-applications",
+  "/containers-solutions/": "/products-applications",
   "/manufacturing/facilities-locations": "/facilities",
   "/manufacturing/testing-quality": "/engineering-quality",
   "/investors": "/investor-relations",
   "/investors/": "/investor-relations",
-  "/investors/financial-information": "/investor-relations",
-  "/investors/stock-exchange-disclosures": "/investor-relations",
-  "/investors/corporate-governance": "/investor-relations",
-  "/investors/shareholder-information": "/investor-relations",
-  "/investors/ipo-corporate-actions": "/investor-relations",
-  "/investors/investor-grievance-contact": "/investor-relations",
-  "/investors/meetings-presentations": "/investor-relations",
-  "/resources/corporate-profile-brochures": "/resources",
-  "/resources/product-data-sheets": "/resources",
-  "/resources/quality-certifications": "/resources",
-  "/resources/news-media": "/resources",
-  "/shivlakha-rail-logistics/cargo-opportunities": "/shivlakha-rail-logistics",
-  "/shivlakha-rail-logistics/gati-shakti-cargo-terminal": "/shivlakha-rail-logistics/gati-shakti-terminal",
-  "/shivlakha-rail-logistics/inland-container-depot": "/shivlakha-rail-logistics/inland-container-terminal",
   "/business-enquiry": "/contact",
+  "/business-enquiry/": "/contact",
+  "/shivlakha-rail-logistics/gati-shakti-cargo-terminal": "/shivlakha-rail-logistics/gati-shakti-terminal",
+  "/shivlakha-rail-logistics/gati-shakti-cargo-terminal/": "/shivlakha-rail-logistics/gati-shakti-terminal",
+  "/shivlakha-rail-logistics/inland-container-depot": "/shivlakha-rail-logistics/inland-container-terminal",
+  "/shivlakha-rail-logistics/inland-container-depot/": "/shivlakha-rail-logistics/inland-container-terminal",
 };
 
 /** Resolve the canonical URL for any given path, consolidating aliases to primary pages */
@@ -164,7 +180,7 @@ export function getRouteSocialImage(path: string = "/"): OgImageMetadata {
     case "/shivlakha-rail-logistics/gati-shakti-terminal":
       return {
         url: `${CANONICAL_DOMAIN}/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg`,
-        alt: "Operational Gati Shakti Cargo Terminal (GCT) at Shivlakha, Kachchh, Gujarat",
+        alt: "Operational Gati Shakti Terminal at Shivlakha, Kachchh, Gujarat",
         width: 1200,
         height: 630,
         type: "image/jpeg",
@@ -176,6 +192,53 @@ export function getRouteSocialImage(path: string = "/"): OgImageMetadata {
         width: 1200,
         height: 630,
         type: "image/jpeg",
+      };
+    case "/shivlakha-rail-logistics/cargo-opportunities":
+      return {
+        url: `${CANONICAL_DOMAIN}/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg`,
+        alt: "Rail Route & Cargo Evaluation Consultation - Shivlakha Multimodal Platform",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+      };
+    case "/resources/quality-certifications":
+      return {
+        url: `${CANONICAL_DOMAIN}/assets/manufacturing/Industrial%20Container%20Fabrication%20Workshop.png`,
+        alt: "Quality Documents, Technical Approvals & Lloyd's Register EMEA Class A Foundry Certification",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+      };
+    case "/resources/corporate-profile-brochures":
+      return {
+        url: `${CANONICAL_DOMAIN}/assets/manufacturing/Steel%20Fabrication%20Hall%20in%20Action.png`,
+        alt: "Kalyani Cast Tech Limited Approved Corporate Profile & Brochure Library",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+      };
+    case "/resources/news-media":
+      return {
+        url: `${CANONICAL_DOMAIN}/assets/containers/20'%20ISO%20Container%20on%20rake.png`,
+        alt: "Kalyani Cast Tech Limited - Double-Stack Dwarf Container Trials & Media Releases",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+      };
+    case "/investors/financial-information":
+    case "/investors/stock-exchange-disclosures":
+    case "/investors/corporate-governance":
+    case "/investors/shareholder-information":
+    case "/investors/ipo-corporate-actions":
+    case "/investors/investor-grievance-contact":
+    case "/investors/meetings-presentations":
+    case "/investor-relations":
+      return {
+        url: `${CANONICAL_DOMAIN}/assets/manufacturing/Rewari%20Kalyani%20Casttech.png`,
+        alt: "Kalyani Cast Tech Limited - Statutory Governance & Investor Gateway",
+        width: 1200,
+        height: 630,
+        type: "image/png",
       };
     default:
       return {
@@ -199,13 +262,8 @@ export function getRouteBreadcrumbs(path: string = "/") {
 
   const items = [{ name: "Home", item: `${CANONICAL_DOMAIN}/` }];
 
-  if (cleanPath.startsWith("/shivlakha-rail-logistics/gati-shakti-terminal")) {
-    items.push({ name: "Shivlakha", item: `${CANONICAL_DOMAIN}/shivlakha-rail-logistics` });
-    items.push({ name: "Gati Shakti Terminal", item: `${CANONICAL_DOMAIN}/shivlakha-rail-logistics/gati-shakti-terminal` });
-  } else if (cleanPath.startsWith("/shivlakha-rail-logistics/inland-container-terminal")) {
-    items.push({ name: "Shivlakha", item: `${CANONICAL_DOMAIN}/shivlakha-rail-logistics` });
-    items.push({ name: "Inland Container Terminal", item: `${CANONICAL_DOMAIN}/shivlakha-rail-logistics/inland-container-terminal` });
-  } else if (cleanPath === "/facilities") {
+  // Manufacturing hierarchy
+  if (cleanPath === "/facilities") {
     items.push({ name: "Manufacturing", item: `${CANONICAL_DOMAIN}/manufacturing` });
     items.push({ name: "Manufacturing Facilities", item: `${CANONICAL_DOMAIN}/facilities` });
   } else if (cleanPath === "/products-applications") {
@@ -217,7 +275,51 @@ export function getRouteBreadcrumbs(path: string = "/") {
   } else if (cleanPath === "/engineering-quality") {
     items.push({ name: "Manufacturing", item: `${CANONICAL_DOMAIN}/manufacturing` });
     items.push({ name: "Engineering & Quality", item: `${CANONICAL_DOMAIN}/engineering-quality` });
-  } else {
+  } 
+  // Shivlakha Platform hierarchy
+  else if (cleanPath === "/shivlakha-rail-logistics/gati-shakti-terminal") {
+    items.push({ name: "Shivlakha", item: `${CANONICAL_DOMAIN}/shivlakha-rail-logistics` });
+    items.push({ name: "Gati Shakti Terminal", item: `${CANONICAL_DOMAIN}/shivlakha-rail-logistics/gati-shakti-terminal` });
+  } else if (cleanPath === "/shivlakha-rail-logistics/inland-container-terminal") {
+    items.push({ name: "Shivlakha", item: `${CANONICAL_DOMAIN}/shivlakha-rail-logistics` });
+    items.push({ name: "Inland Container Terminal", item: `${CANONICAL_DOMAIN}/shivlakha-rail-logistics/inland-container-terminal` });
+  } else if (cleanPath === "/shivlakha-rail-logistics/cargo-opportunities") {
+    items.push({ name: "Shivlakha", item: `${CANONICAL_DOMAIN}/shivlakha-rail-logistics` });
+    items.push({ name: "Rail Route & Cargo Evaluation", item: `${CANONICAL_DOMAIN}/shivlakha-rail-logistics/cargo-opportunities` });
+  }
+  // Resources hierarchy
+  else if (cleanPath.startsWith("/resources/")) {
+    items.push({ name: "Resources", item: `${CANONICAL_DOMAIN}/resources` });
+    const resLabels: Record<string, string> = {
+      "/resources/quality-certifications": "Quality Documents & Certificates",
+      "/resources/corporate-profile-brochures": "Corporate Profile & Brochures",
+      "/resources/news-media": "News & Railway Trials",
+      "/resources/product-data-sheets": "Product Data Sheets",
+    };
+    items.push({
+      name: resLabels[cleanPath] || "Documents",
+      item: `${CANONICAL_DOMAIN}${cleanPath}`,
+    });
+  }
+  // Investor Relations hierarchy
+  else if (cleanPath.startsWith("/investors/")) {
+    items.push({ name: "Investor Relations", item: `${CANONICAL_DOMAIN}/investor-relations` });
+    const invLabels: Record<string, string> = {
+      "/investors/financial-information": "Financial Information",
+      "/investors/stock-exchange-disclosures": "Stock Exchange Disclosures",
+      "/investors/corporate-governance": "Corporate Governance",
+      "/investors/shareholder-information": "Shareholder Information",
+      "/investors/ipo-corporate-actions": "IPO & Corporate Actions",
+      "/investors/investor-grievance-contact": "Investor Grievance Contact",
+      "/investors/meetings-presentations": "Meetings & Presentations",
+    };
+    items.push({
+      name: invLabels[cleanPath] || "Investor Disclosures",
+      item: `${CANONICAL_DOMAIN}${cleanPath}`,
+    });
+  }
+  // Standalone canonical pages
+  else {
     const titles: Record<string, string> = {
       "/about-us": "About Kalyani",
       "/our-journey": "Our Journey",
@@ -347,7 +449,7 @@ export function generateStructuredData(path: string = "/") {
     schemas.push({
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      name: "Gati Shakti Cargo Terminal (Shivlakha)",
+      name: "Gati Shakti Terminal (Shivlakha)",
       parentOrganization: {
         "@id": `${CANONICAL_DOMAIN}/#corporation`,
       },
@@ -362,11 +464,11 @@ export function generateStructuredData(path: string = "/") {
       description:
         "Operational 30-acre rail-linked Gati Shakti Terminal inaugurated on 15 September 2026, handling bulk cargo, general commodities, and industrial container movements.",
     });
-  } else if (cleanPath === "/contact") {
+  } else if (cleanPath === "/contact" || cleanPath === "/investors/investor-grievance-contact") {
     schemas.push({
       "@context": "https://schema.org",
       "@type": "ContactPage",
-      name: "Contact & Commercial Enquiry",
+      name: cleanPath === "/contact" ? "Contact & Commercial Enquiry" : "Investor Grievance & Compliance Desk",
       url: canonicalUrl,
       mainEntity: {
         "@id": `${CANONICAL_DOMAIN}/#corporation`,

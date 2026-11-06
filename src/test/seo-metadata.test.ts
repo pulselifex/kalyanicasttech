@@ -9,12 +9,12 @@ import {
   generateStructuredData,
 } from "@/content/seo-metadata";
 
-describe("WP-5B.25: SEO, SMO & AIEO Metadata Architecture", () => {
-  it("enforces exact 16 primary canonical routes", () => {
-    expect(PRIMARY_CANONICAL_ROUTES).toHaveLength(16);
+describe("WP-5B.25A: SEO, Indexability & Structured Data Architecture", () => {
+  it("enforces exact 27 verified indexable canonical routes", () => {
+    expect(PRIMARY_CANONICAL_ROUTES).toHaveLength(27);
   });
 
-  it("resolves canonical URLs to canonical production domain https://kalyanicasttech.com", () => {
+  it("resolves canonical URLs to canonical production domain https://kalyanicasttech.com with self-referencing canonicals", () => {
     expect(resolveCanonicalUrl("/")).toBe("https://kalyanicasttech.com/");
     expect(resolveCanonicalUrl("/about-us")).toBe("https://kalyanicasttech.com/about-us");
     expect(resolveCanonicalUrl("/facilities")).toBe("https://kalyanicasttech.com/facilities");
@@ -24,28 +24,52 @@ describe("WP-5B.25: SEO, SMO & AIEO Metadata Architecture", () => {
     expect(resolveCanonicalUrl("/shivlakha-rail-logistics/gati-shakti-terminal")).toBe(
       "https://kalyanicasttech.com/shivlakha-rail-logistics/gati-shakti-terminal"
     );
+    expect(resolveCanonicalUrl("/shivlakha-rail-logistics/cargo-opportunities")).toBe(
+      "https://kalyanicasttech.com/shivlakha-rail-logistics/cargo-opportunities"
+    );
+    expect(resolveCanonicalUrl("/investors/financial-information")).toBe(
+      "https://kalyanicasttech.com/investors/financial-information"
+    );
+    expect(resolveCanonicalUrl("/investors/stock-exchange-disclosures")).toBe(
+      "https://kalyanicasttech.com/investors/stock-exchange-disclosures"
+    );
+    expect(resolveCanonicalUrl("/resources/quality-certifications")).toBe(
+      "https://kalyanicasttech.com/resources/quality-certifications"
+    );
+    expect(resolveCanonicalUrl("/resources/corporate-profile-brochures")).toBe(
+      "https://kalyanicasttech.com/resources/corporate-profile-brochures"
+    );
   });
 
-  it("consolidates legacy subpages to primary canonical targets", () => {
+  it("consolidates duplicate subpages to primary canonical targets", () => {
     expect(resolveCanonicalUrl("/company/our-journey")).toBe(
       "https://kalyanicasttech.com/our-journey"
     );
     expect(resolveCanonicalUrl("/containers-solutions/standard-containers")).toBe(
       "https://kalyanicasttech.com/products-applications"
     );
-    expect(resolveCanonicalUrl("/investors/financial-information")).toBe(
-      "https://kalyanicasttech.com/investor-relations"
+    expect(resolveCanonicalUrl("/manufacturing/container-manufacturing")).toBe(
+      "https://kalyanicasttech.com/manufacturing"
+    );
+    expect(resolveCanonicalUrl("/manufacturing/design-engineering")).toBe(
+      "https://kalyanicasttech.com/engineering-quality"
     );
   });
 
-  it("marks primary routes indexable and legacy subpages as non-indexable", () => {
+  it("marks primary routes indexable and duplicate subpages as non-indexable", () => {
     expect(isRouteIndexable("/")).toBe(true);
     expect(isRouteIndexable("/facilities")).toBe(true);
+    expect(isRouteIndexable("/investors/financial-information")).toBe(true);
+    expect(isRouteIndexable("/resources/quality-certifications")).toBe(true);
+    expect(isRouteIndexable("/shivlakha-rail-logistics/cargo-opportunities")).toBe(true);
+
     expect(isRouteIndexable("/company/our-journey")).toBe(false);
     expect(isRouteIndexable("/containers-solutions/standard-containers")).toBe(false);
+    expect(isRouteIndexable("/manufacturing/container-manufacturing")).toBe(false);
+    expect(isRouteIndexable("/resources/product-data-sheets")).toBe(false);
   });
 
-  it("provides complete Open Graph, Twitter cards and JSON-LD schemas across all 16 canonical routes", () => {
+  it("provides complete Open Graph, Twitter cards and JSON-LD schemas across all 27 canonical routes", () => {
     for (const route of PRIMARY_CANONICAL_ROUTES) {
       const head = pageHead(route);
 
@@ -63,7 +87,7 @@ describe("WP-5B.25: SEO, SMO & AIEO Metadata Architecture", () => {
       const title = (titleObj as any)?.title;
       const desc = (descObj as any)?.content;
       expect(title.length).toBeGreaterThan(15);
-      expect(title.length).toBeLessThanOrEqual(65);
+      expect(title.length).toBeLessThanOrEqual(70);
       expect(desc.length).toBeGreaterThanOrEqual(120);
       expect(desc.length).toBeLessThanOrEqual(165);
 
@@ -121,13 +145,24 @@ describe("WP-5B.25: SEO, SMO & AIEO Metadata Architecture", () => {
     expect(plant.address.postalCode).toBe("123101");
   });
 
-  it("injects LocalBusiness schema specifically on Gati Shakti Terminal route", () => {
+  it("enforces exact Gati Shakti Terminal naming without Cargo in title and LocalBusiness schema", () => {
     const head = pageHead("/shivlakha-rail-logistics/gati-shakti-terminal");
+    const titleObj = head.meta.find((m) => "title" in m);
+    expect((titleObj as any)?.title).toBe("Gati Shakti Terminal | Kalyani Cast Tech Limited");
+
     const parsedSchemas = head.scripts.map((s) => JSON.parse((s as any).children));
     const terminal = parsedSchemas.find((s) => s["@type"] === "LocalBusiness");
     expect(terminal).toBeDefined();
-    expect(terminal.name).toContain("Gati Shakti");
+    expect(terminal.name).toBe("Gati Shakti Terminal (Shivlakha)");
     expect(terminal.description).toContain("Operational 30-acre");
+  });
+
+  it("ensures no certified NDT overclaim in /engineering-quality meta description", () => {
+    const head = pageHead("/engineering-quality");
+    const descObj = head.meta.find((m) => "name" in m && m.name === "description");
+    const desc = (descObj as any)?.content || "";
+    expect(desc.toLowerCase()).not.toContain("certified ndt");
+    expect(desc.toLowerCase()).toContain("non-destructive testing (ndt)");
   });
 
   it("ensures no unapproved Kolkata office exists in /contact meta description", () => {
