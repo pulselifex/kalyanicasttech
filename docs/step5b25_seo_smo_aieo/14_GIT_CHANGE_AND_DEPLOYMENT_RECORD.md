@@ -107,10 +107,12 @@ Build Status:       COMPLETE / SUCCESS (0 errors)
 
 ---
 
-## 4. Proposed Git Commit Specification
+## 4. Executed Git Commit Record
 
 ```text
-feat(wp-5b.25): complete SEO, SMO & AIEO technical audit and implementation
+Commit Hash: f1206fe
+Branch:      feature/kct-step5b25-seo-smo-aieo
+Message:     feat(wp-5b.25): complete SEO, SMO & AIEO technical audit and implementation
 
 - Implement centralised SEO/SMO/AIEO metadata engine in src/content/seo-metadata.ts
 - Inject Corporation, WebSite, Breadcrumbs, ManufacturingPlant, and LocalBusiness JSON-LD schemas
