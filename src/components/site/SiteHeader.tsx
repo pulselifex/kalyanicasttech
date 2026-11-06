@@ -67,39 +67,9 @@ export function SiteHeader() {
       className="sticky top-0 z-40 border-b border-structural-border bg-background print:static"
       onKeyDown={handleKeyDown}
     >
-      {/* ── Bar 1: Dual-Entity Corporate & Facilities Strip (desktop only) ── */}
-      <div className="hidden border-b border-structural-border bg-foundry-surface text-xs font-mono text-machined-slate md:block">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-1.5 lg:px-8">
-          <div className="flex items-center gap-2">
-            <span className="font-semibold text-industrial-navy">Kalyani Cast Tech Limited</span>
-            <span className="text-machined-slate/50">&middot;</span>
-            <span className="text-machined-slate">Listed Parent</span>
-            <span className="text-machined-slate/50">&middot;</span>
-            <span className="rounded bg-structural-border px-1.5 py-0.5 text-steel-cobalt font-bold">
-              BSE SME: 544023
-            </span>
-          </div>
-          <div className="flex items-center gap-4 text-xs font-sans">
-            <SiteLink
-              to="/facilities"
-              className="text-machined-slate transition-colors hover:text-steel-cobalt"
-            >
-              Rewari Works (Kalyani Cast Tech)
-            </SiteLink>
-            <span className="text-structural-border">&middot;</span>
-            <SiteLink
-              to="/shivlakha-rail-logistics"
-              className="text-machined-slate transition-colors hover:text-steel-cobalt"
-            >
-              Shivlakha Multimodal Platform
-            </SiteLink>
-          </div>
-        </div>
-      </div>
-
-      {/* ── Bar 2: Main Navigation Bar ── */}
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-2 lg:px-8">
-        {/* Left: Principal Corporate Identity & Logo */}
+      {/* ── Main Navigation Bar (Clean Static Corporate Identity - WP-5B.20) ── */}
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-2.5 lg:px-8">
+        {/* Left: Principal Corporate Identity & Logo (Clean Static Presentation) */}
         <SiteLink
           to="/"
           className="flex shrink-0 items-center gap-3 rounded-md outline-none focus-visible:outline-2 focus-visible:outline-industrial-navy"
@@ -112,10 +82,10 @@ export function SiteHeader() {
           />
           <div className="flex flex-col">
             <span className="font-display text-base font-bold leading-tight text-industrial-navy sm:text-lg dark:text-white">
-              Kalyani Cast Tech
+              Kalyani Cast Tech Limited
             </span>
-            <span className="font-mono text-[10px] uppercase tracking-wider text-machined-slate dark:text-white/60">
-              Engineering Solutions
+            <span className="font-mono text-[11px] font-semibold tracking-wider text-steel-cobalt dark:text-blue-300">
+              BSE SME: 544023
             </span>
           </div>
         </SiteLink>

@@ -56,27 +56,20 @@ describe("SiteHeader & Manufacturing Mega-Menu (WP-5B.2)", () => {
     });
   });
 
-  describe("Corporate Identity Presentation & Dual-Entity Hierarchy", () => {
-    it("establishes Kalyani Cast Tech Limited as the principal listed parent in the top bar", () => {
+  describe("Corporate Identity Presentation & Static Header (WP-5B.20)", () => {
+    it("displays static corporate identity block with company name and BSE SME code", () => {
       render(<SiteHeader />);
 
       expect(screen.getByText("Kalyani Cast Tech Limited")).toBeDefined();
-      expect(screen.getByText("Listed Parent")).toBeDefined();
       expect(screen.getByText("BSE SME: 544023")).toBeDefined();
+
+      // Ensure ticker and "Listed Parent" wording are completely removed
+      expect(screen.queryByText("Listed Parent")).toBeNull();
     });
 
-    it("renders dual operating locations in header utility bar and omits KMT naming per Management Clarification 1", () => {
+    it("strictly omits KMT naming per Management Clarification 1", () => {
       render(<SiteHeader />);
-
-      const rewariLink = screen.getByRole("link", {
-        name: /Rewari Works \(Kalyani Cast Tech\)/i,
-      });
-      expect(rewariLink.getAttribute("href")).toBe("/facilities");
-
-      const shivlakhaLink = screen.getByRole("link", {
-        name: /Shivlakha Multimodal Platform/i,
-      });
-      expect(shivlakhaLink.getAttribute("href")).toBe("/shivlakha-rail-logistics");
+      expect(screen.queryByText(/KMT Engineering/i)).toBeNull();
     });
   });
 
