@@ -588,7 +588,7 @@ export const HISTORICAL_PHOTO_GALLERY: HistoricalGalleryItem[] = [
     yearPeriod: "2023–2024",
     approxYear: 2024,
     src: "/assets/shivlakha/Detailed Diagram of KTech Shivlakha Project.jpeg",
-    caption: "Approved NA-zoned master engineering layout (233,304 sq.m) depicting container sheds, GCT rail siding, and future ICT zones.",
+    caption: "Approved NA-zoned master engineering layout (233,304 sq.m) depicting container sheds, Gati Shakti Terminal rail siding, and future Inland Container Terminal zones.",
     location: "Shivlakha Master Layout",
     sourceRef: "Kachchh Planning Approval Record",
   },
@@ -607,7 +607,7 @@ export const HISTORICAL_PHOTO_GALLERY: HistoricalGalleryItem[] = [
   // 10. Gati Shakti Terminal
   {
     id: "gst-1",
-    title: "Shivlakha Private Broad-Gauge Railway Siding & GCT Yard",
+    title: "Shivlakha Private Broad-Gauge Railway Siding & Gati Shakti Terminal Yard",
     category: "Gati Shakti Terminal",
     yearPeriod: "2025–2026",
     approxYear: 2026,

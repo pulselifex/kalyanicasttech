@@ -63,7 +63,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     hotspot: { x: 164, y: 245 },
     groundPhoto: {
       src: "/assets/shivlakha/Shivlakha GCT Rail Terminal.png",
-      caption: "Operational 720m GCT concrete platform and rail siding at Shivlakha Hub",
+      caption: "Operational 720m Gati Shakti Terminal concrete platform and rail siding at Shivlakha Hub",
       alt: "North Platform 720m at Shivlakha",
     },
   },
@@ -87,8 +87,8 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     hotspot: { x: 319, y: 245 },
     groundPhoto: {
       src: "/assets/shivlakha/Shivlakha GCT Rail Terminal1.png",
-      caption: "GCT rail platform and track assembly at Shivlakha Hub",
-      alt: "South Platform GCT",
+      caption: "Gati Shakti Terminal rail platform and track assembly at Shivlakha Hub",
+      alt: "South Platform Gati Shakti Terminal",
     },
   },
   {
@@ -323,7 +323,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     specs: [
       { label: "Parcel Size", value: "5 Acres Flat Terrain" },
       { label: "Rail Connectivity", value: "Direct Lateral Access to Chitrod Trunk Line" },
-      { label: "Zoning", value: "Industrial Multi-Modal Logistics (GCT Catchment)" },
+      { label: "Zoning", value: "Industrial Multi-Modal Logistics (Gati Shakti Terminal Catchment)" },
       { label: "Development Status", value: "Reserved for Custom Logistics Infrastructure" },
     ],
     hotspot: { x: 214, y: 110 },
@@ -580,7 +580,7 @@ export function ShivlakhaInteractiveMasterplan() {
             )}
           >
             <span className="h-2 w-2 rounded-full bg-emerald-400" />
-            🟢 Operational Today (Container Mfg &amp; GCT)
+            🟢 Operational Today (Container Mfg &amp; Gati Shakti Terminal)
           </button>
           <button
             type="button"
@@ -669,7 +669,7 @@ export function ShivlakhaInteractiveMasterplan() {
                   {/* Mask 1: North Platform 720 m × 30 m */}
                   <rect x="65" y="190" width="180" height="36" rx="5" fill="#0f172a" fillOpacity="0.97" stroke="#38bdf8" strokeWidth="1.5" />
                   <text x="155" y="206" textAnchor="middle" fill="#38bdf8" fontSize="10.5" fontWeight="700" fontFamily="system-ui, sans-serif">North Platform: 720 m × 30 m</text>
-                  <text x="155" y="219" textAnchor="middle" fill="#94a3b8" fontSize="8.5" fontWeight="600" fontFamily="system-ui, sans-serif">🟢 Operational GCT Rail Wharf</text>
+                  <text x="155" y="219" textAnchor="middle" fill="#94a3b8" fontSize="8.5" fontWeight="600" fontFamily="system-ui, sans-serif">🟢 Operational Gati Shakti Rail Wharf</text>
 
                   {/* Mask 2: South Platform 720 m × 20 m */}
                   <rect x="235" y="190" width="180" height="36" rx="5" fill="#0f172a" fillOpacity="0.97" stroke="#38bdf8" strokeWidth="1.5" />

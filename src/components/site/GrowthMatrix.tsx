@@ -39,7 +39,7 @@ const horizons: HorizonItem[] = [
   {
     horizon: "Horizon 2",
     period: "2023 – 2026",
-    title: "Scaled Container Manufacturing & GCT Siding",
+    title: "Scaled Container Manufacturing & Gati Shakti Terminal Siding",
     status: "Operational Today",
     statusColor: "border-blue-500/30 bg-blue-50 text-blue-800",
     facility: "Rewari Works (Haryana) & Shivlakha Hub (Gujarat)",

@@ -58,7 +58,7 @@ describe("SiteFooter Component & Collapsible Address Directory (WP-5B.20)", () =
       screen.getByRole("button", { name: /^Registered Office/i }),
       screen.getByRole("button", { name: /^Rewari Works/i }),
       screen.getByRole("button", { name: /^Shivlakha Platform/i }),
-      screen.getByRole("button", { name: /^Regional & International Offices/i }),
+      screen.getByRole("button", { name: /^Regional & International Enquiries/i }),
       screen.getByRole("button", { name: /^Investor Grievance & RTA/i }),
     ];
 
@@ -107,15 +107,19 @@ describe("SiteFooter Component & Collapsible Address Directory (WP-5B.20)", () =
     expect(screen.getByText("business.development@kalyanicasttech.com")).toBeInTheDocument();
   });
 
-  it("expands Regional Offices and reveals Kolkata and Canada Associate", () => {
+  it("expands Regional & International Enquiries and reveals centralized coordination policy", () => {
     render(<SiteFooter />);
 
-    const regionalBtn = screen.getByRole("button", { name: /^Regional & International Offices/i });
+    const regionalBtn = screen.getByRole("button", { name: /^Regional & International Enquiries/i });
     fireEvent.click(regionalBtn);
 
     expect(regionalBtn).toHaveAttribute("aria-expanded", "true");
-    expect(screen.getByText(/Syed Amir Ali Avenue/i)).toBeInTheDocument();
-    expect(screen.getByText(/M\/S ASIX GLOBAL INC/i)).toBeInTheDocument();
+    expect(
+      screen.getByText(/Regional and international trade enquiries are coordinated directly through our Registered Office in New Delhi/i)
+    ).toBeInTheDocument();
+    // Verify disputed third-party addresses are withheld
+    expect(screen.queryByText(/Syed Amir Ali Avenue/i)).toBeNull();
+    expect(screen.queryByText(/M\/S ASIX GLOBAL INC/i)).toBeNull();
   });
 
   it("expands Investor Grievance and reveals Compliance Officer and RTA details", () => {

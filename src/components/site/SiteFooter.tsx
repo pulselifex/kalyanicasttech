@@ -448,14 +448,14 @@ export function SiteFooter() {
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <Globe className="h-4 w-4 text-amber-300 shrink-0" />
-                  <span className="truncate">Regional &amp; International Offices</span>
+                  <span className="truncate">Regional &amp; International Enquiries</span>
                   <span className="hidden md:inline text-xs font-mono font-normal text-white/60">
-                    · Kolkata &amp; Canada
+                    · Trade Liaison Desk
                   </span>
                 </div>
                 <div className="flex items-center gap-2 shrink-0">
                   <span className="text-xs text-white/60 hidden sm:inline">
-                    {openSections.regional ? "Hide Details" : "View Address"}
+                    {openSections.regional ? "Hide Details" : "View Details"}
                   </span>
                   <ChevronDown
                     className={`h-4 w-4 text-white/70 transition-transform duration-200 ${
@@ -473,20 +473,34 @@ export function SiteFooter() {
                   openSections.regional ? "block" : "hidden"
                 }`}
               >
-                <div className="grid gap-4 sm:grid-cols-2">
-                  <div>
-                    <strong className="text-amber-300 font-bold">Kolkata Regional Office:</strong>
-                    <p className="mt-1 text-white/95">{SITE_CONFIG.regionalOffices?.kolkata}</p>
-                    <p className="mt-1 text-white/75">
-                      Tel: <a href="tel:+919650891119" className="hover:text-white underline">+91-9650891119</a> | Email: <a href="mailto:info@kalyanicasttech.com" className="hover:text-white underline">info@kalyanicasttech.com</a>
-                    </p>
-                  </div>
-                  <div>
-                    <strong className="text-amber-300 font-bold">International Associate (Canada):</strong>
-                    <p className="mt-1 text-white/95">{SITE_CONFIG.regionalOffices?.canadaAssociate}</p>
-                    <p className="mt-1 text-white/75">
-                      Email: <a href="mailto:info@kalyanicasttech.com" className="hover:text-white underline">info@kalyanicasttech.com</a>
-                    </p>
+                <div className="rounded-lg border border-white/10 bg-white/[0.03] p-3 text-white/90">
+                  <p className="font-medium text-amber-300">
+                    Trade &amp; Commercial Liaison Desk
+                  </p>
+                  <p className="mt-1 text-white/80">
+                    {SITE_CONFIG.regionalOffices?.policyNote ||
+                      "Regional and international trade enquiries are coordinated directly through our Registered Office in New Delhi."}
+                  </p>
+                  <div className="mt-2 flex flex-wrap gap-x-6 gap-y-1 text-white/75">
+                    <span>
+                      <strong className="text-white/90">Telephone:</strong>{" "}
+                      <a href="tel:+919650891119" className="hover:text-white underline">
+                        +91-9650891119
+                      </a>{" "}
+                      /{" "}
+                      <a href="tel:+918076389093" className="hover:text-white underline">
+                        +91-8076389093
+                      </a>
+                    </span>
+                    <span>
+                      <strong className="text-white/90">Email:</strong>{" "}
+                      <a
+                        href="mailto:info@kalyanicasttech.com"
+                        className="hover:text-white underline"
+                      >
+                        info@kalyanicasttech.com
+                      </a>
+                    </span>
                   </div>
                 </div>
               </div>

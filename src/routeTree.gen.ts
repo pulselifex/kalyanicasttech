@@ -52,7 +52,9 @@ import { Route as ResourcesQualityCertificationsRouteImport } from './routes/res
 import { Route as ShivlakhaRailLogisticsIndexRouteImport } from './routes/shivlakha-rail-logistics.index'
 import { Route as ShivlakhaRailLogisticsCargoOpportunitiesRouteImport } from './routes/shivlakha-rail-logistics.cargo-opportunities'
 import { Route as ShivlakhaRailLogisticsGatiShaktiCargoTerminalRouteImport } from './routes/shivlakha-rail-logistics.gati-shakti-cargo-terminal'
+import { Route as ShivlakhaRailLogisticsGatiShaktiTerminalRouteImport } from './routes/shivlakha-rail-logistics.gati-shakti-terminal'
 import { Route as ShivlakhaRailLogisticsInlandContainerDepotRouteImport } from './routes/shivlakha-rail-logistics.inland-container-depot'
+import { Route as ShivlakhaRailLogisticsInlandContainerTerminalRouteImport } from './routes/shivlakha-rail-logistics.inland-container-terminal'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -292,10 +294,22 @@ const ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute =
     path: '/shivlakha-rail-logistics/gati-shakti-cargo-terminal',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ShivlakhaRailLogisticsGatiShaktiTerminalRoute =
+  ShivlakhaRailLogisticsGatiShaktiTerminalRouteImport.update({
+    id: '/shivlakha-rail-logistics/gati-shakti-terminal',
+    path: '/shivlakha-rail-logistics/gati-shakti-terminal',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ShivlakhaRailLogisticsInlandContainerDepotRoute =
   ShivlakhaRailLogisticsInlandContainerDepotRouteImport.update({
     id: '/shivlakha-rail-logistics/inland-container-depot',
     path: '/shivlakha-rail-logistics/inland-container-depot',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ShivlakhaRailLogisticsInlandContainerTerminalRoute =
+  ShivlakhaRailLogisticsInlandContainerTerminalRouteImport.update({
+    id: '/shivlakha-rail-logistics/inland-container-terminal',
+    path: '/shivlakha-rail-logistics/inland-container-terminal',
     getParentRoute: () => rootRouteImport,
   } as any)
 
@@ -337,7 +351,9 @@ export interface FileRoutesByFullPath {
   '/resources/quality-certifications': typeof ResourcesQualityCertificationsRoute
   '/shivlakha-rail-logistics/cargo-opportunities': typeof ShivlakhaRailLogisticsCargoOpportunitiesRoute
   '/shivlakha-rail-logistics/gati-shakti-cargo-terminal': typeof ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute
+  '/shivlakha-rail-logistics/gati-shakti-terminal': typeof ShivlakhaRailLogisticsGatiShaktiTerminalRoute
   '/shivlakha-rail-logistics/inland-container-depot': typeof ShivlakhaRailLogisticsInlandContainerDepotRoute
+  '/shivlakha-rail-logistics/inland-container-terminal': typeof ShivlakhaRailLogisticsInlandContainerTerminalRoute
   '/company/': typeof CompanyIndexRoute
   '/containers-solutions/': typeof ContainersSolutionsIndexRoute
   '/investors/': typeof InvestorsIndexRoute
@@ -383,7 +399,9 @@ export interface FileRoutesByTo {
   '/resources/quality-certifications': typeof ResourcesQualityCertificationsRoute
   '/shivlakha-rail-logistics/cargo-opportunities': typeof ShivlakhaRailLogisticsCargoOpportunitiesRoute
   '/shivlakha-rail-logistics/gati-shakti-cargo-terminal': typeof ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute
+  '/shivlakha-rail-logistics/gati-shakti-terminal': typeof ShivlakhaRailLogisticsGatiShaktiTerminalRoute
   '/shivlakha-rail-logistics/inland-container-depot': typeof ShivlakhaRailLogisticsInlandContainerDepotRoute
+  '/shivlakha-rail-logistics/inland-container-terminal': typeof ShivlakhaRailLogisticsInlandContainerTerminalRoute
   '/company': typeof CompanyIndexRoute
   '/containers-solutions': typeof ContainersSolutionsIndexRoute
   '/investors': typeof InvestorsIndexRoute
@@ -430,7 +448,9 @@ export interface FileRoutesById {
   '/resources/quality-certifications': typeof ResourcesQualityCertificationsRoute
   '/shivlakha-rail-logistics/cargo-opportunities': typeof ShivlakhaRailLogisticsCargoOpportunitiesRoute
   '/shivlakha-rail-logistics/gati-shakti-cargo-terminal': typeof ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute
+  '/shivlakha-rail-logistics/gati-shakti-terminal': typeof ShivlakhaRailLogisticsGatiShaktiTerminalRoute
   '/shivlakha-rail-logistics/inland-container-depot': typeof ShivlakhaRailLogisticsInlandContainerDepotRoute
+  '/shivlakha-rail-logistics/inland-container-terminal': typeof ShivlakhaRailLogisticsInlandContainerTerminalRoute
   '/company/': typeof CompanyIndexRoute
   '/containers-solutions/': typeof ContainersSolutionsIndexRoute
   '/investors/': typeof InvestorsIndexRoute
@@ -478,7 +498,9 @@ export interface FileRouteTypes {
     | '/resources/quality-certifications'
     | '/shivlakha-rail-logistics/cargo-opportunities'
     | '/shivlakha-rail-logistics/gati-shakti-cargo-terminal'
+    | '/shivlakha-rail-logistics/gati-shakti-terminal'
     | '/shivlakha-rail-logistics/inland-container-depot'
+    | '/shivlakha-rail-logistics/inland-container-terminal'
     | '/company/'
     | '/containers-solutions/'
     | '/investors/'
@@ -524,7 +546,9 @@ export interface FileRouteTypes {
     | '/resources/quality-certifications'
     | '/shivlakha-rail-logistics/cargo-opportunities'
     | '/shivlakha-rail-logistics/gati-shakti-cargo-terminal'
+    | '/shivlakha-rail-logistics/gati-shakti-terminal'
     | '/shivlakha-rail-logistics/inland-container-depot'
+    | '/shivlakha-rail-logistics/inland-container-terminal'
     | '/company'
     | '/containers-solutions'
     | '/investors'
@@ -570,7 +594,9 @@ export interface FileRouteTypes {
     | '/resources/quality-certifications'
     | '/shivlakha-rail-logistics/cargo-opportunities'
     | '/shivlakha-rail-logistics/gati-shakti-cargo-terminal'
+    | '/shivlakha-rail-logistics/gati-shakti-terminal'
     | '/shivlakha-rail-logistics/inland-container-depot'
+    | '/shivlakha-rail-logistics/inland-container-terminal'
     | '/company/'
     | '/containers-solutions/'
     | '/investors/'
@@ -617,7 +643,9 @@ export interface RootRouteChildren {
   ResourcesQualityCertificationsRoute: typeof ResourcesQualityCertificationsRoute
   ShivlakhaRailLogisticsCargoOpportunitiesRoute: typeof ShivlakhaRailLogisticsCargoOpportunitiesRoute
   ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute: typeof ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute
+  ShivlakhaRailLogisticsGatiShaktiTerminalRoute: typeof ShivlakhaRailLogisticsGatiShaktiTerminalRoute
   ShivlakhaRailLogisticsInlandContainerDepotRoute: typeof ShivlakhaRailLogisticsInlandContainerDepotRoute
+  ShivlakhaRailLogisticsInlandContainerTerminalRoute: typeof ShivlakhaRailLogisticsInlandContainerTerminalRoute
   CompanyIndexRoute: typeof CompanyIndexRoute
   ContainersSolutionsIndexRoute: typeof ContainersSolutionsIndexRoute
   InvestorsIndexRoute: typeof InvestorsIndexRoute
@@ -929,11 +957,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ShivlakhaRailLogisticsGatiShaktiCargoTerminalRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/shivlakha-rail-logistics/gati-shakti-terminal': {
+      id: '/shivlakha-rail-logistics/gati-shakti-terminal'
+      path: '/shivlakha-rail-logistics/gati-shakti-terminal'
+      fullPath: '/shivlakha-rail-logistics/gati-shakti-terminal'
+      preLoaderRoute: typeof ShivlakhaRailLogisticsGatiShaktiTerminalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/shivlakha-rail-logistics/inland-container-depot': {
       id: '/shivlakha-rail-logistics/inland-container-depot'
       path: '/shivlakha-rail-logistics/inland-container-depot'
       fullPath: '/shivlakha-rail-logistics/inland-container-depot'
       preLoaderRoute: typeof ShivlakhaRailLogisticsInlandContainerDepotRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shivlakha-rail-logistics/inland-container-terminal': {
+      id: '/shivlakha-rail-logistics/inland-container-terminal'
+      path: '/shivlakha-rail-logistics/inland-container-terminal'
+      fullPath: '/shivlakha-rail-logistics/inland-container-terminal'
+      preLoaderRoute: typeof ShivlakhaRailLogisticsInlandContainerTerminalRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -988,8 +1030,12 @@ const rootRouteChildren: RootRouteChildren = {
     ShivlakhaRailLogisticsCargoOpportunitiesRoute,
   ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute:
     ShivlakhaRailLogisticsGatiShaktiCargoTerminalRoute,
+  ShivlakhaRailLogisticsGatiShaktiTerminalRoute:
+    ShivlakhaRailLogisticsGatiShaktiTerminalRoute,
   ShivlakhaRailLogisticsInlandContainerDepotRoute:
     ShivlakhaRailLogisticsInlandContainerDepotRoute,
+  ShivlakhaRailLogisticsInlandContainerTerminalRoute:
+    ShivlakhaRailLogisticsInlandContainerTerminalRoute,
   CompanyIndexRoute: CompanyIndexRoute,
   ContainersSolutionsIndexRoute: ContainersSolutionsIndexRoute,
   InvestorsIndexRoute: InvestorsIndexRoute,

@@ -72,7 +72,7 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
       expect(screen.getByText(/100% Contiguous Land Bank/i)).toBeInTheDocument();
     });
 
-    it("allocates exactly 30 acres to GCT, 30 acres to ICD, 5 acres to Mfg Shed, and 85 acres to Future Expansion", () => {
+    it("allocates exactly 30 acres to Gati Shakti Terminal, 30 acres to Inland Container Terminal, 5 acres to Mfg Shed, and 85 acres to Future Expansion", () => {
       render(<ShivlakhaPage />);
       expect(screen.getAllByText(/30 Acres \(20\.0%\)/i).length).toBe(4); // 2 in bar legend, 2 in component cards
       expect(screen.getAllByText(/5 Acres \(3\.3%\)/i).length).toBe(2); // 1 in legend, 1 in card
@@ -90,14 +90,14 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
   });
 
   describe("Section 4: Distinct Project Components & Status Labels", () => {
-    it("renders GCT with 30 acres, 'Infrastructure Ready' badge, and 15 September 2026 inauguration", () => {
+    it("renders Gati Shakti Terminal with 30 acres, 'Infrastructure Ready' badge, and 15 September 2026 inauguration", () => {
       render(<ShivlakhaPage />);
       expect(screen.getByRole("heading", { level: 3, name: /^Gati Shakti Terminal$/i })).toBeInTheDocument();
       expect(screen.getByText("Infrastructure Ready")).toBeInTheDocument();
       expect(screen.getByText(/Inaugurated 15 September 2026/i)).toBeInTheDocument();
     });
 
-    it("ensures GCT is not represented as having regular commercial service, scheduled rakes, or published tariffs", () => {
+    it("ensures Gati Shakti Terminal is not represented as having regular commercial service, scheduled rakes, or published tariffs", () => {
       render(<ShivlakhaPage />);
       expect(
         screen.getByText(
@@ -106,14 +106,14 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
       ).toBeInTheDocument();
     });
 
-    it("renders ICD with 30 acres, 'Under Construction' badge, and qualified LOI / planning stage", () => {
+    it("renders Inland Container Terminal with 30 acres, 'Under Construction' badge, and CBIC approval stage", () => {
       render(<ShivlakhaPage />);
       expect(screen.getByRole("heading", { level: 3, name: /^Inland Container Terminal$/i })).toBeInTheDocument();
       expect(screen.getByText("Under Construction")).toBeInTheDocument();
       expect(screen.getByText(/CBIC Approval Received \(10 Sept 2026\) · Planning Stage/i)).toBeInTheDocument();
     });
 
-    it("ensures ICD is not represented as operational, commissioned, or open for commercial bookings", () => {
+    it("ensures Inland Container Terminal is not represented as operational, commissioned, or open for commercial bookings", () => {
       render(<ShivlakhaPage />);
       expect(
         screen.getByText(

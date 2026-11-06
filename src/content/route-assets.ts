@@ -394,7 +394,7 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
     src: "/assets/manufacturing/Rewari Factory.jpg",
     alt: "Rewari manufacturing plant overview",
     caption:
-      "Rewari Works (5 acres, IRS baseline ≥1,000 containers/year) & Shivlakha Hub (GCT Rail Terminal).",
+      "Rewari Works (5 acres, IRS baseline ≥1,000 containers/year) & Shivlakha Hub (Gati Shakti Terminal).",
     aspect: "16/10",
   },
   "/shivlakha-rail-logistics": {
@@ -404,10 +404,23 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
       "Shivlakha private rail siding track connecting directly to the broad-gauge rail corridor in Kachchh, Gujarat.",
     aspect: "16/10",
   },
+  "/shivlakha-rail-logistics/gati-shakti-terminal": {
+    src: "/assets/shivlakha/Ktech Rail Siding2.jpg",
+    alt: "Gati Shakti Terminal siding and rail track layout",
+    caption: "Private railway track layout supporting broad-gauge rake movement at Shivlakha Gati Shakti Terminal.",
+    aspect: "16/10",
+  },
   "/shivlakha-rail-logistics/gati-shakti-cargo-terminal": {
     src: "/assets/shivlakha/Ktech Rail Siding2.jpg",
     alt: "Gati Shakti Terminal siding and rail track layout",
-    caption: "Private railway track layout supporting broad-gauge rake movement at Shivlakha GCT.",
+    caption: "Private railway track layout supporting broad-gauge rake movement at Shivlakha Gati Shakti Terminal.",
+    aspect: "16/10",
+  },
+  "/shivlakha-rail-logistics/inland-container-terminal": {
+    src: "/assets/shivlakha/Detailed Diagram of KTech Shivlakha Project.jpeg",
+    alt: "Shivlakha Inland Container Terminal multimodal layout diagram",
+    caption:
+      "Multimodal container staging and Inland Container Terminal handling infrastructure under development at Shivlakha.",
     aspect: "16/10",
   },
   "/shivlakha-rail-logistics/inland-container-depot": {

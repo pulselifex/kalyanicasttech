@@ -38,39 +38,36 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     expect(bannerSlides).toHaveLength(1);
   });
 
-  it("ensures each approved container model (Models 1-16) is represented exactly once", () => {
-    const containerNames = HERO_CAROUSEL_SLIDES.filter((s) => s.type === "container").map(
-      (s) => s.name
-    );
-    const uniqueContainerNames = new Set(containerNames);
-    expect(uniqueContainerNames.size).toBe(16);
+  it("ensures container slides use approved generic categories without unverified model claims", () => {
+    const containerSlides = HERO_CAROUSEL_SLIDES.filter((s) => s.type === "container");
+    expect(containerSlides).toHaveLength(16);
 
-    // Verify key models are present
-    expect(containerNames).toContain("20 Feet GP Container");
-    expect(containerNames).toContain("20 Feet HC Container");
-    expect(containerNames).toContain("20 Feet HC Side Access Container");
-    expect(containerNames).toContain("40 Feet HC Cotton Bale Container");
-    expect(containerNames).toContain("40 Feet Side Access Dwarf Container");
-    expect(containerNames).toContain("40 Feet Open Top Coiltainer");
-    expect(containerNames).toContain("40 Feet HC Open Top Coiltainer");
-    expect(containerNames).toContain("40 Feet Dwarf Open Top Coiltainer");
-    expect(containerNames).toContain("40 Feet Universal Container, Openable Top");
-    expect(containerNames).toContain("42 Feet HC Open Coiltainer (8′6″ Wide)");
-    expect(containerNames).toContain("42 Feet Dwarf Open Top Container");
-    expect(containerNames).toContain("42 Feet HC Open Top Coiltainer (8′ Wide)");
-    expect(containerNames).toContain("42 Feet HC for Coil and TMT Bars");
-    expect(containerNames).toContain("20 Feet Tank Container");
-    expect(containerNames).toContain("20 Feet Hopper Container");
-    expect(containerNames).toContain("CUBOID Container (Parcel & Automotive Box)");
+    const allowedCategories = [
+      "Freight Container",
+      "Specialised Freight Container",
+      "Industrial Freight Container",
+      "Tank Container",
+      "Bulk Freight Container",
+    ];
+
+    containerSlides.forEach((slide) => {
+      expect(allowedCategories).toContain(slide.name);
+      expect(allowedCategories).toContain(slide.category);
+      // Ensure unverified technical ratings and dimensions are stripped
+      expect(slide.name).not.toMatch(/\b(GP|HC|Coiltainer|Model \d+|CUBOID)\b/i);
+      expect(slide.badge).not.toMatch(/\b(\d+T|\d+ MT|\d+ mm|\d+ Cu\.m|\d+ m³)\b/i);
+    });
   });
 
-  it("ensures all 5 approved wagon models are represented", () => {
-    const wagonNames = HERO_CAROUSEL_SLIDES.filter((s) => s.type === "wagon").map((s) => s.name);
-    expect(wagonNames).toContain("Bi-Level Multi-Deck Auto Car Carrier Wagon");
-    expect(wagonNames).toContain("High-Speed Container Flat Wagon (BLC/BLCS)");
-    expect(wagonNames).toContain("Next-Generation 25T Axle Load Container Wagon");
-    expect(wagonNames).toContain("Roll-On / Roll-Off (Ro-Ro) Intermodal Rail Wagon");
-    expect(wagonNames).toContain("Special Application Heavy Coil Freight Wagon");
+  it("ensures all 5 approved wagon models use the Railway Wagon Concept generic designation", () => {
+    const wagonSlides = HERO_CAROUSEL_SLIDES.filter((s) => s.type === "wagon");
+    expect(wagonSlides).toHaveLength(5);
+    wagonSlides.forEach((slide) => {
+      expect(slide.name).toBe("Railway Wagon Concept");
+      expect(slide.category).toBe("Railway Equipment");
+      expect(slide.badge).toBe("Wagon Concept");
+      expect(slide.caption).toBe("Heavy freight rail wagon design under engineering evaluation");
+    });
   });
 
   it("renders the carousel with initial slide and accessible region", () => {
@@ -80,30 +77,40 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     });
     expect(region).toBeInTheDocument();
 
-    // Initial slide headline
-    expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
+    // Initial slide headline & live region
+    expect(screen.getByRole("heading", { name: "Freight Container" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
+    expect(
+      screen.getByText(/Intermodal freight container engineered for containerized rail and road transit/i)
+    ).toBeInTheDocument();
   });
 
   it("automatically advances slides every 4.5 seconds (4500 ms)", () => {
     render(<HomeHeroCarousel />);
 
-    expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
 
     // Advance timer by 4500 ms
     act(() => {
       vi.advanceTimersByTime(4500);
     });
 
-    // Should now be slide 2: 20 Feet HC Container
-    expect(screen.getByRole("heading", { name: "20 Feet HC Container" })).toBeInTheDocument();
+    // Should now be slide 2
+    expect(screen.getByText(/Slide 2 of 22/i)).toBeInTheDocument();
+    expect(
+      screen.getByText(/Standard dry freight container manufactured for intermodal logistics/i)
+    ).toBeInTheDocument();
 
     // Advance by another 4500 ms
     act(() => {
       vi.advanceTimersByTime(4500);
     });
 
-    // Should now be slide 3: 20 Feet HC Side Access Container
-    expect(screen.getByRole("heading", { name: "20 Feet HC Side Access Container" })).toBeInTheDocument();
+    // Should now be slide 3
+    expect(screen.getByText(/Slide 3 of 22/i)).toBeInTheDocument();
+    expect(
+      screen.getByText(/Freight container configured with side access for industrial cargo handling/i)
+    ).toBeInTheDocument();
   });
 
   it("supports manual previous and next navigation controls", () => {
@@ -114,16 +121,17 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
 
     // Click next
     fireEvent.click(nextBtn);
-    expect(screen.getByRole("heading", { name: "20 Feet HC Container" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 2 of 22/i)).toBeInTheDocument();
 
     // Click prev back to initial
     fireEvent.click(prevBtn);
-    expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
 
     // Click prev wraps to last slide (22)
     fireEvent.click(prevBtn);
+    expect(screen.getByText(/Slide 22 of 22/i)).toBeInTheDocument();
     expect(
-      screen.getByRole("heading", { name: "Double-Stacked Eco Freight on Western Railway" })
+      screen.getByRole("heading", { name: "Rail Freight Heritage" })
     ).toBeInTheDocument();
   });
 
@@ -139,14 +147,14 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
       vi.advanceTimersByTime(4000);
     });
     // Should still be slide 1
-    expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
 
     // Mouse leave resumes
     fireEvent.mouseLeave(region);
     act(() => {
       vi.advanceTimersByTime(4500);
     });
-    expect(screen.getByRole("heading", { name: "20 Feet HC Container" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 2 of 22/i)).toBeInTheDocument();
   });
 
   it("pauses on focus and resumes on blur", () => {
@@ -160,14 +168,14 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     act(() => {
       vi.advanceTimersByTime(9000);
     });
-    expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
 
     // Blur resumes
     fireEvent.blur(region);
     act(() => {
       vi.advanceTimersByTime(4500);
     });
-    expect(screen.getByRole("heading", { name: "20 Feet HC Container" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 2 of 22/i)).toBeInTheDocument();
   });
 
   it("toggles play/pause via dedicated control button", () => {
@@ -179,7 +187,7 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     act(() => {
       vi.advanceTimersByTime(9000);
     });
-    expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
 
     // Click to resume
     const resumeBtn = screen.getByRole("button", { name: /Resume slideshow/i });
@@ -187,7 +195,7 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     act(() => {
       vi.advanceTimersByTime(4500);
     });
-    expect(screen.getByRole("heading", { name: "20 Feet HC Container" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 2 of 22/i)).toBeInTheDocument();
   });
 
   it("supports keyboard arrow navigation", () => {
@@ -197,10 +205,10 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     });
 
     fireEvent.keyDown(region, { key: "ArrowRight" });
-    expect(screen.getByRole("heading", { name: "20 Feet HC Container" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 2 of 22/i)).toBeInTheDocument();
 
     fireEvent.keyDown(region, { key: "ArrowLeft" });
-    expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
   });
 
   it("respects prefers-reduced-motion media query by defaulting to paused", () => {
@@ -223,7 +231,7 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     });
 
     // Should remain on initial slide because reduced motion is active
-    expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
     expect(
       screen.getByRole("button", { name: /Resume slideshow/i })
     ).toBeInTheDocument();

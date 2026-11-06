@@ -5,7 +5,7 @@ describe("Approved content search", () => {
   it("returns the actual terminal page for inland container terminal", () => {
     expect(
       searchPages("inland container terminal").some(
-        (p) => p.url === "/shivlakha-rail-logistics/inland-container-depot",
+        (p) => p.url === "/shivlakha-rail-logistics/inland-container-terminal",
       ),
     ).toBe(true);
   });

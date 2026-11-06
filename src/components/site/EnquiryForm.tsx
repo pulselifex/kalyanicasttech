@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 export const ENQUIRY_CATEGORIES = [
   "Container Purchase / Custom Build",
   "Shivlakha Cargo Movement Evaluation",
-  "GCT / Rail Logistics Enquiry",
+  "Gati Shakti Terminal / Rail Logistics Enquiry",
   "Rolling Stock / Railway Wagon Enquiry",
   "Technical Data Sheet / Certificate Request",
   "Foundry & Railway Castings",
@@ -86,7 +86,7 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
       if (queryType === "cargo" || queryType === "b") {
         setEnquiryType("Shivlakha Cargo Movement Evaluation");
       } else if (queryType === "gct" || queryType === "rail") {
-        setEnquiryType("GCT / Rail Logistics Enquiry");
+        setEnquiryType("Gati Shakti Terminal / Rail Logistics Enquiry");
       } else if (queryType === "container" || queryType === "a") {
         setEnquiryType("Container Purchase / Custom Build");
       } else if (queryType === "wagon" || queryType === "rolling-stock") {
@@ -103,7 +103,7 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
 
   const isRailMovement =
     enquiryType === "Shivlakha Cargo Movement Evaluation" ||
-    enquiryType === "GCT / Rail Logistics Enquiry";
+    enquiryType === "Gati Shakti Terminal / Rail Logistics Enquiry";
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();

@@ -195,7 +195,7 @@ describe("Enquiry Submission Security & Validation Engine", () => {
           phone: "+91 22 5555 1234",
           category: "Shivlakha Cargo Movement Evaluation",
           cargo: "Industrial Minerals",
-          route: "Mundra to Rewari ICD corridor",
+          route: "Mundra to Rewari rail corridor",
           volume: "3 Rakes monthly",
           consent: true,
         }),
@@ -267,7 +267,7 @@ describe("Enquiry Submission Security & Validation Engine", () => {
           email: "vdave@kachchhminerals.com",
           phone: "+91 94260 11223",
           cargo: "Bauxite and Silica Sand",
-          originDestination: "Shivlakha GCT Platform to Mundra Port",
+          originDestination: "Shivlakha Gati Shakti Terminal Platform to Mundra Port",
           consent: true,
         }),
       });

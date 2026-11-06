@@ -2,7 +2,7 @@ const https = require('https');
 const fs = require('fs');
 const path = require('path');
 
-const baseUrl = 'https://6aed8c44d29ce6873c7c2631--kalyanicasttech.netlify.app';
+const baseUrl = 'https://6aedba399a03126c8d076f26--kalyanicasttech.netlify.app';
 
 const routesToTest = [
   // Canonical Primary Routes (8 items + subpages)
@@ -18,8 +18,8 @@ const routesToTest = [
   { path: '/investor-relations', type: 'canonical', expectedTitle: 'Investor' },
   { path: '/gallery', type: 'canonical', expectedTitle: 'Gallery' },
   { path: '/shivlakha-rail-logistics', type: 'canonical', expectedTitle: 'Shivlakha' },
-  { path: '/shivlakha-rail-logistics/gati-shakti-cargo-terminal', type: 'canonical', expectedTitle: 'Gati Shakti' },
-  { path: '/shivlakha-rail-logistics/inland-container-depot', type: 'canonical', expectedTitle: 'Inland Container' },
+  { path: '/shivlakha-rail-logistics/gati-shakti-terminal', type: 'canonical', expectedTitle: 'Gati Shakti' },
+  { path: '/shivlakha-rail-logistics/inland-container-terminal', type: 'canonical', expectedTitle: 'Inland Container' },
   { path: '/shivlakha-rail-logistics/cargo-opportunities', type: 'canonical', expectedTitle: 'Cargo' },
   { path: '/contact', type: 'canonical', expectedTitle: 'Contact' },
 
@@ -32,6 +32,8 @@ const routesToTest = [
   { path: '/investors', type: 'redirect', expectedLocation: '/investor-relations' },
   { path: '/business-enquiry', type: 'redirect', expectedLocation: '/contact' },
   { path: '/business-enquiry/', type: 'redirect', expectedLocation: '/contact' },
+  { path: '/shivlakha-rail-logistics/gati-shakti-cargo-terminal', type: 'redirect', expectedLocation: '/shivlakha-rail-logistics/gati-shakti-terminal' },
+  { path: '/shivlakha-rail-logistics/inland-container-depot', type: 'redirect', expectedLocation: '/shivlakha-rail-logistics/inland-container-terminal' },
 ];
 
 function checkRoute(route) {
@@ -93,3 +95,4 @@ async function run() {
 }
 
 run();
+

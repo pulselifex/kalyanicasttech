@@ -93,7 +93,7 @@ describe("About Kalyani Corporate Profile Page (WP-5B.10 Corporate Architecture 
       expect(screen.getByRole("heading", { level: 4, name: /Gati Shakti Terminal/i })).toBeInTheDocument();
       expect(screen.getByRole("heading", { level: 4, name: /Inland Container Terminal/i })).toBeInTheDocument();
       expect(screen.getByText(/Inaugurated 15 September 2026/i)).toBeInTheDocument();
-      expect(screen.getByText(/Qualified LOI \/ In-Principle Planning Stage/i)).toBeInTheDocument();
+      expect(screen.getByText(/CBIC Approval Received · Under Development/i)).toBeInTheDocument();
     });
 
     it("provides verified internal links from divisions to detailed pages", () => {

@@ -60,6 +60,26 @@
   status = 301
 
 [[redirects]]
+  from = "/shivlakha-rail-logistics/gati-shakti-cargo-terminal"
+  to = "/shivlakha-rail-logistics/gati-shakti-terminal"
+  status = 301
+
+[[redirects]]
+  from = "/shivlakha-rail-logistics/gati-shakti-cargo-terminal/"
+  to = "/shivlakha-rail-logistics/gati-shakti-terminal"
+  status = 301
+
+[[redirects]]
+  from = "/shivlakha-rail-logistics/inland-container-depot"
+  to = "/shivlakha-rail-logistics/inland-container-terminal"
+  status = 301
+
+[[redirects]]
+  from = "/shivlakha-rail-logistics/inland-container-depot/"
+  to = "/shivlakha-rail-logistics/inland-container-terminal"
+  status = 301
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200

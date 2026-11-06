@@ -127,7 +127,7 @@ const shivlakhaGallery = [
   {
     src: "/assets/shivlakha/Shivlakha GCT Rail Terminal2.png",
     alt: "Shivlakha rail yard track layout and terminal staging platform",
-    caption: "RAIL TERMINAL STAGING: Dedicated trackage and cargo transfer platform at Shivlakha GCT",
+    caption: "RAIL TERMINAL STAGING: Dedicated trackage and cargo transfer platform at Shivlakha Gati Shakti Terminal",
   },
   {
     src: "/assets/shivlakha/Ktech Rail Siding Siding n Plant access via rail.jpg",

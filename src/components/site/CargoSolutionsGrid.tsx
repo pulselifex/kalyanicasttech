@@ -30,7 +30,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     icon: Waves,
     hardware: "20' SS Salt Container (2.6 MT tare · Jindal Stainless / Bhimasar trialed), 20' Gravity Hopper & 40' Dwarf Open-Top Container",
     terminalSolution:
-      "Direct bulk rake loading and containerized dispatch at the Shivlakha GCT cargo platform, connecting coastal Kachchh salt works to pan-India rail corridors.",
+      "Direct bulk rake loading and containerized dispatch at the Shivlakha Gati Shakti Terminal cargo platform, connecting coastal Kachchh salt works to pan-India rail corridors.",
     roiCallout: "Eliminates spillage and dual handling; 2.6 MT SS tare weight maximizes payload per wagon with zero marine corrosion.",
     enquiryType: "cargo",
   },
@@ -41,7 +41,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     icon: Layers,
     hardware: "40' & 42' Heavy Open-Top Coiltainers (up to 80T gross / 71T chassis rating with integral cradle wells)",
     terminalSolution:
-      "Full-rake handling siding with dual tracks; overhead crane and heavy forklift staging on the reinforced GCT cargo wharf.",
+      "Full-rake handling siding with dual tracks; overhead crane and heavy forklift staging on the reinforced Gati Shakti Terminal cargo wharf.",
     roiCallout: "71 MT chassis operation and 36 MT lift rating allow overhead EOT loading of 12m bundles and heavy coils without end-wall damage.",
     enquiryType: "container",
   },
@@ -74,7 +74,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     icon: Bike,
     hardware: "CUBOID 3-Tier Modular Box (12.50 m³ · 2.5 MT payload · 270 boxes per 45-wagon rake)",
     terminalSolution:
-      "Dedicated unit train handling at Shivlakha GCT, with rapid 5 MT forklift loading and staging alongside Rewari fabrication lines.",
+      "Dedicated unit train handling at Shivlakha Gati Shakti Terminal, with rapid 5 MT forklift loading and staging alongside Rewari fabrication lines.",
     roiCallout: "Carries 2,160 motorbikes, 810 three-wheelers, or 675 MT parcels per single rake with zero transit abrasion.",
     enquiryType: "container",
   },
@@ -85,7 +85,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     icon: Building2,
     hardware: "20' Bottom-Discharge Hopper Container (37.00 m³ / 32.7T payload) & specialized bulk wagons",
     terminalSolution:
-      "Full 45-wagon placement at Shivlakha GCT rail siding with rapid bottom-discharge pit transfer and Silo integration.",
+      "Full 45-wagon placement at Shivlakha Gati Shakti Terminal rail siding with rapid bottom-discharge pit transfer and Silo integration.",
     roiCallout: "Eliminates bag tear, moisture contamination, and manual labour; delivers high-throughput mechanical transfer from plant to rail.",
     enquiryType: "cargo",
   },

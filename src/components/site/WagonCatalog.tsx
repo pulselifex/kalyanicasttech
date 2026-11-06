@@ -152,7 +152,7 @@ export const WAGON_MODELS: WagonModel[] = [
       { label: "Payload Capacity", value: "55.0 Metric Tons per Loaded Truck/Trailer" },
       { label: "Tie-Down Architecture", value: "Continuous ratchet lashing & automatic wheel chocks" },
       { label: "Loading Method", value: "Direct drive-through end-to-end rake roll-on" },
-      { label: "Terminal Compatibility", value: "Operational at Shivlakha Paved GCT Platforms" },
+      { label: "Terminal Compatibility", value: "Operational at Shivlakha Paved Gati Shakti Terminal Platforms" },
       { label: "Readiness Horizon", value: "Target Q4 FY 2026-27 (Shivlakha Expansion)" },
     ],
   },

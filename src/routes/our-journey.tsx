@@ -633,8 +633,7 @@ export function OurJourneyPage() {
                 </h3>
                 <p className="mt-2 text-xs sm:text-sm text-[#44505e] leading-relaxed">
                   30-acre planned facility currently under construction to provide container yard staging, customs
-                  examination, and multimodal container handling. Advancing under qualified Letter of Intent (LOI)
-                  and in-principle planning permissions.
+                  examination, and multimodal container handling. Advancing under formal CBIC approval received on 10 September 2026.
                 </p>
                 <div className="mt-4 rounded bg-white border border-[#e2e8f0] p-3 text-xs text-[#556579]">
                   <strong className="text-[#101820]">Governance Note:</strong> Currently under construction.
@@ -668,7 +667,7 @@ export function OurJourneyPage() {
                     <tr>
                       <td className="px-4 py-2.5 font-semibold text-[#101820]">Inland Container Terminal</td>
                       <td className="px-4 py-2.5 font-mono text-right text-[#101820]">30 acres</td>
-                      <td className="px-4 py-2.5 text-blue-800 font-medium">Under construction (Qualified LOI / In-Principle Planning)</td>
+                      <td className="px-4 py-2.5 text-blue-800 font-medium">Under development (CBIC approval received on 10 September 2026)</td>
                     </tr>
                     <tr>
                       <td className="px-4 py-2.5 font-semibold text-[#101820]">Container and wagon manufacturing shed</td>

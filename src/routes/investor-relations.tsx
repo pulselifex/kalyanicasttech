@@ -43,7 +43,7 @@ const materialDisclosures = [
   },
   {
     date: "15 September 2026",
-    title: "Official Commercial Rake Inauguration at Shivlakha GCT by Railway Minister",
+    title: "Official Commercial Rake Inauguration at Shivlakha Gati Shakti Terminal by Railway Minister",
     reg: "Regulation 30 (LODR)",
     authority: "Ministry of Railways / Western Railway",
     desc: "First commercial freight train rake officially inaugurated and flagged off by Hon'ble Minister of Railways Shri Ashwini Vaishnaw at the broad-gauge siding at the Gati Shakti Terminal, Shivlakha.",
@@ -51,11 +51,11 @@ const materialDisclosures = [
   },
   {
     date: "10 September 2026",
-    title: "CBIC Letter of Intent (LoI) for 30-Acre Inland Container Terminal",
+    title: "CBIC Approval for 30-Acre Inland Container Terminal",
     reg: "Regulation 30 (LODR)",
     authority: "CBIC, Ministry of Finance",
-    desc: "Received formal approval / LoI from the Central Board of Indirect Taxes and Customs (CBIC) following Inter-Ministerial Committee (IMC) review on 25 August 2026 to set up an Inland Container Terminal at Shivlakha. Target operational Q1 FY 2027-28 on NA-approved layout (30-acre terminal footprint within the 150-acre platform).",
-    status: "🟡 LoI Granted · Commissioning Active",
+    desc: "Received formal approval from the Central Board of Indirect Taxes and Customs (CBIC) following Inter-Ministerial Committee (IMC) review on 25 August 2026 to set up an Inland Container Terminal at Shivlakha. Target operational Q1 FY 2027-28 on NA-approved layout (30-acre terminal footprint within the 150-acre platform).",
+    status: "🟡 CBIC Approval Granted · Under Development",
   },
   {
     date: "10 September 2026",

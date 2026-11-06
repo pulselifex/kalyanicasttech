@@ -429,7 +429,7 @@ export function AboutUsPage() {
                       Inland Container Terminal
                     </h4>
                     <p className="mt-1 text-xs font-mono text-amber-400">
-                      Qualified LOI / In-Principle Planning Stage
+                      CBIC Approval Received · Under Development
                     </p>
                     <p className="mt-2 text-xs text-slate-400 leading-relaxed">
                       30-acre planned facility currently under construction to provide container yard staging, customs

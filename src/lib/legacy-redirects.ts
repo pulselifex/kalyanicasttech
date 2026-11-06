@@ -23,6 +23,12 @@ export const LEGACY_REDIRECT_MAP: Record<string, string> = {
   "/manufacturing/": "/manufacturing",
   "/resources/": "/resources",
   "/shivlakha-rail-logistics/": "/shivlakha-rail-logistics",
+  "/shivlakha-rail-logistics/gati-shakti-terminal/": "/shivlakha-rail-logistics/gati-shakti-terminal",
+  "/shivlakha-rail-logistics/inland-container-terminal/": "/shivlakha-rail-logistics/inland-container-terminal",
+  "/shivlakha-rail-logistics/gati-shakti-cargo-terminal": "/shivlakha-rail-logistics/gati-shakti-terminal",
+  "/shivlakha-rail-logistics/gati-shakti-cargo-terminal/": "/shivlakha-rail-logistics/gati-shakti-terminal",
+  "/shivlakha-rail-logistics/inland-container-depot": "/shivlakha-rail-logistics/inland-container-terminal",
+  "/shivlakha-rail-logistics/inland-container-depot/": "/shivlakha-rail-logistics/inland-container-terminal",
 
   // Legacy route redirections to Canonical Slugs
   "/company": "/about-us",

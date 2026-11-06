@@ -154,7 +154,7 @@ describe("Our Journey Page (WP-5B.10)", () => {
     it("presents Inland Container Terminal as 30 acres and Under Construction", () => {
       render(<OurJourneyPage />);
       expect(screen.getAllByText("Under Construction").length).toBeGreaterThan(0);
-      expect(screen.getByText(/Qualified LOI \/ In-Principle Planning/i)).toBeInTheDocument();
+      expect(screen.getAllByText(/CBIC approval received on 10 September 2026/i).length).toBeGreaterThan(0);
     });
 
     it("renders the 150-acre land allocation table accurately", () => {

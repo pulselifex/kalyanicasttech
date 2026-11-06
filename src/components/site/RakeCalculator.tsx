@@ -399,7 +399,7 @@ export function RakeCalculator({ className = "" }: { className?: string }) {
               Need route-specific rail tariff analysis or test rake trial allocation?
             </p>
             <p className="text-[11px] text-[#556579]">
-              Shivlakha GCT terminal officers and Rewari technical teams review individual cargo streams.
+              Shivlakha Gati Shakti Terminal officers and Rewari technical teams review individual cargo streams.
             </p>
           </div>
           <Button

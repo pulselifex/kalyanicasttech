@@ -31,7 +31,7 @@ const routeGuidance = [
   },
   {
     title: "Shivlakha Cargo & Rail Movements",
-    desc: "For evaluating freight movement, private siding rail logistics, and GCT cargo handling in Kachchh.",
+    desc: "For evaluating freight movement, private siding rail logistics, and Gati Shakti Terminal cargo handling in Kachchh.",
     channel: "terminal.head@kalyanicasttech.com",
     notes:
       "Include commodity details, monthly volume, frequency, origin, destination and current road mode.",
@@ -74,34 +74,24 @@ const locations = [
       "Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India",
     phone: "Terminal Liaison Desk",
     email: "terminal.head@kalyanicasttech.com",
-    badge: "GCT & Private Siding",
+    badge: "Gati Shakti Terminal & Logistics Platform",
     icon: Train,
   },
   {
     num: "4",
-    name: "Kolkata Regional Office",
+    name: "Regional & International Inquiries",
     address:
-      "53 Syed Amir Ali Avenue, 4th Floor, Unit 4F, Shivam Chambers, Kolkata - 700019, West Bengal, India",
-    phone: "+91-9650891119",
+      "Coordinated directly through Registered Office: B-144, Second Floor, DDA Shed, Phase-1, Okhla Industrial Area Phase-1, New Delhi – 110020, India",
+    phone: "+91-9650891119 / +91-8076389093",
     email: "info@kalyanicasttech.com",
-    badge: "Eastern Commercial Liaison",
-    icon: Building2,
-  },
-  {
-    num: "5",
-    name: "Canada Associate (Global)",
-    address:
-      "M/S ASIX Global Inc., Suite 3101, 388 Prince of Wales Drive, Mississauga, Ontario, Canada L5B 0A1",
-    phone: "International Liaison",
-    email: "info@kalyanicasttech.com",
-    badge: "Overseas Marketing Liaison",
+    badge: "Trade Liaison Desk",
     icon: Globe,
   },
   {
-    num: "6",
-    name: "Investor Grievance & Compliance",
+    num: "5",
+    name: "Investor Grievance & Compliance Desk",
     address:
-      "Mr. Pankaj Kumar (CS & Compliance Officer), PT-62/9, Ground Floor, Kalkaji Extension, New Delhi - 110019, India",
+      "Mr. Pankaj Kumar (Company Secretary and Compliance Officer), PT – 62/9, Ground Floor, Kalkaji Extension, New Delhi – 110019, India",
     phone: "+91-9711735302",
     email: "cs@kalyanicasttech.com",
     badge: "Statutory Redressal",

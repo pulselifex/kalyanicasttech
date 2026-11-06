@@ -94,13 +94,13 @@ describe("WP-5B.4 — Manufacturing Facilities & Capabilities Page (/facilities)
       const table = screen.getByRole("table");
       expect(table).toBeInTheDocument();
 
-      // Row 1: GCT 30 Acres
+      // Row 1: Gati Shakti Terminal 30 Acres
       expect(within(table).getByText("Gati Shakti Terminal")).toBeInTheDocument();
       expect(within(table).getAllByText("30 Acres").length).toBe(2);
       expect(within(table).getByText("Rail Infrastructure Ready")).toBeInTheDocument();
       expect(within(table).getByText(/Inaugurated 15 September 2026/i)).toBeInTheDocument();
 
-      // Row 2: ICD 30 Acres
+      // Row 2: Inland Container Terminal 30 Acres
       expect(within(table).getByText("Inland Container Terminal")).toBeInTheDocument();
       expect(within(table).getByText("Under Construction")).toBeInTheDocument();
       expect(within(table).getByText(/CBIC approval received 10 September 2026/i)).toBeInTheDocument();

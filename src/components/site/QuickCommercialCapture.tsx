@@ -334,7 +334,7 @@ export function QuickCommercialCapture({
                   <Input
                     value={originDestination}
                     onChange={(e) => setOriginDestination(e.target.value)}
-                    placeholder="e.g. Shivlakha GCT → Rewari / NCR (Broad-gauge rail movement)"
+                    placeholder="e.g. Shivlakha Gati Shakti Terminal → Rewari / NCR (Broad-gauge rail movement)"
                     className="mt-1.5 h-10 border-white/20 bg-white/10 text-white placeholder:text-white/40 focus:border-emerald-400"
                     required
                   />

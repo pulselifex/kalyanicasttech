@@ -63,8 +63,9 @@ export interface CorporateConfig {
     telephone: string;
   };
   regionalOffices?: {
-    kolkata: string;
-    canadaAssociate: string;
+    policyNote: string;
+    kolkata?: string | null;
+    canadaAssociate?: string | null;
   };
   socialLinks?: {
     youtubeUrl: string | null;
@@ -141,10 +142,10 @@ export const SITE_CONFIG: CorporateConfig = {
     telephone: "+91-22-6263-8200",
   },
   regionalOffices: {
-    kolkata:
-      "53 Syed Amir Ali Avenue, 4th Floor, Unit 4F, 'Shivam Chambers', Kolkata – 700019, West Bengal, India",
-    canadaAssociate:
-      "Business & Marketing Associates: M/S ASIX GLOBAL INC., Suite #3101 - 388 Prince of Wales Drive, Mississauga, Ontario, Canada L5B0A1",
+    policyNote:
+      "Regional and international trade enquiries are coordinated directly through our Registered Office in New Delhi.",
+    kolkata: null,
+    canadaAssociate: null,
   },
   socialLinks: {
     youtubeUrl: "https://www.youtube.com/watch?v=7CTzRhpazSQ",

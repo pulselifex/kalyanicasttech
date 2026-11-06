@@ -266,13 +266,10 @@
             "p": "Principal Manufacturing Works: Village Mamaria Thethar, District Rewari, Haryana – 123101, India."
           },
           {
-            "p": "Kolkata Regional Office: 53 Syed Amir Ali Avenue, 4th Floor, Unit 4F, \"Shivam Chambers\", Kolkata – 700019, West Bengal, India."
-          },
-          {
             "p": "Shivlakha Rail & Logistics Platform: Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India."
           },
           {
-            "p": "Canada Business & Marketing Associates: M/S ASIX GLOBAL INC., Suite #3101 - 388 Prince of Wales Drive, Mississauga, Ontario, Canada L5B0A1. Email: kalyanicasttech@gmail.com."
+            "p": "Regional and International Trade Inquiries: Coordinated directly through the Registered Office in New Delhi. Telephone: +91-9650891119 / +91-8076389093. Email: info@kalyanicasttech.com."
           },
           {
             "p": "Investor Grievance Redressal: Mr. Pankaj Kumar (Company Secretary and Compliance Officer), PT – 62/9, Ground Floor, Kalkaji Extension, New Delhi – 110019, India. Telephone: +91-9711735302. Email: cs@kalyanicasttech.com."
@@ -1182,11 +1179,11 @@
     "links": [
       {
         "label": "Gati Shakti Terminal",
-        "to": "/shivlakha-rail-logistics/gati-shakti-cargo-terminal"
+        "to": "/shivlakha-rail-logistics/gati-shakti-terminal"
       },
       {
         "label": "Inland Container Terminal",
-        "to": "/shivlakha-rail-logistics/inland-container-depot"
+        "to": "/shivlakha-rail-logistics/inland-container-terminal"
       },
       {
         "label": "Cargo Opportunities",
@@ -1245,7 +1242,7 @@
       },
       {
         "label": "Inland Container Terminal",
-        "to": "/shivlakha-rail-logistics/inland-container-depot"
+        "to": "/shivlakha-rail-logistics/inland-container-terminal"
       },
       {
         "label": "Cargo Opportunities",
@@ -1256,7 +1253,7 @@
         "to": "/business-enquiry"
       }
     ],
-    "url": "/shivlakha-rail-logistics/gati-shakti-cargo-terminal",
+    "url": "/shivlakha-rail-logistics/gati-shakti-terminal",
     "seoTitle": "Gati Shakti Terminal, Shivlakha | Kalyani Cast Tech",
     "meta": "The Gati Shakti Terminal at Shivlakha and how to assess a cargo requirement against confirmed operating scope and availability.",
     "h1": "Gati Shakti Terminal at Shivlakha",
@@ -1307,14 +1304,14 @@
       },
       {
         "label": "Gati Shakti Terminal",
-        "to": "/shivlakha-rail-logistics/gati-shakti-cargo-terminal"
+        "to": "/shivlakha-rail-logistics/gati-shakti-terminal"
       },
       {
         "label": "Cargo Opportunities",
         "to": "/shivlakha-rail-logistics/cargo-opportunities"
       }
     ],
-    "url": "/shivlakha-rail-logistics/inland-container-depot",
+    "url": "/shivlakha-rail-logistics/inland-container-terminal",
     "seoTitle": "Inland Container Terminal Development at Shivlakha | Kalyani Cast Tech",
     "meta": "Follow the development of the Inland Container Terminal at Shivlakha, Kachchh, and contact us for current approved project information.",
     "h1": "Inland Container Terminal Development at Shivlakha",
@@ -1376,7 +1373,7 @@
       },
       {
         "label": "Gati Shakti Terminal",
-        "to": "/shivlakha-rail-logistics/gati-shakti-cargo-terminal"
+        "to": "/shivlakha-rail-logistics/gati-shakti-terminal"
       },
       {
         "label": "Business Enquiry",

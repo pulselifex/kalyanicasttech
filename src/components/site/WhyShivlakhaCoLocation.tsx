@@ -8,7 +8,7 @@ export const CO_LOCATION_ADVANTAGES = [
     tag: "Co-Located Production",
     icon: Factory,
     summary:
-      "Container fabrication (220 m × 45 m shed) sits directly alongside the 720 m × 30 m GCT rail wharf on the same plot (Khasra No. 438).",
+      "Container fabrication (220 m × 45 m shed) sits directly alongside the 720 m × 30 m Gati Shakti Terminal rail wharf on the same plot (Khasra No. 438).",
     detail:
       "Newly built or refurbished containers move straight from the paint booth to the loading platform for first-load dispatch, reducing road haulage legs from distant storage yards.",
     stat: "Direct Access",
@@ -74,7 +74,7 @@ export function WhyShivlakhaCoLocation({
           </h2>
           <p className="mt-2 max-w-3xl text-sm sm:text-base leading-relaxed text-[#44505e]">
             Cargo owners, CTOs, and shippers face structural haulage dead-loss when containers must
-            be trucked empty from distant storage depots. Kalyani Cast Tech resolves this by
+            be trucked empty from distant container yards. Kalyani Cast Tech resolves this by
             co-locating heavy container fabrication directly on an operational full-rake broad-gauge
             rail siding.
           </p>

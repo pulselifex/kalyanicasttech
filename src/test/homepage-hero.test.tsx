@@ -45,7 +45,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       expect(carousel).toBeInTheDocument();
 
       // Verified first container slide
-      const firstImage = screen.getByAltText(/20 Feet GP Standard ISO Container on Rail Rake/i);
+      const firstImage = screen.getByAltText(/Standard freight container on rail rake/i);
       expect(firstImage).toBeInTheDocument();
       expect(firstImage).toHaveAttribute("src", "/assets/containers/20' ISO Container on rake.png");
 
