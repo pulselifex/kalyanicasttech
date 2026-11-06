@@ -1185,7 +1185,7 @@
         "to": "/shivlakha-rail-logistics/gati-shakti-cargo-terminal"
       },
       {
-        "label": "ICD Development",
+        "label": "Inland Container Terminal",
         "to": "/shivlakha-rail-logistics/inland-container-depot"
       },
       {
@@ -1244,7 +1244,7 @@
         "to": "/shivlakha-rail-logistics"
       },
       {
-        "label": "ICD Development",
+        "label": "Inland Container Terminal",
         "to": "/shivlakha-rail-logistics/inland-container-depot"
       },
       {
@@ -1262,12 +1262,12 @@
     "h1": "Gati Shakti Terminal at Shivlakha",
     "hero": "A rail-linked cargo-handling component within the wider Shivlakha development.",
     "primaryCta": "Discuss Cargo at Shivlakha",
-    "secondaryCta": "Read About the ICD Development",
+    "secondaryCta": "Read About the Inland Container Terminal",
     "visual": "Terminal-side photograph or schematic showing the rail interface. Confirm operating status wording alongside any visual of the terminal."
   },
   {
     "area": "Shivlakha Rail & Logistics",
-    "name": "ICD development",
+    "name": "Inland Container Terminal",
     "sections": [
       {
         "heading": "Project status",
@@ -1315,10 +1315,10 @@
       }
     ],
     "url": "/shivlakha-rail-logistics/inland-container-depot",
-    "seoTitle": "Inland Container Depot Development at Shivlakha",
-    "meta": "Follow the development of the inland container depot at Shivlakha, Kachchh, and contact us for current approved project information.",
-    "h1": "Inland container depot development at Shivlakha",
-    "hero": "The inland container depot is being developed as one component of the wider Shivlakha Integrated Rail & Logistics Hub.",
+    "seoTitle": "Inland Container Terminal Development at Shivlakha | Kalyani Cast Tech",
+    "meta": "Follow the development of the Inland Container Terminal at Shivlakha, Kachchh, and contact us for current approved project information.",
+    "h1": "Inland Container Terminal Development at Shivlakha",
+    "hero": "The Inland Container Terminal is being developed as one component of the wider Shivlakha Integrated Rail & Logistics Platform.",
     "primaryCta": "Register a Cargo or Partnership Enquiry",
     "secondaryCta": "Contact Us",
     "visual": "Development status panel. No map or render that implies an operational facility."

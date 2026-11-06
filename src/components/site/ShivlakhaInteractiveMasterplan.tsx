@@ -597,7 +597,7 @@ export function ShivlakhaInteractiveMasterplan() {
             )}
           >
             <span className="h-2 w-2 rounded-full bg-amber-400" />
-            🟡 Under Development (Wagon Mfg &amp; ICD)
+            🟡 Under Development (Wagon Mfg &amp; Inland Container Terminal)
           </button>
           <button
             type="button"

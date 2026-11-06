@@ -40,7 +40,7 @@ export const CO_LOCATION_ADVANTAGES = [
   },
   {
     num: "04",
-    title: "Phased Transition to a 30-Acre Customs-Bonded ICD",
+    title: "Phased Transition to a 30-Acre Customs-Bonded Inland Container Terminal",
     tag: "CBIC LoI Approved",
     icon: Building,
     summary:

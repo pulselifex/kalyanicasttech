@@ -60,8 +60,8 @@ const horizons: HorizonItem[] = [
   {
     horizon: "Horizon 3",
     period: "2026 – 2028 Pipeline",
-    title: "Railway Wagon Manufacturing & Integrated ICD",
-    status: "Wagons: Q4 FY 26-27 · ICD: April 2027",
+    title: "Railway Wagon Manufacturing & Inland Container Terminal",
+    status: "Wagons: Q4 FY 26-27 · Inland Container Terminal: Target FY 2027-28",
     statusColor: "border-amber-500/30 bg-amber-50 text-amber-800",
     facility: "Shivlakha Rail & Logistics Platform, Bhachau, Kachchh",
     icon: Train,

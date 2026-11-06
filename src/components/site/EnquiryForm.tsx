@@ -485,7 +485,7 @@ export function EnquiryForm({ initialKind, initialCategory }: EnquiryFormProps) 
                     });
                   }
                 }}
-                placeholder="e.g. Mundra Port / Gandhidham to Rewari ICD (or route constraints)"
+                placeholder="e.g. Mundra Port / Gandhidham to Rewari (or route constraints)"
                 className={cn("h-11 rounded-none", isRailMovement && "border-primary/60 bg-blue-50/20")}
                 aria-required={isRailMovement}
                 aria-invalid={!!errors["originDestination"]}

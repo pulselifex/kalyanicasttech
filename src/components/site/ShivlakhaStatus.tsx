@@ -53,7 +53,7 @@ const components: ShivlakhaComponent[] = [
     color: "amber",
     operator: "Terminal Division · Under Construction",
     tagline: "CBIC Approval Received",
-    copy: "ICD facility under development at Shivlakha.",
+    copy: "Inland Container Terminal under development at Shivlakha.",
     image: "/assets/shivlakha/Detailed Diagram of KTech Shivlakha Project.jpeg",
     to: "/shivlakha-rail-logistics",
   },

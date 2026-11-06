@@ -41,7 +41,7 @@ describe("SiteFooter Component & Collapsible Address Directory (WP-5B.20)", () =
 
     // Group 3: Governance & Investors
     expect(screen.getByText("Governance & Investors")).toBeInTheDocument();
-    expect(screen.getAllByRole("link", { name: "Investor Relations" })[0]).toHaveAttribute("href", "/investors");
+    expect(screen.getAllByRole("link", { name: "Investor Relations" })[0]).toHaveAttribute("href", "/investor-relations");
     expect(screen.getByRole("link", { name: "Statutory Filings & Governance" })).toHaveAttribute("href", "/investors/corporate-governance");
     expect(screen.getByRole("link", { name: "Financial Results" })).toHaveAttribute("href", "/investors/financial-information");
     expect(screen.getByRole("link", { name: "Stock Exchange Disclosures" })).toHaveAttribute("href", "/investors/stock-exchange-disclosures");
@@ -55,11 +55,11 @@ describe("SiteFooter Component & Collapsible Address Directory (WP-5B.20)", () =
     render(<SiteFooter />);
 
     const buttons = [
-      screen.getByRole("button", { name: /1\. Registered Office/i }),
-      screen.getByRole("button", { name: /2\. Rewari Manufacturing Works/i }),
-      screen.getByRole("button", { name: /3\. Shivlakha — Kachchh, Gujarat/i }),
-      screen.getByRole("button", { name: /4\. Regional & International Offices/i }),
-      screen.getByRole("button", { name: /5\. Investor Grievance & Registrar & Transfer Agent/i }),
+      screen.getByRole("button", { name: /^Registered Office/i }),
+      screen.getByRole("button", { name: /^Rewari Works/i }),
+      screen.getByRole("button", { name: /^Shivlakha Platform/i }),
+      screen.getByRole("button", { name: /^Regional & International Offices/i }),
+      screen.getByRole("button", { name: /^Investor Grievance & RTA/i }),
     ];
 
     expect(buttons).toHaveLength(5);
@@ -71,7 +71,7 @@ describe("SiteFooter Component & Collapsible Address Directory (WP-5B.20)", () =
   it("expands and collapses the Registered Office accordion on user interaction", () => {
     render(<SiteFooter />);
 
-    const regBtn = screen.getByRole("button", { name: /1\. Registered Office/i });
+    const regBtn = screen.getByRole("button", { name: /^Registered Office/i });
     expect(regBtn).toHaveAttribute("aria-expanded", "false");
 
     // Click to expand
@@ -87,7 +87,7 @@ describe("SiteFooter Component & Collapsible Address Directory (WP-5B.20)", () =
   it("expands Rewari Manufacturing Works and reveals verified details", () => {
     render(<SiteFooter />);
 
-    const rewariBtn = screen.getByRole("button", { name: /2\. Rewari Manufacturing Works/i });
+    const rewariBtn = screen.getByRole("button", { name: /^Rewari Works/i });
     fireEvent.click(rewariBtn);
 
     expect(rewariBtn).toHaveAttribute("aria-expanded", "true");
@@ -98,7 +98,7 @@ describe("SiteFooter Component & Collapsible Address Directory (WP-5B.20)", () =
   it("expands Shivlakha and reveals terminal contact emails", () => {
     render(<SiteFooter />);
 
-    const shivBtn = screen.getByRole("button", { name: /3\. Shivlakha — Kachchh, Gujarat/i });
+    const shivBtn = screen.getByRole("button", { name: /^Shivlakha Platform/i });
     fireEvent.click(shivBtn);
 
     expect(shivBtn).toHaveAttribute("aria-expanded", "true");
@@ -110,7 +110,7 @@ describe("SiteFooter Component & Collapsible Address Directory (WP-5B.20)", () =
   it("expands Regional Offices and reveals Kolkata and Canada Associate", () => {
     render(<SiteFooter />);
 
-    const regionalBtn = screen.getByRole("button", { name: /4\. Regional & International Offices/i });
+    const regionalBtn = screen.getByRole("button", { name: /^Regional & International Offices/i });
     fireEvent.click(regionalBtn);
 
     expect(regionalBtn).toHaveAttribute("aria-expanded", "true");
@@ -122,7 +122,7 @@ describe("SiteFooter Component & Collapsible Address Directory (WP-5B.20)", () =
     render(<SiteFooter />);
 
     const investorBtn = screen.getByRole("button", {
-      name: /5\. Investor Grievance & Registrar & Transfer Agent/i,
+      name: /^Investor Grievance & RTA/i,
     });
     fireEvent.click(investorBtn);
 

@@ -61,9 +61,6 @@ export function SiteFooter() {
 
             <div className="mt-4 flex flex-wrap gap-2 text-xs font-mono">
               <span className="rounded bg-white/10 px-2.5 py-1 text-white/90">
-                BSE SME: {SITE_CONFIG.bseCode}
-              </span>
-              <span className="rounded bg-white/10 px-2.5 py-1 text-white/90">
                 CIN: {SITE_CONFIG.cin}
               </span>
             </div>
@@ -193,7 +190,7 @@ export function SiteFooter() {
               </p>
               <ul className="mt-3.5 space-y-2 text-sm">
                 <li>
-                  <SiteLink to="/investors" className="text-white/75 transition-colors hover:text-white">
+                  <SiteLink to="/investor-relations" className="text-white/75 transition-colors hover:text-white">
                     Investor Relations
                   </SiteLink>
                 </li>
@@ -266,7 +263,7 @@ export function SiteFooter() {
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <Building2 className="h-4 w-4 text-amber-300 shrink-0" />
-                  <span className="truncate">1. Registered Office</span>
+                  <span className="truncate">Registered Office</span>
                   <span className="hidden md:inline text-xs font-mono font-normal text-white/60">
                     · New Delhi
                   </span>
@@ -331,7 +328,7 @@ export function SiteFooter() {
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <Factory className="h-4 w-4 text-amber-300 shrink-0" />
-                  <span className="truncate">2. Rewari Manufacturing Works</span>
+                  <span className="truncate">Rewari Works</span>
                   <span className="hidden md:inline text-xs font-mono font-normal text-white/60">
                     · Haryana
                   </span>
@@ -387,9 +384,9 @@ export function SiteFooter() {
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <MapPin className="h-4 w-4 text-emerald-400 shrink-0" />
-                  <span className="truncate">3. Shivlakha — Kachchh, Gujarat</span>
+                  <span className="truncate">Shivlakha Platform</span>
                   <span className="hidden md:inline text-xs font-mono font-normal text-white/60">
-                    · Multimodal Logistics Platform
+                    · Kachchh, Gujarat
                   </span>
                 </div>
                 <div className="flex items-center gap-2 shrink-0">
@@ -434,7 +431,7 @@ export function SiteFooter() {
                   </span>
                 </div>
                 <p className="mt-1 text-[11px] text-white/60">
-                  150-acre integrated platform: Gati Shakti Terminal (30A rail infrastructure ready), planned Inland Container Terminal (30A CBIC LoI · under development), and manufacturing shed (5A).
+                  150-acre integrated platform: Gati Shakti Terminal (30 acres · infrastructure ready), Inland Container Terminal (30 acres · CBIC LoI received, under development), Container and wagon manufacturing shed (5 acres), and Future expansion (85 acres). Total: 150 acres.
                 </p>
               </div>
             </div>
@@ -451,7 +448,7 @@ export function SiteFooter() {
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <Globe className="h-4 w-4 text-amber-300 shrink-0" />
-                  <span className="truncate">4. Regional &amp; International Offices</span>
+                  <span className="truncate">Regional &amp; International Offices</span>
                   <span className="hidden md:inline text-xs font-mono font-normal text-white/60">
                     · Kolkata &amp; Canada
                   </span>
@@ -507,9 +504,9 @@ export function SiteFooter() {
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <ShieldCheck className="h-4 w-4 text-amber-300 shrink-0" />
-                  <span className="truncate">5. Investor Grievance &amp; Registrar &amp; Transfer Agent</span>
+                  <span className="truncate">Investor Grievance &amp; RTA</span>
                   <span className="hidden md:inline text-xs font-mono font-normal text-white/60">
-                    · Statutory Compliance &amp; RTA
+                    · Compliance &amp; Bigshare Services
                   </span>
                 </div>
                 <div className="flex items-center gap-2 shrink-0">
@@ -577,7 +574,7 @@ export function SiteFooter() {
             </span>
             <span className="hidden sm:inline text-white/30">&middot;</span>
             <span className="font-mono text-[11px] text-white/50">
-              CIN: {SITE_CONFIG.cin} &middot; BSE SME: {SITE_CONFIG.bseCode}
+              CIN: {SITE_CONFIG.cin}
             </span>
           </div>
           <div className="flex flex-wrap justify-center gap-x-5 gap-y-1.5 text-white/75">
@@ -587,7 +584,7 @@ export function SiteFooter() {
             <SiteLink to="/contact#enquiry-form" className="hover:text-white transition-colors">
               Business Enquiry
             </SiteLink>
-            <SiteLink to="/investors" className="hover:text-white transition-colors">
+            <SiteLink to="/investor-relations" className="hover:text-white transition-colors">
               Investor Relations
             </SiteLink>
             <SiteLink to="/investors/corporate-governance" className="hover:text-white transition-colors">
