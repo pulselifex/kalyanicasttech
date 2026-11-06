@@ -59,11 +59,11 @@ const businessDivisions = [
     desc: "A 150-acre integrated development at Shivlakha, Kachchh, combining rail infrastructure, terminal development and manufacturing facilities.",
     capabilities: [
       {
-        title: "Gati Shakti Terminal (30 Acres)",
+        title: "Gati Shakti Terminal",
         desc: "Dedicated broad-gauge railway siding connected directly to the Indian Railways network. Rail infrastructure ready.",
       },
       {
-        title: "Inland Container Terminal (30 Acres)",
+        title: "Inland Container Terminal",
         desc: "Planned customs-bonded terminal facility. CBIC approval received 10 September 2026. Under development.",
       },
       {
@@ -85,22 +85,18 @@ const scaleMetrics = [
   {
     stat: "Containers",
     label: "Freight Solutions",
-    context: "ISO standard, dwarf, coiltainer and custom configurations",
   },
   {
     stat: "Foundry",
     label: "Ferrous Castings",
-    context: "Container corner castings and industrial railway components",
   },
   {
     stat: "Testing",
     label: "Structural Load Testing",
-    context: "In-house physical test rig for ISO container testing",
   },
   {
     stat: "150 Acres",
     label: "Shivlakha Platform",
-    context: "Rail-linked platform in Kachchh, Gujarat",
   },
 ];
 
@@ -113,12 +109,11 @@ const productFamilies = {
     name: "Standard ISO Containers",
     tag: "ISO 1496 Series-1 Certified",
     title: "20' GP & High Cube ISO Freight Containers",
-    desc: "General purpose and high-cube containers engineered for domestic and international multimodal rail, road and maritime transport.",
+    desc: "20-foot GP and high-cube containers for multimodal freight movement.",
     specs: [
-      "Weather-resistant Corten steel body and structural corner posts",
-      "Continuous seam welding and certified weld integrity",
-      "9-high container stacking load verified on in-house test rig",
-      "Standard 20' GP payload capacity up to 28,250 kg (30,500 kg gross)",
+      "Corten steel construction",
+      "Structural welding and inspection",
+      "Verified stacking and payload ratings",
     ],
     img: "/assets/containers/20' ISO Container on rake.png",
     imgAlt: "20 Feet GP Standard ISO Container on Rail Rake",
@@ -127,14 +122,13 @@ const productFamilies = {
   specialised: {
     id: "specialised",
     name: "Specialised Industrial Freight",
-    tag: "Concentrated Payloads & Severe Environments",
-    title: "Heavy Open-Top Coiltainers & 304-Grade Stainless Steel Salt Boxes",
-    desc: "Bespoke container platforms engineered with integral cradle well saddles for heavy steel coils, and 304-grade stainless bodies for marine salt transit.",
+    tag: "Heavy Payloads & Severe Environments",
+    title: "Heavy Open-Top Coiltainers & Specialised Freight Boxes",
+    desc: "Custom freight containers engineered for concentrated steel coils, bulk minerals and heavy industrial cargo.",
     specs: [
-      "Integral cradle saddles preventing heavy steel coil shifting",
-      "304-grade stainless steel body eliminating corrosion in salt transit",
-      "Reinforced corner castings & heavy-duty corner posts",
-      "Forklift pockets & top-lifting corner apertures",
+      "Integral cradle well saddles for heavy coil cargo",
+      "Heavy-duty corner posts and reinforced end frames",
+      "Forklift pockets and top-lifting apertures",
     ],
     img: "/assets/containers/Spl Cont Salt n Steel cargoHD.jpeg",
     imgAlt: "Specialised Salt and Steel Cargo Container manufactured by Kalyani Cast Tech",
@@ -143,14 +137,13 @@ const productFamilies = {
   rail: {
     id: "rail",
     name: "Electrified Rail Logistics",
-    tag: "Patented Low-Profile Architecture",
+    tag: "Low-Profile Design",
     title: "Commercial Double-Stack Dwarf Freight Containers",
     desc: "Patented 1,930 mm low-profile container architecture engineered to run double-stacked under 25 kV AC overhead electric equipment on Indian Railways.",
     specs: [
-      "1,930 mm low-profile height maximizing overhead clearance",
-      "67% volume increase compared to single-stack rail transit",
-      "Proven in commercial Western Railway service since July 2018",
-      "RDSO Stage-I concept compatible with new wagon platforms",
+      "1,930 mm low profile maximizing overhead clearance",
+      "Operational on Western Railway since July 2018",
+      "Compatible with low-deck container flat wagons",
     ],
     img: "/assets/containers/Dwarf Container.jpeg",
     imgAlt: "Patented Double-Stack Dwarf Container for electrified Indian Railways routes",
@@ -161,12 +154,11 @@ const productFamilies = {
     name: "Precision Castings & Foundry",
     tag: "Lloyd's Register EMEA Certified",
     title: "ISO 1161 Container Corner Castings & Heavy Rolling-Stock Components",
-    desc: "High-integrity carbon-manganese steel castings manufactured in an IS 12117:1996 Class A ferrous foundry with in-house spectrometer and NDT inspection.",
+    desc: "High-integrity carbon-manganese steel castings manufactured in an IS 12117 compliant ferrous foundry.",
     specs: [
-      "Lloyd's Register Certificate No: LR2489004WA (Valid to June 2027)",
-      "Top Right (TR), Top Left (TL), Bottom Right (BR), Bottom Left (BL)",
-      "Annealed killed carbon-manganese steel up to 18.00 kg",
-      "Sub-zero Charpy impact testing at -45°C & 40-Tonne UTM verification",
+      "Lloyd's Register approved ISO 1161 corner castings",
+      "In-house optical emission spectrometer analysis",
+      "Sub-zero Charpy impact and physical tensile testing",
     ],
     img: "/assets/castings/corner-castings-for-containers.png",
     imgAlt: "Certified ISO 1161 Container Corner Castings manufactured at Rewari Works",
@@ -181,15 +173,15 @@ const facilityLocations = [
   {
     name: "Rewari Manufacturing Works",
     state: "Haryana",
-    type: "Heavy Casting & Container Fabrication Plant",
+    type: "Container Fabrication Plant & Foundry Unit",
     img: "/assets/manufacturing/Steel Fabrication Hall in Action.png",
     imgAlt: "Heavy steel fabrication bay at Rewari Works, Haryana",
-    desc: "Established production plant housing an IS 12117:1996 Class A ferrous foundry, CNC plate preparation, automated boxing jigs, and full-scale ISO 1496 load rig.",
+    desc: "Established production plant housing a ferrous foundry, CNC plate preparation, automated boxing jigs, and structural container test rig.",
     highlights: [
-      "Class A Ferrous Foundry pouring up to 2,000 kg",
-      "Full-scale ISO 1496 Series-1 structural load testing rig",
-      "CNC hydraulic press brake & automated submerged arc welding",
-      "In-house optical spectrometer & ultrasonic flaw detection",
+      "Ferrous foundry pouring certified container corner castings",
+      "In-house structural load testing rig for ISO containers",
+      "CNC hydraulic press brake and automated welding lines",
+      "In-house spectrometer and ultrasonic flaw detection",
     ],
     link: "/facilities#rewari",
     linkText: "View Rewari Works Details",
@@ -197,10 +189,10 @@ const facilityLocations = [
   {
     name: "Shivlakha Integrated Platform",
     state: "Kachchh, Gujarat",
-    type: "150-Acre Rail-Linked Multimodal Terminal",
+    type: "150-Acre Rail-Linked Logistics Platform",
     img: "/assets/shivlakha/Shivlakha GCT Rail Terminal2.png",
     imgAlt: "Broad-gauge rail siding and terminal yard at Shivlakha, Gujarat",
-    desc: "Contiguous 150-acre multimodal terminal and manufacturing platform located near NH-41, providing direct broad-gauge siding connectivity to Western Railway.",
+    desc: "Contiguous 150-acre multimodal terminal and manufacturing development providing direct broad-gauge rail siding connectivity to the Indian Railways network.",
     highlights: [
       "30 Acres: Gati Shakti Terminal (Rail Infrastructure Ready)",
       "30 Acres: Inland Container Terminal (CBIC LoI · Under Development)",
@@ -302,7 +294,7 @@ export function HomePage() {
               Two Business Divisions. One Integrated Vision.
             </h2>
             <p className="mt-4 text-base text-[#44505e] leading-relaxed">
-              Kalyani Cast Tech Limited combines industrial manufacturing at Rewari Works with rail-linked infrastructure at Shivlakha.
+              Kalyani Cast Tech operates through two divisions: Manufacturing and Terminal.
             </p>
           </div>
 
@@ -399,9 +391,6 @@ export function HomePage() {
                 <h4 className="mt-2 font-display text-base font-bold text-[#101820]">
                   {item.label}
                 </h4>
-                <p className="mt-1 text-xs text-[#556579] leading-relaxed">
-                  {item.context}
-                </p>
               </div>
             ))}
           </div>
@@ -425,7 +414,7 @@ export function HomePage() {
                 Container Manufacturing &amp; Rolling Stock
               </h2>
               <p className="mt-3 max-w-2xl text-base text-[#44505e] leading-relaxed">
-                From standard ISO dry freight containers to low-profile dwarf containers, heavy coiltainers, and precision corner castings.
+                Standard and specialised freight containers, railway equipment and precision castings.
               </p>
             </div>
             <Button
@@ -536,10 +525,10 @@ export function HomePage() {
               Infrastructure &amp; Plant Locations
             </span>
             <h2 className="mt-3 font-display text-2xl font-bold text-[#101820] sm:text-3xl lg:text-4xl leading-tight">
-              The Integrated Shivlakha Project &amp; Rewari Works
+              Our Facilities
             </h2>
             <p className="mt-4 text-base text-[#44505e] leading-relaxed">
-              Operating an established heavy manufacturing plant in Haryana, complemented by the 150-acre rail-linked multimodal terminal platform at Village Shivlakha, Kachchh, Gujarat.
+              Manufacturing at Rewari, Haryana, and an integrated rail-linked development at Shivlakha, Gujarat.
             </p>
           </div>
 
@@ -647,7 +636,7 @@ export function HomePage() {
                 Engineering, Quality &amp; Governance
               </h2>
               <p className="mt-4 text-sm sm:text-base text-[#44505e] leading-relaxed">
-                Quality systems, testing and corporate governance support our manufacturing and infrastructure activities.
+                Our manufacturing activities are supported by defined quality systems, engineering tests and relevant certifications.
               </p>
 
               <div className="mt-8 space-y-4">
@@ -739,7 +728,7 @@ export function HomePage() {
                 Investor Information &amp; Disclosures
               </h2>
               <p className="mt-2 text-sm text-[#44505e] max-w-2xl leading-relaxed">
-                Statutory disclosures, financial reports and stock exchange communications for Kalyani Cast Tech Limited (BSE SME: 544023).
+                Annual reports, financial results, shareholding information and corporate disclosures.
               </p>
             </div>
             <Button
@@ -803,7 +792,7 @@ export function HomePage() {
               Discuss Your Business Requirements
             </h2>
             <p className="mt-3 text-sm sm:text-base leading-relaxed text-white/80">
-              Connect with our commercial team to discuss freight containers, precision castings, or rail-linked logistics at Shivlakha.
+              Contact our team about containers, precision castings or Shivlakha infrastructure.
             </p>
           </div>
 

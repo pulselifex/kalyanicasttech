@@ -125,7 +125,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
     it("renders Section 5: Dual Operating Locations & Terminal Footprint with 150-acre allocation", () => {
       render(<HomePage />);
       expect(
-        screen.getByRole("heading", { name: /The Integrated Shivlakha Project & Rewari Works/i })
+        screen.getByRole("heading", { name: /Our Facilities/i })
       ).toBeInTheDocument();
 
       // KMT omitted per Management Clarification 1 (reserved exclusively for Shivlakha page introduction)

@@ -84,22 +84,22 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
   });
 
-  it("automatically advances slides every 2 seconds (2000 ms)", () => {
+  it("automatically advances slides every 4.5 seconds (4500 ms)", () => {
     render(<HomeHeroCarousel />);
 
     expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
 
-    // Advance timer by 2000 ms
+    // Advance timer by 4500 ms
     act(() => {
-      vi.advanceTimersByTime(2000);
+      vi.advanceTimersByTime(4500);
     });
 
     // Should now be slide 2: 20 Feet HC Container
     expect(screen.getByRole("heading", { name: "20 Feet HC Container" })).toBeInTheDocument();
 
-    // Advance by another 2000 ms
+    // Advance by another 4500 ms
     act(() => {
-      vi.advanceTimersByTime(2000);
+      vi.advanceTimersByTime(4500);
     });
 
     // Should now be slide 3: 20 Feet HC Side Access Container
@@ -144,7 +144,7 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     // Mouse leave resumes
     fireEvent.mouseLeave(region);
     act(() => {
-      vi.advanceTimersByTime(2000);
+      vi.advanceTimersByTime(4500);
     });
     expect(screen.getByRole("heading", { name: "20 Feet HC Container" })).toBeInTheDocument();
   });
@@ -158,14 +158,14 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     // Focus pauses
     fireEvent.focus(region);
     act(() => {
-      vi.advanceTimersByTime(4000);
+      vi.advanceTimersByTime(9000);
     });
     expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
 
     // Blur resumes
     fireEvent.blur(region);
     act(() => {
-      vi.advanceTimersByTime(2000);
+      vi.advanceTimersByTime(4500);
     });
     expect(screen.getByRole("heading", { name: "20 Feet HC Container" })).toBeInTheDocument();
   });
@@ -177,7 +177,7 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     // Click to pause
     fireEvent.click(pauseBtn);
     act(() => {
-      vi.advanceTimersByTime(4000);
+      vi.advanceTimersByTime(9000);
     });
     expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
 
@@ -185,7 +185,7 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     const resumeBtn = screen.getByRole("button", { name: /Resume automatic carousel rotation/i });
     fireEvent.click(resumeBtn);
     act(() => {
-      vi.advanceTimersByTime(2000);
+      vi.advanceTimersByTime(4500);
     });
     expect(screen.getByRole("heading", { name: "20 Feet HC Container" })).toBeInTheDocument();
   });

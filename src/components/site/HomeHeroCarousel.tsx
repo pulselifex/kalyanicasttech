@@ -317,13 +317,13 @@ export function HomeHeroCarousel() {
     setCurrentIndex(index);
   }, []);
 
-  // 2-second automatic rotation interval
+  // 4.5-second automatic rotation interval (WP-5B.19)
   useEffect(() => {
     if (!isPlaying || isHovered || isFocused) return;
 
     const timer = setInterval(() => {
       goToNext();
-    }, 2000);
+    }, 4500);
 
     return () => clearInterval(timer);
   }, [isPlaying, isHovered, isFocused, goToNext]);
@@ -482,13 +482,13 @@ export function HomeHeroCarousel() {
               type="button"
               onClick={() => setIsPlaying((prev) => !prev)}
               aria-label={isPlaying ? "Pause automatic carousel rotation" : "Resume automatic carousel rotation"}
-              title={isPlaying ? "Pause rotation (every 2s)" : "Resume rotation"}
+              title={isPlaying ? "Pause rotation (every 4.5s)" : "Resume rotation"}
               className="inline-flex items-center gap-1 rounded-md border border-white/20 bg-white/10 px-2 py-1 text-[11px] font-mono text-white/90 hover:bg-white/20 transition-all cursor-pointer"
             >
               {isPlaying ? (
                 <>
                   <Pause className="h-3 w-3 text-amber-400" />
-                  <span className="hidden md:inline">2s Auto</span>
+                  <span className="hidden md:inline">4.5s Auto</span>
                 </>
               ) : (
                 <>
