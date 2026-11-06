@@ -34,14 +34,14 @@ const shivlakhaAllocations = [
   {
     zone: "Gati Shakti Terminal",
     acres: "30 Acres",
-    status: "Rail Infrastructure Ready",
+    status: "Operational",
     statusColor: "text-emerald-700 bg-emerald-50 border-emerald-200",
-    notes: "Inaugurated 15 September 2026. Broad-gauge rail siding connecting to the Western Railway network. Commercial freight movement subject to railway operating arrangements and scheduling.",
+    notes: "Inaugurated 15 September 2026. Operational broad-gauge rail siding connecting to the Western Railway network. Commercial freight movement subject to railway operating arrangements and scheduling.",
   },
   {
     zone: "Inland Container Terminal",
     acres: "30 Acres",
-    status: "Under Construction",
+    status: "Under development",
     statusColor: "text-amber-700 bg-amber-50 border-amber-200",
     notes: "CBIC approval received 10 September 2026. Dedicated container handling yard and administrative facility under planning and construction.",
   },
@@ -179,9 +179,9 @@ const galleryItems: GalleryItem[] = [
     category: "shivlakha",
     categoryLabel: "Shivlakha Development",
     title: "Gati Shakti Terminal Rail Siding",
-    caption: "Broad-gauge rail siding infrastructure at Shivlakha, inaugurated on 15 September 2026.",
-    image: "/assets/shivlakha/Shivlakha GCT Rail Terminal.jpeg",
-    alt: "Broad gauge rail siding at the Shivlakha Gati Shakti Terminal",
+    caption: "Operational broad-gauge rail siding at Shivlakha, inaugurated on 15 September 2026.",
+    image: "/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg",
+    alt: "Operational rail siding and container rake handling at Gati Shakti Terminal Shivlakha",
   },
   {
     id: "shivlakha-rail-access",
@@ -580,8 +580,8 @@ export function FacilitiesPage() {
               <div className="overflow-hidden rounded-xl border border-white/15 bg-white/5 shadow-2xl backdrop-blur-xs">
                 <div className="aspect-[16/10] w-full overflow-hidden bg-slate-950 relative">
                   <img
-                    src="/assets/shivlakha/Shivlakha GCT Rail Terminal.jpeg"
-                    alt="Shivlakha Gati Shakti Terminal rail siding"
+                    src="/assets/shivlakha/gct-shivlakha-rail-terminal-siding.jpg"
+                    alt="Operational rail siding and track alignment at Shivlakha Gati Shakti Terminal"
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                     loading="lazy"
                   />
@@ -591,7 +591,7 @@ export function FacilitiesPage() {
                   </div>
                 </div>
                 <div className="border-t border-white/10 p-4 text-xs text-white/80">
-                  <strong className="text-white">Shivlakha Rail Siding:</strong> Broad-gauge rail connection at Shivlakha platform.
+                  <strong className="text-white">Gati Shakti Terminal:</strong> Operational broad-gauge rail siding connected to Indian Railways network.
                 </div>
               </div>
             </div>

@@ -74,8 +74,8 @@ const companyMilestones = [
     division: "Division 2 — Terminal",
     desc: "Completion and formal inauguration on 15 September 2026 of the 30-acre Gati Shakti Terminal at Village Shivlakha, Kachchh, Gujarat. Equipped with dedicated broad-gauge railway siding connected directly to the Indian Railways network.",
     evidence: "Shivlakha Terminal Infrastructure Handover & Inauguration Record",
-    photo: "/assets/shivlakha/Shivlakha GCT Rail Terminal.jpeg",
-    caption: "Gati Shakti Terminal (30 Acres) — Rail Infrastructure Ready at Shivlakha",
+    photo: "/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg",
+    caption: "Gati Shakti Terminal (30 Acres) — Operational Rail Siding at Shivlakha",
   },
   {
     year: "Oct 2026",
@@ -104,7 +104,7 @@ const exploreDestinations = [
   {
     title: "Products & Applications",
     href: "/products-applications",
-    desc: "Standard ISO containers, specialized cargo solutions, and certified container corner castings.",
+    desc: "Standard ISO containers, specialized cargo solutions, and Corner Castings manufactured as per ISO 1161 specifications.",
   },
   {
     title: "Innovation & Concepts",
@@ -601,7 +601,7 @@ export function OurJourneyPage() {
               <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-6">
                 <div className="flex items-center justify-between gap-2">
                   <span className="rounded-full bg-emerald-50 border border-emerald-300 px-2.5 py-0.5 font-mono text-xs font-bold text-emerald-800">
-                    Infrastructure Ready
+                    Operational
                   </span>
                   <span className="font-mono text-xs text-[#556579]">30 Acres</span>
                 </div>
@@ -614,8 +614,8 @@ export function OurJourneyPage() {
                   on 15 September 2026.
                 </p>
                 <div className="mt-4 rounded bg-white border border-[#e2e8f0] p-3 text-xs text-[#556579]">
-                  <strong className="text-[#101820]">Operational Note:</strong> Rail infrastructure ready.
-                  Inauguration and readiness do not imply regular scheduled rake operations or published commercial
+                  <strong className="text-[#101820]">Operational Note:</strong> Operational status.
+                  Inauguration and operational status do not imply regular scheduled rake operations or published commercial
                   tariffs; specific movements are evaluated on bilateral feasibility.
                 </div>
               </div>
@@ -662,7 +662,7 @@ export function OurJourneyPage() {
                     <tr>
                       <td className="px-4 py-2.5 font-semibold text-[#101820]">Gati Shakti Terminal</td>
                       <td className="px-4 py-2.5 font-mono text-right text-[#101820]">30 acres</td>
-                      <td className="px-4 py-2.5 text-emerald-800 font-medium">Infrastructure ready (Inaugurated 15 Sept 2026)</td>
+                      <td className="px-4 py-2.5 text-emerald-800 font-medium">Operational (Inaugurated 15 Sept 2026)</td>
                     </tr>
                     <tr>
                       <td className="px-4 py-2.5 font-semibold text-[#101820]">Inland Container Terminal</td>

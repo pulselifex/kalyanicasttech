@@ -145,9 +145,9 @@ describe("Our Journey Page (WP-5B.10)", () => {
       expect(screen.getByRole("heading", { level: 3, name: /^Inland Container Terminal$/i })).toBeInTheDocument();
     });
 
-    it("presents Gati Shakti Terminal as 30 acres and Infrastructure Ready", () => {
+    it("presents Gati Shakti Terminal as 30 acres and Operational", () => {
       render(<OurJourneyPage />);
-      expect(screen.getAllByText("Infrastructure Ready").length).toBeGreaterThan(0);
+      expect(screen.getAllByText("Operational").length).toBeGreaterThan(0);
       expect(screen.getAllByText(/15 Sept(ember)? 2026/i).length).toBeGreaterThan(0);
     });
 

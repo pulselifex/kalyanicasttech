@@ -159,7 +159,7 @@ export const APPROVED_NEWS_UPDATES: NewsUpdateItem[] = [
     year: 2014,
     title: "Commercial Foundry Production & Facility Trials Commenced at Rewari",
     summary:
-      "Commercial trial production commenced at Rewari Works (Haryana), proving induction melting furnaces, chemically bonded sand moulding, and Lloyd's Register certified container corner casting lines.",
+      "Commercial trial production commenced at Rewari Works (Haryana), proving induction melting furnaces, chemically bonded sand moulding, and corner casting production lines manufactured as per ISO 1161 specifications with Lloyd's Register foundry shop approval.",
     category: "Manufacturing Milestone",
     source: "Plant Commissioning Log · Rewari Works",
     image: "/assets/manufacturing/Rewari Factory.jpg",

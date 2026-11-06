@@ -37,11 +37,11 @@ const businessDivisions = [
       },
       {
         title: "Railway Equipment & Rolling Stock",
-        desc: "RDSO Stage-I concept validation for new freight wagons and railway components.",
+        desc: "New Wagon Design has received RDSO Stage-I approval and is progressing through subsequent levels of approval.",
       },
       {
         title: "Foundry Unit & Precision Castings",
-        desc: "Ferrous foundry producing certified ISO 1161 container corner castings and railway components.",
+        desc: "Ferrous foundry producing container corner castings manufactured as per ISO 1161 specifications, and heavy industrial castings.",
       },
     ],
     link: "/manufacturing",
@@ -54,21 +54,21 @@ const businessDivisions = [
     title: "Terminal Division",
     subtitle: "Rail-Linked Logistics Infrastructure",
     location: "Shivlakha Integrated Platform · Kachchh, Gujarat",
-    img: "/assets/shivlakha/Shivlakha GCT Rail Terminal.png",
-    imgAlt: "Gati Shakti Terminal broad-gauge railway siding at Shivlakha, Kachchh",
+    img: "/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg",
+    imgAlt: "Operational container rake handling at Gati Shakti Terminal Shivlakha private rail siding",
     desc: "150-acre integrated development at Shivlakha, comprising terminal infrastructure, a container and wagon manufacturing shed, and land reserved for future expansion.",
     capabilities: [
       {
         title: "Gati Shakti Terminal",
-        desc: "Dedicated broad-gauge railway siding connected directly to the Indian Railways network. Rail infrastructure ready.",
+        desc: "Operational 30-acre terminal with a dedicated broad-gauge railway siding connected directly to the Indian Railways network.",
       },
       {
         title: "Inland Container Terminal",
-        desc: "Inland Container Terminal under development. CBIC approval received on 10 September 2026.",
+        desc: "Under development; CBIC approval received 10 September 2026. Planned 30-acre customs-bonded terminal facility.",
       },
       {
-        title: "Rail-Linked Infrastructure",
-        desc: "Connected to the Indian Railways network.",
+        title: "Integrated Development",
+        desc: "5-acre manufacturing shed and 85-acre land reserve for future expansion.",
       },
     ],
     link: "/shivlakha-rail-logistics",
@@ -107,9 +107,9 @@ const productFamilies = {
   standard: {
     id: "standard",
     name: "Standard ISO Containers",
-    tag: "ISO 1496 Series-1 Certified",
+    tag: "Manufactured to ISO 1496 Series-1 Requirements",
     title: "20' GP & High Cube ISO Freight Containers",
-    desc: "20-foot GP and high-cube containers for multimodal freight movement.",
+    desc: "Manufactured and designed to comply with ISO 1496 Series-1 requirements. 20-foot GP and high-cube containers for multimodal freight movement.",
     specs: [
       "Corten steel construction",
       "Structural welding and inspection",
@@ -152,16 +152,16 @@ const productFamilies = {
   castings: {
     id: "castings",
     name: "Precision Castings & Foundry",
-    tag: "Lloyd's Register EMEA Certified",
-    title: "ISO 1161 Container Corner Castings & Heavy Rolling-Stock Components",
-    desc: "High-integrity carbon-manganese steel castings manufactured in an IS 12117 compliant ferrous foundry.",
+    tag: "Manufactured to ISO 1161",
+    title: "Corner Castings & Heavy Rolling-Stock Components",
+    desc: "High-integrity carbon-manganese steel castings manufactured in an IS 12117 compliant ferrous foundry. Our Corner Castings are manufactured as per ISO 1161 specifications.",
     specs: [
-      "Lloyd's Register approved ISO 1161 corner castings",
+      "Manufactured as per ISO 1161 specifications with Lloyd's Register foundry approval",
       "In-house optical emission spectrometer analysis",
       "Sub-zero Charpy impact and physical tensile testing",
     ],
     img: "/assets/castings/corner-castings-for-containers.png",
-    imgAlt: "Certified ISO 1161 Container Corner Castings manufactured at Rewari Works",
+    imgAlt: "Corner Castings manufactured as per ISO 1161 specifications at Rewari Works",
     link: "/products-applications#precision-castings",
   },
 };
@@ -178,8 +178,8 @@ const facilityLocations = [
     imgAlt: "Heavy steel fabrication bay at Rewari Works, Haryana",
     desc: "Established production plant housing a ferrous foundry, CNC plate preparation, automated boxing jigs, and structural container test rig.",
     highlights: [
-      "Ferrous foundry pouring certified container corner castings",
-      "In-house structural load testing rig for ISO containers",
+      "Ferrous foundry pouring corner castings manufactured as per ISO 1161 specifications",
+      "In-house ISO 1496 structural load-testing facility for container designs",
       "CNC hydraulic press brake and automated welding lines",
       "In-house spectrometer and ultrasonic flaw detection",
     ],
@@ -190,11 +190,11 @@ const facilityLocations = [
     name: "Shivlakha Integrated Platform",
     state: "Kachchh, Gujarat",
     type: "150-Acre Rail-Linked Logistics Platform",
-    img: "/assets/shivlakha/Shivlakha GCT Rail Terminal2.png",
-    imgAlt: "Broad-gauge rail siding and terminal yard at Shivlakha, Gujarat",
+    img: "/assets/shivlakha/gct-shivlakha-rail-terminal-siding.jpg",
+    imgAlt: "Operational broad-gauge railway siding and terminal layout at Shivlakha, Gujarat",
     desc: "150-acre integrated development at Shivlakha, comprising terminal infrastructure, a container and wagon manufacturing shed, and land reserved for future expansion.",
     highlights: [
-      "30 Acres: Gati Shakti Terminal (Rail Infrastructure Ready)",
+      "30 Acres: Gati Shakti Terminal (Operational · Dedicated Rail Siding)",
       "30 Acres: Inland Container Terminal (CBIC approval received on 10 September 2026 · Under development)",
       "5 Acres: Container and wagon manufacturing shed",
       "85 Acres: Future expansion reserve (150 Acres Master Plan)",
@@ -248,8 +248,8 @@ const enquiryPersonas = [
   },
   {
     title: "Precision Castings & Foundry",
-    subtitle: "ISO 1161 Corner Castings & Rolling Stock",
-    desc: "Request certified ISO 1161 container corner castings, locomotive brake blocks, or heavy carbon-manganese industrial castings from our ferrous foundry.",
+    subtitle: "Corner Castings & Rolling Stock",
+    desc: "Enquire about Corner Castings manufactured as per ISO 1161 specifications, locomotive brake blocks, or heavy carbon-manganese industrial castings from our ferrous foundry.",
     cta: "Inquire Castings Supply",
     href: "/contact#enquiry-form",
     icon: Factory,
@@ -647,7 +647,7 @@ export function HomePage() {
                       Lloyd&apos;s Register EMEA Approved Foundry
                     </h4>
                     <p className="text-xs text-[#556579] mt-0.5">
-                      Certificate No: LR2489004WA for container corner castings (Valid to June 2027).
+                      Certificate No: LR2489004WA foundry shop approval for carbon and alloy steel castings (Valid to June 2027).
                     </p>
                   </div>
                 </div>

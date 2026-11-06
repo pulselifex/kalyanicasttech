@@ -132,7 +132,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       expect(screen.queryByText(/KMT Engineering/i)).not.toBeInTheDocument();
 
       // 150-Acre Land Allocation highlights
-      expect(screen.getByText(/30 Acres: Gati Shakti Terminal \(Rail Infrastructure Ready\)/i)).toBeInTheDocument();
+      expect(screen.getByText(/30 Acres: Gati Shakti Terminal \(Operational · Dedicated Rail Siding\)/i)).toBeInTheDocument();
       expect(screen.getByText(/30 Acres: Inland Container Terminal \(CBIC approval received on 10 September 2026 · Under development\)/i)).toBeInTheDocument();
       expect(screen.getByText(/5 Acres: Container and wagon manufacturing shed/i)).toBeInTheDocument();
       expect(screen.getByText(/85 Acres: Future expansion reserve \(150 Acres Master Plan\)/i)).toBeInTheDocument();

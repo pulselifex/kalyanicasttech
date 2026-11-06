@@ -90,7 +90,7 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
   });
 
   describe("Section 4: Distinct Project Components & Status Labels", () => {
-    it("renders Gati Shakti Terminal with 30 acres, 'Infrastructure Ready' badge, and 15 September 2026 inauguration", () => {
+    it("renders Gati Shakti Terminal with 30 acres, 'Operational' badge, and 15 September 2026 inauguration", () => {
       render(<ShivlakhaPage />);
       expect(screen.getByRole("heading", { level: 3, name: /^Gati Shakti Terminal$/i })).toBeInTheDocument();
       expect(screen.getByText("Operational")).toBeInTheDocument();

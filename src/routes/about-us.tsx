@@ -250,7 +250,7 @@ export function AboutUsPage() {
                 </h3>
                 <p className="mt-1 text-xs sm:text-sm text-slate-400 max-w-3xl">
                   Encompasses heavy industrial container fabrication, railway wagon manufacturing, and the
-                  dedicated Foundry Unit producing certified container corner castings and engineering components.
+                  dedicated Foundry Unit producing container corner castings manufactured as per ISO 1161 specifications and engineering components.
                 </p>
               </div>
 
@@ -322,7 +322,7 @@ export function AboutUsPage() {
                     <div className="aspect-[16/10] overflow-hidden rounded-lg bg-slate-900 mb-4 flex items-center justify-center p-3">
                       <img
                         src="/assets/castings/corner-castings-for-containers.png"
-                        alt="Certified container corner castings manufactured by Kalyani Cast Tech"
+                        alt="Container corner castings manufactured as per ISO 1161 specifications"
                         className="h-full w-full object-contain"
                         loading="lazy"
                       />
@@ -333,8 +333,8 @@ export function AboutUsPage() {
                     </h4>
                     <div className="mt-2 space-y-2 text-xs text-slate-400 leading-relaxed">
                       <p>
-                        <strong className="text-slate-300">Corner Castings:</strong> Certified high-grade ferrous corner
-                        castings manufactured to international dimensional and metallurgical tolerances.
+                        <strong className="text-slate-300">Corner Castings:</strong> High-grade ferrous corner
+                        castings manufactured as per ISO 1161 specifications with Lloyd's Register foundry shop approval.
                       </p>
                       <p>
                         <strong className="text-slate-300">Other Engineering Equipment:</strong> Locomotive brake blocks,
@@ -390,7 +390,7 @@ export function AboutUsPage() {
                     <div className="flex items-center justify-between mb-2">
                       <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-800/60 bg-emerald-950/40 px-2.5 py-0.5 text-xs font-mono font-semibold text-emerald-300">
                         <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                        Infrastructure Ready
+                        Operational
                       </span>
                       <span className="font-mono text-xs font-bold text-slate-300">30 Acres</span>
                     </div>
@@ -401,7 +401,7 @@ export function AboutUsPage() {
                       Inaugurated 15 September 2026
                     </p>
                     <p className="mt-2 text-xs text-slate-400 leading-relaxed">
-                      30-acre dedicated rail-linked cargo terminal equipped with private broad-gauge railway siding
+                      30-acre operational rail-linked cargo terminal equipped with private broad-gauge railway siding
                       connected directly to the Indian Railways network, high-mast illumination, and heavy loading apron.
                     </p>
                   </div>

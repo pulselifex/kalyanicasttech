@@ -166,7 +166,7 @@ function ShivlakhaPage() {
           <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
             {/* Left 5 Cols: Narrative & Actions */}
             <div className="lg:col-span-5">
-              {/* Terminal Infrastructure Ready Badge */}
+              {/* Multimodal Platform Badge */}
               <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-blue-300 backdrop-blur-sm">
                 <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
                 150-Acre Multimodal Platform

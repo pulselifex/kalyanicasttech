@@ -31,7 +31,7 @@ const routeGuidance = [
   },
   {
     title: "Shivlakha Cargo & Rail Movements",
-    desc: "For evaluating freight movement, private siding rail logistics, and Gati Shakti Terminal cargo handling in Kachchh.",
+    desc: "For evaluating freight movement, private siding rail logistics, and operational Gati Shakti Terminal cargo handling in Kachchh.",
     channel: "terminal.head@kalyanicasttech.com",
     notes:
       "Include commodity details, monthly volume, frequency, origin, destination and current road mode.",
@@ -74,7 +74,7 @@ const locations = [
       "Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India",
     phone: "Terminal Liaison Desk",
     email: "terminal.head@kalyanicasttech.com",
-    badge: "Gati Shakti Terminal & Logistics Platform",
+    badge: "Operational Gati Shakti Terminal & Logistics Platform",
     icon: Train,
   },
   {
