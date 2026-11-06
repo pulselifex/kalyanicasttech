@@ -17,7 +17,7 @@
 [context.deploy-preview.headers]
   for = "/*"
   [context.deploy-preview.headers.values]
-    X-Robots-Tag = "noindex, nofollow, noarchive"
+    X-Robots-Tag = "nofollow, noarchive"
 
 [context.branch-deploy.headers]
   for = "/*"

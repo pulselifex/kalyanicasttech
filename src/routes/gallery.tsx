@@ -649,7 +649,7 @@ export const HISTORICAL_PHOTO_GALLERY: HistoricalGalleryItem[] = [
     src: "/assets/shivlakha/Admin Shivlakha.jpeg",
     caption: "Shivlakha Inland Container Terminal site (CBIC approval received 10 September 2026; under construction and planning).",
     location: "Shivlakha Inland Container Terminal",
-    sourceRef: "CBIC Section 7 Approval Record",
+    sourceRef: "CBIC In-Principle Approval Record",
   },
 
   // 12. Corporate Events & Activities

@@ -73,7 +73,7 @@ All **27 indexable canonical routes** were evaluated against search intent, bran
 - **Comparative Analysis:**
   1. *Pixel Width:* At 528px, the current title fits comfortably within Google's 600px desktop SERP title boundary without mid-word truncation.
   2. *Statutory Authority:* The current title retains the registered corporate legal name (`Kalyani Cast Tech Limited`), which is mandatory for BSE SME (Scrip: 544023) listing integrity.
-  3. *Foundry Product Differentiation:* "Precision Castings" communicates high-integrity alloy steel casting engineered to ISO 1161 and ASTM A216 WCB specifications, whereas generic "Castings" implies commoditized foundry output.
+  3. *Foundry Product Differentiation:* "Precision Castings" communicates high-integrity alloy steel castings engineered to ISO 1161 specifications (Corner Castings) and IS 12117:1996 (Railway Castings), whereas generic "Castings" implies commoditized foundry output.
 - **Formal Recommendation:** **Retain the current homepage title**. The statutory and technical authority of `Kalyani Cast Tech Limited | Freight Containers & Precision Castings` significantly outweighs the minor character reduction of the alternative, while still displaying completely on standard desktop SERPs.
 
 ### Subpage Title & Description Summary
