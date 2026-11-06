@@ -91,7 +91,7 @@ describe("SiteFooter Component & Collapsible Address Directory (WP-5B.20)", () =
     fireEvent.click(rewariBtn);
 
     expect(rewariBtn).toHaveAttribute("aria-expanded", "true");
-    expect(screen.getByText(/District Rewari, Haryana 123101/i)).toBeInTheDocument();
+    expect(screen.getByText(/District Rewari, Haryana [–-] 123101/i)).toBeInTheDocument();
     expect(screen.getByText(/Container fabrication, ferrous foundry unit/i)).toBeInTheDocument();
   });
 

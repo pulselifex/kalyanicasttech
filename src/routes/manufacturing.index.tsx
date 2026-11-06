@@ -26,7 +26,7 @@ const manufacturingDestinations = [
     num: "02",
     title: "Capabilities & Products",
     headline: "The cargo picks the container. We engineer it.",
-    desc: "A data-driven portfolio spanning Standard ISO boxes, High-Cube containers, Double-Stack Dwarf units, heavy-duty Open-Top Coiltainers, special freight wagons (under development), and ISO 1161 corner castings.",
+    desc: "A data-driven portfolio spanning Standard ISO boxes, High-Cube containers, Double-Stack Dwarf units, heavy-duty Open-Top Coiltainers, special freight wagons (under development), and corner castings manufactured as per ISO 1161 specifications.",
     link: "/products-applications",
     linkText: "View Products Portfolio",
     icon: Boxes,
@@ -38,7 +38,7 @@ const manufacturingDestinations = [
     num: "03",
     title: "Engineering Innovation",
     headline: "Problem-solving hardware for Indian freight.",
-    desc: "Application-specific developments including India's first commercial double-stack dwarf container, 304-grade stainless steel salt boxes, 12.5 m³ CUBOID parcel boxes, and RDSO concept-approved wagons.",
+    desc: "Application-specific developments including India's first commercial double-stack dwarf container, 304-grade stainless steel salt boxes, 12.5 m³ modular parcel boxes, and the New Wagon Design with RDSO Stage-I approval.",
     link: "/innovation",
     linkText: "Explore Innovations",
     icon: Lightbulb,
@@ -50,7 +50,7 @@ const manufacturingDestinations = [
     num: "04",
     title: "Engineering & Quality",
     headline: "From design to testing — engineering under one roof.",
-    desc: "In-house 3D CAD design, optical emission spectrography, NDT flaw detection, and full-scale ISO 1496 Series-1 physical test rig verifying 9-high stacking compressive loads up to 96,012 kg.",
+    desc: "In-house 3D CAD design, optical emission spectrography, NDT flaw detection, and in-house ISO 1496 structural load-testing facility for container designs available at Rewari Works.",
     link: "/engineering-quality",
     linkText: "Explore Engineering & Quality",
     icon: ShieldCheck,
@@ -200,7 +200,7 @@ export function ManufacturingLandingPage() {
                 <ul className="mt-4 space-y-2.5 border-t border-slate-100 pt-4 text-xs sm:text-sm text-[#44505e]">
                   <li className="flex items-start gap-2">
                     <span className="font-bold text-[#1b4b96]">•</span>
-                    <span><strong>Class A Ferrous Foundry (IS 12117):</strong> Lloyd&apos;s Register approved manufacturer of ISO 1161 corner castings and specialized rail components.</span>
+                    <span><strong>Class A Ferrous Foundry (IS 12117):</strong> Lloyd&apos;s Register approved foundry manufacturing corner castings as per ISO 1161 specifications and specialized rail components.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold text-[#1b4b96]">•</span>
@@ -208,7 +208,7 @@ export function ManufacturingLandingPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold text-[#1b4b96]">•</span>
-                    <span><strong>In-House Testing Rig:</strong> 80-tonne physical test frame verified under IRS DLH21X014 for 9-high stacking compressive loads up to 96,012 kg.</span>
+                    <span><strong>In-House ISO 1496 Testing Facility:</strong> In-house structural load-testing facility for container designs available at Rewari Works for container structural testing and engineering quality assurance.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold text-[#1b4b96]">•</span>
@@ -234,14 +234,14 @@ export function ManufacturingLandingPage() {
             <div>
               <div className="relative aspect-[16/10] overflow-hidden bg-slate-900">
                 <img
-                  src="/assets/shivlakha/Shivlakha GCT Rail Terminal.png"
+                  src="/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg"
                   alt="Shivlakha Gujarat Manufacturing Shed and Rail Siding"
                   className="h-full w-full object-cover"
                   loading="lazy"
                 />
-                <div className="absolute top-4 left-4 rounded-full border border-sky-500/30 bg-sky-950/80 px-3 py-1 font-mono text-xs font-bold text-sky-300 backdrop-blur-xs flex items-center gap-1.5">
-                  <span className="h-2 w-2 rounded-full bg-sky-400" />
-                  Infrastructure Ready · Gujarat
+                <div className="absolute top-4 left-4 rounded-full border border-emerald-500/30 bg-emerald-950/80 px-3 py-1 font-mono text-xs font-bold text-emerald-300 backdrop-blur-xs flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-full bg-emerald-400" />
+                  Gati Shakti Terminal Operational · Gujarat
                 </div>
               </div>
 
@@ -263,7 +263,7 @@ export function ManufacturingLandingPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold text-[#1b4b96]">•</span>
-                    <span><strong>Next-Generation Wagon Development:</strong> Production staging for RDSO Stage-I concept-approved specialized freight rolling stock.</span>
+                    <span><strong>New Wagon Design:</strong> Has received RDSO Stage-I approval and is progressing through subsequent levels of approval.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="font-bold text-[#1b4b96]">•</span>

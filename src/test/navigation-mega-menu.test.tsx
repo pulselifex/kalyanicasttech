@@ -103,7 +103,7 @@ describe("SiteHeader & Manufacturing Mega-Menu (WP-5B.2)", () => {
       // 4. Engineering & Quality
       expect(screen.getByText("Engineering & Quality")).toBeDefined();
       expect(
-        screen.getByText(/ISO 1496 Series-1 test rig, 40-tonne UTM, minus 45°C sub-zero impact/i),
+        screen.getByText(/In-house ISO 1496 testing facility, 40-tonne UTM, minus 45°C sub-zero impact/i),
       ).toBeDefined();
       expect(screen.getByText("ISO 1496 Testing")).toBeDefined();
     });

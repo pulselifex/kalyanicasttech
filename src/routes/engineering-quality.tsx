@@ -132,9 +132,9 @@ const qualityProcessPillars = [
 const testingInfrastructure = [
   {
     num: "01",
-    name: "ISO 1496 Series-1 Full-Scale Test Rig",
+    name: "In-House ISO 1496 Structural Load-Testing Facility",
     badge: "Structural Rigidity",
-    desc: "Full-scale hydraulic structural frame capable of applying vertical corner-post stacking loads up to 96,012 kg per post, top/bottom corner lifting forces, and transverse racking integrity tests under calibrated hydraulic load cells at Rewari Works.",
+    desc: "In-house structural load-testing facility for container designs available at Rewari Works: full-scale physical load verification for container structural testing and engineering quality assurance in compliance with applicable ISO 1496 testing requirements.",
   },
   {
     num: "02",
@@ -194,8 +194,8 @@ const engineeringGallery = [
   },
   {
     src: "/assets/castings/corner-castings-for-containers.png",
-    alt: "Container corner castings manufactured to ISO 1161 under Lloyd's Register and IRS Type Approvals",
-    caption: "PRECISION CORNER CASTINGS: Lloyd's Register & IRS Type Approved corner castings manufactured per ISO 1161 · Rewari Foundry",
+    alt: "Container corner castings manufactured as per ISO 1161 specifications at Rewari Foundry",
+    caption: "PRECISION CORNER CASTINGS: Corner castings manufactured as per ISO 1161 specifications with Lloyd's Register foundry approval · Rewari Foundry",
   },
   {
     src: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
@@ -516,7 +516,7 @@ export function EngineeringQualityPage() {
                 Lloyd's Register &amp; IRS Approvals
               </h3>
               <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
-                Independent classification society product type approvals for ISO 1161 container corner castings (Lloyd's Register &amp; IRS), CSC 1972 container safety approval plate, and IS 12117 Class A foundry approval.
+                Independent classification society approvals for our Rewari foundry producing corner castings manufactured as per ISO 1161 specifications (Lloyd's Register &amp; IRS), CSC 1972 container safety compliance, and IS 12117 Class A foundry approval.
               </p>
               <div className="mt-4 rounded bg-[#f8fafc] border border-[#e2e8f0] p-2.5 font-mono text-[11px] text-[#44505e]">
                 ISO 1161 · CSC 1972 · ISO 1496:2013 · IS 12117 Class A

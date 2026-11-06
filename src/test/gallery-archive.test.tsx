@@ -12,7 +12,7 @@ describe("Historical Gallery & Corporate Archive (WP-5B.13 Workstream B)", () =>
 
     const titles = APPROVED_NEWS_UPDATES.map((n) => n.title);
     expect(titles).toContain("RDSO Stage-I Approval for New Wagon Design");
-    expect(titles).toContain("Gati Shakti Terminal Rail Infrastructure Inaugurated at Shivlakha");
+    expect(titles).toContain("Gati Shakti Terminal Operational at Shivlakha");
     expect(titles).toContain("CBIC Approval Received");
     expect(titles).toContain("Kalyani Cast Tech Limited Successfully Lists on BSE SME Platform");
     expect(titles).toContain("Commercial Double-Stack Dwarf Container Run — July 2018");
@@ -85,7 +85,7 @@ describe("Historical Gallery & Corporate Archive (WP-5B.13 Workstream B)", () =>
     fireEvent.click(cornerBtn);
 
     expect(
-      screen.getByText("Lloyd's Register & IRS Approved ISO 1161 Corner Castings")
+      screen.getByText("Corner Castings Manufactured as per ISO 1161 Specifications")
     ).toBeInTheDocument();
   });
 

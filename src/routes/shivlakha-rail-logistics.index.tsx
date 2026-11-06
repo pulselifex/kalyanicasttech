@@ -29,14 +29,14 @@ const landAllocations = [
     name: "Gati Shakti Terminal",
     acres: 30,
     pct: "20.0%",
-    status: "Infrastructure Ready",
+    status: "Operational",
     statusBadgeColor: "bg-emerald-50 text-emerald-800 border-emerald-300",
     dotColor: "bg-emerald-500",
-    inauguration: "Inaugurated 15 September 2026",
+    inauguration: "Operational · Connected to Indian Railways Network",
     summary:
-      "Dedicated 30-acre rail-linked terminal equipped with private broad-gauge railway siding connecting directly to the Indian Railways network.",
+      "Dedicated 30-acre operational rail-linked terminal equipped with private broad-gauge railway siding connecting directly to the Indian Railways network.",
     governanceNote:
-      "Rail infrastructure ready. Inauguration and readiness do not imply regular scheduled rake operations or published commercial tariffs; specific cargo movements are evaluated on bilateral feasibility.",
+      "Gati Shakti Terminal at Shivlakha, Gujarat, is operational and connected to the Indian Railways network. Operational status does not imply regular scheduled rake operations or published commercial tariffs; specific cargo movements are evaluated on bilateral feasibility.",
   },
   {
     id: "icd",
@@ -105,9 +105,9 @@ const strategicPillars = [
 // 6 Authentic Shivlakha Photographs
 const shivlakhaGallery = [
   {
-    src: "/assets/shivlakha/Shivlakha GCT Rail Terminal.png",
+    src: "/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg",
     alt: "Broad-gauge rail siding and terminal tracks connecting to Indian Railways mainline at Shivlakha",
-    caption: "MAINLINE RAIL SIDING: Private broad-gauge siding connecting Shivlakha terminal to Indian Railways network",
+    caption: "OPERATIONAL RAIL SIDING: Rake handling operations at Gati Shakti Terminal, Shivlakha, connected to Indian Railways network",
   },
   {
     src: "/assets/shivlakha/Admin Shivlakha.png",
@@ -120,17 +120,17 @@ const shivlakhaGallery = [
     caption: "MANUFACTURING SHED: Structural container assembly and welding infrastructure on site",
   },
   {
-    src: "/assets/shivlakha/Shivlakha GCT Rail Terminal1.png",
+    src: "/assets/shivlakha/gct-shivlakha-rail-terminal-siding.jpg",
     alt: "Broad-gauge railway track siding with heavy ballast and pre-stressed concrete sleepers at Shivlakha",
     caption: "PERMANENT WAY INFRASTRUCTURE: Ballasted broad-gauge track and concrete sleepers at Shivlakha siding",
   },
   {
-    src: "/assets/shivlakha/Shivlakha GCT Rail Terminal2.png",
+    src: "/assets/shivlakha/gct-shivlakha-yard-operations.jpg",
     alt: "Shivlakha rail yard track layout and terminal staging platform",
     caption: "RAIL TERMINAL STAGING: Dedicated trackage and cargo transfer platform at Shivlakha Gati Shakti Terminal",
   },
   {
-    src: "/assets/shivlakha/Ktech Rail Siding Siding n Plant access via rail.jpg",
+    src: "/assets/shivlakha/gct-shivlakha-rake-handling-aerial.jpg",
     alt: "Rail siding alignment and plant connectivity corridor at Shivlakha platform",
     caption: "CONNECTIVITY CORRIDOR: Rail alignment integrating manufacturing bays with terminal rail siding",
   },
@@ -207,8 +207,8 @@ function ShivlakhaPage() {
               <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-slate-900 shadow-2xl">
                 <div className="aspect-[16/10] w-full">
                   <img
-                    src="/assets/shivlakha/Shivlakha GCT Rail Terminal.png"
-                    alt="Shivlakha Rail Siding and Terminal Infrastructure"
+                    src="/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg"
+                    alt="Operational rail rake handling at Gati Shakti Terminal Shivlakha private rail siding"
                     className="h-full w-full object-cover"
                     loading="eager"
                   />
@@ -220,12 +220,12 @@ function ShivlakhaPage() {
                       Gati Shakti Terminal &amp; Private Rail Siding
                     </span>
                     <p className="text-white/80 font-medium">
-                      Direct broad-gauge rail connectivity linked to Indian Railways network
+                      Operational and connected to the Indian Railways network
                     </p>
                   </div>
                   <span className="rounded-full bg-emerald-950/80 px-3 py-1 font-mono text-[11px] text-emerald-300 backdrop-blur-sm border border-emerald-400/30 flex items-center gap-1.5">
                     <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                    Rail Connectivity Ready
+                    Operational · Connected
                   </span>
                 </div>
               </div>

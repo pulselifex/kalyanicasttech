@@ -485,14 +485,14 @@ export function InnovationPage() {
               <div className="p-5 flex-1 flex flex-col justify-between">
                 <div>
                   <h3 className="font-display text-lg font-bold text-[#101820]">
-                    Next-Generation Low-Platform Container Flat Wagon
+                    New Wagon Design — Next-Generation Low-Platform Container Flat Wagon
                   </h3>
                   <p className="mt-2 text-xs leading-relaxed text-[#44505e]">
-                    Low-deck-height container rail flatcar design study engineered to maximize vertical clearance for high-cube containers and domestic dwarf boxes across electrified rail networks.
+                    New Wagon Design has received RDSO Stage-I approval and is progressing through subsequent levels of approval. Low-deck-height container rail flatcar design study engineered to maximize vertical clearance for high-cube containers and domestic dwarf boxes across electrified rail networks.
                   </p>
                 </div>
                 <div className="mt-4 pt-3 border-t border-[#f1f4f8] text-xs font-mono text-[#1b4b96]">
-                  Status: Concept Design Under Development
+                  Status: RDSO Stage-I Approval Received · Progressing Subsequent Approvals
                 </div>
               </div>
             </div>

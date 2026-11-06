@@ -39,7 +39,7 @@ export const MANUFACTURING_DESTINATIONS: MegaMenuItem[] = [
     to: "/engineering-quality",
     tag: "ISO 1496 Testing",
     description:
-      "ISO 1496 Series-1 test rig, 40-tonne UTM, minus 45°C sub-zero impact testing, USFD and MPI.",
+      "In-house ISO 1496 testing facility, 40-tonne UTM, minus 45°C sub-zero impact testing, USFD and MPI.",
     icon: CheckCircle2,
   },
 ];

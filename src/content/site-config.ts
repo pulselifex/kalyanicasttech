@@ -106,7 +106,7 @@ export const SITE_CONFIG: CorporateConfig = {
     note: "Verified from approved company gap register document and statutory filings (CIN: L26990DL2012PLC242760).",
   },
   corporateOffice: {
-    address: "Mamaria Thethar, District Rewari, Haryana 123101, India",
+    address: "Village Mamaria Thethar, Tehsil Khol, District Rewari, Haryana – 123101, India",
     telephone: "+91-9650891119 / +91-8076389093",
     telephones: ["+91-9650891119", "+91-8076389093"],
     status: "verified",
@@ -114,7 +114,7 @@ export const SITE_CONFIG: CorporateConfig = {
   },
   manufacturingWorks: {
     name: "Rewari Manufacturing Plant",
-    location: "Village Mamaria Thethar, District Rewari, Haryana 123101, India",
+    location: "Village Mamaria Thethar, Tehsil Khol, District Rewari, Haryana – 123101, India",
     telephone: "+91-9650891119 / +91-8076389093",
     telephones: ["+91-9650891119", "+91-8076389093"],
     status: "verified",

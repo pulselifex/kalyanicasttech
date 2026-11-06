@@ -91,9 +91,9 @@ export const PROCESS_STAGES_ASSETS = [
     num: 6,
     id: "stage6TestingRig",
     title: "Load, Floor & Water Testing",
-    tag: "ISO 1496 Series-1",
+    tag: "Structural Load Testing",
     caption:
-      "Shopfloor structural assembly, dimensional quality inspection, and full-scale ISO 1496 Series-1 testing verification.",
+      "Shopfloor structural assembly, dimensional quality inspection, and in-house ISO 1496 testing verification.",
     src: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
     aspect: "16/9",
   },
@@ -106,7 +106,7 @@ export const CONTAINER_MODEL_ASSETS: Record<number, PageAssetConfig> = {
   1: {
     src: "/assets/containers/20' ISO Container on rake.png",
     alt: "20 Feet GP Standard ISO Container on Rail Rake",
-    caption: "20ft General Purpose Dry Freight Container (30.5T Gross · ISO 1496 Series-1)",
+    caption: "20ft General Purpose Dry Freight Container (Manufactured and designed to comply with ISO 1496 Series-1 requirements)",
     aspect: "3/2",
   },
   2: {
@@ -261,9 +261,9 @@ export const FACILITY_ASSETS = {
     aspect: "2/1",
   },
   shivlakhaGct: {
-    src: "/assets/shivlakha/Shivlakha GCT Rail Terminal.png",
-    alt: "Shivlakha Rail Siding and Terminal, Kachchh",
-    caption: "Shivlakha Hub: Gati Shakti Terminal rail siding.",
+    src: "/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg",
+    alt: "Operational rail rake handling at Gati Shakti Terminal Shivlakha private rail siding",
+    caption: "Shivlakha Hub: Gati Shakti Terminal operational rail siding connected to Indian Railways.",
     aspect: "2/1",
   },
   shivlakhaAdmin: {
@@ -405,15 +405,15 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
     aspect: "16/10",
   },
   "/shivlakha-rail-logistics/gati-shakti-terminal": {
-    src: "/assets/shivlakha/Ktech Rail Siding2.jpg",
-    alt: "Gati Shakti Terminal siding and rail track layout",
-    caption: "Private railway track layout supporting broad-gauge rake movement at Shivlakha Gati Shakti Terminal.",
+    src: "/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg",
+    alt: "Operational rail rake handling at Gati Shakti Terminal Shivlakha private rail siding",
+    caption: "OPERATIONAL RAIL SIDING: Rake handling operations at Gati Shakti Terminal, Shivlakha, connected to Indian Railways network.",
     aspect: "16/10",
   },
   "/shivlakha-rail-logistics/gati-shakti-cargo-terminal": {
-    src: "/assets/shivlakha/Ktech Rail Siding2.jpg",
-    alt: "Gati Shakti Terminal siding and rail track layout",
-    caption: "Private railway track layout supporting broad-gauge rake movement at Shivlakha Gati Shakti Terminal.",
+    src: "/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg",
+    alt: "Operational rail rake handling at Gati Shakti Terminal Shivlakha private rail siding",
+    caption: "OPERATIONAL RAIL SIDING: Rake handling operations at Gati Shakti Terminal, Shivlakha, connected to Indian Railways network.",
     aspect: "16/10",
   },
   "/shivlakha-rail-logistics/inland-container-terminal": {

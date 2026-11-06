@@ -57,7 +57,7 @@ describe("WP-5B.4 — Manufacturing Facilities & Capabilities Page (/facilities)
       ).toBeInTheDocument();
 
       expect(
-        screen.getAllByText(/Village Mamaria Thethar, District Rewari/i).length
+        screen.getAllByText(/Village Mamaria Thethar.*District Rewari/i).length
       ).toBeGreaterThanOrEqual(1);
       expect(screen.getByText(/Ferrous Foundry Bays/i)).toBeInTheDocument();
       expect(screen.getByText(/Container Assembly Bays/i)).toBeInTheDocument();
@@ -135,7 +135,7 @@ describe("WP-5B.4 — Manufacturing Facilities & Capabilities Page (/facilities)
         })
       ).toBeInTheDocument();
 
-      expect(screen.getByText(/Full-Scale ISO 1496 Series-1 Testing Rig/i)).toBeInTheDocument();
+      expect(screen.getByText(/In-House ISO 1496 Container Testing Facility/i)).toBeInTheDocument();
       expect(screen.getByText(/Metallurgical & NDT Examination/i)).toBeInTheDocument();
 
       // Certification clarification disclaimer

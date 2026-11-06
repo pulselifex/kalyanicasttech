@@ -149,10 +149,10 @@ const galleryItems: GalleryItem[] = [
     id: "quality-corner-castings",
     category: "quality",
     categoryLabel: "Quality & Testing",
-    title: "ISO 1161 Container Corner Castings",
-    caption: "High-integrity corner castings cast to ISO 1161 specifications with Lloyd's Register shop approval.",
+    title: "Container Corner Castings",
+    caption: "High-integrity corner castings manufactured as per ISO 1161 specifications with Lloyd's Register foundry shop approval.",
     image: "/assets/castings/corner-castings-for-containers.png",
-    alt: "Precision-machined ISO 1161 container corner castings",
+    alt: "Container corner castings manufactured as per ISO 1161 specifications",
   },
   {
     id: "quality-rolling-stock-casting",
@@ -339,7 +339,7 @@ export function FacilitiesPage() {
               </h2>
               <div className="mt-2 flex items-center gap-2 text-xs font-mono text-[#1b4b96]">
                 <MapPin className="h-4 w-4 shrink-0" />
-                <span>Village Mamaria Thethar, District Rewari, Haryana – 123101</span>
+                <span>Village Mamaria Thethar, Tehsil Khol, District Rewari, Haryana – 123101, India</span>
               </div>
 
               <div className="mt-6 space-y-4 text-sm sm:text-base leading-relaxed text-[#44505e]">
@@ -347,7 +347,7 @@ export function FacilitiesPage() {
                   Rewari Works is the established industrial engineering base of Kalyani Cast Tech Limited. Located approximately 90 kilometres southwest of New Delhi, the facility integrates ferrous foundry operations, specialized container fabrication bays, and physical structural testing infrastructure under one roof.
                 </p>
                 <p>
-                  Rooted in metallurgical discipline, the plant operates a dedicated ferrous foundry producing precision castings for Indian Railways rolling stock and heavy industry, alongside Lloyd&apos;s Register approved ISO 1161 container corner castings.
+                  Rooted in metallurgical discipline, the plant operates a dedicated ferrous foundry producing precision castings for Indian Railways rolling stock and heavy industry, alongside container corner castings manufactured as per ISO 1161 specifications under Lloyd&apos;s Register foundry approval.
                 </p>
                 <p>
                   The works houses multiple fabrication bays equipped for semi-automatic GMAW/FCAW welding, panel assembly, surface shot-blasting, and epoxy primer/polyurethane spray finishing booths.
@@ -660,11 +660,11 @@ export function FacilitiesPage() {
                   <div className="flex items-center gap-3">
                     <Layers className="h-5 w-5 text-[#1b4b96]" />
                     <h3 className="font-display text-base font-bold text-[#101820]">
-                      Full-Scale ISO 1496 Series-1 Testing Rig
+                      In-House ISO 1496 Container Testing Facility
                     </h3>
                   </div>
                   <p className="mt-2 text-sm text-[#44505e] leading-relaxed">
-                    Rewari Works operates a full-scale structural testing rig for physical verification of container prototypes: 9-high stacking rigidity (86,400 kg per corner post), transverse racking, longitudinal restraint, floor proof load, and weatherproof water spray testing.
+                    Rewari Works operates an in-house structural load-testing facility for container designs: full-scale physical load verification for container structural testing and engineering quality assurance in compliance with applicable ISO 1496 testing requirements.
                   </p>
                 </div>
 
@@ -703,17 +703,17 @@ export function FacilitiesPage() {
                 <div className="aspect-[4/3] w-full overflow-hidden">
                   <img
                     src="/assets/castings/corner-castings-for-containers.png"
-                    alt="Lloyd's Register approved container corner castings"
+                    alt="Container corner castings manufactured as per ISO 1161 specifications"
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                     loading="lazy"
                   />
                 </div>
                 <div className="p-4 bg-white border-t border-[#d9dfe6]">
                   <h4 className="font-display text-sm font-bold text-[#101820]">
-                    ISO 1161 Container Corner Castings
+                    Container Corner Castings
                   </h4>
                   <p className="mt-1 text-xs text-[#44505e]">
-                    Lloyd&apos;s Register approved corner casting components produced to strict dimensional and metallurgical tolerances.
+                    Our Corner Castings are manufactured as per ISO 1161 specifications at our Rewari foundry with Lloyd&apos;s Register foundry shop approval.
                   </p>
                 </div>
               </div>

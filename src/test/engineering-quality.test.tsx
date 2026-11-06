@@ -86,7 +86,7 @@ describe("Engineering & Quality Page (WP-5B.7 Objective C)", () => {
   describe("Section 4: Testing & Inspection Infrastructure", () => {
     it("renders the 8 in-house testing facilities at Rewari Works", () => {
       render(<EngineeringQualityPage />);
-      expect(screen.getByRole("heading", { level: 3, name: /ISO 1496 Series-1 Full-Scale Test Rig/i })).toBeInTheDocument();
+      expect(screen.getByRole("heading", { level: 3, name: /In-House ISO 1496 Structural Load-Testing Facility/i })).toBeInTheDocument();
       expect(screen.getByRole("heading", { level: 3, name: /Floor-Strength Dynamic Axle Load Tester/i })).toBeInTheDocument();
       expect(screen.getByRole("heading", { level: 3, name: /24-Element Optical Emission Spectrometer/i })).toBeInTheDocument();
       expect(screen.getByRole("heading", { level: 3, name: /40-Tonne Universal Testing Machine/i })).toBeInTheDocument();
@@ -138,7 +138,7 @@ describe("Engineering & Quality Page (WP-5B.7 Objective C)", () => {
       const galleryAlts = [
         /Container structural welding inspection and ISO 1496 verification protocol/i,
         /Hydraulic container boxing fixture verifying squareness/i,
-        /Container corner castings manufactured to ISO 1161/i,
+        /Container corner castings manufactured as per ISO 1161/i,
         /Industrial container fabrication workshop and structural assembly bay/i,
         /Precision metal forming, CNC shearing and brake-press tooling/i,
         /Finished freight containers exiting the paint curing booth/i,

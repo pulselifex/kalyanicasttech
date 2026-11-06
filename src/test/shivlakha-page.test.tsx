@@ -93,15 +93,15 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
     it("renders Gati Shakti Terminal with 30 acres, 'Infrastructure Ready' badge, and 15 September 2026 inauguration", () => {
       render(<ShivlakhaPage />);
       expect(screen.getByRole("heading", { level: 3, name: /^Gati Shakti Terminal$/i })).toBeInTheDocument();
-      expect(screen.getByText("Infrastructure Ready")).toBeInTheDocument();
-      expect(screen.getByText(/Inaugurated 15 September 2026/i)).toBeInTheDocument();
+      expect(screen.getByText("Operational")).toBeInTheDocument();
+      expect(screen.getAllByText(/Connected to Indian Railways Network/i).length).toBeGreaterThanOrEqual(1);
     });
 
     it("ensures Gati Shakti Terminal is not represented as having regular commercial service, scheduled rakes, or published tariffs", () => {
       render(<ShivlakhaPage />);
       expect(
         screen.getByText(
-          /Inauguration and readiness do not imply regular scheduled rake operations or published commercial tariffs/i
+          /Operational status does not imply regular scheduled rake operations or published commercial tariffs/i
         )
       ).toBeInTheDocument();
     });

@@ -76,9 +76,9 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     cubicCapacity: "33.07 m³ / 1,168 cu.ft",
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,012 kg / 211,670 lb",
-    standardRef: "ISO 1496-1 Series-1 Freight Container · IRS Certified",
+    standardRef: "Manufactured and designed to comply with ISO 1496 Series-1 requirements",
     commercialAdvantage:
-      "Built and tested on our in-house ISO 1496 Series-1 test rig with IRS Capacity Certification (DLH21X014); delivers 28,250 kg max payload at 30,500 kg gross.",
+      "Manufactured and designed to comply with ISO 1496 Series-1 requirements. Verified through in-house structural load testing at Rewari Works with IRS Works Capacity Assessment (DLH21X014); delivers 28,250 kg max payload at 30,500 kg gross.",
   },
   {
     id: 2,
@@ -95,9 +95,9 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     cubicCapacity: "37.30 m³ / 1,317 cu.ft",
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,012 kg / 211,670 lb",
-    standardRef: "ISO 1496-1 High-Cube · IRS Report DLH21X014",
+    standardRef: "Manufactured and designed to comply with ISO 1496 Series-1 requirements",
     commercialAdvantage:
-      "Built and tested on our in-house ISO 1496 Series-1 test rig with IRS Capacity Certification (DLH21X014); delivers 34,050 kg max payload at 36,500 kg gross (37.30 m³ volume).",
+      "Manufactured and designed to comply with ISO 1496 Series-1 requirements. Verified through in-house structural load testing at Rewari Works with IRS Works Capacity Assessment (DLH21X014); delivers 34,050 kg max payload at 36,500 kg gross (37.30 m³ volume).",
   },
   {
     id: 3,
@@ -134,7 +134,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     cubicCapacity: "76.09 m³ (Standard ISO 40' HC) / up to 84.00 m³ (Cotton bale configuration)",
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,000 kg / 211,644 lb",
-    standardRef: "High-Cube Volumetric Standard · ISO 1496 Series-1 · CSC 1972 · IRS Certified",
+    standardRef: "High-Cube Volumetric Design · ISO 1496 Series-1 · CSC 1972",
     commercialAdvantage:
       "Delivers 76.09 m³ standard ISO capacity with 35,300 kg max payload at 40,000 kg gross weight. For agricultural and textile corridors, high-cube internal geometry accommodates up to 84.00 m³ specialized packing configurations for compressed cotton bales.",
   },
@@ -405,12 +405,12 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     cubicCapacity: "33.07 m³ / 1,168 cu.ft",
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "96,012 kg / 211,670 lb",
-    standardRef: "ISO 1496 Series-1 · CSC 1972 · IRS Certified · Lloyd's Register",
+    standardRef: "ISO 1496 Series-1 Design · CSC 1972",
     featured: true,
     specificationsOnly: true,
     imagePending: true,
     commercialAdvantage:
-      "Specifications-only record: Developed for marine salt transport in strategic collaboration with Jindal Stainless and rigorously field-trialed at Bhimasar, Gandhidham. Constructed with 304-grade stainless steel to resist severe saline corrosion from raw marine salt while maintaining an ultra-light 2.6 MT tare weight (2,600 kg). Certified strictly to ISO 1496 Series-1, CSC 1972, IRS, and Lloyd's Register. Authentic production photography pending engineering release.",
+      "Specifications-only record: Developed for marine salt transport in strategic collaboration with Jindal Stainless and rigorously field-trialed at Bhimasar, Gandhidham. Constructed with 304-grade stainless steel to resist severe saline corrosion from raw marine salt while maintaining an ultra-light 2.6 MT tare weight (2,600 kg). Designed to comply with ISO 1496 Series-1 and CSC 1972 requirements. Authentic production photography pending engineering release.",
   },
 ];
 
@@ -808,7 +808,7 @@ export function ContainerCatalog() {
                     {selectedModel.categoryLabel}
                   </span>
                   <span className="font-mono text-xs text-[#1b4b96]">
-                    ISO / IRS Certified Spec
+                    Verified Engineering Specification
                   </span>
                 </div>
                 <SheetTitle className="mt-3 font-display text-2xl font-bold text-[#101820]">

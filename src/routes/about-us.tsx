@@ -511,7 +511,7 @@ export function AboutUsPage() {
                 <h3 className="text-sm font-bold text-white">Inspection &amp; Quality Control</h3>
                 <p className="mt-1.5 text-xs text-slate-400 leading-relaxed">
                   Spectrometric chemical analysis, weld non-destructive testing (NDT), ultrasonic flaw detection, and
-                  formal ISO 1496 Series-1 physical load testing verify structural performance.
+                  in-house ISO 1496 structural load testing verify structural performance.
                 </p>
               </div>
 
@@ -629,7 +629,7 @@ export function AboutUsPage() {
                 Engineering &amp; Quality &rarr;
               </h3>
               <p className="mt-1 text-xs text-slate-400 leading-relaxed">
-                Review full-scale ISO 1496 stacking test rig, laboratory equipment, and quality assurance framework.
+                Review in-house ISO 1496 testing facility, laboratory equipment, and quality assurance framework.
               </p>
             </SiteLink>
 

@@ -82,7 +82,7 @@ const companyMilestones = [
     title: "RDSO Stage-I Approval for New Wagon Design",
     badge: "Advanced Engineering",
     division: "Division 1 — Manufacturing",
-    desc: "Receipt of Stage-I approval from the Research Designs and Standards Organisation (RDSO, Ministry of Railways) for the new wagon design. Stage-I approval represents preliminary concept validation and does not constitute commercial production clearance or rolling-stock availability.",
+    desc: "New Wagon Design has received RDSO Stage-I approval and is progressing through subsequent levels of approval. Stage-I approval represents concept validation and does not constitute commercial production clearance or rolling-stock availability.",
     evidence: "RDSO Stage-I Concept Approval Notification · Ministry of Railways",
     photo: "/assets/containers/Next-Generation Container Wagon Design.png",
     caption: "Specialized Freight Wagon Rolling Stock Design Concept",
@@ -423,7 +423,7 @@ export function OurJourneyPage() {
                 <span className="font-mono text-xs font-bold text-amber-300">Movement 01</span>
                 <h3 className="mt-2 font-display text-base font-bold text-white">Foundry Melt &amp; Metallurgy</h3>
                 <p className="mt-2 text-xs leading-relaxed text-white/75">
-                  Induction furnace melt streams, optical emission spectroscopy, and precision pouring of Lloyd&apos;s Register approved ISO 1161 container corner castings at Rewari Works.
+                  Induction furnace melt streams, optical emission spectroscopy, and precision pouring of corner castings manufactured as per ISO 1161 specifications at Rewari Works.
                 </p>
               </div>
 
@@ -431,7 +431,7 @@ export function OurJourneyPage() {
                 <span className="font-mono text-xs font-bold text-amber-300">Movement 02</span>
                 <h3 className="mt-2 font-display text-base font-bold text-white">Structural Fabrication &amp; Rig</h3>
                 <p className="mt-2 text-xs leading-relaxed text-white/75">
-                  High-cube and dwarf container assembly in specialized boxing jigs, GMAW welding passes, and full-scale 80T ISO 1496 load-testing rig verifying 9-high stacking rigidity.
+                  High-cube and dwarf container assembly in specialized boxing jigs, GMAW welding passes, and in-house ISO 1496 structural load-testing facility for container designs available at Rewari Works.
                 </p>
               </div>
 
@@ -447,7 +447,7 @@ export function OurJourneyPage() {
                 <span className="font-mono text-xs font-bold text-amber-300">Movement 04</span>
                 <h3 className="mt-2 font-display text-base font-bold text-white">Shivlakha Multimodal Platform</h3>
                 <p className="mt-2 text-xs leading-relaxed text-white/75">
-                  Cinematic 4K drone cinematography showcasing the 150-acre contiguous land bank, private broad-gauge railway siding, and 5-acre covered rolling-stock fabrication shed in Gujarat.
+                  Cinematic aerial cinematography showcasing the 150-acre contiguous land bank, operational Gati Shakti Terminal with private broad-gauge railway siding, and 5-acre covered fabrication shed in Gujarat.
                 </p>
               </div>
             </div>
@@ -525,7 +525,7 @@ export function OurJourneyPage() {
                   </div>
                   <p className="mt-3 text-xs sm:text-sm text-[#44505e] leading-relaxed">
                     Next-generation rolling-stock concept designs engineered for heavy freight corridors, including
-                    RDSO Stage-I approved wagon concepts designed to optimize axle load and double-stack container clearance.
+                    the New Wagon Design with RDSO Stage-I approval progressing through subsequent approval levels.
                   </p>
                 </div>
                 <div className="mt-6 pt-4 border-t border-[#e2e8f0]">
@@ -548,8 +548,8 @@ export function OurJourneyPage() {
                     </h3>
                   </div>
                   <p className="mt-3 text-xs sm:text-sm text-[#44505e] leading-relaxed">
-                    Operates an IS 12117 Class A ferrous foundry at Rewari producing precision castings, certified
-                    ISO 1161 container corner castings (Lloyd&apos;s Register and IRS approved), and critical locomotive components.
+                    Operates an IS 12117 Class A ferrous foundry at Rewari producing precision castings, corner
+                    castings manufactured as per ISO 1161 specifications (with Lloyd&apos;s Register and IRS foundry approvals), and critical locomotive components.
                   </p>
                 </div>
                 <div className="mt-6 pt-4 border-t border-[#e2e8f0]">

@@ -61,7 +61,7 @@ const locations = [
     num: "2",
     name: "Rewari Manufacturing Works",
     address:
-      "Village Mamaria Thethar, District Rewari, Haryana - 123101, India (90 km from New Delhi Airport)",
+      "Village Mamaria Thethar, Tehsil Khol, District Rewari, Haryana – 123101, India (90 km from New Delhi Airport)",
     phone: "+91-8076389093 / +91-9650891119",
     email: "business.development@kalyanicasttech.com",
     badge: "5 Acres · Operational Plant",

@@ -27,11 +27,11 @@ const financialHighlights = [
 const materialDisclosures = [
   {
     date: "26 October 2026",
-    title: "RDSO Stage-I Concept Design Approval for Specialized Railway Wagons",
+    title: "RDSO Stage-I Approval for New Wagon Design",
     reg: "Regulation 30 (LODR)",
     authority: "RDSO, Ministry of Railways",
-    desc: "Kalyani Cast Tech Limited secured formal Stage-I Concept Design Approval from RDSO (Ministry of Railways) on 26 October 2026 for its next-generation specialized freight railway wagons engineered to carry ISO, domestic, and dwarf containers. Supported by ~2,400 wagons/annum licensed capacity under execution at Shivlakha.",
-    status: "🟢 Concept Approval Received",
+    desc: "New Wagon Design has received RDSO Stage-I approval from Research Designs and Standards Organisation (RDSO, Ministry of Railways) on 26 October 2026 and is progressing through subsequent levels of approval.",
+    status: "🟢 Stage-I Approval Received",
   },
   {
     date: "30 September 2026",

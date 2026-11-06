@@ -263,7 +263,7 @@
             "p": "Registered Office: B-144, Second Floor, DDA Shed, Phase-1, Okhla Industrial Area Phase-1, New Delhi – 110020, India. Telephone: +91-9650891119. Email: info@kalyanicasttech.com."
           },
           {
-            "p": "Principal Manufacturing Works: Village Mamaria Thethar, District Rewari, Haryana – 123101, India."
+            "p": "Principal Manufacturing Works: Village Mamaria Thethar, Tehsil Khol, District Rewari, Haryana – 123101, India."
           },
           {
             "p": "Shivlakha Rail & Logistics Platform: Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India."
@@ -903,7 +903,7 @@
     ],
     "url": "/manufacturing",
     "seoTitle": "Container & Foundry Manufacturing | Kalyani Cast Tech",
-    "meta": "Container fabrication lines, a Class A ferrous foundry to IS 12117:1996 and an ISO 1496 Series-1 test rig at Rewari, Haryana.",
+    "meta": "Container fabrication lines, a Class A ferrous foundry to IS 12117:1996 and an in-house ISO 1496 structural load-testing facility at Rewari, Haryana.",
     "h1": "Container & Foundry Manufacturing",
     "hero": "Container products, specialised cargo applications and the technical work that sits behind both.",
     "primaryCta": "Explore Container Products",
@@ -1208,18 +1208,18 @@
     "name": "Gati Shakti Terminal",
     "sections": [
       {
-        "heading": "Role within the platform",
+        "heading": "Operational status and railway connectivity",
         "body": [
           {
-            "p": "The Gati Shakti Terminal is one part of the Shivlakha rail and logistics platform. Whether it is relevant to a particular business depends on the cargo, the origin and destination, the handling requirement, rail availability and the first- and last-mile arrangements."
+            "p": "Gati Shakti Terminal at Shivlakha, Gujarat, is operational and connected to the Indian Railways network. The 30-acre terminal is equipped with a private broad-gauge railway siding facilitating block-rake cargo handling."
           }
         ]
       },
       {
-        "heading": "Assessing cargo suitability",
+        "heading": "Assessing cargo movement and feasibility",
         "body": [
           {
-            "p": "A practical evaluation looks at the commodity, shipment size and frequency, loading method, equipment, handling, route, documentation and timing. A terminal location by itself does not establish that a particular route or service is available."
+            "p": "Operational terminal status does not imply regular scheduled commercial services, train frequency, daily throughput, or published tariffs. Siding placements and cargo movements are coordinated on bilateral operational feasibility."
           }
         ]
       },
@@ -1227,10 +1227,7 @@
         "heading": "Discuss your requirement",
         "body": [
           {
-            "p": "Share the cargo type, the movement locations, estimated volume, frequency and the current logistics arrangement. We will identify the operational and commercial questions that have to be answered before a trial or a proposal is considered."
-          },
-          {
-            "p": "An enquiry starts the assessment. It does not confirm a service, a tariff or a start date."
+            "p": "Share your cargo profile, origin and destination, volume, and movement requirements. An initial enquiry initiates feasibility review; it does not confirm a service commitment, tariff, or start date."
           }
         ]
       }
@@ -1255,9 +1252,9 @@
     ],
     "url": "/shivlakha-rail-logistics/gati-shakti-terminal",
     "seoTitle": "Gati Shakti Terminal, Shivlakha | Kalyani Cast Tech",
-    "meta": "The Gati Shakti Terminal at Shivlakha and how to assess a cargo requirement against confirmed operating scope and availability.",
+    "meta": "Gati Shakti Terminal at Shivlakha, Gujarat, is operational and connected to the Indian Railways network.",
     "h1": "Gati Shakti Terminal at Shivlakha",
-    "hero": "A rail-linked cargo-handling component within the wider Shivlakha development.",
+    "hero": "Gati Shakti Terminal at Shivlakha, Gujarat, is operational and connected to the Indian Railways network.",
     "primaryCta": "Discuss Cargo at Shivlakha",
     "secondaryCta": "Read About the Inland Container Terminal",
     "visual": "Terminal-side photograph or schematic showing the rail interface. Confirm operating status wording alongside any visual of the terminal."
@@ -2532,7 +2529,7 @@
     "seoTitle": "Engineering & Quality | Kalyani Cast Tech Limited",
     "meta": "In-house container structural testing, optical emission spectrometry, certified NDT inspection, and quality management at Kalyani Cast Tech Limited, Rewari Works.",
     "h1": "Engineering Precision. Manufacturing Confidence.",
-    "hero": "In-house 3D CAD design, metallurgical spectroscopy, certified non-destructive testing, and full-scale ISO 1496 Series-1 load validation under one roof at Kalyani Cast Tech Limited.",
+    "hero": "In-house 3D CAD design, metallurgical spectroscopy, certified non-destructive testing, and in-house ISO 1496 load validation under one roof at Kalyani Cast Tech Limited.",
     "primaryCta": "Manufacturing Process",
     "secondaryCta": "View Certifications",
     "links": [

@@ -366,7 +366,7 @@ export function SiteFooter() {
                     </a>
                   </span>
                   <span>
-                    <strong className="text-white/90">Scope:</strong> Container fabrication, ferrous foundry unit, and full-scale ISO 1496 load testing rig.
+                    <strong className="text-white/90">Scope:</strong> Container fabrication, ferrous foundry unit, and in-house ISO 1496 structural load-testing facility.
                   </span>
                 </div>
               </div>

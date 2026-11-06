@@ -322,7 +322,7 @@ export function ProductsApplicationsPage() {
                 },
                 {
                   title: "Precision Foundry & Rail Castings",
-                  desc: "Lloyd's Register certified ISO 1161 container corner fittings and locomotive components cast at our Rewari Class A foundry (IS 12117:1996).",
+                  desc: "Our Corner Castings are manufactured as per ISO 1161 specifications at our Rewari Class A foundry (IS 12117:1996) with Lloyd's Register foundry approval, alongside critical locomotive components.",
                   anchor: "castings",
                   tag: "IS 12117 Class A",
                   img: "/assets/castings/corner-castings-for-containers.png",
@@ -590,11 +590,11 @@ export function ProductsApplicationsPage() {
                 <div className="lg:col-span-7">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
-                      ISO 1161 &amp; Dwarf Container Fittings
+                      Manufactured to ISO 1161 Specifications
                     </span>
                     <span className="text-gray-300">&middot;</span>
                     <span className="rounded-full border border-emerald-300 bg-emerald-50 px-2.5 py-0.5 font-mono text-xs font-bold text-emerald-800">
-                      Lloyd&apos;s Register &amp; IRS Approved
+                      Lloyd&apos;s Register &amp; IRS Approved Foundry
                     </span>
                   </div>
 
@@ -602,11 +602,11 @@ export function ProductsApplicationsPage() {
                     Container Corner Castings
                   </h4>
                   <p className="mt-1 font-mono text-xs font-semibold text-[#1b4b96]">
-                    Standard ISO 1161 &amp; 242 &times; 115 &times; 178 mm Wide-Body Dwarf Corner Fittings
+                    Manufactured as per ISO 1161 specifications &amp; 242 &times; 115 &times; 178 mm Wide-Body Dwarf Corner Fittings
                   </p>
 
                   <p className="mt-3 text-sm leading-relaxed text-[#44505e]">
-                    Precision cast steel corner fittings engineered to withstand extreme static stacking loads, dynamic railway shunting impacts, and standardized container twistlock securing. Cast in certified high-tensile structural steel with verified low-temperature impact properties and excellent weldability for structural integration into container corner posts.
+                    Our Corner Castings are manufactured as per ISO 1161 specifications. Precision cast steel corner fittings engineered to withstand extreme static stacking loads, dynamic railway shunting impacts, and standardized container twistlock securing. Cast in high-tensile structural steel with verified low-temperature impact properties and excellent weldability for structural integration into container corner posts.
                   </p>
 
                   <div className="mt-5 grid gap-3 sm:grid-cols-2 text-xs">
@@ -615,7 +615,7 @@ export function ProductsApplicationsPage() {
                         Standard ISO 1161 Castings
                       </strong>
                       <span className="mt-1 block text-[#44505e]">
-                        Certified for 20 ft and 40 ft international ISO shipping containers with universal top/bottom aperture geometry.
+                        Manufactured as per ISO 1161 specifications for 20 ft and 40 ft international ISO shipping containers with universal top/bottom aperture geometry.
                       </span>
                     </div>
                     <div className="rounded-lg border border-[#d9dfe6] bg-white p-3">
