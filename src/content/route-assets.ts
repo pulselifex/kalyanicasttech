@@ -412,9 +412,9 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
   },
   "/shivlakha-rail-logistics/inland-container-depot": {
     src: "/assets/shivlakha/Detailed Diagram of KTech Shivlakha Project.jpeg",
-    alt: "Shivlakha ICD multimodal layout diagram",
+    alt: "Shivlakha Inland Container Terminal multimodal layout diagram",
     caption:
-      "Multimodal container staging and inland depot handling infrastructure under development at Shivlakha.",
+      "Multimodal container staging and Inland Container Terminal handling infrastructure under development at Shivlakha.",
     aspect: "16/10",
   },
   "/company/leadership": {

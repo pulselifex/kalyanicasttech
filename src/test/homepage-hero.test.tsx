@@ -52,7 +52,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       // Controls present
       expect(screen.getByRole("button", { name: /Previous product slide/i })).toBeInTheDocument();
       expect(screen.getByRole("button", { name: /Next product slide/i })).toBeInTheDocument();
-      expect(screen.getByRole("button", { name: /Pause automatic carousel rotation/i })).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: /Pause slideshow/i })).toBeInTheDocument();
     });
   });
 
@@ -65,7 +65,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
         })
       ).toBeInTheDocument();
 
-      expect(screen.getByText(/Corporate Architecture · BSE SME: 544023/i)).toBeInTheDocument();
+      expect(screen.getByText("Business Divisions")).toBeInTheDocument();
       expect(screen.getByText("Manufacturing Division")).toBeInTheDocument();
       expect(screen.getByText("Terminal Division")).toBeInTheDocument();
 
@@ -133,7 +133,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
 
       // 150-Acre Land Allocation highlights
       expect(screen.getByText(/30 Acres: Gati Shakti Terminal \(Rail Infrastructure Ready\)/i)).toBeInTheDocument();
-      expect(screen.getByText(/30 Acres: Inland Container Terminal \(CBIC LoI · Under Development\)/i)).toBeInTheDocument();
+      expect(screen.getByText(/30 Acres: Inland Container Terminal \(CBIC approval received on 10 September 2026 · Under development\)/i)).toBeInTheDocument();
       expect(screen.getByText(/5 Acres: Container and wagon manufacturing shed/i)).toBeInTheDocument();
       expect(screen.getByText(/85 Acres: Future expansion reserve \(150 Acres Master Plan\)/i)).toBeInTheDocument();
 
@@ -162,11 +162,11 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       ).toBeInTheDocument();
 
       expect(screen.getByText("Lloyd's Register EMEA Approved Foundry")).toBeInTheDocument();
-      expect(screen.getByText("Triple ISO Management Accreditations")).toBeInTheDocument();
+      expect(screen.getByText("ISO Management System Certifications")).toBeInTheDocument();
       expect(screen.getByText("In-House Metallurgical & NDT Labs")).toBeInTheDocument();
       expect(screen.getByText("Listed Corporate Governance & Transparency")).toBeInTheDocument();
 
-      expect(screen.getByRole("link", { name: /Review Quality Rig & Testing/i })).toHaveAttribute(
+      expect(screen.getByRole("link", { name: /Explore Engineering & Quality/i })).toHaveAttribute(
         "href",
         "/engineering-quality"
       );
@@ -210,7 +210,7 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       expect(castingsInquiry).toBeInTheDocument();
       expect(castingsInquiry).toHaveAttribute("href", "/contact#enquiry-form");
 
-      const railInquiry = screen.getByRole("link", { name: /Inquire Rail Siding Access/i });
+      const railInquiry = screen.getByRole("link", { name: /Enquire About Infrastructure/i });
       expect(railInquiry).toBeInTheDocument();
       expect(railInquiry).toHaveAttribute("href", "/contact#enquiry-form");
 

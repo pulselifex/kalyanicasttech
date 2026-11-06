@@ -149,11 +149,11 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     dimBadge: "30 Acres Paved Container Yard · Target April 2027",
     headline: "Customs-Bonded Inland Container Terminal & Container Freight Station",
     description:
-      "30-acre planned customs-bonded container terminal backed by CBIC Letter of Intent (LoI) issued on 10 September 2026. Target Operational Date: April 2027 / Q1 FY 2027-28 (Statutory operationalization window up to 10 September 2027).",
+      "30-acre Inland Container Terminal. CBIC approval received on 10 September 2026. The Inland Container Terminal is under development. Target Operational Date: April 2027 / Q1 FY 2027-28.",
     specs: [
       { label: "Total Yard Area", value: "30 Acres Paved Surface" },
       { label: "Target Operational Date", value: "April 2027 / Q1 FY 2027-28" },
-      { label: "Statutory Approval", value: "CBIC LoI dated 10 Sept 2026 (Backstop: 10 Sept 2027)" },
+      { label: "Statutory Approval", value: "CBIC approval received on 10 September 2026 (Under development)" },
       { label: "Customs Facilities", value: "Bonded Warehouse & EDI Clearance Desk" },
     ],
     hotspot: { x: 514, y: 275 },
@@ -679,7 +679,7 @@ export function ShivlakhaInteractiveMasterplan() {
                   {/* Mask 3: Inland Container Terminal: 30 Acres · Target April 2027 */}
                   <rect x="415" y="216" width="230" height="42" rx="5" fill="#0f172a" fillOpacity="0.97" stroke="#f59e0b" strokeWidth="1.5" />
                   <text x="530" y="233" textAnchor="middle" fill="#fde68a" fontSize="10.5" fontWeight="700" fontFamily="system-ui, sans-serif">Inland Container Terminal: 30 Acres</text>
-                  <text x="530" y="248" textAnchor="middle" fill="#f59e0b" fontSize="8.5" fontWeight="600" fontFamily="system-ui, sans-serif">🟡 Target April 2027 · CBIC LoI 10 Sept 2026</text>
+                  <text x="530" y="248" textAnchor="middle" fill="#f59e0b" fontSize="8.5" fontWeight="600" fontFamily="system-ui, sans-serif">🟡 Target April 2027 · CBIC Approval 10 Sept 2026</text>
 
                   {/* Mask 4: Container Factory & Phased Expansion: 60 Acres (Covering old 1 LAC text) */}
                   <rect x="340" y="570" width="320" height="46" rx="5" fill="#0f172a" fillOpacity="0.97" stroke="#10b981" strokeWidth="1.5" />
@@ -977,7 +977,7 @@ export function ShivlakhaInteractiveMasterplan() {
           The isometric key plan illustrates the overall master layout and phased development plan at
           Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India. Today, Container
           Manufacturing and the Gati Shakti Terminal are operational; Railway Wagon
-          Manufacturing (Target Q4 FY 2026-27), the Inland Container Terminal (Target Q1 FY 2027-28 · CBIC LoI dated 10 September 2026; Target Operational Date April 2027), and
+          Manufacturing (Target Q4 FY 2026-27), the Inland Container Terminal (CBIC approval received on 10 September 2026; Target Operational Date April 2027), and
           proposed expansion zones are under phased development. Specific rail cargo movements are
           evaluated individually against commodity permissions, route availability, and commercial
           agreement.

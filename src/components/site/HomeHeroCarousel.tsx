@@ -273,7 +273,7 @@ export const HERO_CAROUSEL_SLIDES: HeroCarouselSlide[] = [
     type: "banner",
     name: "Double-Stacked Eco Freight on Western Railway",
     category: "Rail Freight Heritage",
-    badge: "Commercial Operation · July 2018",
+    badge: "Commercial Double-Stack Dwarf Container Run · July 2018",
     src: "/assets/rail/Double-Stacked Eco Freight at Sunset.png",
     alt: "Double-Stacked Container Freight Train on Western Railway",
     caption: "Pioneer commercial double-stack dwarf container unit train running under electrified OHE wires",
@@ -481,19 +481,19 @@ export function HomeHeroCarousel() {
             <button
               type="button"
               onClick={() => setIsPlaying((prev) => !prev)}
-              aria-label={isPlaying ? "Pause automatic carousel rotation" : "Resume automatic carousel rotation"}
-              title={isPlaying ? "Pause rotation (every 4.5s)" : "Resume rotation"}
-              className="inline-flex items-center gap-1 rounded-md border border-white/20 bg-white/10 px-2 py-1 text-[11px] font-mono text-white/90 hover:bg-white/20 transition-all cursor-pointer"
+              aria-label={isPlaying ? "Pause slideshow" : "Resume slideshow"}
+              title={isPlaying ? "Pause slideshow" : "Resume slideshow"}
+              className="inline-flex items-center gap-1.5 rounded-md border border-white/20 bg-white/10 px-2 py-1 text-[11px] font-mono text-white/90 hover:bg-white/20 transition-all cursor-pointer"
             >
               {isPlaying ? (
                 <>
                   <Pause className="h-3 w-3 text-amber-400" />
-                  <span className="hidden md:inline">4.5s Auto</span>
+                  <span className="hidden md:inline">Pause</span>
                 </>
               ) : (
                 <>
                   <Play className="h-3 w-3 text-emerald-400" />
-                  <span className="hidden md:inline">Paused</span>
+                  <span className="hidden md:inline">Resume</span>
                 </>
               )}
             </button>
@@ -501,9 +501,9 @@ export function HomeHeroCarousel() {
         </div>
       </div>
 
-      {/* Progress Indicators & Slide Counter Bar */}
-      <div className="flex items-center justify-between border-t border-white/10 bg-[#050e1d] px-4 py-2 text-[11px] font-mono text-white/70">
-        <div className="flex items-center gap-1.5 overflow-x-auto py-1 max-w-[70%] scrollbar-none">
+      {/* Progress Indicators Bar */}
+      <div className="flex items-center justify-center border-t border-white/10 bg-[#050e1d] px-4 py-2 text-[11px] font-mono text-white/70">
+        <div className="flex items-center justify-center gap-1.5 overflow-x-auto py-1 max-w-full scrollbar-none">
           {HERO_CAROUSEL_SLIDES.map((slide, index) => (
             <button
               key={slide.id}
@@ -517,12 +517,6 @@ export function HomeHeroCarousel() {
               }`}
             />
           ))}
-        </div>
-
-        <div className="font-semibold text-white/80 shrink-0">
-          <span>{String(currentIndex + 1).padStart(2, "0")}</span>
-          <span className="text-white/40"> / </span>
-          <span>{String(totalSlides).padStart(2, "0")}</span>
         </div>
       </div>
     </div>

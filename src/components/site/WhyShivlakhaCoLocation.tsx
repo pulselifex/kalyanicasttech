@@ -41,12 +41,12 @@ export const CO_LOCATION_ADVANTAGES = [
   {
     num: "04",
     title: "Phased Transition to a 30-Acre Customs-Bonded Inland Container Terminal",
-    tag: "CBIC LoI Approved",
+    tag: "CBIC Approval Received",
     icon: Building,
     summary:
       "Gati Shakti Terminal ready today, with Inland Container Terminal planning underway.",
     detail:
-      "Backed by CBIC Letter of Intent (10 September 2026) for a 30-acre Inland Container Terminal under construction and planning for integrated customs clearance, stuffing, de-stuffing, and container handling.",
+      "CBIC approval received on 10 September 2026. The Inland Container Terminal is under development for integrated customs clearance, stuffing, de-stuffing, and container handling.",
     stat: "30 Acres",
     statLabel: "Customs-Bonded Enclosure",
   },

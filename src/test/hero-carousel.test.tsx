@@ -172,7 +172,7 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
 
   it("toggles play/pause via dedicated control button", () => {
     render(<HomeHeroCarousel />);
-    const pauseBtn = screen.getByRole("button", { name: /Pause automatic carousel rotation/i });
+    const pauseBtn = screen.getByRole("button", { name: /Pause slideshow/i });
 
     // Click to pause
     fireEvent.click(pauseBtn);
@@ -182,7 +182,7 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
 
     // Click to resume
-    const resumeBtn = screen.getByRole("button", { name: /Resume automatic carousel rotation/i });
+    const resumeBtn = screen.getByRole("button", { name: /Resume slideshow/i });
     fireEvent.click(resumeBtn);
     act(() => {
       vi.advanceTimersByTime(4500);
@@ -225,7 +225,7 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     // Should remain on initial slide because reduced motion is active
     expect(screen.getByRole("heading", { name: "20 Feet GP Container" })).toBeInTheDocument();
     expect(
-      screen.getByRole("button", { name: /Resume automatic carousel rotation/i })
+      screen.getByRole("button", { name: /Resume slideshow/i })
     ).toBeInTheDocument();
   });
 });

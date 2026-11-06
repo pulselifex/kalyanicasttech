@@ -431,7 +431,7 @@ export function SiteFooter() {
                   </span>
                 </div>
                 <p className="mt-1 text-[11px] text-white/60">
-                  150-acre integrated platform: Gati Shakti Terminal (30 acres · infrastructure ready), Inland Container Terminal (30 acres · CBIC LoI received, under development), Container and wagon manufacturing shed (5 acres), and Future expansion (85 acres). Total: 150 acres.
+                  150-acre integrated platform: Gati Shakti Terminal (30 acres · infrastructure ready), Inland Container Terminal (30 acres · CBIC approval received on 10 September 2026, under development), Container and wagon manufacturing shed (5 acres), and Future expansion (85 acres). Total: 150 acres.
                 </p>
               </div>
             </div>

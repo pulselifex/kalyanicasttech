@@ -95,7 +95,7 @@ describe("ShivlakhaInteractiveMasterplan Component", () => {
     expect(disclaimer).toHaveTextContent("Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat");
     expect(disclaimer).toHaveTextContent("Container Manufacturing and the Gati Shakti Terminal are operational");
     expect(disclaimer).toHaveTextContent("Railway Wagon Manufacturing (Target Q4 FY 2026-27)");
-    expect(disclaimer).toHaveTextContent("Inland Container Terminal (Target Q1 FY 2027-28 · CBIC LoI dated 10 September 2026; Target Operational Date April 2027)");
+    expect(disclaimer).toHaveTextContent("Inland Container Terminal (CBIC approval received on 10 September 2026; Target Operational Date April 2027)");
     expect(disclaimer).toHaveTextContent("Specific rail cargo movements are evaluated individually against commodity permissions, route availability, and commercial agreement.");
   });
 

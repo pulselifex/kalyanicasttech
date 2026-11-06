@@ -52,7 +52,7 @@ const manufacturingDestinations = [
     headline: "From design to testing — engineering under one roof.",
     desc: "In-house 3D CAD design, optical emission spectrography, NDT flaw detection, and full-scale ISO 1496 Series-1 physical test rig verifying 9-high stacking compressive loads up to 96,012 kg.",
     link: "/engineering-quality",
-    linkText: "Review Quality Rig & Testing",
+    linkText: "Explore Engineering & Quality",
     icon: ShieldCheck,
     photo: "/assets/castings/corner-castings-for-containers.png",
     stat: "ISO 1496 & Lloyd's Register",

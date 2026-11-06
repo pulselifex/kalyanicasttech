@@ -56,7 +56,7 @@ const businessDivisions = [
     location: "Shivlakha Integrated Platform · Kachchh, Gujarat",
     img: "/assets/shivlakha/Shivlakha GCT Rail Terminal.png",
     imgAlt: "Gati Shakti Terminal broad-gauge railway siding at Shivlakha, Kachchh",
-    desc: "A 150-acre integrated development at Shivlakha, Kachchh, combining rail infrastructure, terminal development and manufacturing facilities.",
+    desc: "150-acre integrated development at Shivlakha, comprising terminal infrastructure, a container and wagon manufacturing shed, and land reserved for future expansion.",
     capabilities: [
       {
         title: "Gati Shakti Terminal",
@@ -64,11 +64,11 @@ const businessDivisions = [
       },
       {
         title: "Inland Container Terminal",
-        desc: "Planned customs-bonded terminal facility. CBIC approval received 10 September 2026. Under development.",
+        desc: "Inland Container Terminal under development. CBIC approval received on 10 September 2026.",
       },
       {
-        title: "Port & Rail Siding Connectivity",
-        desc: "Direct rail siding connectivity towards Gujarat maritime ports and national freight routes.",
+        title: "Rail-Linked Infrastructure",
+        desc: "Connected to the Indian Railways network.",
       },
     ],
     link: "/shivlakha-rail-logistics",
@@ -192,10 +192,10 @@ const facilityLocations = [
     type: "150-Acre Rail-Linked Logistics Platform",
     img: "/assets/shivlakha/Shivlakha GCT Rail Terminal2.png",
     imgAlt: "Broad-gauge rail siding and terminal yard at Shivlakha, Gujarat",
-    desc: "Contiguous 150-acre multimodal terminal and manufacturing development providing direct broad-gauge rail siding connectivity to the Indian Railways network.",
+    desc: "150-acre integrated development at Shivlakha, comprising terminal infrastructure, a container and wagon manufacturing shed, and land reserved for future expansion.",
     highlights: [
       "30 Acres: Gati Shakti Terminal (Rail Infrastructure Ready)",
-      "30 Acres: Inland Container Terminal (CBIC LoI · Under Development)",
+      "30 Acres: Inland Container Terminal (CBIC approval received on 10 September 2026 · Under development)",
       "5 Acres: Container and wagon manufacturing shed",
       "85 Acres: Future expansion reserve (150 Acres Master Plan)",
     ],
@@ -249,16 +249,16 @@ const enquiryPersonas = [
   {
     title: "Precision Castings & Foundry",
     subtitle: "ISO 1161 Corner Castings & Rolling Stock",
-    desc: "Request certified ISO 1161 container corner castings, locomotive brake blocks, or heavy carbon-manganese industrial castings from our Class A foundry.",
+    desc: "Request certified ISO 1161 container corner castings, locomotive brake blocks, or heavy carbon-manganese industrial castings from our ferrous foundry.",
     cta: "Inquire Castings Supply",
     href: "/contact#enquiry-form",
     icon: Factory,
   },
   {
-    title: "Terminal Siding & Logistics",
-    subtitle: "Shivlakha Gati Shakti Terminal Access",
-    desc: "Evaluate broad-gauge rail siding connectivity, rake handling capabilities, and cargo transshipment opportunities at our Shivlakha platform.",
-    cta: "Inquire Rail Siding Access",
+    title: "Terminal Infrastructure & Siding",
+    subtitle: "Shivlakha Rail-Linked Platform",
+    desc: "Enquire about rail-linked infrastructure, terminal development status, and logistics requirements at our Shivlakha platform.",
+    cta: "Enquire About Infrastructure",
     href: "/contact#enquiry-form",
     icon: Train,
   },
@@ -288,7 +288,7 @@ export function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
-              Corporate Architecture · BSE SME: 544023
+              Business Divisions
             </span>
             <h2 className="mt-3 font-display text-2xl font-bold text-[#101820] sm:text-3xl lg:text-4xl leading-tight">
               Two Business Divisions. One Integrated Vision.
@@ -621,7 +621,7 @@ export function HomePage() {
                     Structural Load Testing
                   </span>
                   <p className="mt-1 text-xs sm:text-sm font-semibold text-white/90">
-                    Full-Scale ISO 1496 Series-1 Testing Rig · Corner post stacking proof load validated in-house.
+                    In-house structural load testing for container designs.
                   </p>
                 </div>
               </div>
@@ -656,7 +656,7 @@ export function HomePage() {
                   <ShieldCheck className="h-5 w-5 text-[#1b4b96] shrink-0 mt-0.5" />
                   <div>
                     <h4 className="text-sm font-bold text-[#101820]">
-                      Triple ISO Management Accreditations
+                      ISO Management System Certifications
                     </h4>
                     <p className="text-xs text-[#556579] mt-0.5">
                       ISO 9001:2015 (Quality), ISO 14001:2015 (Environment), ISO 45001:2018 (Safety).
@@ -695,7 +695,7 @@ export function HomePage() {
                   className="h-11 rounded-md bg-[#1b4b96] px-6 text-sm font-semibold text-white hover:bg-[#143a75]"
                 >
                   <SiteLink to="/engineering-quality">
-                    Review Quality Rig &amp; Testing <ArrowRight className="ml-2 h-4 w-4" />
+                    Explore Engineering &amp; Quality <ArrowRight className="ml-2 h-4 w-4" />
                   </SiteLink>
                 </Button>
                 <Button
@@ -837,7 +837,7 @@ export function HomePage() {
 
           <div className="mt-10 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
             <span className="text-xs text-white/60">
-              Direct factory consultations available for bespoke engineering designs and fleet acquisitions.
+              Technical evaluations and business enquiries available for specialized container designs and fleet requirements.
             </span>
             <Button
               asChild
