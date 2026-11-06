@@ -377,7 +377,7 @@ export function AboutUsPage() {
                   Terminal Division
                 </h3>
                 <p className="mt-1 text-xs sm:text-sm text-slate-400 max-w-3xl">
-                  Encompasses integrated rail-linked multimodal cargo terminals co-located with manufacturing at
+                  Encompasses integrated rail-linked multimodal terminal operations co-located with manufacturing at
                   Shivlakha, Kachchh, Gujarat.
                 </p>
               </div>
@@ -401,7 +401,7 @@ export function AboutUsPage() {
                       Inaugurated 15 September 2026
                     </p>
                     <p className="mt-2 text-xs text-slate-400 leading-relaxed">
-                      30-acre operational rail-linked cargo terminal equipped with private broad-gauge railway siding
+                      30-acre operational rail-linked freight terminal equipped with private broad-gauge railway siding
                       connected directly to the Indian Railways network, high-mast illumination, and heavy loading apron.
                     </p>
                   </div>

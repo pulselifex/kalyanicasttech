@@ -146,7 +146,7 @@ export function getRouteSocialImage(path: string = "/"): OgImageMetadata {
       };
     case "/products-applications":
       return {
-        url: `${CANONICAL_DOMAIN}/assets/containers/20'%20ISO%20Container%20on%20rake.png`,
+        url: `${CANONICAL_DOMAIN}/assets/containers/ISO%20Container.png`,
         alt: "Freight Containers and Industrial Castings Catalogue - Kalyani Cast Tech Limited",
         width: 1200,
         height: 630,
@@ -219,7 +219,7 @@ export function getRouteSocialImage(path: string = "/"): OgImageMetadata {
       };
     case "/resources/news-media":
       return {
-        url: `${CANONICAL_DOMAIN}/assets/containers/20'%20ISO%20Container%20on%20rake.png`,
+        url: `${CANONICAL_DOMAIN}/assets/containers/ISO%20Container.png`,
         alt: "Kalyani Cast Tech Limited - Double-Stack Dwarf Container Trials & Media Releases",
         width: 1200,
         height: 630,
