@@ -1,5 +1,11 @@
 import pagesData from "./pages.json";
 import { getCanonicalUrl } from "./site-config";
+import {
+  resolveCanonicalUrl,
+  isRouteIndexable,
+  getRouteSocialImage,
+  generateStructuredData,
+} from "./seo-metadata";
 
 export type Block = { p?: string; li?: string };
 export type Section = { heading: string; body: Block[] };
@@ -28,21 +34,50 @@ export function getPage(url: string): PageContent {
 
 export function pageHead(url: string) {
   const p = getPage(url);
+  const canonicalHref = resolveCanonicalUrl(url);
+  const indexable = isRouteIndexable(url);
+  const socialImg = getRouteSocialImage(url);
+  const schemas = generateStructuredData(url);
+
   return {
     links: [
       {
         rel: "canonical",
-        href: getCanonicalUrl(url),
+        href: canonicalHref,
       },
     ],
     meta: [
       { title: p.seoTitle },
       { name: "description", content: p.meta },
+      {
+        name: "robots",
+        content: indexable
+          ? "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+          : "noindex, follow",
+      },
+      // Open Graph
+      { property: "og:site_name", content: "Kalyani Cast Tech Limited" },
       { property: "og:title", content: p.seoTitle },
       { property: "og:description", content: p.meta },
+      { property: "og:url", content: canonicalHref },
       { property: "og:type", content: "website" },
+      { property: "og:locale", content: "en_IN" },
+      { property: "og:image", content: socialImg.url },
+      { property: "og:image:width", content: String(socialImg.width) },
+      { property: "og:image:height", content: String(socialImg.height) },
+      { property: "og:image:alt", content: socialImg.alt },
+      { property: "og:image:type", content: socialImg.type },
+      // Twitter / X
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: p.seoTitle },
+      { name: "twitter:description", content: p.meta },
+      { name: "twitter:image", content: socialImg.url },
+      { name: "twitter:image:alt", content: socialImg.alt },
     ],
+    scripts: schemas.map((schema) => ({
+      type: "application/ld+json",
+      children: JSON.stringify(schema),
+    })),
   };
 }
 

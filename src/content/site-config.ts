@@ -162,14 +162,12 @@ export const SITE_CONFIG: CorporateConfig = {
   },
 };
 
+export const CANONICAL_DOMAIN = "https://kalyanicasttech.com";
+
 export function getCanonicalUrl(path: string = "/"): string {
-  const origin =
-    (typeof window !== "undefined" && window.location?.origin) ||
-    SITE_CONFIG.siteUrl;
-  const base = origin.replace(/\/+$/, "");
   const normalizedPath = path.startsWith("/") ? path : `/${path}`;
   if (normalizedPath === "/" || normalizedPath === "") {
-    return `${base}/`;
+    return `${CANONICAL_DOMAIN}/`;
   }
-  return `${base}${normalizedPath}`;
+  return `${CANONICAL_DOMAIN}${normalizedPath}`;
 }
