@@ -100,9 +100,11 @@ export default {
       const normalized = await normalizeCatastrophicSsrResponse(response);
 
       // 4. Inject X-Robots-Tag header on non-production/staging environments
+      // Netlify automatically injects 'noindex' on deploy previews; setting 'nofollow, noarchive'
+      // ensures the merged edge header has exactly one 'noindex' token.
       if (isStagingEnv) {
         const headers = new Headers(normalized.headers);
-        headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");
+        headers.set("X-Robots-Tag", "nofollow, noarchive");
         return new Response(normalized.body, {
           status: normalized.status,
           statusText: normalized.statusText,
