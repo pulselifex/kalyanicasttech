@@ -113,7 +113,7 @@ const galleryItems: GalleryItem[] = [
     categoryLabel: "Manufacturing Processes",
     title: "Container Fabrication & Assembly Bays",
     caption: "Structural steel fitting, jig positioning, and sub-assembly alignment.",
-    image: "/assets/manufacturing/Industrial Container Fabrication Workshop.jpeg",
+    image: "/assets/manufacturing/manufacturing-container-mig-welding-01.jpg",
     alt: "Container fabrication workshop bay with structural steel frames",
   },
   {
@@ -122,7 +122,7 @@ const galleryItems: GalleryItem[] = [
     categoryLabel: "Manufacturing Processes",
     title: "Industrial Container Boxing Jig",
     caption: "Precision alignment of side panels, roof assembly, and corner posts in boxing jig.",
-    image: "/assets/manufacturing/Industrial Container Boxing Process.jpeg",
+    image: "/assets/manufacturing/manufacturing-container-qc-testing-01.jpg",
     alt: "Specialized boxing jig aligning container panels and frame",
   },
   {
@@ -151,7 +151,7 @@ const galleryItems: GalleryItem[] = [
     categoryLabel: "Quality & Testing",
     title: "Container Corner Castings",
     caption: "High-integrity corner castings manufactured as per ISO 1161 specifications with Lloyd's Register foundry shop approval.",
-    image: "/assets/castings/corner-castings-for-containers.png",
+    image: "/assets/castings/factory-rewari-corner-castings-01.jpg",
     alt: "Container corner castings manufactured as per ISO 1161 specifications",
   },
   {
@@ -169,7 +169,7 @@ const galleryItems: GalleryItem[] = [
     categoryLabel: "Quality & Testing",
     title: "Precision Metal Fabrication Machinery",
     caption: "Metal processing and shearing equipment supporting container fabrication.",
-    image: "/assets/manufacturing/Precision Metal Fabrication Machines.jpeg",
+    image: "/assets/manufacturing/manufacturing-container-shot-blasting-01.jpg",
     alt: "Precision metal forming and shearing equipment in workshop",
   },
 
@@ -180,7 +180,7 @@ const galleryItems: GalleryItem[] = [
     categoryLabel: "Shivlakha Development",
     title: "Gati Shakti Terminal Rail Siding",
     caption: "Operational broad-gauge rail siding at Shivlakha, inaugurated on 15 September 2026.",
-    image: "/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg",
+    image: "/assets/shivlakha/terminal-shivlakha-rake-handling-01.jpg",
     alt: "Operational rail siding and container rake handling at Gati Shakti Terminal Shivlakha",
   },
   {
@@ -457,7 +457,7 @@ export function FacilitiesPage() {
               <div>
                 <div className="aspect-[16/10] w-full overflow-hidden rounded-lg bg-slate-100">
                   <img
-                    src="/assets/manufacturing/Precision Metal Fabrication Machines.jpeg"
+                    src="/assets/manufacturing/manufacturing-container-shot-blasting-01.jpg"
                     alt="Precision metal fabrication machines"
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                     loading="lazy"
@@ -480,7 +480,7 @@ export function FacilitiesPage() {
               <div>
                 <div className="aspect-[16/10] w-full overflow-hidden rounded-lg bg-slate-100">
                   <img
-                    src="/assets/manufacturing/Industrial Container Boxing Process.jpeg"
+                    src="/assets/manufacturing/manufacturing-container-qc-testing-01.jpg"
                     alt="Industrial container boxing process jig"
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                     loading="lazy"
@@ -580,7 +580,7 @@ export function FacilitiesPage() {
               <div className="overflow-hidden rounded-xl border border-white/15 bg-white/5 shadow-2xl backdrop-blur-xs">
                 <div className="aspect-[16/10] w-full overflow-hidden bg-slate-950 relative">
                   <img
-                    src="/assets/shivlakha/gct-shivlakha-rail-terminal-siding.jpg"
+                    src="/assets/shivlakha/terminal-shivlakha-rail-siding-01.jpg"
                     alt="Operational rail siding and track alignment at Shivlakha Gati Shakti Terminal"
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                     loading="lazy"
@@ -702,7 +702,7 @@ export function FacilitiesPage() {
               <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-sm">
                 <div className="aspect-[4/3] w-full overflow-hidden">
                   <img
-                    src="/assets/castings/corner-castings-for-containers.png"
+                    src="/assets/castings/factory-rewari-corner-castings-01.jpg"
                     alt="Container corner castings manufactured as per ISO 1161 specifications"
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                     loading="lazy"

@@ -130,7 +130,7 @@ export function getRouteSocialImage(path: string = "/"): OgImageMetadata {
       };
     case "/manufacturing":
       return {
-        url: `${CANONICAL_DOMAIN}/assets/manufacturing/Steel%20Fabrication%20Hall%20in%20Action.png`,
+        url: `${CANONICAL_DOMAIN}/assets/manufacturing/manufacturing-container-finishing-assembly-01.jpg`,
         alt: "Kalyani Cast Tech Manufacturing Division - Heavy Fabrication Hall",
         width: 1200,
         height: 630,
@@ -154,7 +154,7 @@ export function getRouteSocialImage(path: string = "/"): OgImageMetadata {
       };
     case "/innovation":
       return {
-        url: `${CANONICAL_DOMAIN}/assets/containers/Dwarf%20Container.jpg`,
+        url: `${CANONICAL_DOMAIN}/assets/containers/product-40ft-dwarf-side-access-01.png`,
         alt: "Specialised Double-Stack Dwarf Container Engineering - Kalyani Cast Tech",
         width: 1200,
         height: 630,
@@ -162,7 +162,7 @@ export function getRouteSocialImage(path: string = "/"): OgImageMetadata {
       };
     case "/engineering-quality":
       return {
-        url: `${CANONICAL_DOMAIN}/assets/manufacturing/Industrial%20Container%20Fabrication%20Workshop.png`,
+        url: `${CANONICAL_DOMAIN}/assets/manufacturing/manufacturing-container-mig-welding-01.jpg`,
         alt: "In-House Structural Load Testing and Quality Assurance Rig at Rewari Works",
         width: 1200,
         height: 630,
@@ -170,7 +170,7 @@ export function getRouteSocialImage(path: string = "/"): OgImageMetadata {
       };
     case "/gallery":
       return {
-        url: `${CANONICAL_DOMAIN}/assets/manufacturing/Steel%20Fabrication%20Hall%20in%20Action.png`,
+        url: `${CANONICAL_DOMAIN}/assets/manufacturing/manufacturing-container-finishing-assembly-01.jpg`,
         alt: "Authentic Visual Archive: Plants, Products, and Terminal Operations",
         width: 1200,
         height: 630,
@@ -179,7 +179,7 @@ export function getRouteSocialImage(path: string = "/"): OgImageMetadata {
     case "/shivlakha-rail-logistics":
     case "/shivlakha-rail-logistics/gati-shakti-terminal":
       return {
-        url: `${CANONICAL_DOMAIN}/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg`,
+        url: `${CANONICAL_DOMAIN}/assets/shivlakha/terminal-shivlakha-rake-handling-01.jpg`,
         alt: "Operational Gati Shakti Terminal at Shivlakha, Kachchh, Gujarat",
         width: 1200,
         height: 630,
@@ -195,7 +195,7 @@ export function getRouteSocialImage(path: string = "/"): OgImageMetadata {
       };
     case "/shivlakha-rail-logistics/cargo-opportunities":
       return {
-        url: `${CANONICAL_DOMAIN}/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg`,
+        url: `${CANONICAL_DOMAIN}/assets/shivlakha/terminal-shivlakha-rake-handling-01.jpg`,
         alt: "Rail Route & Cargo Evaluation Consultation - Shivlakha Multimodal Platform",
         width: 1200,
         height: 630,
@@ -203,7 +203,7 @@ export function getRouteSocialImage(path: string = "/"): OgImageMetadata {
       };
     case "/resources/quality-certifications":
       return {
-        url: `${CANONICAL_DOMAIN}/assets/manufacturing/Industrial%20Container%20Fabrication%20Workshop.png`,
+        url: `${CANONICAL_DOMAIN}/assets/manufacturing/manufacturing-container-mig-welding-01.jpg`,
         alt: "Quality Documents, Technical Approvals & Lloyd's Register EMEA Class A Foundry Certification",
         width: 1200,
         height: 630,
@@ -211,7 +211,7 @@ export function getRouteSocialImage(path: string = "/"): OgImageMetadata {
       };
     case "/resources/corporate-profile-brochures":
       return {
-        url: `${CANONICAL_DOMAIN}/assets/manufacturing/Steel%20Fabrication%20Hall%20in%20Action.png`,
+        url: `${CANONICAL_DOMAIN}/assets/manufacturing/manufacturing-container-finishing-assembly-01.jpg`,
         alt: "Kalyani Cast Tech Limited Approved Corporate Profile & Brochure Library",
         width: 1200,
         height: 630,

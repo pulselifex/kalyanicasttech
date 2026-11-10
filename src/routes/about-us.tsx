@@ -32,7 +32,7 @@ export function AboutUsPage() {
       <header className="relative overflow-hidden bg-slate-950 border-b border-slate-800">
         <div className="absolute inset-0 z-0">
           <img
-            src="/assets/manufacturing/hero_facade_kct.png"
+            src="/assets/manufacturing/factory-rewari-facade-01.png"
             alt="Kalyani Cast Tech Limited Rewari Works corporate and manufacturing facility facade"
             className="h-full w-full object-cover object-center opacity-25 filter grayscale contrast-125"
           />
@@ -261,7 +261,7 @@ export function AboutUsPage() {
                   <div>
                     <div className="aspect-[16/10] overflow-hidden rounded-lg bg-slate-900 mb-4">
                       <img
-                        src="/assets/containers/Salt  n multipurpose Containers.png"
+                        src="/assets/containers/product-40ft-dwarf-open-top-coiltainer-01.png"
                         alt="Specialised freight containers in assembly yard at Kalyani Cast Tech"
                         className="h-full w-full object-cover"
                         loading="lazy"
@@ -321,7 +321,7 @@ export function AboutUsPage() {
                   <div>
                     <div className="aspect-[16/10] overflow-hidden rounded-lg bg-slate-900 mb-4 flex items-center justify-center p-3">
                       <img
-                        src="/assets/castings/corner-castings-for-containers.png"
+                        src="/assets/castings/factory-rewari-corner-castings-01.jpg"
                         alt="Container corner castings manufactured as per ISO 1161 specifications"
                         className="h-full w-full object-contain"
                         loading="lazy"

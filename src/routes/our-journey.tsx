@@ -34,7 +34,7 @@ const companyMilestones = [
     division: "Division 1 — Manufacturing",
     desc: "The integrated commercial trial run at Rewari commenced, proving induction melting furnaces, no-bake chemical sand moulding, and dedicated hydraulic fixtures for freight container underframes and corrugated steel boxing.",
     evidence: "Rewari Plant Operations Record · Plant Commissioning Log",
-    photo: "/assets/manufacturing/Steel Fabrication Hall in Action.jpeg",
+    photo: "/assets/manufacturing/manufacturing-container-finishing-assembly-01.jpg",
     caption: "Container Underframe & Side-Wall Fabrication Line at Rewari Works",
   },
   {

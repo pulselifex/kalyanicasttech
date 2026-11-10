@@ -30,7 +30,7 @@ const manufacturingDestinations = [
     link: "/products-applications",
     linkText: "View Products Portfolio",
     icon: Boxes,
-    photo: "/assets/containers/Salt  n multipurpose Containers.png",
+    photo: "/assets/containers/product-40ft-dwarf-open-top-coiltainer-01.png",
     stat: "Containers, Wagons & Castings",
     statLabel: "Multi-Modal Cargo Hardware",
   },
@@ -54,7 +54,7 @@ const manufacturingDestinations = [
     link: "/engineering-quality",
     linkText: "Explore Engineering & Quality",
     icon: ShieldCheck,
-    photo: "/assets/castings/corner-castings-for-containers.png",
+    photo: "/assets/castings/factory-rewari-corner-castings-01.jpg",
     stat: "ISO 1496 & Lloyd's Register",
     statLabel: "Structural Testing & Quality Validation",
   },
@@ -129,7 +129,7 @@ export function ManufacturingLandingPage() {
               <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-slate-900 shadow-2xl">
                 <div className="aspect-[16/10] w-full">
                   <img
-                    src="/assets/manufacturing/Steel Fabrication Hall in Action.png"
+                    src="/assets/manufacturing/manufacturing-container-finishing-assembly-01.jpg"
                     alt="Kalyani Cast Tech Heavy Fabrication Hall"
                     className="h-full w-full object-cover"
                     loading="eager"
@@ -234,7 +234,7 @@ export function ManufacturingLandingPage() {
             <div>
               <div className="relative aspect-[16/10] overflow-hidden bg-slate-900">
                 <img
-                  src="/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg"
+                  src="/assets/shivlakha/terminal-shivlakha-rake-handling-01.jpg"
                   alt="Shivlakha Gujarat Manufacturing Shed and Rail Siding"
                   className="h-full w-full object-cover"
                   loading="lazy"

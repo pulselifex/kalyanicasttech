@@ -258,7 +258,7 @@ export function InvestorRelationsPage() {
               <div className="relative overflow-hidden rounded-xl border border-border bg-card shadow-sm">
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-muted">
                   <img
-                    src="/assets/manufacturing/Industrial Container Fabrication Workshop.png"
+                    src="/assets/manufacturing/manufacturing-container-mig-welding-01.jpg"
                     alt="Kalyani Cast Tech manufacturing facility and heavy industrial asset base"
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                     loading="eager"

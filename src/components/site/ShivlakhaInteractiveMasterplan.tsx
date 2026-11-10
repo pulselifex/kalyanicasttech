@@ -182,7 +182,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     ],
     hotspot: { x: 494, y: 635 },
     groundPhoto: {
-      src: "/assets/shivlakha/Steel Fabrication Hall in Action.png",
+      src: "/assets/shivlakha/terminal-shivlakha-panoramic-aerial-01.jpg",
       caption: "Heavy structural fabrication hall and container production lines",
       alt: "Container Factory 60 Acres",
     },
@@ -232,7 +232,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     ],
     hotspot: { x: 239, y: 715 },
     groundPhoto: {
-      src: "/assets/shivlakha/Admin Shivlakha.png",
+      src: "/assets/shivlakha/terminal-shivlakha-admin-office-01.png",
       caption: "On-site operations and administration facilities at Shivlakha",
       alt: "Admin & Residential Complex",
     },
@@ -376,7 +376,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     ],
     hotspot: { x: 554, y: 880 },
     groundPhoto: {
-      src: "/assets/shivlakha/Admin Shivlakha.png",
+      src: "/assets/shivlakha/terminal-shivlakha-admin-office-01.png",
       caption: "Internal 10m logistics road and administration complex",
       alt: "Internal Road Network",
     },

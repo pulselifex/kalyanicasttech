@@ -152,7 +152,7 @@ export function ProductsApplicationsPage() {
               <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
                   <img
-                    src="/assets/containers/Salt  n multipurpose Containers.png"
+                    src="/assets/containers/product-40ft-dwarf-open-top-coiltainer-01.png"
                     alt="Kalyani Cast Tech specialized containers in assembly staging yard"
                     className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
                     loading="eager"
@@ -293,7 +293,7 @@ export function ProductsApplicationsPage() {
                   desc: "2,600 mm wide × 1,930 mm low-profile profile engineered for double-stack rail operations beneath 25 kV AC electrified overhead equipment (OHE).",
                   anchor: "dwarf",
                   tag: "Electrified Corridors",
-                  img: "/assets/containers/Dwarf Container.jpg",
+                  img: "/assets/containers/product-40ft-dwarf-side-access-01.png",
                   isInternalAnchor: true,
                 },
                 {
@@ -301,7 +301,7 @@ export function ProductsApplicationsPage() {
                   desc: "Open-top heavy units rated for 36 MT lift-on and 71 MT chassis operation, designed for heavy hot-rolled coils and 12-meter TMT rebar bundles.",
                   anchor: "coiltainers",
                   tag: "71 MT Chassis Protocol",
-                  img: "/assets/containers/CJ DARCL42 feet contr.png",
+                  img: "/assets/containers/product-42ft-hc-cj-darcl-01.png",
                   isInternalAnchor: true,
                 },
                 {
@@ -317,7 +317,7 @@ export function ProductsApplicationsPage() {
                   desc: "6-Sector commodity matching matrix aligning cargo characteristics with verified container designs and terminal transshipment methods.",
                   anchor: "cargo-solutions",
                   tag: "Commodity Matching",
-                  img: "/assets/containers/Spl Cont Salt n Steel cargoHD.jpeg",
+                  img: "/assets/containers/product-40ft-open-top-coiltainer-01.jpeg",
                   isInternalAnchor: true,
                 },
                 {
@@ -325,7 +325,7 @@ export function ProductsApplicationsPage() {
                   desc: "Our Corner Castings are manufactured as per ISO 1161 specifications at our Rewari Class A foundry (IS 12117:1996) with Lloyd's Register foundry approval, alongside critical locomotive components.",
                   anchor: "castings",
                   tag: "IS 12117 Class A",
-                  img: "/assets/castings/corner-castings-for-containers.png",
+                  img: "/assets/castings/factory-rewari-corner-castings-01.jpg",
                   isInternalAnchor: false,
                   action: () => handleTabSwitch("castings"),
                 },
@@ -576,7 +576,7 @@ export function ProductsApplicationsPage() {
                 {/* Visual Asset (5 cols) */}
                 <div className="lg:col-span-5 aspect-[4/3] overflow-hidden rounded-xl bg-slate-100 border border-[#d9dfe6] relative shadow-inner">
                   <img
-                    src="/assets/castings/corner-castings-for-containers.png"
+                    src="/assets/castings/factory-rewari-corner-castings-01.jpg"
                     alt="Container Corner Castings"
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                     loading="lazy"

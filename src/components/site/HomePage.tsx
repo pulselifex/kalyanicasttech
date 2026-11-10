@@ -54,7 +54,7 @@ const businessDivisions = [
     title: "Terminal Division",
     subtitle: "Rail-Linked Logistics Infrastructure",
     location: "Shivlakha Integrated Platform · Kachchh, Gujarat",
-    img: "/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg",
+    img: "/assets/shivlakha/terminal-shivlakha-rake-handling-01.jpg",
     imgAlt: "Operational container rake handling at Gati Shakti Terminal Shivlakha private rail siding",
     desc: "150-acre integrated development at Shivlakha, comprising terminal infrastructure, a container and wagon manufacturing shed, and land reserved for future expansion.",
     capabilities: [
@@ -115,7 +115,7 @@ const productFamilies = {
       "Structural welding and inspection",
       "Verified stacking and payload ratings",
     ],
-    img: "/assets/containers/20' ISO Container on rake.png",
+    img: "/assets/containers/product-20ft-gp-container-01.png",
     imgAlt: "20 Feet GP Standard ISO Container on Rail Rake",
     link: "/products-applications#standard-containers",
   },
@@ -130,7 +130,7 @@ const productFamilies = {
       "Heavy-duty corner posts and reinforced end frames",
       "Forklift pockets and top-lifting apertures",
     ],
-    img: "/assets/containers/Spl Cont Salt n Steel cargoHD.jpeg",
+    img: "/assets/containers/product-40ft-open-top-coiltainer-01.jpeg",
     imgAlt: "Specialised Salt and Steel Cargo Container manufactured by Kalyani Cast Tech",
     link: "/products-applications#specialised-containers",
   },
@@ -160,7 +160,7 @@ const productFamilies = {
       "In-house optical emission spectrometer analysis",
       "Sub-zero Charpy impact and physical tensile testing",
     ],
-    img: "/assets/castings/corner-castings-for-containers.png",
+    img: "/assets/castings/factory-rewari-corner-castings-01.jpg",
     imgAlt: "Corner Castings manufactured as per ISO 1161 specifications at Rewari Works",
     link: "/products-applications#precision-castings",
   },
@@ -174,7 +174,7 @@ const facilityLocations = [
     name: "Rewari Manufacturing Works",
     state: "Haryana",
     type: "Container Fabrication Plant & Foundry Unit",
-    img: "/assets/manufacturing/Steel Fabrication Hall in Action.png",
+    img: "/assets/manufacturing/manufacturing-container-finishing-assembly-01.jpg",
     imgAlt: "Heavy steel fabrication bay at Rewari Works, Haryana",
     desc: "Established production plant housing a ferrous foundry, CNC plate preparation, automated boxing jigs, and structural container test rig.",
     highlights: [
@@ -190,7 +190,7 @@ const facilityLocations = [
     name: "Shivlakha Integrated Platform",
     state: "Kachchh, Gujarat",
     type: "150-Acre Rail-Linked Logistics Platform",
-    img: "/assets/shivlakha/gct-shivlakha-rail-terminal-siding.jpg",
+    img: "/assets/shivlakha/terminal-shivlakha-rail-siding-01.jpg",
     imgAlt: "Operational broad-gauge railway siding and terminal layout at Shivlakha, Gujarat",
     desc: "150-acre integrated development at Shivlakha, comprising terminal infrastructure, a container and wagon manufacturing shed, and land reserved for future expansion.",
     highlights: [
@@ -611,7 +611,7 @@ export function HomePage() {
             <div className="lg:col-span-7">
               <div className="relative overflow-hidden rounded-2xl border border-[#d9dfe6] bg-slate-100 shadow-md aspect-[16/10]">
                 <img
-                  src="/assets/manufacturing/Industrial Container Fabrication Workshop.png"
+                  src="/assets/manufacturing/manufacturing-container-mig-welding-01.jpg"
                   alt="Industrial container fabrication workshop and testing bay at Rewari Works"
                   className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
                   loading="lazy"

@@ -216,7 +216,7 @@ export function InnovationPage() {
               <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
                 <div className="lg:col-span-5 aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
                   <img
-                    src="/assets/containers/Dwarf Container.jpg"
+                    src="/assets/containers/product-40ft-dwarf-side-access-01.png"
                     alt="Double-Stack Dwarf Container"
                     className="h-full w-full object-cover"
                     loading="lazy"
@@ -269,7 +269,7 @@ export function InnovationPage() {
               <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
                 <div className="lg:col-span-5 aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
                   <img
-                    src="/assets/containers/model-07-hc-open-top-coiltainer.jpg"
+                    src="/assets/containers/product-40ft-hc-open-top-coiltainer-01.jpg"
                     alt="Heavy-Duty Open-Top Coiltainer"
                     className="h-full w-full object-cover"
                     loading="lazy"
@@ -557,13 +557,13 @@ export function InnovationPage() {
                 caption: "Shri Naresh Kumar with Indian Railways leadership reviewing the double-stack dwarf container design.",
               },
               {
-                src: "/assets/containers/Dwarf Container.jpg",
+                src: "/assets/containers/product-40ft-dwarf-side-access-01.png",
                 title: "Double-Stack Dwarf Container",
                 tag: "Commercial Operation · Western Railway",
                 caption: "2,600 mm wide × 1,930 mm low-profile container operating under electrified overhead equipment.",
               },
               {
-                src: "/assets/containers/model-07-hc-open-top-coiltainer.jpg",
+                src: "/assets/containers/product-40ft-hc-open-top-coiltainer-01.jpg",
                 title: "Heavy-Duty Coiltainer Structural Cradle",
                 tag: "Heavy Freight · Rewari Works",
                 caption: "Contoured steel well saddles engineered to distribute heavy coil point loads across the underframe.",

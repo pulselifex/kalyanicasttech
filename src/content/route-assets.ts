@@ -20,7 +20,7 @@ export interface PageDocumentConfig {
  */
 export const HERO_ASSETS = {
   rewariFabricationShed: {
-    src: "/assets/manufacturing/Steel Fabrication Hall in Action.png",
+    src: "/assets/manufacturing/manufacturing-container-finishing-assembly-01.jpg",
     alt: "Wide-angle container assembly and welding inside the Rewari fabrication shed",
     caption: "Rewari Works — Container fabrication shed with certified MIG seam welding lines.",
     aspect: "21/9",
@@ -64,7 +64,7 @@ export const PROCESS_STAGES_ASSETS = [
     tag: "Precision Fit-Up",
     caption:
       "Dedicated alignment fixtures for base underframes, corrugated side walls, end frames, and door assemblies.",
-    src: "/assets/manufacturing/Industrial Container Boxing Process.png",
+    src: "/assets/manufacturing/manufacturing-container-qc-testing-01.jpg",
     aspect: "16/9",
   },
   {
@@ -379,7 +379,7 @@ export const ROUTE_ASSETS: Record<string, PageAssetConfig> = {
     aspect: "16/10",
   },
   "/manufacturing/design-engineering": {
-    src: "/assets/manufacturing/Precision Metal Fabrication Machines.png",
+    src: "/assets/manufacturing/manufacturing-container-shot-blasting-01.jpg",
     alt: "Shopfloor machining and fabrication engineering at Rewari Works",
     caption: "In-house design engineering, CNC tooling, and structural validation.",
     aspect: "16/10",

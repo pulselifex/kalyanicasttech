@@ -188,22 +188,22 @@ const engineeringGallery = [
     caption: "CONTAINER WELDING & STRUCTURAL INSPECTION: Certified MIG welding, seam inspection & ISO 1496 verification protocol · Rewari Works",
   },
   {
-    src: "/assets/manufacturing/Container Boxing Process.jpg",
+    src: "/assets/manufacturing/manufacturing-container-qc-testing-01.jpg",
     alt: "Hydraulic container boxing fixture verifying squareness and corner post alignment",
     caption: "CONTAINER BOXING & SQUARING JIG: Heavy hydraulic alignment fixtures ensuring strict diagonal tolerances and corner post perpendicularity",
   },
   {
-    src: "/assets/castings/corner-castings-for-containers.png",
+    src: "/assets/castings/factory-rewari-corner-castings-01.jpg",
     alt: "Container corner castings manufactured as per ISO 1161 specifications at Rewari Foundry",
     caption: "PRECISION CORNER CASTINGS: Corner castings manufactured as per ISO 1161 specifications with Lloyd's Register foundry approval · Rewari Foundry",
   },
   {
-    src: "/assets/manufacturing/Industrial Container Fabrication Workshop.png",
+    src: "/assets/manufacturing/manufacturing-container-mig-welding-01.jpg",
     alt: "Industrial container fabrication workshop and structural assembly bay at Rewari Works",
     caption: "STRUCTURAL FABRICATION BAY: Automated seam welding stations and sub-assembly staging at Rewari manufacturing facility",
   },
   {
-    src: "/assets/manufacturing/Precision Metal Fabrication Machines.png",
+    src: "/assets/manufacturing/manufacturing-container-shot-blasting-01.jpg",
     alt: "Precision metal forming, CNC shearing and brake-press tooling for container side-wall corrugations",
     caption: "CORRUGATION & FORMING TOOLING: High-tonnage CNC hydraulic press brakes forming Corten steel container wall panels",
   },
