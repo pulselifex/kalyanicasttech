@@ -437,7 +437,7 @@ export function EngineeringQualityPage() {
               Calibrated Physical Testing &amp; Metallurgical Laboratories
             </h2>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#44505e]">
-              Kalyani Cast Tech operates extensive in-house structural and metallurgical testing infrastructure at its Rewari works, eliminating third-party testing delays and providing verifiable proof of compliance before dispatch.
+              Kalyani Cast Tech operates in-house structural and metallurgical testing infrastructure at its Rewari works, supporting on-site quality verification and compliance before dispatch.
             </p>
           </div>
 

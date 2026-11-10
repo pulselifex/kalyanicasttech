@@ -9,9 +9,9 @@ describe("SiteFooter Component & Collapsible Address Directory (WP-5B.20)", () =
     // Principal legal identity
     expect(screen.getAllByText("Kalyani Cast Tech Limited").length).toBeGreaterThanOrEqual(1);
 
-    // BSE SME and CIN
+    // BSE SME listing code retained; CIN removed from footer per WP-5B.30 management instruction
     expect(screen.getAllByText(/544023/i).length).toBeGreaterThanOrEqual(1);
-    expect(screen.getAllByText(/L26990DL2012PLC242760/i).length).toBeGreaterThanOrEqual(1);
+    expect(screen.queryByText(/L26990DL2012PLC242760/i)).not.toBeInTheDocument();
 
     // Primary corporate email visible without expanding accordion
     expect(screen.getAllByText("info@kalyanicasttech.com").length).toBeGreaterThanOrEqual(1);

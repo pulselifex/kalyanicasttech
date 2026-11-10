@@ -5,7 +5,7 @@ import {
   HERO_CAROUSEL_SLIDES,
 } from "@/components/site/HomeHeroCarousel";
 
-describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
+describe("HomeHeroCarousel Component (WP-5B.30 Simplified 4-Slide Model)", () => {
   beforeEach(() => {
     vi.useFakeTimers();
     // Default matchMedia for prefers-reduced-motion: false
@@ -26,48 +26,25 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     vi.restoreAllMocks();
   });
 
-  it("contains exactly 22 approved slides (16 distinct container types, 5 wagons, 1 banner)", () => {
-    expect(HERO_CAROUSEL_SLIDES).toHaveLength(22);
+  it("contains exactly 4 approved slides representing core business capabilities", () => {
+    expect(HERO_CAROUSEL_SLIDES).toHaveLength(4);
 
-    const containerSlides = HERO_CAROUSEL_SLIDES.filter((s) => s.type === "container");
-    const wagonSlides = HERO_CAROUSEL_SLIDES.filter((s) => s.type === "wagon");
-    const bannerSlides = HERO_CAROUSEL_SLIDES.filter((s) => s.type === "banner");
-
-    expect(containerSlides).toHaveLength(16);
-    expect(wagonSlides).toHaveLength(5);
-    expect(bannerSlides).toHaveLength(1);
+    expect(HERO_CAROUSEL_SLIDES[0].name).toBe("Freight Container Manufacturing");
+    expect(HERO_CAROUSEL_SLIDES[1].name).toBe("Specialised Freight Containers");
+    expect(HERO_CAROUSEL_SLIDES[2].name).toBe("Precision Castings");
+    expect(HERO_CAROUSEL_SLIDES[3].name).toBe("Rail-Linked Logistics at Shivlakha");
   });
 
-  it("ensures container slides use approved generic categories without unverified model claims", () => {
-    const containerSlides = HERO_CAROUSEL_SLIDES.filter((s) => s.type === "container");
-    expect(containerSlides).toHaveLength(16);
+  it("ensures all 4 slides use verified canonical assets and approved links", () => {
+    expect(HERO_CAROUSEL_SLIDES[0].src).toBe("/assets/containers/product-20ft-gp-container-01.png");
+    expect(HERO_CAROUSEL_SLIDES[1].src).toBe("/assets/containers/product-40ft-dwarf-side-access-01.png");
+    expect(HERO_CAROUSEL_SLIDES[2].src).toBe("/assets/castings/factory-rewari-corner-castings-01.jpg");
+    expect(HERO_CAROUSEL_SLIDES[3].src).toBe("/assets/shivlakha/terminal-shivlakha-aerial-drone-01.jpg");
 
-    const allowedCategories = [
-      "Freight Container",
-      "Specialised Freight Container",
-      "Industrial Freight Container",
-      "Tank Container",
-      "Bulk Freight Container",
-    ];
-
-    containerSlides.forEach((slide) => {
-      expect(allowedCategories).toContain(slide.name);
-      expect(allowedCategories).toContain(slide.category);
-      // Ensure unverified technical ratings and dimensions are stripped
-      expect(slide.name).not.toMatch(/\b(GP|HC|Coiltainer|Model \d+|CUBOID)\b/i);
-      expect(slide.badge).not.toMatch(/\b(\d+T|\d+ MT|\d+ mm|\d+ Cu\.m|\d+ m³)\b/i);
-    });
-  });
-
-  it("ensures all 5 approved wagon models use the Railway Wagon Concept generic designation", () => {
-    const wagonSlides = HERO_CAROUSEL_SLIDES.filter((s) => s.type === "wagon");
-    expect(wagonSlides).toHaveLength(5);
-    wagonSlides.forEach((slide) => {
-      expect(slide.name).toBe("Railway Wagon Concept");
-      expect(slide.category).toBe("Railway Equipment");
-      expect(slide.badge).toBe("Wagon Concept");
-      expect(slide.caption).toBe("Heavy freight rail wagon design under engineering evaluation");
-    });
+    expect(HERO_CAROUSEL_SLIDES[0].link).toBe("/products-applications#catalogue");
+    expect(HERO_CAROUSEL_SLIDES[1].link).toBe("/products-applications#dwarf");
+    expect(HERO_CAROUSEL_SLIDES[2].link).toBe("/products-applications#precision-castings");
+    expect(HERO_CAROUSEL_SLIDES[3].link).toBe("/shivlakha-rail-logistics");
   });
 
   it("renders the carousel with initial slide and accessible region", () => {
@@ -78,17 +55,17 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     expect(region).toBeInTheDocument();
 
     // Initial slide headline & live region
-    expect(screen.getByRole("heading", { name: "Freight Container" })).toBeInTheDocument();
-    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Freight Container Manufacturing" })).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 4/i)).toBeInTheDocument();
     expect(
-      screen.getByText(/Intermodal freight container engineered for containerized rail and road transit/i)
+      screen.getByText(/Intermodal freight containers engineered for containerized rail and road transit/i)
     ).toBeInTheDocument();
   });
 
   it("automatically advances slides every 4.5 seconds (4500 ms)", () => {
     render(<HomeHeroCarousel />);
 
-    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 4/i)).toBeInTheDocument();
 
     // Advance timer by 4500 ms
     act(() => {
@@ -96,9 +73,9 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     });
 
     // Should now be slide 2
-    expect(screen.getByText(/Slide 2 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 2 of 4/i)).toBeInTheDocument();
     expect(
-      screen.getByText(/Standard dry freight container manufactured for intermodal logistics/i)
+      screen.getByText(/Specialised low-profile dwarf containers and open-top coiltainers engineered for demanding routes/i)
     ).toBeInTheDocument();
 
     // Advance by another 4500 ms
@@ -107,9 +84,9 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     });
 
     // Should now be slide 3
-    expect(screen.getByText(/Slide 3 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 3 of 4/i)).toBeInTheDocument();
     expect(
-      screen.getByText(/Freight container configured with side access for industrial cargo handling/i)
+      screen.getByText(/High-integrity carbon-manganese corner castings and rolling stock components poured at our Rewari foundry/i)
     ).toBeInTheDocument();
   });
 
@@ -121,17 +98,17 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
 
     // Click next
     fireEvent.click(nextBtn);
-    expect(screen.getByText(/Slide 2 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 2 of 4/i)).toBeInTheDocument();
 
     // Click prev back to initial
     fireEvent.click(prevBtn);
-    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 4/i)).toBeInTheDocument();
 
-    // Click prev wraps to last slide (22)
+    // Click prev wraps to last slide (4)
     fireEvent.click(prevBtn);
-    expect(screen.getByText(/Slide 22 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 4 of 4/i)).toBeInTheDocument();
     expect(
-      screen.getByRole("heading", { name: "Rail Freight Heritage" })
+      screen.getByRole("heading", { name: "Rail-Linked Logistics at Shivlakha" })
     ).toBeInTheDocument();
   });
 
@@ -147,14 +124,14 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
       vi.advanceTimersByTime(4000);
     });
     // Should still be slide 1
-    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 4/i)).toBeInTheDocument();
 
     // Mouse leave resumes
     fireEvent.mouseLeave(region);
     act(() => {
       vi.advanceTimersByTime(4500);
     });
-    expect(screen.getByText(/Slide 2 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 2 of 4/i)).toBeInTheDocument();
   });
 
   it("pauses on focus and resumes on blur", () => {
@@ -168,14 +145,14 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     act(() => {
       vi.advanceTimersByTime(9000);
     });
-    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 4/i)).toBeInTheDocument();
 
     // Blur resumes
     fireEvent.blur(region);
     act(() => {
       vi.advanceTimersByTime(4500);
     });
-    expect(screen.getByText(/Slide 2 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 2 of 4/i)).toBeInTheDocument();
   });
 
   it("toggles play/pause via dedicated control button", () => {
@@ -187,7 +164,7 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     act(() => {
       vi.advanceTimersByTime(9000);
     });
-    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 4/i)).toBeInTheDocument();
 
     // Click to resume
     const resumeBtn = screen.getByRole("button", { name: /Resume slideshow/i });
@@ -195,7 +172,7 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     act(() => {
       vi.advanceTimersByTime(4500);
     });
-    expect(screen.getByText(/Slide 2 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 2 of 4/i)).toBeInTheDocument();
   });
 
   it("supports keyboard arrow navigation", () => {
@@ -205,10 +182,10 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     });
 
     fireEvent.keyDown(region, { key: "ArrowRight" });
-    expect(screen.getByText(/Slide 2 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 2 of 4/i)).toBeInTheDocument();
 
     fireEvent.keyDown(region, { key: "ArrowLeft" });
-    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 4/i)).toBeInTheDocument();
   });
 
   it("respects prefers-reduced-motion media query by defaulting to paused", () => {
@@ -231,10 +208,9 @@ describe("HomeHeroCarousel Component (WP-5B.13 Workstream A)", () => {
     });
 
     // Should remain on initial slide because reduced motion is active
-    expect(screen.getByText(/Slide 1 of 22/i)).toBeInTheDocument();
+    expect(screen.getByText(/Slide 1 of 4/i)).toBeInTheDocument();
     expect(
       screen.getByRole("button", { name: /Resume slideshow/i })
     ).toBeInTheDocument();
   });
 });
-

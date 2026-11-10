@@ -344,7 +344,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     stackingTestLoad: "96,000 kg / 211,644 lb",
     standardRef: "ISO 1496-3 Cylindrical Tank Container · IMDG & ADR Compliant",
     commercialAdvantage:
-      "Eliminates spillage and handling losses for liquid cargo with 31.00 m³ volume and 33,000 kg max payload on an ISO-compatible 20' footprint rated for 96,000 kg stacking.",
+      "Enclosed cylindrical tank container built for liquid bulk commodities with 31.00 m³ volume and 33,000 kg max payload on an ISO-compatible 20' footprint rated for 96,000 kg stacking.",
   },
   {
     id: 15,
@@ -363,7 +363,7 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     stackingTestLoad: "96,000 kg / 211,643 lb",
     standardRef: "ISO 1496 Gravity Discharge Bulk Hopper Specification",
     commercialAdvantage:
-      "Eliminates manual bagging and spillage for bulk commodities—uses a 473 × 2,730 mm top hatch and bottom discharge (37.00 m³ Hopper, 32,700 kg payload) for rapid silo-to-rail transfer of cement, flyash, clinker, salt, and grains.",
+      "Engineered for bulk commodities—uses a 473 × 2,730 mm top hatch and bottom discharge (37.00 m³ Hopper, 32,700 kg payload) for silo-to-rail transfer of cement, flyash, clinker, salt, and grains.",
   },
   {
     id: 16,

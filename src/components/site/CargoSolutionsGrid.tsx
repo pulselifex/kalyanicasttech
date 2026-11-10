@@ -31,7 +31,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     hardware: "20' SS Salt Container (2.6 MT tare · Jindal Stainless / Bhimasar trialed), 20' Gravity Hopper & 40' Dwarf Open-Top Container",
     terminalSolution:
       "Direct bulk rake loading and containerized dispatch at the Shivlakha Gati Shakti Terminal cargo platform, connecting coastal Kachchh salt works to pan-India rail corridors.",
-    roiCallout: "Eliminates spillage and dual handling; 2.6 MT SS tare weight maximizes payload per wagon with zero marine corrosion.",
+    roiCallout: "Engineered for bulk transport; 2.6 MT SS tare weight provides high payload capacity with 304-grade stainless steel corrosion resistance.",
     enquiryType: "cargo",
   },
   {
@@ -86,7 +86,7 @@ export const CARGO_SECTORS: CargoSector[] = [
     hardware: "20' Bottom-Discharge Hopper Container (37.00 m³ / 32.7T payload) & specialized bulk wagons",
     terminalSolution:
       "Full 45-wagon placement at Shivlakha Gati Shakti Terminal rail siding with rapid bottom-discharge pit transfer and Silo integration.",
-    roiCallout: "Eliminates bag tear, moisture contamination, and manual labour; delivers high-throughput mechanical transfer from plant to rail.",
+    roiCallout: "Enclosed hopper container designed for top-hatch loading and gravity bottom discharge, supporting mechanical transfer from plant to rail.",
     enquiryType: "cargo",
   },
 ];

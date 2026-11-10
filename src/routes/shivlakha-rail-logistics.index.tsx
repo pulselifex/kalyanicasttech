@@ -86,7 +86,7 @@ const landAllocations = [
 const strategicPillars = [
   {
     title: "Co-Located Manufacturing & Logistics",
-    desc: "Co-locating container fabrication and wagon engineering directly alongside a mainline rail siding eliminates road repositioning costs and structural handling cycles between factory and dispatch tracks.",
+    desc: "Co-located manufacturing infrastructure and rail connectivity are planned to support the movement of containers and railway equipment between manufacturing and rail facilities.",
   },
   {
     title: "Direct Broad-Gauge Rail Connection",

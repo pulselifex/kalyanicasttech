@@ -59,12 +59,6 @@ export function SiteFooter() {
               {SITE_CONFIG.tagline} {SITE_CONFIG.supportingLine}
             </p>
 
-            <div className="mt-4 flex flex-wrap gap-2 text-xs font-mono">
-              <span className="rounded bg-white/10 px-2.5 py-1 text-white/90">
-                CIN: {SITE_CONFIG.cin}
-              </span>
-            </div>
-
             <div className="mt-4 text-xs text-white/80">
               <span className="text-white/60">Primary Corporate Email: </span>
               <a
@@ -308,9 +302,6 @@ export function SiteFooter() {
                     >
                       {SITE_CONFIG.registeredOffice.email}
                     </a>
-                  </span>
-                  <span>
-                    <strong className="text-white/90">CIN:</strong> {SITE_CONFIG.cin}
                   </span>
                 </div>
               </div>
@@ -585,10 +576,6 @@ export function SiteFooter() {
           <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 text-center sm:text-left">
             <span>
               &copy; {new Date().getFullYear()} Kalyani Cast Tech Limited. All rights reserved.
-            </span>
-            <span className="hidden sm:inline text-white/30">&middot;</span>
-            <span className="font-mono text-[11px] text-white/50">
-              CIN: {SITE_CONFIG.cin}
             </span>
           </div>
           <div className="flex flex-wrap justify-center gap-x-5 gap-y-1.5 text-white/75">
