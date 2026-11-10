@@ -363,7 +363,7 @@ export function SiteFooter() {
               </div>
             </div>
 
-            {/* 3. Shivlakha — Kachchh, Gujarat */}
+            {/* 3. Integrated Multimodal Logistics & Manufacturing Hub — Kachchh, Gujarat */}
             <div className="rounded-xl border border-white/15 bg-white/5 overflow-hidden transition-colors">
               <button
                 type="button"
@@ -375,7 +375,7 @@ export function SiteFooter() {
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <MapPin className="h-4 w-4 text-emerald-400 shrink-0" />
-                  <span className="truncate">Shivlakha Platform</span>
+                  <span className="truncate">Integrated Multimodal Logistics &amp; Manufacturing Hub</span>
                   <span className="hidden md:inline text-xs font-mono font-normal text-white/60">
                     · Kachchh, Gujarat
                   </span>
@@ -400,30 +400,38 @@ export function SiteFooter() {
                   openSections.shivlakha ? "block" : "hidden"
                 }`}
               >
-                <p className="font-medium text-white/95">{SITE_CONFIG.logisticsHub.location}</p>
-                <div className="mt-2 flex flex-wrap gap-x-6 gap-y-1 text-white/75">
-                  <span>
-                    <strong className="text-white/90">Terminal Inquiries:</strong>{" "}
-                    <a
-                      href={`mailto:${SITE_CONFIG.logisticsHub.emails[0]}`}
-                      className="hover:text-white underline"
-                    >
-                      {SITE_CONFIG.logisticsHub.emails[0]}
-                    </a>
-                  </span>
-                  <span>
-                    <strong className="text-white/90">Cargo Movement:</strong>{" "}
-                    <a
-                      href={`mailto:${SITE_CONFIG.logisticsHub.emails[1]}`}
-                      className="hover:text-white underline"
-                    >
-                      {SITE_CONFIG.logisticsHub.emails[1]}
-                    </a>
-                  </span>
-                </div>
-                <p className="mt-1 text-[11px] text-white/60">
-                  150-acre integrated platform: Gati Shakti Terminal (30 acres · Operational), Inland Container Terminal (30 acres · CBIC approval received on 10 September 2026, under development), Container and wagon manufacturing shed (5 acres), and Future expansion (85 acres). Total: 150 acres.
+                <p className="font-medium text-white/95">
+                  Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat – 370145, India.
                 </p>
+                <div className="mt-2.5 space-y-1.5 text-white/80">
+                  <div>
+                    <strong className="text-white/95">Container &amp; Wagon Manufacturing:</strong>{" "}
+                    <a
+                      href="mailto:business.development@kalyanicasttech.com"
+                      className="hover:text-white underline text-amber-300"
+                    >
+                      business.development@kalyanicasttech.com
+                    </a>
+                  </div>
+                  <div>
+                    <strong className="text-white/95">Terminal Operations / Inland Container Terminal:</strong>{" "}
+                    <span className="inline-flex flex-wrap items-center gap-x-3 gap-y-1">
+                      <a
+                        href="mailto:terminal.head@kalyanicasttech.com"
+                        className="hover:text-white underline text-amber-300"
+                      >
+                        terminal.head@kalyanicasttech.com
+                      </a>
+                      <span className="text-white/40">·</span>
+                      <a
+                        href="tel:+919871977772"
+                        className="hover:text-white underline text-white/95 font-medium"
+                      >
+                        +91 98719 77772
+                      </a>
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
 

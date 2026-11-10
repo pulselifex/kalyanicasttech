@@ -490,7 +490,7 @@ export function OurJourneyPage() {
             </div>
 
             <div className="mt-8 grid gap-6 md:grid-cols-3">
-              {/* Activity Group A: Container Manufacturing */}
+              {/* 1. Container Manufacturing */}
               <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-6 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center gap-2.5 text-[#1b4b96]">
@@ -514,7 +514,7 @@ export function OurJourneyPage() {
                 </div>
               </div>
 
-              {/* Activity Group B: Wagon Manufacturing */}
+              {/* 2. Wagon Manufacturing */}
               <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-6 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center gap-2.5 text-[#1b4b96]">
@@ -538,7 +538,7 @@ export function OurJourneyPage() {
                 </div>
               </div>
 
-              {/* Activity Group C: Foundry Unit */}
+              {/* 3. Foundry Unit */}
               <div className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-6 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center gap-2.5 text-[#1b4b96]">

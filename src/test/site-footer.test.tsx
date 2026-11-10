@@ -57,7 +57,7 @@ describe("SiteFooter Component & Collapsible Address Directory (WP-5B.20)", () =
     const buttons = [
       screen.getByRole("button", { name: /^Registered Office/i }),
       screen.getByRole("button", { name: /^Rewari Works/i }),
-      screen.getByRole("button", { name: /^Shivlakha Platform/i }),
+      screen.getByRole("button", { name: /^Integrated Multimodal Logistics & Manufacturing Hub/i }),
       screen.getByRole("button", { name: /^Regional & International Enquiries/i }),
       screen.getByRole("button", { name: /^Investor Grievance & RTA/i }),
     ];
@@ -95,16 +95,31 @@ describe("SiteFooter Component & Collapsible Address Directory (WP-5B.20)", () =
     expect(screen.getByText(/Container fabrication, ferrous foundry unit/i)).toBeInTheDocument();
   });
 
-  it("expands Shivlakha and reveals terminal contact emails", () => {
+  it("expands Integrated Multimodal Logistics & Manufacturing Hub and reveals verified contact details", () => {
     render(<SiteFooter />);
 
-    const shivBtn = screen.getByRole("button", { name: /^Shivlakha Platform/i });
-    fireEvent.click(shivBtn);
+    // Verify old location label does NOT appear
+    expect(screen.queryByText("Shivlakha Platform")).toBeNull();
 
-    expect(shivBtn).toHaveAttribute("aria-expanded", "true");
-    expect(screen.getByText(/Village Shivlakha, Taluka Bhachau, District Kachchh/i)).toBeInTheDocument();
-    expect(screen.getByText("terminal.head@kalyanicasttech.com")).toBeInTheDocument();
-    expect(screen.getByText("business.development@kalyanicasttech.com")).toBeInTheDocument();
+    const hubBtn = screen.getByRole("button", { name: /^Integrated Multimodal Logistics & Manufacturing Hub/i });
+    fireEvent.click(hubBtn);
+
+    expect(hubBtn).toHaveAttribute("aria-expanded", "true");
+    expect(screen.getByText(/Khasra No\. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat [–-] 370145, India\./i)).toBeInTheDocument();
+    
+    // Verify categories
+    expect(screen.getByText(/Container & Wagon Manufacturing:/i)).toBeInTheDocument();
+    expect(screen.getByText(/Terminal Operations \/ Inland Container Terminal:/i)).toBeInTheDocument();
+
+    // Verify clickable mailto and tel links
+    expect(screen.getByRole("link", { name: "business.development@kalyanicasttech.com" })).toHaveAttribute("href", "mailto:business.development@kalyanicasttech.com");
+    expect(screen.getByRole("link", { name: "terminal.head@kalyanicasttech.com" })).toHaveAttribute("href", "mailto:terminal.head@kalyanicasttech.com");
+    expect(screen.getByRole("link", { name: /\+91 98719 77772/i })).toHaveAttribute("href", "tel:+919871977772");
+
+    // Verify 150-acre breakdown is strictly omitted from the footer
+    expect(screen.queryByText(/150-acre integrated platform/i)).toBeNull();
+    expect(screen.queryByText(/30-acre Gati Shakti Terminal/i)).toBeNull();
+    expect(screen.queryByText(/Future expansion/i)).toBeNull();
   });
 
   it("expands Regional & International Enquiries and reveals centralized coordination policy", () => {

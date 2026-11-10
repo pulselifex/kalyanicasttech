@@ -14,7 +14,6 @@ import {
 } from "@/components/ui/navigation-menu";
 import { ManufacturingMegaMenu } from "./ManufacturingMegaMenu";
 import { SiteSearch } from "./SiteSearch";
-import { ThemeToggle } from "./ThemeToggle";
 
 export function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -144,7 +143,6 @@ export function SiteHeader() {
         {/* Right: Utilities & Primary Call to Action */}
         <div className="flex shrink-0 items-center gap-2 sm:gap-3">
           <SiteSearch />
-          <ThemeToggle />
           <Button
             asChild
             className="hidden h-10 rounded-md bg-steel-cobalt px-5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-industrial-navy sm:inline-flex"
@@ -278,7 +276,7 @@ export function SiteHeader() {
 
             <div className="rounded-md border border-structural-border bg-foundry-surface p-3 text-[11px] font-mono text-machined-slate dark:bg-white/5 dark:text-white/60">
               <p className="font-semibold text-industrial-navy dark:text-white">
-                Kalyani Cast Tech Limited (Parent, BSE SME: 544023)
+                Kalyani Cast Tech Limited (BSE SME: 544023)
               </p>
               <p className="mt-1">
                 Shivlakha Multimodal Platform (Kachchh, Gujarat)

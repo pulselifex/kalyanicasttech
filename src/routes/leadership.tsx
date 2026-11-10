@@ -286,7 +286,7 @@ export function LeadershipPage() {
               </h2>
             </div>
             <p className="text-xs text-[#44505e]">
-              3 Profiles in verified sequence
+              Executive leadership and strategic advisory
             </p>
           </div>
 
@@ -332,7 +332,7 @@ export function LeadershipPage() {
               </h2>
             </div>
             <p className="text-xs text-[#44505e]">
-              2 Independent Directors chairing core SEBI LODR statutory committees
+              Independent Directors chairing core statutory committees
             </p>
           </div>
 

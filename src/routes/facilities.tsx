@@ -354,7 +354,7 @@ export function FacilitiesPage() {
                 </p>
               </div>
 
-              {/* Verified Activity Highlights */}
+              {/* Verified Facility Highlights */}
               <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="rounded-xl border border-[#d9dfe6] bg-[#f8fafc] p-4.5">
                   <div className="flex items-center gap-2.5 text-[#0e2a55]">

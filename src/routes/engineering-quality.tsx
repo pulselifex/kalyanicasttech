@@ -12,7 +12,6 @@ import {
   Layers,
   FlaskConical,
   Scale,
-  Activity,
   FileCheck2,
   Package,
   Wrench,
