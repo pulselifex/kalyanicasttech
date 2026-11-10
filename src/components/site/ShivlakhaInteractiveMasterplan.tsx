@@ -206,7 +206,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     ],
     hotspot: { x: 40, y: 840 },
     groundPhoto: {
-      src: "/assets/manufacturing/Rewari Factory.jpg",
+      src: "/assets/manufacturing/factory-rewari-facade-01.png",
       caption: "Operational Class A Ferrous Foundry at Rewari Works, Haryana",
       alt: "Rewari Foundry Base",
     },
@@ -280,7 +280,7 @@ export const MASTERPLAN_ZONES: MasterplanZone[] = [
     ],
     hotspot: { x: 229, y: 585 },
     groundPhoto: {
-      src: "/assets/shivlakha/admin.jpeg",
+      src: "/assets/shivlakha/terminal-shivlakha-admin-office-01.png",
       caption: "Shivlakha ingress road and vehicle control gateway",
       alt: "Weighbridge Ingress",
     },

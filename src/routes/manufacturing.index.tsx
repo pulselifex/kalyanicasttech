@@ -42,7 +42,7 @@ const manufacturingDestinations = [
     link: "/innovation",
     linkText: "Explore Innovations",
     icon: Lightbulb,
-    photo: "/assets/containers/Dwarf Container.jpeg",
+    photo: "/assets/containers/product-40ft-dwarf-side-access-01.png",
     stat: "Commercial & Development",
     statLabel: "Product Development & Innovation",
   },

@@ -105,32 +105,32 @@ const strategicPillars = [
 // 6 Authentic Shivlakha Photographs
 const shivlakhaGallery = [
   {
-    src: "/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg",
+    src: "/assets/shivlakha/terminal-shivlakha-rake-handling-01.jpg",
     alt: "Broad-gauge rail siding and terminal tracks connecting to Indian Railways mainline at Shivlakha",
     caption: "OPERATIONAL RAIL SIDING: Rake handling operations at Gati Shakti Terminal, Shivlakha, connected to Indian Railways network",
   },
   {
-    src: "/assets/shivlakha/Admin Shivlakha.png",
+    src: "/assets/shivlakha/terminal-shivlakha-admin-office-01.png",
     alt: "Shivlakha terminal operations yard, weighbridge access and administration building",
     caption: "TERMINAL YARD & ADMINISTRATION: Site operations office and vehicle staging yard at Village Shivlakha",
   },
   {
-    src: "/assets/shivlakha/Industrial Container Fabrication Workshop.png",
+    src: "/assets/shivlakha/terminal-shivlakha-rail-terminal-01.png",
     alt: "Covered freight container fabrication workshop and structural assembly shed at Shivlakha",
-    caption: "MANUFACTURING SHED: Structural container assembly and welding infrastructure on site",
+    caption: "PERMANENT WAY INFRASTRUCTURE: Ballasted rail siding and plant access trackage at Shivlakha platform",
   },
   {
-    src: "/assets/shivlakha/gct-shivlakha-rail-terminal-siding.jpg",
+    src: "/assets/shivlakha/terminal-shivlakha-rail-siding-01.jpg",
     alt: "Broad-gauge railway track siding with heavy ballast and pre-stressed concrete sleepers at Shivlakha",
     caption: "PERMANENT WAY INFRASTRUCTURE: Ballasted broad-gauge track and concrete sleepers at Shivlakha siding",
   },
   {
-    src: "/assets/shivlakha/gct-shivlakha-yard-operations.jpg",
+    src: "/assets/shivlakha/terminal-shivlakha-panoramic-aerial-01.jpg",
     alt: "Shivlakha rail yard track layout and terminal staging platform",
     caption: "RAIL TERMINAL STAGING: Dedicated trackage and cargo transfer platform at Shivlakha Gati Shakti Terminal",
   },
   {
-    src: "/assets/shivlakha/gct-shivlakha-rake-handling-aerial.jpg",
+    src: "/assets/shivlakha/terminal-shivlakha-aerial-drone-01.jpg",
     alt: "Rail siding alignment and plant connectivity corridor at Shivlakha platform",
     caption: "CONNECTIVITY CORRIDOR: Rail alignment integrating manufacturing bays with terminal rail siding",
   },
@@ -207,8 +207,8 @@ function ShivlakhaPage() {
               <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-slate-900 shadow-2xl">
                 <div className="aspect-[16/10] w-full">
                   <img
-                    src="/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg"
-                    alt="Operational rail rake handling at Gati Shakti Terminal Shivlakha private rail siding"
+                    src="/assets/shivlakha/terminal-shivlakha-aerial-drone-01.jpg"
+                    alt="Aerial view of 150-acre Shivlakha multimodal platform, private rail siding and terminal development"
                     className="h-full w-full object-cover"
                     loading="eager"
                   />

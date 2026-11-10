@@ -145,7 +145,7 @@ const productFamilies = {
       "Operational on Western Railway since July 2018",
       "Compatible with low-deck container flat wagons",
     ],
-    img: "/assets/containers/Dwarf Container.jpeg",
+    img: "/assets/containers/product-40ft-dwarf-side-access-01.png",
     imgAlt: "Patented Double-Stack Dwarf Container for electrified Indian Railways routes",
     link: "/innovation#dwarf-containers",
   },

@@ -14,7 +14,7 @@ export interface ImageSlotProps {
  * engineering works photography rather than raw dashed wireframe boxes.
  */
 export function ImageSlot({ src, alt, caption, brief, className }: ImageSlotProps) {
-  const actualSrc = src || "/assets/manufacturing/Rewari Factory.jpg";
+  const actualSrc = src || "/assets/manufacturing/factory-rewari-facade-01.png";
   const actualAlt = alt || "Kalyani Cast Tech manufacturing works and industrial engineering";
   const actualCaption =
     caption || brief || "Kalyani Cast Tech manufacturing works, fabrication and operations.";

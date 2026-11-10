@@ -322,7 +322,7 @@ export function InnovationPage() {
               <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
                 <div className="lg:col-span-5 aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
                   <img
-                    src="/assets/containers/Three-Tier Motorcycle Transport Container.png"
+                    src="/assets/containers/product-cuboid-modular-parcel-box-01.png"
                     alt="CUBOID Modular Parcel and Automotive Box"
                     className="h-full w-full object-cover"
                     loading="lazy"
@@ -569,7 +569,7 @@ export function InnovationPage() {
                 caption: "Contoured steel well saddles engineered to distribute heavy coil point loads across the underframe.",
               },
               {
-                src: "/assets/containers/Three-Tier Motorcycle Transport Container.png",
+                src: "/assets/containers/product-cuboid-modular-parcel-box-01.png",
                 title: "CUBOID Modular Container Prototype",
                 tag: "Modular Prototype · Auto Logistics",
                 caption: "12.5 m³ modular intermodal box configured for multi-tier motorcycle transport on BLC flat wagons.",

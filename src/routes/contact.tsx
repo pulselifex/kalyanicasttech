@@ -150,7 +150,7 @@ function ContactPage() {
               <div className="relative overflow-hidden rounded-xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
                   <img
-                    src="/assets/manufacturing/Rewari Factory.jpg"
+                    src="/assets/manufacturing/factory-rewari-facade-01.png"
                     alt="Kalyani Cast Tech Rewari Works manufacturing plant and administrative entrance"
                     className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                     loading="eager"

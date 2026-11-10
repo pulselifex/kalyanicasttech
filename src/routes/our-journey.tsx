@@ -24,7 +24,7 @@ const companyMilestones = [
     division: "Division 1 — Manufacturing",
     desc: "Kalyani Cast Tech Limited was incorporated on 20 September 2012 (CIN: L26990DL2012PLC242760). Established a Class A ferrous foundry to IS 12117:1996 and precision machine shop at Village Mamaria Thethar, District Rewari, Haryana, supplying critical precision castings to Indian Railways, power, cement, and core engineering industries.",
     evidence: "Certificate of Incorporation · RoC Delhi & Haryana · CIN: L26990DL2012PLC242760",
-    photo: "/assets/manufacturing/Rewari Factory.jpg",
+    photo: "/assets/manufacturing/factory-rewari-facade-01.png",
     caption: "Rewari Manufacturing Works (Haryana) — Foundry & Container Fabrication Facility",
   },
   {
@@ -64,7 +64,7 @@ const companyMilestones = [
     division: "Division 2 — Terminal",
     desc: "Central Board of Indirect Taxes and Customs (CBIC) approval received on 10 September 2026 for the Inland Container Terminal at Shivlakha. The facility is under construction and planning; approval does not constitute operational commissioning or commercial bonded cargo availability.",
     evidence: "CBIC Letter of Intent · Inter-Ministerial Committee (IMC) Clearance",
-    photo: "/assets/shivlakha/Admin Shivlakha.jpeg",
+    photo: "/assets/shivlakha/terminal-shivlakha-admin-office-01.png",
     caption: "Shivlakha Inland Container Terminal Development Site — Administration & Yard Staging Area",
   },
   {
@@ -74,7 +74,7 @@ const companyMilestones = [
     division: "Division 2 — Terminal",
     desc: "Completion and formal inauguration on 15 September 2026 of the 30-acre Gati Shakti Terminal at Village Shivlakha, Kachchh, Gujarat. Equipped with dedicated broad-gauge railway siding connected directly to the Indian Railways network.",
     evidence: "Shivlakha Terminal Infrastructure Handover & Inauguration Record",
-    photo: "/assets/shivlakha/gct-shivlakha-rake-handling-ops.jpg",
+    photo: "/assets/shivlakha/terminal-shivlakha-rake-handling-01.jpg",
     caption: "Gati Shakti Terminal (30 Acres) — Operational Rail Siding at Shivlakha",
   },
   {

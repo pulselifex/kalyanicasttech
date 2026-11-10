@@ -309,7 +309,7 @@ export function ProductsApplicationsPage() {
                   desc: "12.5 m³ modular intermodal boxes carrying 10 motorbikes or 4 three-wheelers per unit, engineered for standard BLC rail flat wagons.",
                   anchor: "cuboid",
                   tag: "Parcel & Auto Logistics",
-                  img: "/assets/containers/Three-Tier Motorcycle Transport Container.png",
+                  img: "/assets/containers/product-cuboid-modular-parcel-box-01.png",
                   isInternalAnchor: true,
                 },
                 {

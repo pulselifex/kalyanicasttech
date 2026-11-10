@@ -93,7 +93,7 @@ const galleryItems: GalleryItem[] = [
     categoryLabel: "Rewari Works",
     title: "Rewari Plant & Assembly Yards",
     caption: "Fabrication workshop bays and open storage yard at Rewari Works.",
-    image: "/assets/manufacturing/Rewari Factory.jpg",
+    image: "/assets/manufacturing/manufacturing-container-finishing-assembly-01.jpg",
     alt: "Rewari Works manufacturing plant and fabrication yards",
   },
   {
@@ -102,7 +102,7 @@ const galleryItems: GalleryItem[] = [
     categoryLabel: "Rewari Works",
     title: "Heavy Engineering Works Facade",
     caption: "Industrial entrance and administrative complex at Rewari Works.",
-    image: "/assets/manufacturing/hero_facade_kct.jpeg",
+    image: "/assets/manufacturing/factory-rewari-facade-01.png",
     alt: "Kalyani Cast Tech manufacturing facility entrance and signage",
   },
 
@@ -404,7 +404,7 @@ export function FacilitiesPage() {
                 <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-xs">
                   <div className="aspect-[4/3] w-full overflow-hidden">
                     <img
-                      src="/assets/manufacturing/Rewari Factory.jpg"
+                      src="/assets/manufacturing/manufacturing-container-finishing-assembly-01.jpg"
                       alt="Rewari Works manufacturing plant and fabrication bays"
                       className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                       loading="lazy"
@@ -418,7 +418,7 @@ export function FacilitiesPage() {
                 <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-xs">
                   <div className="aspect-[4/3] w-full overflow-hidden">
                     <img
-                      src="/assets/manufacturing/hero_facade_kct.jpeg"
+                      src="/assets/manufacturing/factory-rewari-facade-01.png"
                       alt="Kalyani Cast Tech corporate plant entrance"
                       className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                       loading="lazy"

@@ -21,7 +21,7 @@ const components: ShivlakhaComponent[] = [
     operator: "Manufacturing Division · Covered Structural Shed",
     tagline: "Manufacturing Infrastructure · Rewari & Shivlakha",
     copy: "Manufacturing facility for freight containers.",
-    image: "/assets/shivlakha/Industrial Container Fabrication Workshop.jpeg",
+    image: "/assets/manufacturing/manufacturing-container-finishing-assembly-01.jpg",
     to: "/manufacturing",
   },
   {
@@ -32,7 +32,7 @@ const components: ShivlakhaComponent[] = [
     operator: "Terminal Division · Broad-Gauge Railway Siding",
     tagline: "Dedicated Broad-Gauge Rail Siding · Ready",
     copy: "Rail-linked cargo terminal at Shivlakha.",
-    image: "/assets/shivlakha/Shivlakha GCT Rail Terminal.jpeg",
+    image: "/assets/shivlakha/terminal-shivlakha-rake-handling-01.jpg",
     to: "/shivlakha-rail-logistics",
   },
   {
@@ -43,7 +43,7 @@ const components: ShivlakhaComponent[] = [
     operator: "Manufacturing Division · RDSO Concept Stage",
     tagline: "Stage-I Concept Validation",
     copy: "Wagon manufacturing facility under development.",
-    image: "/assets/shivlakha/Special Wagon Design3.png",
+    image: "/assets/wagons/Next-Generation Container Wagon Design.png",
     to: "/products-applications#wagons",
   },
   {
