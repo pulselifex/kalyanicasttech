@@ -23,6 +23,13 @@ export default defineConfig(({ command }) => {
         "@tanstack/query-core",
       ],
     },
+    // three.js v0.187+ is ESM-only ("type": "module"); bundling it into the
+    // CJS SSR server function makes Netlify's require() fail at runtime.
+    // Keep the whole react-three ecosystem OUT of the server bundle — the 3D
+    // scenes render client-only inside <Client3DBoundary> anyway.
+    ssr: {
+      external: ["three", "@react-three/fiber", "@react-three/drei"],
+    },
     plugins: [
       tailwindcss(),
       tsConfigPaths({ projects: ["./tsconfig.json"] }),
