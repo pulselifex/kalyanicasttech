@@ -12,11 +12,30 @@ export default defineConfig(({ command, ...rest }) => {
   const isNetlify = process.env.NETLIFY === "true" || process.env.DEPLOY_TARGET?.trim() === "netlify";
   const isSsrBuild = (rest as { isSsrBuild?: boolean }).isSsrBuild === true;
 
+  // three.js v0.187+ is ESM-only (its three.cjs is a shim whose require() of the
+  // ESM module throws ERR_REQUIRE_ESM). The Netlify SSR function is CJS, so any
+  // static `import * as THREE from "three"` reachable in the server bundle crashes
+  // every route with HTTP 502. The 3D scenes are 100% client-only (lazy + SSR-stubbed
+  // in Client3DBoundary.tsx — the SSR branch returns null and never executes them),
+  // so on the SERVER build we alias the whole react-three ecosystem to an empty stub.
+  // The CLIENT build skips these aliases and bundles the real three.
+  // We use resolve.alias (not a plugin) because the Netlify/Nitro server re-bundle
+  // does not run Vite plugin resolveId hooks, but it DOES honour resolve.alias.
+  const reactThreeAliases = isSsrBuild
+    ? [
+        { find: /^three$/, replacement: "/src/three-ssr-stub.js" },
+        { find: /^three\//, replacement: "/src/three-ssr-stub.js" },
+        { find: /^@react-three\/fiber$/, replacement: "/src/three-ssr-stub.js" },
+        { find: /^@react-three\/drei$/, replacement: "/src/three-ssr-stub.js" },
+      ]
+    : [];
+
   return {
     resolve: {
-      alias: {
-        "@": "/src",
-      },
+      alias: [
+        { find: "@", replacement: "/src" },
+        ...reactThreeAliases,
+      ],
       dedupe: [
         "react",
         "react-dom",
