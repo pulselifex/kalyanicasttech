@@ -140,7 +140,7 @@ export function CareersPage() {
             Build a career in freight engineering.
           </h1>
 
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">
+          <p className="mt-5 max-w-4xl text-base leading-relaxed text-white/80 sm:text-lg">
             Kalyani Cast Tech designs and manufactures freight containers and precision castings,
             and is developing rail-linked logistics infrastructure at Shivlakha, Gujarat. We hire
             people who take pride in building to certified standards.

@@ -101,7 +101,7 @@ export function ProductsApplicationsPage() {
                 The cargo picks the container. We engineer it.
               </h1>
 
-              <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/90 sm:text-lg">
+              <p className="mt-5 max-w-4xl text-base leading-relaxed text-white/90 sm:text-lg">
                 Explore Kalyani Cast Tech Limited&apos;s specialised freight container range, heavy-payload steel coiltainers, double-stack dwarf solutions, and precision ferrous castings. Designed to international standards (ISO 1496 Series-1, CSC 1972) and verified through in-house structural load testing at Rewari Works.
               </p>
 

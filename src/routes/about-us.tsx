@@ -74,7 +74,7 @@ export function AboutUsPage() {
                 Kalyani Cast Tech Limited
               </h1>
 
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
+              <p className="mt-4 max-w-4xl text-base leading-relaxed text-slate-200 sm:text-lg">
                 Engineering and manufacturing capabilities supporting specialised industrial and
                 infrastructure applications across freight container fabrication, precision railway
                 castings, and multimodal logistics development.

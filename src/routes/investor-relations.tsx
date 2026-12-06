@@ -248,7 +248,7 @@ export function InvestorRelationsPage() {
               <h1 className="mt-1 font-display text-2xl font-bold tracking-tight text-foreground sm:text-3xl lg:text-4xl">
                 Listed. Disclosed. Audited.
               </h1>
-              <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">
+              <p className="mt-3 max-w-4xl text-base leading-relaxed text-muted-foreground">
                 Official financial documents, stock-exchange disclosures, corporate governance policies, committee charters, and statutory shareholder contacts for Kalyani Cast Tech Limited.
               </p>
             </div>

@@ -35,7 +35,7 @@ export function SustainabilityPage() {
           <h1 className="mt-3 max-w-4xl font-display text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">
             Lower-carbon freight, engineered from box to track.
           </h1>
-          <p className="mt-4 max-w-3xl text-sm leading-relaxed text-white/80 sm:text-base">
+          <p className="mt-4 max-w-4xl text-sm leading-relaxed text-white/80 sm:text-base">
             Freight engineering that moves more cargo per unit of energy, keeps assets in service
             longer, and shifts tonnes from highway to electrified rail — grounded in verified
             operational facts and cited public benchmarks.

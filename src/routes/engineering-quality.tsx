@@ -255,7 +255,7 @@ export function EngineeringQualityPage() {
             Engineering Precision. Manufacturing Confidence.
           </h1>
 
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/85 sm:text-lg">
+          <p className="mt-5 max-w-4xl text-base leading-relaxed text-white/85 sm:text-lg">
             From 3D solid modeling and finite element simulation to full-scale structural load testing and multi-channel metallurgical spectroscopy, Kalyani Cast Tech Limited integrates product engineering and rigorous quality verification under one roof at Rewari, Haryana.
           </p>
 

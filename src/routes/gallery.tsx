@@ -811,7 +811,7 @@ export function GalleryPage() {
                 News, Updates &amp; Historical Archive
               </h1>
 
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
+              <p className="mt-4 max-w-4xl text-base leading-relaxed text-slate-200 sm:text-lg">
                 Explore the verified photographic record, milestone announcements, and manufacturing developments of Kalyani Cast Tech Limited from 2012 through 2026.
               </p>
 

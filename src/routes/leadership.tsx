@@ -266,7 +266,7 @@ export function LeadershipPage() {
           <h1 className="mt-4 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
             Engineering experience. Industrial leadership. Responsible governance.
           </h1>
-          <p className="mt-4 max-w-3xl text-sm leading-relaxed text-white/80 sm:text-base lg:text-lg">
+          <p className="mt-4 max-w-4xl text-sm leading-relaxed text-white/80 sm:text-base lg:text-lg">
             Executive leadership, strategic advisors, independent directors and key personnel guiding
             rolling-stock operations, container engineering, foundry manufacturing and corporate governance.
           </p>

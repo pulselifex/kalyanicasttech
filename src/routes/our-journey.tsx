@@ -709,7 +709,7 @@ export function OurJourneyPage() {
             >
               Integrating Heavy Fabrication with Direct Rail Logistics
             </h2>
-            <p className="mt-3 max-w-3xl text-sm sm:text-base leading-relaxed text-white/90">
+            <p className="mt-3 max-w-4xl text-sm sm:text-base leading-relaxed text-white/90">
               Kalyani Cast Tech Limited continues to progress through disciplined, phased development.
               By combining precision foundry casting, specialized freight container fabrication, and rolling-stock
               concept engineering with direct rail terminal siding connectivity at Shivlakha, the company is positioning
@@ -798,7 +798,7 @@ export function OurJourneyPage() {
             >
               Discuss Your Container or Rail Engineering Requirements
             </h2>
-            <p className="mt-3 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed text-[#44505e]">
+            <p className="mt-3 max-w-4xl mx-auto text-sm sm:text-base leading-relaxed text-[#44505e]">
               Connect with our technical and commercial teams to discuss custom freight container fabrication,
               precision castings, or rail-linked multimodal terminal feasibility.
             </p>

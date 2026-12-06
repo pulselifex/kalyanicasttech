@@ -373,7 +373,7 @@ export function ManufacturingLandingPage() {
               <h3 className="mt-2 font-display text-2xl font-bold">
                 Discuss Your Technical Specifications with Our Engineering Desk
               </h3>
-              <p className="mt-2 max-w-2xl text-sm sm:text-base text-white/90 leading-relaxed">
+              <p className="mt-2 max-w-4xl text-sm sm:text-base text-white/90 leading-relaxed">
                 Whether you need custom container dimensional alterations, high-volume ISO fleets, or
                 certified railway castings, our engineering team works directly from physical cargo parameters.
               </p>

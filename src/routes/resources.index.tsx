@@ -121,7 +121,7 @@ export function ResourcesPage() {
             Resources
           </h1>
 
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
+          <p className="mt-5 max-w-4xl text-base leading-relaxed text-white/80 sm:text-lg">
             Controlled product data sheets, company brochures, classification certificates from
             Indian Register of Shipping and Lloyd&apos;s Register, and published industry press
             coverage.

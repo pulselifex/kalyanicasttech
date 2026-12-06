@@ -139,7 +139,7 @@ function ContactPage() {
                 Tell us what you are moving. We&apos;ll route it to the right desk.
               </h1>
 
-              <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">
+              <p className="mt-5 max-w-4xl text-base leading-relaxed text-white/80 sm:text-lg">
                 Reach the right team for your freight container specification, casting requirements,
                 Shivlakha cargo rail evaluation, or shareholder compliance matters.
               </p>

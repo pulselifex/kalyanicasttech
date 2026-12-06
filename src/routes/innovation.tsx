@@ -67,7 +67,7 @@ export function InnovationPage() {
             Engineering ideas for specialised cargo and rail applications.
           </h1>
 
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/90 sm:text-lg">
+          <p className="mt-5 max-w-4xl text-base leading-relaxed text-white/90 sm:text-lg">
             Kalyani Cast Tech Limited explores forward-looking freight hardware, specialised container geometries, and rail-linked equipment designed to overcome route clearance bottlenecks, severe dynamic loads, and commodity-specific transit challenges across Indian industrial corridors.
           </p>
 

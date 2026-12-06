@@ -268,7 +268,7 @@ export function FacilitiesPage() {
               </h1>
 
               {/* Central Core Statement */}
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
+              <p className="mt-4 max-w-4xl text-base leading-relaxed text-white/85 sm:text-lg">
                 Manufacturing heritage supported by specialised industrial infrastructure and an expanding integrated platform.
               </p>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/75">
@@ -735,7 +735,7 @@ export function FacilitiesPage() {
               <h2 className="mt-2 font-display text-3xl font-extrabold text-[#101820] sm:text-4xl">
                 Facilities Photographic Gallery
               </h2>
-              <p className="mt-2 max-w-2xl text-base text-[#44505e]">
+              <p className="mt-2 max-w-4xl text-base text-[#44505e]">
                 Authentic photographic evidence of operating workshops, manufacturing processes, quality inspection, and platform development.
               </p>
             </div>
