@@ -140,7 +140,7 @@ export function AboutUsPage() {
       </header>
 
       {/* Main Content Container */}
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 space-y-20">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-16">
         {/* ============================================================ */}
         {/* 2. SECTION 2 — WHO WE ARE                                    */}
         {/* ============================================================ */}

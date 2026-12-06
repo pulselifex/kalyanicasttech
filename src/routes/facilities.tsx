@@ -327,7 +327,7 @@ export function FacilitiesPage() {
       {/* ============================================================ */}
       {/* SECTION 2: MANUFACTURING HERITAGE — REWARI WORKS             */}
       {/* ============================================================ */}
-      <section className="bg-white py-16 lg:py-20 border-b border-[#d9dfe6]">
+      <section className="bg-white py-10 lg:py-14 border-b border-[#d9dfe6]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-6">
@@ -437,7 +437,7 @@ export function FacilitiesPage() {
       {/* ============================================================ */}
       {/* SECTION 3: MANUFACTURING INFRASTRUCTURE & CAPABILITIES       */}
       {/* ============================================================ */}
-      <section className="bg-[#f8fafc] py-16 lg:py-20 border-b border-[#d9dfe6]">
+      <section className="bg-[#f8fafc] py-10 lg:py-14 border-b border-[#d9dfe6]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
@@ -527,7 +527,7 @@ export function FacilitiesPage() {
       {/* ============================================================ */}
       {/* SECTION 4: INTEGRATED SHIVLAKHA PLATFORM                     */}
       {/* ============================================================ */}
-      <section className="relative overflow-hidden bg-[#07162c] py-16 text-white lg:py-22 border-b border-[#d9dfe6]">
+      <section className="relative overflow-hidden bg-[#07162c] py-10 text-white lg:py-14 border-b border-[#d9dfe6]">
         <div
           className="pointer-events-none absolute inset-0 opacity-[0.04]"
           style={{
@@ -641,7 +641,7 @@ export function FacilitiesPage() {
       {/* ============================================================ */}
       {/* SECTION 5: ENGINEERING, QUALITY & TESTING INFRASTRUCTURE     */}
       {/* ============================================================ */}
-      <section className="bg-white py-16 lg:py-20 border-b border-[#d9dfe6]">
+      <section className="bg-white py-10 lg:py-14 border-b border-[#d9dfe6]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7">
@@ -725,7 +725,7 @@ export function FacilitiesPage() {
       {/* ============================================================ */}
       {/* SECTION 6: FACILITIES GALLERY                                 */}
       {/* ============================================================ */}
-      <section className="bg-[#f8fafc] py-16 lg:py-20 border-b border-[#d9dfe6]">
+      <section className="bg-[#f8fafc] py-10 lg:py-14 border-b border-[#d9dfe6]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <div>
@@ -801,7 +801,7 @@ export function FacilitiesPage() {
       {/* ============================================================ */}
       {/* SECTION 7: ENQUIRY AND TECHNICAL CONSULTATION                 */}
       {/* ============================================================ */}
-      <section className="relative overflow-hidden bg-[#07162c] py-16 text-white lg:py-20">
+      <section className="relative overflow-hidden bg-[#07162c] py-10 text-white lg:py-14">
         <div
           className="pointer-events-none absolute -right-20 top-0 h-full w-96 opacity-10"
           style={{
