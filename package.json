@@ -12,7 +12,8 @@
     "format": "prettier --write .",
     "test": "node ./node_modules/vitest/vitest.mjs run",
     "test:watch": "node ./node_modules/vitest/vitest.mjs",
-    "sync-assets": "node scripts/sync-dropzone-assets.mjs"
+    "sync-assets": "node scripts/sync-dropzone-assets.mjs",
+    "postinstall": "node scripts/patch-three-cjs.cjs"
   },
   "overrides": {
     "rolldown": "1.2.1"
