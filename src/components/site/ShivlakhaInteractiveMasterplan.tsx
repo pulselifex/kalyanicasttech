@@ -15,7 +15,7 @@
  *  - Mandatory per-zone compliance notes render on selection (GCT + ICD).
  *  - No animated trains or moving cranes.
  */
-import { useState, useEffect, useRef, useCallback } from "react";
+import { lazy, useState, useEffect, useRef, useCallback } from "react";
 import {
   ZoomIn,
   ZoomOut,
@@ -31,6 +31,9 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { SiteLink } from "./SiteLink";
+import { Client3DBoundary } from "@/components/three/Client3DBoundary";
+
+const LazyShivlakhaCampus3D = lazy(() => import("@/components/three/ShivlakhaCampus3D"));
 import {
   SHIVLAKHA_ZONES,
   TOUR_STEPS,
@@ -228,7 +231,7 @@ export function ShivlakhaInteractiveMasterplan() {
             </button>
             <div
               role="group"
-              aria-label="View mode"
+              aria-label="Master plan display mode"
               className="inline-flex rounded-md border border-[#d9dfe6] bg-[#f8fafc] p-0.5 text-xs font-semibold"
             >
               <button
@@ -358,181 +361,197 @@ export function ShivlakhaInteractiveMasterplan() {
               ))}
             </div>
 
-            <div
-              ref={mapWrapRef}
-              className="relative overflow-hidden rounded-xl border border-[#d9dfe6] bg-[#eef2f6]"
-            >
-              <div
-                style={{ transform: `scale(${zoom})`, transformOrigin: "center center" }}
-                className="transition-transform duration-200"
-              >
-                <svg
-                  viewBox="0 0 1000 1000"
-                  className="block h-auto w-full"
-                  role="img"
-                  aria-label="Schematic isometric key plan of the Shivlakha integrated rail and logistics campus"
+            <Client3DBoundary
+              label="Shivlakha 3D Campus Digital Twin"
+              testId="shivlakha-3d-boundary"
+              scene3D={
+                <LazyShivlakhaCampus3D
+                  zones={SHIVLAKHA_ZONES}
+                  selectedZoneId={selectedId}
+                  onSelectZone={selectZone}
+                  activeFilter={filter === "proposed-support" ? "proposed" : filter}
+                  tourStepIndex={tourStep}
+                  onExitTour={exitTour}
+                />
+              }
+              fallback={
+                <div
+                  ref={mapWrapRef}
+                  className="relative overflow-hidden rounded-xl border border-[#d9dfe6] bg-[#eef2f6]"
                 >
-                  <VectorBase />
+                  <div
+                    style={{ transform: `scale(${zoom})`, transformOrigin: "center center" }}
+                    className="transition-transform duration-200"
+                  >
+                    <svg
+                      viewBox="0 0 1000 1000"
+                      className="block h-auto w-full"
+                      role="img"
+                      aria-label="Schematic isometric key plan of the Shivlakha integrated rail and logistics campus"
+                    >
+                      <VectorBase />
 
-                  {/* Access corridors */}
-                  <g aria-hidden="true">
-                    <line
-                      x1="40"
-                      y1="90"
-                      x2="500"
-                      y2="90"
-                      stroke="#1b4b96"
-                      strokeWidth="6"
-                      strokeDasharray="14 8"
-                    />
-                    <line
-                      x1="40"
-                      y1="965"
-                      x2="960"
-                      y2="965"
-                      stroke="#475569"
-                      strokeWidth="6"
-                      strokeDasharray="14 8"
-                    />
-                    <text x="505" y="95" fontSize="18" fill="#1b4b96" fontWeight="700">
-                      Rail · PNU–SIOB
-                    </text>
-                    <text x="50" y="955" fontSize="18" fill="#334155" fontWeight="700">
-                      NH-41 highway access
-                    </text>
-                  </g>
-
-                  {/* Zone polygons */}
-                  {SHIVLAKHA_ZONES.map((z) => {
-                    const vis = zoneVisible(z, filter);
-                    const v = STATUS_VISUAL[z.status];
-                    const isSel = selectedId === z.id;
-                    return (
-                      <polygon
-                        key={z.id}
-                        points={z.polygon}
-                        fill={v.fill}
-                        stroke={v.stroke}
-                        strokeWidth={isSel ? 5 : 2.5}
-                        strokeDasharray={v.dash}
-                        opacity={vis ? 1 : 0.18}
-                        data-testid={`zone-polygon-${z.id}`}
-                        data-status={z.status}
-                      />
-                    );
-                  })}
-
-                  {/* SVG pin markers */}
-                  {SHIVLAKHA_ZONES.map((z) => {
-                    const vis = zoneVisible(z, filter);
-                    const v = STATUS_VISUAL[z.status];
-                    const isSel = selectedId === z.id;
-                    return (
-                      <g
-                        key={`pin-${z.id}`}
-                        transform={`translate(${z.pin.x} ${z.pin.y})`}
-                        opacity={vis ? 1 : 0.25}
-                        aria-hidden="true"
-                      >
-                        <circle
-                          r={isSel ? 27 : 22}
-                          fill="#ffffff"
-                          stroke={v.stroke}
-                          strokeWidth={isSel ? 5 : 3}
+                      {/* Access corridors */}
+                      <g aria-hidden="true">
+                        <line
+                          x1="40"
+                          y1="90"
+                          x2="500"
+                          y2="90"
+                          stroke="#1b4b96"
+                          strokeWidth="6"
+                          strokeDasharray="14 8"
                         />
-                        <text
-                          textAnchor="middle"
-                          y="7"
-                          fontSize="20"
-                          fontWeight="800"
-                          fill={v.stroke}
-                        >
-                          {z.num}
+                        <line
+                          x1="40"
+                          y1="965"
+                          x2="960"
+                          y2="965"
+                          stroke="#475569"
+                          strokeWidth="6"
+                          strokeDasharray="14 8"
+                        />
+                        <text x="505" y="95" fontSize="18" fill="#1b4b96" fontWeight="700">
+                          Rail · PNU–SIOB
+                        </text>
+                        <text x="50" y="955" fontSize="18" fill="#334155" fontWeight="700">
+                          NH-41 highway access
                         </text>
                       </g>
-                    );
-                  })}
-                </svg>
 
-                {/* HTML pin buttons (keyboard/touch targets) overlaid on SVG */}
-                {SHIVLAKHA_ZONES.map((z) => {
-                  const vis = zoneVisible(z, filter);
-                  const isSel = selectedId === z.id;
-                  return (
-                    <button
-                      key={`btn-${z.id}`}
-                      type="button"
-                      data-testid={`pin-${z.id}`}
-                      aria-label={`${z.name} — ${statusLine(z)}`}
-                      aria-pressed={isSel}
-                      onClick={() => selectZone(z.id)}
-                      className="absolute rounded-full border-2 bg-white/95 text-sm font-extrabold shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-[#1b4b96]/40"
-                      style={{
-                        left: `${z.pin.x / 10}%`,
-                        top: `${z.pin.y / 10}%`,
-                        width: "44px",
-                        height: "44px",
-                        borderColor: STATUS_VISUAL[z.status].stroke,
-                        color: STATUS_VISUAL[z.status].stroke,
-                        opacity: vis ? 1 : 0.25,
-                        pointerEvents: vis ? "auto" : "none",
-                        transform: `translate(-50%, -50%) scale(${isSel ? 1.15 : 1})`,
-                      }}
-                    >
-                      {z.num}
-                    </button>
-                  );
-                })}
+                      {/* Zone polygons */}
+                      {SHIVLAKHA_ZONES.map((z) => {
+                        const vis = zoneVisible(z, filter);
+                        const v = STATUS_VISUAL[z.status];
+                        const isSel = selectedId === z.id;
+                        return (
+                          <polygon
+                            key={z.id}
+                            points={z.polygon}
+                            fill={v.fill}
+                            stroke={v.stroke}
+                            strokeWidth={isSel ? 5 : 2.5}
+                            strokeDasharray={v.dash}
+                            opacity={vis ? 1 : 0.18}
+                            data-testid={`zone-polygon-${z.id}`}
+                            data-status={z.status}
+                          />
+                        );
+                      })}
 
-                {/* Zoom / reset / fullscreen controls */}
-                <div className="absolute right-3 top-3 flex flex-col gap-1.5">
-                  {[
-                    {
-                      icon: ZoomIn,
-                      label: "Zoom In",
-                      fn: () => setZoom((z) => Math.min(2, +(z + 0.2).toFixed(1))),
-                    },
-                    {
-                      icon: ZoomOut,
-                      label: "Zoom Out",
-                      fn: () => setZoom((z) => Math.max(0.8, +(z - 0.2).toFixed(1))),
-                    },
-                    { icon: RotateCcw, label: "Reset View", fn: () => setZoom(1) },
-                    { icon: Maximize2, label: "Fullscreen", fn: toggleFullscreen },
-                  ].map(({ icon: Icon, label, fn }) => (
-                    <button
-                      key={label}
-                      type="button"
-                      aria-label={label}
-                      title={label}
-                      onClick={fn}
-                      className="grid h-9 w-9 place-items-center rounded-md border border-[#d9dfe6] bg-white/95 text-[#44505e] hover:text-[#1b4b96]"
-                    >
-                      <Icon className="h-4 w-4" />
-                    </button>
-                  ))}
+                      {/* SVG pin markers */}
+                      {SHIVLAKHA_ZONES.map((z) => {
+                        const vis = zoneVisible(z, filter);
+                        const v = STATUS_VISUAL[z.status];
+                        const isSel = selectedId === z.id;
+                        return (
+                          <g
+                            key={`pin-${z.id}`}
+                            transform={`translate(${z.pin.x} ${z.pin.y})`}
+                            opacity={vis ? 1 : 0.25}
+                            aria-hidden="true"
+                          >
+                            <circle
+                              r={isSel ? 27 : 22}
+                              fill="#ffffff"
+                              stroke={v.stroke}
+                              strokeWidth={isSel ? 5 : 3}
+                            />
+                            <text
+                              textAnchor="middle"
+                              y="7"
+                              fontSize="20"
+                              fontWeight="800"
+                              fill={v.stroke}
+                            >
+                              {z.num}
+                            </text>
+                          </g>
+                        );
+                      })}
+                    </svg>
+
+                    {/* HTML pin buttons (keyboard/touch targets) overlaid on SVG */}
+                    {SHIVLAKHA_ZONES.map((z) => {
+                      const vis = zoneVisible(z, filter);
+                      const isSel = selectedId === z.id;
+                      return (
+                        <button
+                          key={`btn-${z.id}`}
+                          type="button"
+                          data-testid={`pin-${z.id}`}
+                          aria-label={`${z.name} — ${statusLine(z)}`}
+                          aria-pressed={isSel}
+                          onClick={() => selectZone(z.id)}
+                          className="absolute rounded-full border-2 bg-white/95 text-sm font-extrabold shadow-md focus:outline-none focus-visible:ring-4 focus-visible:ring-[#1b4b96]/40"
+                          style={{
+                            left: `${z.pin.x / 10}%`,
+                            top: `${z.pin.y / 10}%`,
+                            width: "44px",
+                            height: "44px",
+                            borderColor: STATUS_VISUAL[z.status].stroke,
+                            color: STATUS_VISUAL[z.status].stroke,
+                            opacity: vis ? 1 : 0.25,
+                            pointerEvents: vis ? "auto" : "none",
+                            transform: `translate(-50%, -50%) scale(${isSel ? 1.15 : 1})`,
+                          }}
+                        >
+                          {z.num}
+                        </button>
+                      );
+                    })}
+
+                    {/* Zoom / reset / fullscreen controls */}
+                    <div className="absolute right-3 top-3 flex flex-col gap-1.5">
+                      {[
+                        {
+                          icon: ZoomIn,
+                          label: "Zoom In",
+                          fn: () => setZoom((z) => Math.min(2, +(z + 0.2).toFixed(1))),
+                        },
+                        {
+                          icon: ZoomOut,
+                          label: "Zoom Out",
+                          fn: () => setZoom((z) => Math.max(0.8, +(z - 0.2).toFixed(1))),
+                        },
+                        { icon: RotateCcw, label: "Reset View", fn: () => setZoom(1) },
+                        { icon: Maximize2, label: "Fullscreen", fn: toggleFullscreen },
+                      ].map(({ icon: Icon, label, fn }) => (
+                        <button
+                          key={label}
+                          type="button"
+                          aria-label={label}
+                          title={label}
+                          onClick={fn}
+                          className="grid h-9 w-9 place-items-center rounded-md border border-[#d9dfe6] bg-white/95 text-[#44505e] hover:text-[#1b4b96]"
+                        >
+                          <Icon className="h-4 w-4" />
+                        </button>
+                      ))}
+                    </div>
+
+                    {/* Persistent legend (bottom-left) */}
+                    <div className="absolute bottom-3 left-3 rounded-lg border border-[#d9dfe6] bg-white/95 p-3 text-[11px] shadow">
+                      <span className="block font-mono font-bold uppercase text-[#718096]">
+                        Legend
+                      </span>
+                      <span className="mt-1.5 flex items-center gap-2">
+                        <span className="inline-block h-3 w-6 rounded-sm border-2 border-[#0E7C66]" /> ✔
+                        Operational
+                      </span>
+                      <span className="mt-1 flex items-center gap-2">
+                        <span className="inline-block h-3 w-6 rounded-sm border-2 border-dashed border-[#C87D20]" />{" "}
+                        ◐ Under Development
+                      </span>
+                      <span className="mt-1 flex items-center gap-2">
+                        <span className="inline-block h-3 w-6 rounded-sm border-2 border-dotted border-[#475569]" />{" "}
+                        ○ Proposed / Support
+                      </span>
+                    </div>
+                  </div>
                 </div>
-
-                {/* Persistent legend (bottom-left) */}
-                <div className="absolute bottom-3 left-3 rounded-lg border border-[#d9dfe6] bg-white/95 p-3 text-[11px] shadow">
-                  <span className="block font-mono font-bold uppercase text-[#718096]">
-                    Legend
-                  </span>
-                  <span className="mt-1.5 flex items-center gap-2">
-                    <span className="inline-block h-3 w-6 rounded-sm border-2 border-[#0E7C66]" /> ✔
-                    Operational
-                  </span>
-                  <span className="mt-1 flex items-center gap-2">
-                    <span className="inline-block h-3 w-6 rounded-sm border-2 border-dashed border-[#C87D20]" />{" "}
-                    ◐ Under Development
-                  </span>
-                  <span className="mt-1 flex items-center gap-2">
-                    <span className="inline-block h-3 w-6 rounded-sm border-2 border-dotted border-[#475569]" />{" "}
-                    ○ Proposed / Support
-                  </span>
-                </div>
-              </div>
-            </div>
+              }
+            />
 
             {/* Mandatory publication notice beneath the map frame */}
             <p className="mt-3 text-[11px] leading-relaxed text-[#718096]">

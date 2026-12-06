@@ -4,6 +4,7 @@ import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
 import { ContainerCatalog } from "@/components/site/ContainerCatalog";
 import { CargoSolutionsGrid } from "@/components/site/CargoSolutionsGrid";
+import { EngineeringLabSection } from "@/components/three/EngineeringLabSection";
 import { Button } from "@/components/ui/button";
 import {
   Package,
@@ -421,8 +422,10 @@ export function ProductsApplicationsPage() {
             </div>
           </div>
 
-          {/* Section 3: Visual-First Product Catalogue */}
+          {/* Section 3: Visual-First Product Catalogue & 3D Engineering Lab */}
           <div id="catalogue" className="mt-16 scroll-mt-28">
+            <EngineeringLabSection className="mb-12" />
+
             <div className="mb-8">
               <p className="eyebrow text-[#1b4b96]">
                 Interactive Engineering Catalogue

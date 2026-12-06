@@ -44,7 +44,7 @@ describe("Sustainability page (/sustainability)", () => {
     render(<SustainabilityPage />);
     const longevity = screen.getByTestId("pillar-asset-longevity");
     expect(longevity.textContent).toContain("SS-304");
-    expect(longevity.textContent).toContain("4.7 MT / 73 MT / 68.2 MT");
+    expect(longevity.textContent).toContain("2.6 MT / 30.5 MT / 27.9 MT");
     expect(longevity.textContent).toContain("Jindal Stainless");
   });
 

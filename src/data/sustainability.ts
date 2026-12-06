@@ -13,6 +13,8 @@
  *  - IceBattery® is a strategic MoU, not an active commercial fleet claim.
  */
 
+import { SALT_SS304_40_MODEL } from "./engineeringLab";
+
 /* ------------------------------------------------------------------ */
 /* Benchmark citation & mandatory methodology note                     */
 /* ------------------------------------------------------------------ */
@@ -82,7 +84,10 @@ export const SUSTAINABILITY_PILLARS: SustainabilityPillar[] = [
       "The SS-304 Stainless Steel Bulk Salt Container — co-developed with Jindal Stainless — uses a bottom-discharge design that eliminates corrosion, tarpaulin waste and cargo spillage, extending working asset life. Co-located container structural M&R further extends container life on campus.",
     points: [
       { label: "SS-304 Bulk Salt Container", value: "Co-developed with Jindal Stainless" },
-      { label: "Tare / Gross / Payload", value: "4.7 MT / 73 MT / 68.2 MT" },
+      {
+        label: "Tare / Gross / Payload",
+        value: `${SALT_SS304_40_MODEL.tareT} MT / ${SALT_SS304_40_MODEL.grossT} MT / ${SALT_SS304_40_MODEL.payloadT} MT`,
+      },
       { label: "Discharge", value: "Bottom-discharge — no tarpaulin, no spillage" },
       { label: "Lifecycle", value: "On-campus container structural M&R" },
     ],

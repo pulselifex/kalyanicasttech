@@ -1,8 +1,11 @@
-import { useEffect, useState } from "react";
+import { lazy, useEffect, useState } from "react";
 import { ArrowRight, Play, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteLink } from "./SiteLink";
 import { HomeHeroCarousel } from "./HomeHeroCarousel";
+import { Client3DBoundary } from "@/components/three/Client3DBoundary";
+
+const LazyHero3DStage = lazy(() => import("@/components/three/Hero3DStage"));
 
 /**
  * KEGS Shivlakha corporate introduction film — self-hosted on Netlify in
@@ -110,10 +113,15 @@ export function HomeIntegratedHero() {
           </div>
 
           {/* ========================================================== */}
-          {/* RIGHT COLUMN: DOMINANT PRODUCT & WAGON CAROUSEL (7 Cols)   */}
+          {/* RIGHT COLUMN: 3D HERO STAGE / 2D FALLBACK CAROUSEL (7 Cols)*/}
           {/* ========================================================== */}
           <div className="lg:col-span-7 xl:col-span-7">
-            <HomeHeroCarousel />
+            <Client3DBoundary
+              label="Interactive 3D Freight Container & Electrified Rail Stage"
+              testId="hero-3d-boundary"
+              scene3D={<LazyHero3DStage preset="orbit" />}
+              fallback={<HomeHeroCarousel />}
+            />
           </div>
         </div>
       </div>

@@ -22,6 +22,7 @@ import { VerifiedStatsStrip } from "./VerifiedStatsStrip";
 import { AudienceRouterStrip } from "./AudienceRouterStrip";
 import { TerminalStatusBoard } from "./TerminalStatusBoard";
 import { MilestonesTimeline } from "./MilestonesTimeline";
+import { EngineeringLabSection } from "@/components/three/EngineeringLabSection";
 
 /* ------------------------------------------------------------------ */
 /* Data: Two Business Divisions Architecture                          */
@@ -620,6 +621,9 @@ export function HomePage() {
           <p className="mt-5 text-xs text-[#718096] italic">
             * Note: Certain specialized container designs and rail wagon concepts represent custom engineering solutions developed to client operational specifications.
           </p>
+
+          {/* Interactive 3D Engineering Lab (verified hero models) */}
+          <EngineeringLabSection className="mt-12" />
         </div>
       </section>
 

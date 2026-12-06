@@ -27,6 +27,7 @@ import {
 } from "@/components/ui/sheet";
 import { SiteLink } from "./SiteLink";
 import { CONTAINER_MODEL_ASSETS } from "@/content/route-assets";
+import { DWARF_40_MODEL } from "@/data/engineeringLab";
 
 export interface ContainerModelSpec {
   id: number;
@@ -144,21 +145,21 @@ export const CONTAINER_MODELS: ContainerModelSpec[] = [
     nominalSize: "40′ × 8′6″ × 6′3″",
     category: "dwarf",
     categoryLabel: "Dwarf Containers",
-    externalDim: "12192 +0/-10 × 2600 +0/-5 × 1930 +0/-5 mm",
+    externalDim: `${DWARF_40_MODEL.lengthMm} +0/-10 × ${DWARF_40_MODEL.widthMm} +0/-5 × ${DWARF_40_MODEL.heightMm} +0/-5 mm`,
     internalDim: "12038 +0/-5 × 2508 +0/-5 × 1792 +0/-5 mm (Alt Rear-Door Dwarf: 12050 × 2550 × 1812 mm, 55.00 m³ / 1,943 cu.ft)",
     doorOpening: "2500 × 1719.5 mm (Door)",
     sideDoorOpening: "764 × 1482 mm (Side door)",
-    grossWeight: "36,000 kg / 79,366 lb",
+    grossWeight: `${((DWARF_40_MODEL.grossT ?? 36) * 1000).toLocaleString("en-US")} kg / 79,366 lb`,
     tareWeight: "4,300 kg / 9,479 lb",
     maxPayload: "31,700 kg / 69,886 lb",
     cubicCapacity: "54.10 m³ / 1,911 cu.ft",
     floorStrength: "7,260 kg / 16,006 lb",
     stackingTestLoad: "41,148 kg / 90,715 lb",
-    tolerancesNote: "In-House Developed · FRP Composite Floor · Modified 242×115×178 mm Corner Castings",
+    tolerancesNote: `In-House Developed · ${DWARF_40_MODEL.materialNote} Composite · Modified 242×115×178 mm Corner Castings`,
     standardRef: "Indian Railways OHE Double-Stack Clearance Standard · FRP Composite Floor",
     featured: true,
     commercialAdvantage:
-      "1,930 mm low-profile height allows double-stack container movement beneath electrified Indian Railways overhead wires (OHE), while the wider 2,600 mm body and in-house variable-thickness FRP composite floor reduce tare weight by ~400 kg vs. wood and support 7,260 kg forklift wheel loads.",
+      `${(DWARF_40_MODEL.heightMm ?? 1930).toLocaleString("en-US")} mm low-profile height allows double-stack container movement beneath electrified Indian Railways overhead wires (OHE), while the wider ${(DWARF_40_MODEL.widthMm ?? 2600).toLocaleString("en-US")} mm body and in-house variable-thickness ${DWARF_40_MODEL.materialNote} reduce tare weight by ~400 kg vs. wood and support 7,260 kg forklift wheel loads.`,
   },
   {
     id: 6,
