@@ -1,92 +1,169 @@
 #!/usr/bin/env node
 /**
- * Patch three.js so it can be `require()`d from a CommonJS Node process.
+ * Patch the react-three ecosystem so it can be `require()`d from a CommonJS Node
+ * process without crashing the Netlify SSR function.
  *
- * WHY: three v0.187+ is ESM-only. Its `build/three.cjs` is a deprecated shim whose
- * entire body is `module.exports = require('./three.module.js')`. In Node's CJS
- * loader, `require()` of an `.js`-as-ESM file throws `ERR_REQUIRE_ESM`. The Netlify
- * SSR function is CJS, and its function packager resolves the bare `three` specifier
- * straight from node_modules (it does NOT honour our Vite `resolve.alias`), so any
- * static `import * as THREE from "three"` reachable in the server graph crashes every
- * route with HTTP 502.
+ * WHY: three v0.187+ is ESM-only. Its `build/three.cjs` is a deprecated shim whose body
+ * is `module.exports = require('./three.module.js')`. In Node's CJS loader, require() of
+ * an ESM file throws ERR_REQUIRE_ESM. The Netlify SSR function is CJS and its function
+ * packager resolves the bare `three` specifier straight from node_modules (it does NOT
+ * honour our Vite `resolve.alias`), so any static `import * as THREE from "three"`
+ * reachable in the server graph crashes every route with HTTP 502.
  *
- * FIX: overwrite `three.cjs` with a CJS-safe stub that does NOT require the ESM
- * build. The 3D scenes are 100% client-only (rendered inside <Client3DBoundary>,
- * whose SSR branch returns null), so the server never touches real three — an empty
- * stub is safe. The client bundle uses the real ESM `three` via Vite and is unaffected
- * by this node_modules patch.
+ * Worse, the whole react-three ecosystem is intertwined: @react-three/drei pulls in
+ * maath, which does `const THREE = require('three'); ... new THREE.Vector2()` at MODULE
+ * LOAD. So stubbing three with an empty object just relocates the crash to
+ * "THREE.Vector2 is not a constructor".
+ *   - three        -> a Proxy returning a no-op constructor for ANY property, so
+ *                     `new THREE.Anything()` and `THREE.REVISION` never throw.
+ *   - maath        -> empty module (its functions are only called client-side).
+ *   - @react-three/fiber, @react-three/drei -> Proxy no-op (Canvas, useFrame, etc.).
+ * The 3D scenes are 100% client-only (rendered inside <Client3DBoundary>, whose SSR
+ * branch returns null), so the server never needs real behaviour from any of these.
+ * The browser bundle loads the real ESM packages via Vite and is unaffected.
  *
- * Run automatically via the `postinstall` npm lifecycle hook.
+ * Run automatically via the `postinstall` npm lifecycle hook (Netlify runs it on every
+ * fresh `npm install` before `npm run build`).
  */
 const fs = require("fs");
 const path = require("path");
 
-// The script lives in <repoRoot>/scripts/, so the repo root is one level up.
-// npm runs lifecycle scripts with cwd = package root, but resolve robustly from
-// __dirname so it works regardless of cwd.
 const repoRoot = path.resolve(__dirname, "..");
 
-// Collect every installed copy of three (top-level + nested under transitive deps),
-// because the function packager may resolve any of them. Deduplicate.
-const targets = [];
-const searchRoots = [path.join(repoRoot, "node_modules")];
-while (searchRoots.length) {
-  const dir = searchRoots.pop();
-  let entries;
-  try {
-    entries = fs.readdirSync(dir, { withFileTypes: true });
-  } catch {
-    continue;
-  }
-  for (const e of entries) {
-    const full = path.join(dir, e.name);
-    if (e.isDirectory()) {
-      if (e.name === "three") {
-        targets.push(path.join(full, "build", "three.cjs"));
-      } else if (e.name === "@react-three" || e.name.startsWith("@")) {
-        // scoped package dir - descend one more level
-        searchRoots.push(full);
-      } else {
-        // transitive dep that may itself contain a nested node_modules
-        const nested = path.join(full, "node_modules");
-        if (fs.existsSync(nested)) searchRoots.push(nested);
-      }
+// A Proxy that returns a no-op constructor for ANY property access. Safe for
+// `new THREE.X()`, `THREE.X()` and `THREE.X` reads. Cached per-key so identity is stable.
+function makeNoopProxy(tag) {
+  const cache = Object.create(null);
+  const noop = function noopCtor() {};
+  noop.prototype = Object.create(null);
+  return new Proxy(
+    { __esModule: false, __patched: tag },
+    {
+      get(_t, key) {
+        if (key === "__esModule") return false;
+        if (key === "__patched") return tag;
+        if (typeof key === "symbol") return undefined;
+        if (!(key in cache)) cache[key] = noop;
+        return cache[key];
+      },
+      set() {
+        return true;
+      },
     }
-  }
+  );
 }
 
-const STUB = `/**
- * CJS-safe stub (patched by scripts/patch-three-cjs.cjs).
- *
- * The upstream three.cjs is a deprecated shim: module.exports = require('./three.module.js').
- * In Node's CJS loader that require() of an ESM file throws ERR_REQUIRE_ESM, crashing the
- * CJS Netlify SSR function (HTTP 502 on every route). The 3D scenes are client-only, so the
- * server never needs real three - this stub makes require('three') safe and side-effect free.
- * The browser bundle loads the real ESM three via Vite and is unaffected.
+// Overwrite a file with content, never throwing (a failed patch must not break install).
+function safeWrite(target, content) {
+  try {
+    if (fs.existsSync(target)) {
+      fs.writeFileSync(target, content, "utf8");
+      return true;
+    }
+  } catch (err) {
+    console.warn("[patch-r3f] could not write", target, ":", err && err.message);
+  }
+  return false;
+}
+
+// Locate the package dir for a given name under repoRoot/node_modules (top-level only;
+// the Netlify function packager resolves bare specifiers to the top-level install).
+function pkgDir(name) {
+  return path.join(repoRoot, "node_modules", ...name.split("/"));
+}
+
+// Resolve a package's CJS main entry from its package.json (falls back to index.cjs.js).
+function cjsEntry(name) {
+  const dir = pkgDir(name);
+  let main = "index.cjs.js";
+  try {
+    const pj = JSON.parse(fs.readFileSync(path.join(dir, "package.json"), "utf8"));
+    if (typeof pj.main === "string") main = pj.main;
+  } catch {}
+  return path.join(dir, main);
+}
+
+const THREE_PROXY_STUB = `/**
+ * CJS-safe three stub (patched by scripts/patch-three-cjs.cjs).
+ * Upstream three.cjs is a deprecated shim: module.exports = require('./three.module.js'),
+ * which throws ERR_REQUIRE_ESM in Node's CJS loader and crashes the Netlify SSR function.
+ * The 3D scenes are client-only, so the server only needs require('three') to not throw.
+ * This Proxy returns a no-op constructor for any property, so transitive deps like maath
+ * that construct THREE.Vector2 at module load don't crash. The browser uses real ESM three.
  */
-process.emitWarning(
-  'require("three") returned a CJS-safe stub (see scripts/patch-three-cjs.cjs). ' +
-  'three is ESM-only; the SSR server must not use it at runtime.',
-  { type: 'DeprecationWarning', code: 'THREE_CJS_STUB' }
-);
-module.exports = {};
+module.exports = new Proxy(function(){}, {
+  get(_t, key) {
+    if (key === '__esModule') return false;
+    if (typeof key === 'symbol') return undefined;
+    const f = function noopCtor() {};
+    f.prototype = Object.create(null);
+    return f;
+  },
+  set() { return true; },
+});
+`;
+
+const EMPTY_STUB = `/**
+ * CJS-safe stub (patched by scripts/patch-three-cjs.cjs).
+ * This package is client-only (react-three ecosystem); the Netlify SSR server must never
+ * execute its real module-load code (it requires ESM three and does browser-only work).
+ * The browser bundle loads the real ESM package via Vite and is unaffected.
+ */
+module.exports = new Proxy(function(){}, {
+  get(_t, key) {
+    if (key === '__esModule') return false;
+    if (typeof key === 'symbol') return undefined;
+    const f = function noop() {};
+    f.prototype = Object.create(null);
+    return f;
+  },
+  set() { return true; },
+});
 `;
 
 let patched = 0;
-for (const target of targets) {
+
+// 1) three -> Proxy stub (every installed copy, top-level + nested).
+function walkNodeModules(root, out) {
+  let entries;
   try {
-    if (fs.existsSync(target)) {
-      fs.writeFileSync(target, STUB, "utf8");
-      patched++;
-      console.log("[patch-three-cjs] patched:", path.relative(repoRoot, target));
+    entries = fs.readdirSync(root, { withFileTypes: true });
+  } catch {
+    return;
+  }
+  for (const e of entries) {
+    if (!e.isDirectory()) continue;
+    const full = path.join(root, e.name);
+    if (e.name === "three") {
+      out.push(path.join(full, "build", "three.cjs"));
+    } else if (e.name === "node_modules") {
+      walkNodeModules(full, out);
+    } else if (e.name.startsWith("@")) {
+      walkNodeModules(full, out);
+    } else {
+      const nested = path.join(full, "node_modules");
+      if (fs.existsSync(nested)) walkNodeModules(nested, out);
     }
-  } catch (err) {
-    console.warn("[patch-three-cjs] could not patch", target, ":", err && err.message);
   }
 }
-if (patched === 0) {
-  console.log("[patch-three-cjs] no three/build/three.cjs found (three not installed?) - nothing to do");
-} else {
-  console.log("[patch-three-cjs] done -", patched, "file(s) patched to CJS-safe stub");
+const threeTargets = [];
+walkNodeModules(path.join(repoRoot, "node_modules"), threeTargets);
+for (const t of threeTargets) {
+  if (safeWrite(t, THREE_PROXY_STUB)) {
+    patched++;
+    console.log("[patch-r3f] three stub:", path.relative(repoRoot, t));
+  }
 }
 
+// 2) maath, @react-three/fiber, @react-three/drei -> empty Proxy stubs at their CJS main.
+for (const name of ["maath", "@react-three/fiber", "@react-three/drei"]) {
+  const entry = cjsEntry(name);
+  if (safeWrite(entry, EMPTY_STUB)) {
+    patched++;
+    console.log("[patch-r3f] stub:", name, "->", path.relative(repoRoot, entry));
+  } else {
+    console.warn("[patch-r3f] entry not found for", name, "- skipping");
+  }
+}
+
+console.log("[patch-r3f] done -", patched, "file(s) patched");
