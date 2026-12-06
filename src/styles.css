@@ -276,6 +276,55 @@
   border: 1px solid rgba(138, 75, 0, 0.2);
 }
 
+@keyframes kct-cinematic-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@utility animate-cinematic-enter {
+  animation: kct-cinematic-enter 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@utility scrim-cinematic-hero {
+  background: linear-gradient(
+    180deg,
+    rgba(14, 42, 85, 0.45) 0%,
+    rgba(14, 42, 85, 0.08) 32%,
+    rgba(14, 42, 85, 0.32) 66%,
+    rgba(7, 22, 44, 0.92) 100%
+  );
+}
+
+@utility scrim-cinematic-subtle {
+  background: linear-gradient(
+    180deg,
+    rgba(14, 42, 85, 0.38) 0%,
+    transparent 35%,
+    transparent 68%,
+    rgba(14, 42, 85, 0.38) 100%
+  );
+}
+
+@layer components {
+  .cinematic-ken-burns {
+    transform: scale(1);
+    transform-origin: center center;
+    will-change: transform;
+    transition: transform 2.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .group:hover .cinematic-ken-burns,
+  .group:focus-within .cinematic-ken-burns {
+    transform: scale(1.06);
+  }
+}
+
 @layer base {
   html {
     scroll-padding-top: 6rem;
@@ -293,6 +342,11 @@
       animation: none !important;
       transition: none !important;
       scroll-behavior: auto !important;
+    }
+
+    .group:hover .cinematic-ken-burns,
+    .group:focus-within .cinematic-ken-burns {
+      transform: none !important;
     }
   }
 }

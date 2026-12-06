@@ -90,15 +90,15 @@ export function ProductsApplicationsPage() {
 
           <div className="space-y-8">
             <div>
-              <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
+              <div className="group relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md animate-cinematic-enter">
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
                   <img
                     src="/assets/containers/product-40ft-dwarf-open-top-coiltainer-01.png"
                     alt="Kalyani Cast Tech specialized containers in assembly staging yard"
-                    className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                    className="h-full w-full object-cover cinematic-ken-burns"
                     loading="eager"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
+                  <div className="absolute inset-0 scrim-cinematic-hero pointer-events-none" />
 
                   <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-emerald-400/40 bg-[#07162c]/85 px-3 py-1 font-mono text-xs font-bold text-emerald-300 backdrop-blur-md shadow-lg">
                     <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -576,14 +576,15 @@ export function ProductsApplicationsPage() {
             <div className="mt-8 overflow-hidden rounded-2xl border-2 border-[#1b4b96] bg-gradient-to-br from-[#f8fafc] via-white to-[#ebf3fe] p-6 sm:p-8 shadow-md">
               <div className="space-y-8">
                 {/* Visual Asset */}
-                <div className="aspect-[4/3] overflow-hidden rounded-xl bg-slate-100 border border-[#d9dfe6] relative shadow-inner">
+                <div className="group aspect-[4/3] overflow-hidden rounded-xl bg-slate-100 border border-[#d9dfe6] relative shadow-inner animate-cinematic-enter">
                   <img
                     src="/assets/castings/factory-rewari-corner-castings-01.jpg"
                     alt="Container Corner Castings"
-                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    className="h-full w-full object-cover cinematic-ken-burns"
                     loading="lazy"
                   />
-                  <span className="absolute top-3 left-3 rounded bg-[#0e2a55] px-2.5 py-1 font-mono text-xs font-bold text-white shadow-md">
+                  <div className="pointer-events-none absolute inset-0 scrim-cinematic-subtle" />
+                  <span className="absolute top-3 left-3 z-10 rounded bg-[#0e2a55] px-2.5 py-1 font-mono text-xs font-bold text-white shadow-md">
                     Featured Core Casting Product
                   </span>
                 </div>

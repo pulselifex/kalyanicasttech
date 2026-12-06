@@ -166,15 +166,15 @@ export function OurJourneyPage() {
 
           <div className="space-y-8">
             {/* Full-Width Authentic Historical Hero Visual */}
-            <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
+            <div className="group relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md animate-cinematic-enter">
               <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
                 <img
                   src="/assets/rail/Central-launch-Dwarf-container-1.jpeg"
                   alt="National launch of Double-Stack Dwarf Container with Ministry of Railways"
-                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                  className="h-full w-full object-cover cinematic-ken-burns"
                   loading="eager"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
+                <div className="absolute inset-0 scrim-cinematic-hero pointer-events-none" />
 
                 <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-amber-400/40 bg-[#07162c]/85 px-3 py-1 font-mono text-xs font-bold text-amber-300 backdrop-blur-md shadow-lg">
                   <span className="h-2 w-2 rounded-full bg-amber-400 animate-pulse" />
@@ -342,13 +342,14 @@ export function OurJourneyPage() {
                 <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md">
                   <div className="space-y-8">
                     {/* Authentic Photography */}
-                    <div className="bg-slate-100 aspect-[16/10] overflow-hidden">
+                    <div className="group relative bg-slate-100 aspect-[16/10] overflow-hidden animate-cinematic-enter">
                       <img
                         src={ms.photo}
                         alt={ms.title}
-                        className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                        className="h-full w-full object-cover cinematic-ken-burns"
                         loading="lazy"
                       />
+                      <div className="pointer-events-none absolute inset-0 scrim-cinematic-subtle" />
                     </div>
 
                     {/* Narrative & Evidence */}

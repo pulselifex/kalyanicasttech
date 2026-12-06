@@ -50,15 +50,15 @@ export function AboutUsPage() {
           </nav>
 
           <div className="space-y-8">
-            <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
+            <div className="group relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md animate-cinematic-enter">
               <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
                 <img
                   src="/assets/company/Kalyani Team.JPG"
                   alt="Kalyani Cast Tech engineering, manufacturing and operations workforce at Rewari Works"
-                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                  className="h-full w-full object-cover cinematic-ken-burns"
                   loading="eager"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
+                <div className="absolute inset-0 scrim-cinematic-hero pointer-events-none" />
 
                 <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-blue-400/40 bg-[#07162c]/85 px-3 py-1 font-mono text-xs font-bold text-blue-300 backdrop-blur-md shadow-lg">
                   <span className="h-2 w-2 rounded-full bg-blue-400 animate-pulse" />

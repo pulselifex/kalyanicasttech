@@ -569,13 +569,14 @@ export function HomePage() {
             <div className="space-y-8">
               {/* Product Visual Asset (Full Width) */}
               <div>
-                <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-xs aspect-[16/10]">
+                <div className="group relative overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-xs aspect-[16/10] animate-cinematic-enter">
                   <img
                     src={currentProduct.img}
                     alt={currentProduct.imgAlt}
-                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    className="h-full w-full object-cover cinematic-ken-burns"
                     loading="lazy"
                   />
+                  <div className="pointer-events-none absolute inset-0 scrim-cinematic-subtle" />
                 </div>
               </div>
 
@@ -724,14 +725,15 @@ export function HomePage() {
           <div className="space-y-8">
             {/* Full-Width: Authentic Workshop / Testing Bay Image */}
             <div>
-              <div className="relative overflow-hidden rounded-2xl border border-[#d9dfe6] bg-slate-100 shadow-md aspect-[16/10]">
+              <div className="group relative overflow-hidden rounded-2xl border border-[#d9dfe6] bg-slate-100 shadow-md aspect-[16/10] animate-cinematic-enter">
                 <img
                   src="/assets/manufacturing/manufacturing-container-mig-welding-01.jpg"
                   alt="Industrial container fabrication workshop and testing bay at Rewari Works"
-                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                  className="h-full w-full object-cover cinematic-ken-burns"
                   loading="lazy"
                 />
-                <div className="absolute bottom-4 left-4 right-4 rounded-xl border border-white/20 bg-[#07162c]/90 p-4 text-white backdrop-blur-md">
+                <div className="pointer-events-none absolute inset-0 scrim-cinematic-hero" />
+                <div className="absolute bottom-4 left-4 right-4 z-10 rounded-xl border border-white/20 bg-[#07162c]/90 p-4 text-white backdrop-blur-md">
                   <span className="font-mono text-xs font-bold text-blue-300">
                     Structural Load Testing
                   </span>

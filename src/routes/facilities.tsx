@@ -254,15 +254,15 @@ export function FacilitiesPage() {
           </nav>
 
           <div className="space-y-8">
-            <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
+            <div className="group relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md animate-cinematic-enter">
               <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
                 <img
                   src="/assets/manufacturing/Rewari Kalyani Casttech.png"
                   alt="Kalyani Cast Tech Rewari Works industrial plant exterior facade"
-                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                  className="h-full w-full object-cover cinematic-ken-burns"
                   loading="eager"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
+                <div className="absolute inset-0 scrim-cinematic-hero pointer-events-none" />
 
                 {/* Status Overlay Badge */}
                 <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-emerald-400/40 bg-[#07162c]/85 px-3.5 py-1.5 font-mono text-xs font-bold uppercase tracking-wider text-emerald-300 backdrop-blur-md shadow-lg">
@@ -329,28 +329,30 @@ export function FacilitiesPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="space-y-8">
             <div className="grid gap-4 sm:grid-cols-2">
-              <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-xs">
-                <div className="aspect-[4/3] w-full overflow-hidden">
+              <div className="group overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-xs animate-cinematic-enter">
+                <div className="relative aspect-[4/3] w-full overflow-hidden">
                   <img
                     src="/assets/manufacturing/manufacturing-container-finishing-assembly-01.jpg"
                     alt="Rewari Works manufacturing plant and fabrication bays"
-                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    className="h-full w-full object-cover cinematic-ken-burns"
                     loading="lazy"
                   />
+                  <div className="pointer-events-none absolute inset-0 scrim-cinematic-subtle" />
                 </div>
                 <div className="p-3 bg-white border-t border-[#d9dfe6] text-xs font-mono text-[#44505e]">
                   Plant Fabrication Bays · Rewari
                 </div>
               </div>
 
-              <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-xs">
-                <div className="aspect-[4/3] w-full overflow-hidden">
+              <div className="group overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-xs animate-cinematic-enter">
+                <div className="relative aspect-[4/3] w-full overflow-hidden">
                   <img
                     src="/assets/manufacturing/factory-rewari-facade-01.png"
                     alt="Kalyani Cast Tech corporate plant entrance"
-                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    className="h-full w-full object-cover cinematic-ken-burns"
                     loading="lazy"
                   />
+                  <div className="pointer-events-none absolute inset-0 scrim-cinematic-subtle" />
                 </div>
                 <div className="p-3 bg-white border-t border-[#d9dfe6] text-xs font-mono text-[#44505e]">
                   Industrial Entrance · Rewari Works
@@ -536,15 +538,16 @@ export function FacilitiesPage() {
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="space-y-8">
             <div>
-              <div className="overflow-hidden rounded-xl border border-white/15 bg-white/5 shadow-2xl backdrop-blur-xs">
+              <div className="group overflow-hidden rounded-xl border border-white/15 bg-white/5 shadow-2xl backdrop-blur-xs animate-cinematic-enter">
                 <div className="aspect-[16/10] w-full overflow-hidden bg-slate-950 relative">
                   <img
                     src="/assets/shivlakha/terminal-shivlakha-rail-siding-01.jpg"
                     alt="Operational rail siding and track alignment at Shivlakha Gati Shakti Terminal"
-                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    className="h-full w-full object-cover cinematic-ken-burns"
                     loading="lazy"
                   />
-                  <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-emerald-600/90 px-3 py-1 text-xs font-bold text-white shadow backdrop-blur-xs">
+                  <div className="pointer-events-none absolute inset-0 scrim-cinematic-subtle" />
+                  <div className="absolute top-3 left-3 z-10 inline-flex items-center gap-1.5 rounded-full bg-emerald-600/90 px-3 py-1 text-xs font-bold text-white shadow backdrop-blur-xs">
                     <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
                     <span>Inaugurated 15 Sept 2026</span>
                   </div>
@@ -641,14 +644,15 @@ export function FacilitiesPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="space-y-8">
             <div>
-              <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-sm">
-                <div className="aspect-[4/3] w-full overflow-hidden">
+              <div className="group overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-sm animate-cinematic-enter">
+                <div className="relative aspect-[4/3] w-full overflow-hidden">
                   <img
                     src="/assets/castings/factory-rewari-corner-castings-01.jpg"
                     alt="Container corner castings manufactured as per ISO 1161 specifications"
-                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    className="h-full w-full object-cover cinematic-ken-burns"
                     loading="lazy"
                   />
+                  <div className="pointer-events-none absolute inset-0 scrim-cinematic-subtle" />
                 </div>
                 <div className="p-4 bg-white border-t border-[#d9dfe6]">
                   <h4 className="font-display text-sm font-bold text-[#101820]">

@@ -166,17 +166,17 @@ function ShivlakhaPage() {
 
           <div className="space-y-8">
             {/* Full-Width Dominant Authentic Photography */}
-            <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-slate-900 shadow-2xl">
-              <div className="aspect-[16/10] w-full">
+            <div className="group relative overflow-hidden rounded-2xl border border-white/20 bg-slate-900 shadow-2xl animate-cinematic-enter">
+              <div className="aspect-[16/10] w-full overflow-hidden">
                 <img
                   src="/assets/shivlakha/terminal-shivlakha-aerial-drone-01.jpg"
                   alt="Aerial view of 150-acre Shivlakha multimodal platform, private rail siding and terminal development"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-cover cinematic-ken-burns"
                   loading="eager"
                 />
               </div>
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-              <div className="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 text-xs text-white">
+              <div className="pointer-events-none absolute inset-0 scrim-cinematic-hero" />
+              <div className="absolute bottom-4 left-4 right-4 z-10 flex flex-wrap items-center justify-between gap-2 text-xs text-white">
                 <div>
                   <span className="font-mono font-bold uppercase text-amber-300">
                     Gati Shakti Terminal &amp; Private Rail Siding

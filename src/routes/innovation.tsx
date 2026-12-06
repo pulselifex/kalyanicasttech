@@ -103,13 +103,14 @@ export function InnovationPage() {
           {/* Hero Authentic Visual Card */}
           <div className="mt-12 overflow-hidden rounded-2xl border border-white/20 bg-white/5 backdrop-blur-sm p-4 sm:p-6">
             <div className="space-y-8">
-              <div className="aspect-[16/9] overflow-hidden rounded-xl bg-slate-900 border border-white/10">
+              <div className="group relative aspect-[16/9] overflow-hidden rounded-xl bg-slate-900 border border-white/10 animate-cinematic-enter">
                 <img
                   src="/assets/company/2016-Indian-Railways-Plan-to-Introduce-Dwarf-ContainersDesigned-and-Developed-by-Shri-Naresh-Kumar-Director-Kalyani-Cast-Tech.jpg"
                   alt="2016 Indian Railways initiative on dwarf containers designed by Shri Naresh Kumar"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-cover cinematic-ken-burns"
                   loading="eager"
                 />
+                <div className="pointer-events-none absolute inset-0 scrim-cinematic-subtle" />
               </div>
               <div className="text-xs sm:text-sm text-white/80 space-y-3">
                 <span className="inline-block font-mono text-xs font-bold uppercase tracking-wider text-amber-300">
@@ -214,13 +215,14 @@ export function InnovationPage() {
             {/* Concept 1: Double-Stack Dwarf Container */}
             <div className="overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96]">
               <div className="space-y-8">
-                <div className="aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
+                <div className="group relative aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2 animate-cinematic-enter">
                   <img
                     src="/assets/containers/product-40ft-dwarf-side-access-01.png"
                     alt="Double-Stack Dwarf Container"
-                    className="h-full w-full object-cover"
+                    className="h-full w-full object-cover cinematic-ken-burns"
                     loading="lazy"
                   />
+                  <div className="pointer-events-none absolute inset-0 scrim-cinematic-subtle" />
                 </div>
                 <div className="p-6 sm:p-8">
                   <div className="flex flex-wrap items-center gap-2">
@@ -267,13 +269,14 @@ export function InnovationPage() {
             {/* Concept 2: Heavy-Duty Open-Top Coiltainer */}
             <div className="overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96]">
               <div className="space-y-8">
-                <div className="aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
+                <div className="group relative aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2 animate-cinematic-enter">
                   <img
                     src="/assets/containers/product-40ft-hc-open-top-coiltainer-01.jpg"
                     alt="Heavy-Duty Open-Top Coiltainer"
-                    className="h-full w-full object-cover"
+                    className="h-full w-full object-cover cinematic-ken-burns"
                     loading="lazy"
                   />
+                  <div className="pointer-events-none absolute inset-0 scrim-cinematic-subtle" />
                 </div>
                 <div className="p-6 sm:p-8">
                   <div className="flex flex-wrap items-center gap-2">
@@ -320,13 +323,14 @@ export function InnovationPage() {
             {/* Concept 3: CUBOID Modular Parcel & Auto Box */}
             <div className="overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96]">
               <div className="space-y-8">
-                <div className="aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
+                <div className="group relative aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2 animate-cinematic-enter">
                   <img
                     src="/assets/containers/product-cuboid-modular-parcel-box-01.png"
                     alt="CUBOID Modular Parcel and Automotive Box"
-                    className="h-full w-full object-cover"
+                    className="h-full w-full object-cover cinematic-ken-burns"
                     loading="lazy"
                   />
+                  <div className="pointer-events-none absolute inset-0 scrim-cinematic-subtle" />
                 </div>
                 <div className="p-6 sm:p-8">
                   <div className="flex flex-wrap items-center gap-2">
@@ -372,13 +376,14 @@ export function InnovationPage() {
             {/* Concept 4: 304 Stainless Steel Bulk Salt Container */}
             <div className="overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96]">
               <div className="space-y-8">
-                <div className="aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
+                <div className="group relative aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2 animate-cinematic-enter">
                   <img
                     src="/assets/containers/SS Steel  Container.png"
                     alt="304 Stainless Steel Salt and Bulk Cargo Container"
-                    className="h-full w-full object-cover"
+                    className="h-full w-full object-cover cinematic-ken-burns"
                     loading="lazy"
                   />
+                  <div className="pointer-events-none absolute inset-0 scrim-cinematic-subtle" />
                 </div>
                 <div className="p-6 sm:p-8">
                   <div className="flex flex-wrap items-center gap-2">
