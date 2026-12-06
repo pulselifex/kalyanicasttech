@@ -248,7 +248,7 @@ export function Hero3DStage({
       className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-white/20 bg-[#050e1d] shadow-2xl"
     >
       <Canvas
-        shadows
+        shadows="percentage"
         dpr={[1, 2]}
         camera={{ position: [9.8, 4.4, 9.6], fov: 42, near: 0.1, far: 100 }}
         gl={{ antialias: true, powerPreference: "high-performance" }}

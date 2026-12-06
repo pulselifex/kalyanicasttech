@@ -313,7 +313,7 @@ export function EngineeringLab3D({
     >
       <Canvas
         key={resetCount}
-        shadows
+        shadows="percentage"
         dpr={[1, 2]}
         camera={{ position: [5.4, 3.1, 6.2], fov: 40, near: 0.1, far: 80 }}
         gl={{ antialias: true }}

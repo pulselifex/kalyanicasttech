@@ -354,7 +354,7 @@ export function ShivlakhaCampus3D({
       className="relative h-[460px] w-full overflow-hidden rounded-xl border border-[#d9dfe6] bg-[#eef2f6] sm:h-[540px]"
     >
       <Canvas
-        shadows
+        shadows="percentage"
         dpr={[1, 2]}
         camera={{ position: [16, 15, 17], fov: 42, near: 0.1, far: 150 }}
         gl={{ antialias: true }}
