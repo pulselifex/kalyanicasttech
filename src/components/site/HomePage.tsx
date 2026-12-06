@@ -566,9 +566,9 @@ export function HomePage() {
 
           {/* Dynamic Media Showcase (Large Split Layout) */}
           <div className="mt-8 rounded-2xl border border-[#d9dfe6] bg-[#f8fafc] p-6 sm:p-8 lg:p-10">
-            <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
-              {/* Product Visual Asset (55% Width on LG) */}
-              <div className="lg:col-span-7">
+            <div className="space-y-8">
+              {/* Product Visual Asset (Full Width) */}
+              <div>
                 <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-xs aspect-[16/10]">
                   <img
                     src={currentProduct.img}
@@ -579,8 +579,8 @@ export function HomePage() {
                 </div>
               </div>
 
-              {/* Product Technical Narrative (45% Width on LG) */}
-              <div className="lg:col-span-5 flex flex-col justify-between">
+              {/* Product Technical Narrative (Full Width) */}
+              <div className="flex flex-col justify-between">
                 <div>
                   <span className="inline-flex items-center rounded-full border border-blue-500/20 bg-blue-50 px-3 py-1 font-mono text-xs font-bold text-[#1b4b96]">
                     {currentProduct.tag}
@@ -721,9 +721,9 @@ export function HomePage() {
         className="bg-white py-16 lg:py-24 border-b border-[#d9dfe6]"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
-            {/* Left 60%: Authentic Workshop / Testing Bay Image */}
-            <div className="lg:col-span-7">
+          <div className="space-y-8">
+            {/* Full-Width: Authentic Workshop / Testing Bay Image */}
+            <div>
               <div className="relative overflow-hidden rounded-2xl border border-[#d9dfe6] bg-slate-100 shadow-md aspect-[16/10]">
                 <img
                   src="/assets/manufacturing/manufacturing-container-mig-welding-01.jpg"
@@ -742,8 +742,8 @@ export function HomePage() {
               </div>
             </div>
 
-            {/* Right 40%: Accredited Frameworks & Credentials */}
-            <div className="lg:col-span-5">
+            {/* Accredited Frameworks & Credentials */}
+            <div>
               <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                 Industrial Discipline &amp; Compliance
               </span>

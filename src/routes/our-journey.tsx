@@ -164,9 +164,32 @@ export function OurJourneyPage() {
             <span className="text-amber-300 font-semibold">Our Journey</span>
           </nav>
 
-          <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
-            {/* Left 5 cols: Narrative & CTAs */}
-            <div className="lg:col-span-5">
+          <div className="space-y-8">
+            {/* Full-Width Authentic Historical Hero Visual */}
+            <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
+                <img
+                  src="/assets/rail/Central-launch-Dwarf-container-1.jpeg"
+                  alt="National launch of Double-Stack Dwarf Container with Ministry of Railways"
+                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                  loading="eager"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
+
+                <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-amber-400/40 bg-[#07162c]/85 px-3 py-1 font-mono text-xs font-bold text-amber-300 backdrop-blur-md shadow-lg">
+                  <span className="h-2 w-2 rounded-full bg-amber-400 animate-pulse" />
+                  <span>Historical Milestone</span>
+                </div>
+
+                <div className="absolute inset-x-0 bottom-0 z-10 border-t border-white/10 bg-[#07162c]/90 px-4 py-2.5 backdrop-blur-md flex items-center justify-between text-xs font-mono text-white/80">
+                  <span className="font-semibold text-white">National Launch Service</span>
+                  <span className="text-white/60">Ministry of Railways Flag-off</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Narrative & CTAs */}
+            <div>
               <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3.5 py-1 text-xs font-mono font-medium text-blue-300 backdrop-blur-sm">
                 <span className="h-1.5 w-1.5 rounded-full bg-blue-400 animate-pulse" />
                 <span>Over a Decade of Milestones (2012–2026)</span>
@@ -201,31 +224,6 @@ export function OurJourneyPage() {
                     Review Terminal Development
                   </SiteLink>
                 </Button>
-              </div>
-            </div>
-
-            {/* Right 7 cols: Authentic Historical Hero Visual */}
-            <div className="lg:col-span-7">
-              <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
-                <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
-                  <img
-                    src="/assets/rail/Central-launch-Dwarf-container-1.jpeg"
-                    alt="National launch of Double-Stack Dwarf Container with Ministry of Railways"
-                    className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
-                    loading="eager"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
-
-                  <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-amber-400/40 bg-[#07162c]/85 px-3 py-1 font-mono text-xs font-bold text-amber-300 backdrop-blur-md shadow-lg">
-                    <span className="h-2 w-2 rounded-full bg-amber-400 animate-pulse" />
-                    <span>Historical Milestone</span>
-                  </div>
-
-                  <div className="absolute inset-x-0 bottom-0 z-10 border-t border-white/10 bg-[#07162c]/90 px-4 py-2.5 backdrop-blur-md flex items-center justify-between text-xs font-mono text-white/80">
-                    <span className="font-semibold text-white">National Launch Service</span>
-                    <span className="text-white/60">Ministry of Railways Flag-off</span>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -342,9 +340,9 @@ export function OurJourneyPage() {
 
                 {/* Milestone Content Card */}
                 <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96] hover:shadow-md">
-                  <div className="grid gap-6 md:grid-cols-12 md:items-center">
+                  <div className="space-y-8">
                     {/* Authentic Photography */}
-                    <div className="md:col-span-5 bg-slate-100 aspect-[16/10] overflow-hidden">
+                    <div className="bg-slate-100 aspect-[16/10] overflow-hidden">
                       <img
                         src={ms.photo}
                         alt={ms.title}
@@ -354,7 +352,7 @@ export function OurJourneyPage() {
                     </div>
 
                     {/* Narrative & Evidence */}
-                    <div className="md:col-span-7 p-6 md:pl-0">
+                    <div className="p-6">
                       <div className="flex flex-wrap items-center gap-2">
                         <span className="md:hidden font-mono text-xs font-bold text-[#1b4b96] bg-[#ebf3fe] px-2 py-0.5 rounded">
                           {ms.year}

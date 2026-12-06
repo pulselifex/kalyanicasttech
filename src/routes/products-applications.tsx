@@ -88,8 +88,32 @@ export function ProductsApplicationsPage() {
             <span className="text-amber-300">Products &amp; Applications</span>
           </nav>
 
-          <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-7">
+          <div className="space-y-8">
+            <div>
+              <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
+                  <img
+                    src="/assets/containers/product-40ft-dwarf-open-top-coiltainer-01.png"
+                    alt="Kalyani Cast Tech specialized containers in assembly staging yard"
+                    className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                    loading="eager"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
+
+                  <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-emerald-400/40 bg-[#07162c]/85 px-3 py-1 font-mono text-xs font-bold text-emerald-300 backdrop-blur-md shadow-lg">
+                    <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+                    <span>Specialised Containers</span>
+                  </div>
+
+                  <div className="absolute inset-x-0 bottom-0 z-10 border-t border-white/10 bg-[#07162c]/90 px-4 py-2.5 backdrop-blur-md flex items-center justify-between text-xs font-mono text-white/80">
+                    <span className="font-semibold text-white">Staging Yard Logistics</span>
+                    <span className="text-white/60">ISO 1496 Series-1</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
               <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
                 <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
                 Engineered Freight Containers &middot; ISO 1496 Series-1 Rig Tested
@@ -145,31 +169,6 @@ export function ProductsApplicationsPage() {
                 >
                   <SiteLink to="/contact#enquiry-form">Commercial &amp; Technical Enquiry</SiteLink>
                 </Button>
-              </div>
-            </div>
-
-            {/* Right Column: Authentic Container Product Visual */}
-            <div className="lg:col-span-5">
-              <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
-                <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
-                  <img
-                    src="/assets/containers/product-40ft-dwarf-open-top-coiltainer-01.png"
-                    alt="Kalyani Cast Tech specialized containers in assembly staging yard"
-                    className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
-                    loading="eager"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
-
-                  <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-emerald-400/40 bg-[#07162c]/85 px-3 py-1 font-mono text-xs font-bold text-emerald-300 backdrop-blur-md shadow-lg">
-                    <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-                    <span>Specialised Containers</span>
-                  </div>
-
-                  <div className="absolute inset-x-0 bottom-0 z-10 border-t border-white/10 bg-[#07162c]/90 px-4 py-2.5 backdrop-blur-md flex items-center justify-between text-xs font-mono text-white/80">
-                    <span className="font-semibold text-white">Staging Yard Logistics</span>
-                    <span className="text-white/60">ISO 1496 Series-1</span>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -575,9 +574,9 @@ export function ProductsApplicationsPage() {
 
             {/* Featured Hero Product Card: Container Corner Castings */}
             <div className="mt-8 overflow-hidden rounded-2xl border-2 border-[#1b4b96] bg-gradient-to-br from-[#f8fafc] via-white to-[#ebf3fe] p-6 sm:p-8 shadow-md">
-              <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
-                {/* Visual Asset (5 cols) */}
-                <div className="lg:col-span-5 aspect-[4/3] overflow-hidden rounded-xl bg-slate-100 border border-[#d9dfe6] relative shadow-inner">
+              <div className="space-y-8">
+                {/* Visual Asset */}
+                <div className="aspect-[4/3] overflow-hidden rounded-xl bg-slate-100 border border-[#d9dfe6] relative shadow-inner">
                   <img
                     src="/assets/castings/factory-rewari-corner-castings-01.jpg"
                     alt="Container Corner Castings"
@@ -589,8 +588,8 @@ export function ProductsApplicationsPage() {
                   </span>
                 </div>
 
-                {/* Technical Product Narrative (7 cols) */}
-                <div className="lg:col-span-7">
+                {/* Technical Product Narrative */}
+                <div>
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                       Manufactured to ISO 1161 Specifications

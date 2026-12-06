@@ -49,8 +49,30 @@ export function AboutUsPage() {
             <span className="text-amber-300 font-semibold">About Kalyani</span>
           </nav>
 
-          <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-7">
+          <div className="space-y-8">
+            <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
+                <img
+                  src="/assets/company/Kalyani Team.JPG"
+                  alt="Kalyani Cast Tech engineering, manufacturing and operations workforce at Rewari Works"
+                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                  loading="eager"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
+
+                <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-blue-400/40 bg-[#07162c]/85 px-3 py-1 font-mono text-xs font-bold text-blue-300 backdrop-blur-md shadow-lg">
+                  <span className="h-2 w-2 rounded-full bg-blue-400 animate-pulse" />
+                  <span>Industrial Engineering Team</span>
+                </div>
+
+                <div className="absolute inset-x-0 bottom-0 z-10 border-t border-white/10 bg-[#07162c]/90 px-4 py-2.5 backdrop-blur-md flex items-center justify-between text-xs font-mono text-white/80">
+                  <span className="font-semibold text-white">Rewari Works Workforce</span>
+                  <span className="text-white/60">Haryana, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
               {/* Statutory Credentials Strip */}
               <div className="flex flex-wrap items-center gap-2 mb-4">
                 <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3.5 py-1 text-xs font-mono text-blue-300 backdrop-blur-sm">
@@ -108,31 +130,6 @@ export function AboutUsPage() {
                     Corporate Directory &rarr;
                   </SiteLink>
                 </Button>
-              </div>
-            </div>
-
-            {/* Right Column: Authentic Corporate & Industrial Hero Visual */}
-            <div className="lg:col-span-5">
-              <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
-                <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
-                  <img
-                    src="/assets/company/Kalyani Team.JPG"
-                    alt="Kalyani Cast Tech engineering, manufacturing and operations workforce at Rewari Works"
-                    className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
-                    loading="eager"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
-
-                  <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-blue-400/40 bg-[#07162c]/85 px-3 py-1 font-mono text-xs font-bold text-blue-300 backdrop-blur-md shadow-lg">
-                    <span className="h-2 w-2 rounded-full bg-blue-400 animate-pulse" />
-                    <span>Industrial Engineering Team</span>
-                  </div>
-
-                  <div className="absolute inset-x-0 bottom-0 z-10 border-t border-white/10 bg-[#07162c]/90 px-4 py-2.5 backdrop-blur-md flex items-center justify-between text-xs font-mono text-white/80">
-                    <span className="font-semibold text-white">Rewari Works Workforce</span>
-                    <span className="text-white/60">Haryana, India</span>
-                  </div>
-                </div>
               </div>
             </div>
           </div>

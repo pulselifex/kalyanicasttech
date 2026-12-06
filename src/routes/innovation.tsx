@@ -102,8 +102,8 @@ export function InnovationPage() {
 
           {/* Hero Authentic Visual Card */}
           <div className="mt-12 overflow-hidden rounded-2xl border border-white/20 bg-white/5 backdrop-blur-sm p-4 sm:p-6">
-            <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
-              <div className="lg:col-span-7 aspect-[16/9] overflow-hidden rounded-xl bg-slate-900 border border-white/10">
+            <div className="space-y-8">
+              <div className="aspect-[16/9] overflow-hidden rounded-xl bg-slate-900 border border-white/10">
                 <img
                   src="/assets/company/2016-Indian-Railways-Plan-to-Introduce-Dwarf-ContainersDesigned-and-Developed-by-Shri-Naresh-Kumar-Director-Kalyani-Cast-Tech.jpg"
                   alt="2016 Indian Railways initiative on dwarf containers designed by Shri Naresh Kumar"
@@ -111,7 +111,7 @@ export function InnovationPage() {
                   loading="eager"
                 />
               </div>
-              <div className="lg:col-span-5 text-xs sm:text-sm text-white/80 space-y-3">
+              <div className="text-xs sm:text-sm text-white/80 space-y-3">
                 <span className="inline-block font-mono text-xs font-bold uppercase tracking-wider text-amber-300">
                   Engineering Milestone Record
                 </span>
@@ -213,8 +213,8 @@ export function InnovationPage() {
           <div className="space-y-8">
             {/* Concept 1: Double-Stack Dwarf Container */}
             <div className="overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96]">
-              <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
-                <div className="lg:col-span-5 aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
+              <div className="space-y-8">
+                <div className="aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
                   <img
                     src="/assets/containers/product-40ft-dwarf-side-access-01.png"
                     alt="Double-Stack Dwarf Container"
@@ -222,7 +222,7 @@ export function InnovationPage() {
                     loading="lazy"
                   />
                 </div>
-                <div className="lg:col-span-7 p-6 sm:p-8 lg:pl-0">
+                <div className="p-6 sm:p-8">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-full border border-emerald-300 bg-emerald-50 px-2.5 py-0.5 font-mono text-xs font-bold text-emerald-800">
                       Commercially In-Service &middot; Proven Technology
@@ -266,8 +266,8 @@ export function InnovationPage() {
 
             {/* Concept 2: Heavy-Duty Open-Top Coiltainer */}
             <div className="overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96]">
-              <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
-                <div className="lg:col-span-5 aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
+              <div className="space-y-8">
+                <div className="aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
                   <img
                     src="/assets/containers/product-40ft-hc-open-top-coiltainer-01.jpg"
                     alt="Heavy-Duty Open-Top Coiltainer"
@@ -275,7 +275,7 @@ export function InnovationPage() {
                     loading="lazy"
                   />
                 </div>
-                <div className="lg:col-span-7 p-6 sm:p-8 lg:pl-0">
+                <div className="p-6 sm:p-8">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-full border border-emerald-300 bg-emerald-50 px-2.5 py-0.5 font-mono text-xs font-bold text-emerald-800">
                       Commercially In-Service &middot; Verified Design
@@ -319,8 +319,8 @@ export function InnovationPage() {
 
             {/* Concept 3: CUBOID Modular Parcel & Auto Box */}
             <div className="overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96]">
-              <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
-                <div className="lg:col-span-5 aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
+              <div className="space-y-8">
+                <div className="aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
                   <img
                     src="/assets/containers/product-cuboid-modular-parcel-box-01.png"
                     alt="CUBOID Modular Parcel and Automotive Box"
@@ -328,7 +328,7 @@ export function InnovationPage() {
                     loading="lazy"
                   />
                 </div>
-                <div className="lg:col-span-7 p-6 sm:p-8 lg:pl-0">
+                <div className="p-6 sm:p-8">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-full border border-amber-300 bg-amber-50 px-2.5 py-0.5 font-mono text-xs font-bold text-amber-800">
                       Concept Design &middot; Engineering Prototype
@@ -371,8 +371,8 @@ export function InnovationPage() {
 
             {/* Concept 4: 304 Stainless Steel Bulk Salt Container */}
             <div className="overflow-hidden rounded-2xl border border-[#d9dfe6] bg-white shadow-sm transition-all hover:border-[#1b4b96]">
-              <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
-                <div className="lg:col-span-5 aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
+              <div className="space-y-8">
+                <div className="aspect-[16/10] overflow-hidden bg-slate-900 flex items-center justify-center p-2">
                   <img
                     src="/assets/containers/SS Steel  Container.png"
                     alt="304 Stainless Steel Salt and Bulk Cargo Container"
@@ -380,7 +380,7 @@ export function InnovationPage() {
                     loading="lazy"
                   />
                 </div>
-                <div className="lg:col-span-7 p-6 sm:p-8 lg:pl-0">
+                <div className="p-6 sm:p-8">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-full border border-blue-300 bg-blue-50 px-2.5 py-0.5 font-mono text-xs font-bold text-blue-800">
                       Engineering Development &middot; Field Trials

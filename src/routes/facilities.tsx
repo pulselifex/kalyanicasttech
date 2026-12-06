@@ -253,8 +253,31 @@ export function FacilitiesPage() {
             <span className="text-blue-300">Facilities &amp; Infrastructure</span>
           </nav>
 
-          <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-5">
+          <div className="space-y-8">
+            <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
+                <img
+                  src="/assets/manufacturing/Rewari Kalyani Casttech.png"
+                  alt="Kalyani Cast Tech Rewari Works industrial plant exterior facade"
+                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                  loading="eager"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
+
+                {/* Status Overlay Badge */}
+                <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-emerald-400/40 bg-[#07162c]/85 px-3.5 py-1.5 font-mono text-xs font-bold uppercase tracking-wider text-emerald-300 backdrop-blur-md shadow-lg">
+                  <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+                  <span>Operating Facility</span>
+                </div>
+
+                <div className="absolute inset-x-0 bottom-0 z-10 border-t border-white/10 bg-[#07162c]/90 px-5 py-3 backdrop-blur-md flex items-center justify-between text-xs font-mono text-white/80">
+                  <span className="font-semibold text-white">Rewari Works</span>
+                  <span className="text-white/60">District Rewari, Haryana</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
               {/* Supporting Brand Line Badge */}
               <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-blue-300">
                 <span className="h-1.5 w-1.5 rounded-full bg-blue-400 animate-pulse" />
@@ -295,31 +318,6 @@ export function FacilitiesPage() {
                 </Button>
               </div>
             </div>
-
-            <div className="lg:col-span-7">
-              <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-white/5 shadow-2xl backdrop-blur-md">
-                <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950">
-                  <img
-                    src="/assets/manufacturing/Rewari Kalyani Casttech.png"
-                    alt="Kalyani Cast Tech Rewari Works industrial plant exterior facade"
-                    className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
-                    loading="eager"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#07162c]/90 via-[#07162c]/20 to-transparent pointer-events-none" />
-
-                  {/* Status Overlay Badge */}
-                  <div className="absolute top-4 left-4 z-10 flex items-center gap-2 rounded-full border border-emerald-400/40 bg-[#07162c]/85 px-3.5 py-1.5 font-mono text-xs font-bold uppercase tracking-wider text-emerald-300 backdrop-blur-md shadow-lg">
-                    <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-                    <span>Operating Facility</span>
-                  </div>
-
-                  <div className="absolute inset-x-0 bottom-0 z-10 border-t border-white/10 bg-[#07162c]/90 px-5 py-3 backdrop-blur-md flex items-center justify-between text-xs font-mono text-white/80">
-                    <span className="font-semibold text-white">Rewari Works</span>
-                    <span className="text-white/60">District Rewari, Haryana</span>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -329,8 +327,38 @@ export function FacilitiesPage() {
       {/* ============================================================ */}
       <section className="bg-white py-10 lg:py-14 border-b border-[#d9dfe6]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-6">
+          <div className="space-y-8">
+            <div className="grid gap-4 sm:grid-cols-2">
+              <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-xs">
+                <div className="aspect-[4/3] w-full overflow-hidden">
+                  <img
+                    src="/assets/manufacturing/manufacturing-container-finishing-assembly-01.jpg"
+                    alt="Rewari Works manufacturing plant and fabrication bays"
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="p-3 bg-white border-t border-[#d9dfe6] text-xs font-mono text-[#44505e]">
+                  Plant Fabrication Bays · Rewari
+                </div>
+              </div>
+
+              <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-xs">
+                <div className="aspect-[4/3] w-full overflow-hidden">
+                  <img
+                    src="/assets/manufacturing/factory-rewari-facade-01.png"
+                    alt="Kalyani Cast Tech corporate plant entrance"
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="p-3 bg-white border-t border-[#d9dfe6] text-xs font-mono text-[#44505e]">
+                  Industrial Entrance · Rewari Works
+                </div>
+              </div>
+            </div>
+
+            <div>
               <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                 Manufacturing Heritage · Established Plant
               </span>
@@ -396,38 +424,6 @@ export function FacilitiesPage() {
                 >
                   Contact Rewari Works &rarr;
                 </SiteLink>
-              </div>
-            </div>
-
-            <div className="lg:col-span-6">
-              <div className="grid gap-4 sm:grid-cols-2">
-                <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-xs">
-                  <div className="aspect-[4/3] w-full overflow-hidden">
-                    <img
-                      src="/assets/manufacturing/manufacturing-container-finishing-assembly-01.jpg"
-                      alt="Rewari Works manufacturing plant and fabrication bays"
-                      className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div className="p-3 bg-white border-t border-[#d9dfe6] text-xs font-mono text-[#44505e]">
-                    Plant Fabrication Bays · Rewari
-                  </div>
-                </div>
-
-                <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-xs">
-                  <div className="aspect-[4/3] w-full overflow-hidden">
-                    <img
-                      src="/assets/manufacturing/factory-rewari-facade-01.png"
-                      alt="Kalyani Cast Tech corporate plant entrance"
-                      className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div className="p-3 bg-white border-t border-[#d9dfe6] text-xs font-mono text-[#44505e]">
-                    Industrial Entrance · Rewari Works
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -538,8 +534,28 @@ export function FacilitiesPage() {
         />
 
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-7">
+          <div className="space-y-8">
+            <div>
+              <div className="overflow-hidden rounded-xl border border-white/15 bg-white/5 shadow-2xl backdrop-blur-xs">
+                <div className="aspect-[16/10] w-full overflow-hidden bg-slate-950 relative">
+                  <img
+                    src="/assets/shivlakha/terminal-shivlakha-rail-siding-01.jpg"
+                    alt="Operational rail siding and track alignment at Shivlakha Gati Shakti Terminal"
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    loading="lazy"
+                  />
+                  <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-emerald-600/90 px-3 py-1 text-xs font-bold text-white shadow backdrop-blur-xs">
+                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                    <span>Inaugurated 15 Sept 2026</span>
+                  </div>
+                </div>
+                <div className="border-t border-white/10 p-4 text-xs text-white/80">
+                  <strong className="text-white">Gati Shakti Terminal:</strong> Operational broad-gauge rail siding connected to Indian Railways network.
+                </div>
+              </div>
+            </div>
+
+            <div>
               <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-emerald-300">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
                 <span>Kachchh Multimodal Infrastructure · Gujarat</span>
@@ -573,26 +589,6 @@ export function FacilitiesPage() {
                 >
                   <SiteLink to="/contact">Discuss Logistics Enquiry</SiteLink>
                 </Button>
-              </div>
-            </div>
-
-            <div className="lg:col-span-5">
-              <div className="overflow-hidden rounded-xl border border-white/15 bg-white/5 shadow-2xl backdrop-blur-xs">
-                <div className="aspect-[16/10] w-full overflow-hidden bg-slate-950 relative">
-                  <img
-                    src="/assets/shivlakha/terminal-shivlakha-rail-siding-01.jpg"
-                    alt="Operational rail siding and track alignment at Shivlakha Gati Shakti Terminal"
-                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
-                    loading="lazy"
-                  />
-                  <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-emerald-600/90 px-3 py-1 text-xs font-bold text-white shadow backdrop-blur-xs">
-                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                    <span>Inaugurated 15 Sept 2026</span>
-                  </div>
-                </div>
-                <div className="border-t border-white/10 p-4 text-xs text-white/80">
-                  <strong className="text-white">Gati Shakti Terminal:</strong> Operational broad-gauge rail siding connected to Indian Railways network.
-                </div>
               </div>
             </div>
           </div>
@@ -643,8 +639,29 @@ export function FacilitiesPage() {
       {/* ============================================================ */}
       <section className="bg-white py-10 lg:py-14 border-b border-[#d9dfe6]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-7">
+          <div className="space-y-8">
+            <div>
+              <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-sm">
+                <div className="aspect-[4/3] w-full overflow-hidden">
+                  <img
+                    src="/assets/castings/factory-rewari-corner-castings-01.jpg"
+                    alt="Container corner castings manufactured as per ISO 1161 specifications"
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="p-4 bg-white border-t border-[#d9dfe6]">
+                  <h4 className="font-display text-sm font-bold text-[#101820]">
+                    Container Corner Castings
+                  </h4>
+                  <p className="mt-1 text-xs text-[#44505e]">
+                    Our Corner Castings are manufactured as per ISO 1161 specifications at our Rewari foundry with Lloyd&apos;s Register foundry shop approval.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div>
               <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
                 Testing &amp; Quality Rigour
               </span>
@@ -695,27 +712,6 @@ export function FacilitiesPage() {
                     Review Quality Rig Specifications <ArrowRight className="ml-2 h-4 w-4" />
                   </SiteLink>
                 </Button>
-              </div>
-            </div>
-
-            <div className="lg:col-span-5">
-              <div className="overflow-hidden rounded-xl border border-[#d9dfe6] bg-slate-100 shadow-sm">
-                <div className="aspect-[4/3] w-full overflow-hidden">
-                  <img
-                    src="/assets/castings/factory-rewari-corner-castings-01.jpg"
-                    alt="Container corner castings manufactured as per ISO 1161 specifications"
-                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
-                    loading="lazy"
-                  />
-                </div>
-                <div className="p-4 bg-white border-t border-[#d9dfe6]">
-                  <h4 className="font-display text-sm font-bold text-[#101820]">
-                    Container Corner Castings
-                  </h4>
-                  <p className="mt-1 text-xs text-[#44505e]">
-                    Our Corner Castings are manufactured as per ISO 1161 specifications at our Rewari foundry with Lloyd&apos;s Register foundry shop approval.
-                  </p>
-                </div>
               </div>
             </div>
           </div>

@@ -164,9 +164,36 @@ function ShivlakhaPage() {
             <span className="text-amber-300">Shivlakha Integrated Project</span>
           </nav>
 
-          <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
-            {/* Left 5 Cols: Narrative & Actions */}
-            <div className="lg:col-span-5">
+          <div className="space-y-8">
+            {/* Full-Width Dominant Authentic Photography */}
+            <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-slate-900 shadow-2xl">
+              <div className="aspect-[16/10] w-full">
+                <img
+                  src="/assets/shivlakha/terminal-shivlakha-aerial-drone-01.jpg"
+                  alt="Aerial view of 150-acre Shivlakha multimodal platform, private rail siding and terminal development"
+                  className="h-full w-full object-cover"
+                  loading="eager"
+                />
+              </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+              <div className="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 text-xs text-white">
+                <div>
+                  <span className="font-mono font-bold uppercase text-amber-300">
+                    Gati Shakti Terminal &amp; Private Rail Siding
+                  </span>
+                  <p className="text-white/80 font-medium">
+                    Operational and connected to the Indian Railways network
+                  </p>
+                </div>
+                <span className="rounded-full bg-emerald-950/80 px-3 py-1 font-mono text-[11px] text-emerald-300 backdrop-blur-sm border border-emerald-400/30 flex items-center gap-1.5">
+                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                  Operational · Connected
+                </span>
+              </div>
+            </div>
+
+            {/* Narrative & Actions */}
+            <div>
               {/* Multimodal Platform Badge */}
               <div className="inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-blue-300 backdrop-blur-sm">
                 <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -200,35 +227,6 @@ function ShivlakhaPage() {
                 >
                   <a href="#introduction">Explore the Project</a>
                 </Button>
-              </div>
-            </div>
-
-            {/* Right 7 Cols: Dominant Authentic Photography */}
-            <div className="lg:col-span-7">
-              <div className="relative overflow-hidden rounded-2xl border border-white/20 bg-slate-900 shadow-2xl">
-                <div className="aspect-[16/10] w-full">
-                  <img
-                    src="/assets/shivlakha/terminal-shivlakha-aerial-drone-01.jpg"
-                    alt="Aerial view of 150-acre Shivlakha multimodal platform, private rail siding and terminal development"
-                    className="h-full w-full object-cover"
-                    loading="eager"
-                  />
-                </div>
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-                <div className="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 text-xs text-white">
-                  <div>
-                    <span className="font-mono font-bold uppercase text-amber-300">
-                      Gati Shakti Terminal &amp; Private Rail Siding
-                    </span>
-                    <p className="text-white/80 font-medium">
-                      Operational and connected to the Indian Railways network
-                    </p>
-                  </div>
-                  <span className="rounded-full bg-emerald-950/80 px-3 py-1 font-mono text-[11px] text-emerald-300 backdrop-blur-sm border border-emerald-400/30 flex items-center gap-1.5">
-                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                    Operational · Connected
-                  </span>
-                </div>
               </div>
             </div>
           </div>
