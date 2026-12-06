@@ -51,7 +51,7 @@ describe("Our Journey Page (WP-5B.10)", () => {
         screen.getByRole("heading", { level: 2, name: /Over a Decade of Disciplined Industrial Engineering/i })
       ).toBeInTheDocument();
       expect(screen.getAllByText(/BSE SME: 544023/i).length).toBeGreaterThan(0);
-      expect(screen.getAllByText(/L26990DL2012PLC242760/i).length).toBeGreaterThan(0);
+      expect(screen.getAllByText(/L30200DL2012PLC242760/i).length).toBeGreaterThan(0);
       expect(screen.getAllByText(/September 2012/i).length).toBeGreaterThan(0);
     });
 

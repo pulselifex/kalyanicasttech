@@ -51,7 +51,7 @@ const locations = [
     num: "1",
     name: "Registered Office",
     address:
-      "B-144, Second Floor, DDA Shed, Phase-1, Okhla Industrial Area Phase-1, New Delhi, South Delhi, Delhi - 110020, India · CIN: L26990DL2012PLC242760",
+      "B-144, Second Floor, DDA Shed, Phase-1, Okhla Industrial Area Phase-1, New Delhi, South Delhi, Delhi - 110020, India · CIN: L30200DL2012PLC242760",
     phone: "+91-9650891119 / +91-8076389093",
     email: "info@kalyanicasttech.com",
     badge: "Corporate & Statutory",

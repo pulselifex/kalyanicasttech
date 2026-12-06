@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/content/site";
 import { SiteLink } from "@/components/site/SiteLink";
+import { ShivlakhaInteractiveMasterplan } from "@/components/site/ShivlakhaInteractiveMasterplan";
 import { Button } from "@/components/ui/button";
 import {
   ArrowRight,
@@ -32,7 +33,7 @@ const landAllocations = [
     status: "Operational",
     statusBadgeColor: "bg-emerald-50 text-emerald-800 border-emerald-300",
     dotColor: "bg-emerald-500",
-    inauguration: "Operational · Connected to Indian Railways Network",
+    inauguration: "Inaugurated 15 September 2026 (Ministry of Railways) · Connected to Indian Railways Network",
     summary:
       "Dedicated 30-acre operational rail-linked terminal equipped with private broad-gauge railway siding connecting directly to the Indian Railways network.",
     governanceNote:
@@ -262,7 +263,7 @@ function ShivlakhaPage() {
                   The Shivlakha Integrated Project is located at Khasra No. 438, Village Shivlakha, Taluka Bhachau, District Kachchh, Gujarat. The development is planned as a multimodal industrial platform that combines heavy freight container and rolling-stock manufacturing with direct broad-gauge rail connectivity.
                 </p>
                 <p className="border-l-2 border-[#1b4b96] pl-4 font-medium text-[#101820]">
-                  The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by SPV KMT Engineering Private Limited.
+                  The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by KMT Engineering Private Limited, a subsidiary of Kalyani Cast Tech Limited.
                 </p>
                 <p>
                   Kalyani Cast Tech Limited is the listed parent company and principal corporate entity. The Shivlakha development extends the company&apos;s established manufacturing capabilities at Rewari Works (Haryana) into Gujarat&apos;s strategic maritime and industrial freight belt.
@@ -358,6 +359,13 @@ function ShivlakhaPage() {
               Notice: This visual represents master plan land allocation across the 150-acre site. Readiness and development stages vary by component and do not imply that all 150 acres are currently in commercial operation.
             </p>
           </div>
+        </section>
+
+        {/* ============================================================ */}
+        {/* Section 3.5: Interactive Master Plan Explorer (Option H)     */}
+        {/* ============================================================ */}
+        <section id="master-plan" className="mt-20 scroll-mt-28">
+          <ShivlakhaInteractiveMasterplan />
         </section>
 
         {/* ============================================================ */}

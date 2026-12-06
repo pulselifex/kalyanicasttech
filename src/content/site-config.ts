@@ -92,7 +92,7 @@ export const SITE_CONFIG: CorporateConfig = {
   tagline: "Built for what India moves.",
   supportingLine:
     "Container manufacturing, specialised cargo applications and an evolving rail and logistics platform.",
-  cin: "L26990DL2012PLC242760",
+  cin: "L30200DL2012PLC242760",
   bseCode: "544023",
   siteUrl: configuredSiteUrl,
   isProduction: isProdEnv,
@@ -103,7 +103,7 @@ export const SITE_CONFIG: CorporateConfig = {
     telephones: ["+91-9650891119", "+91-8076389093"],
     email: "info@kalyanicasttech.com",
     status: "verified",
-    note: "Verified from approved company gap register document and statutory filings (CIN: L26990DL2012PLC242760).",
+    note: "Verified from approved company gap register document and statutory filings (CIN: L30200DL2012PLC242760).",
   },
   corporateOffice: {
     address: "Village Mamaria Thethar, Tehsil Khol, District Rewari, Haryana – 123101, India",

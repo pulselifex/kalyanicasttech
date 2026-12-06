@@ -21,9 +21,9 @@ export const MANUFACTURING_DESTINATIONS: MegaMenuItem[] = [
   {
     label: "Capabilities & Products",
     to: "/products-applications",
-    tag: "16 Models & Castings",
+    tag: "Containers & Castings",
     description:
-      "16 container models: ISO dry, dwarf, coiltainer, tank, hopper & CUBOID, plus railway castings.",
+      "Data-driven container catalogue: ISO dry, dwarf, coiltainer, tank, hopper & CUBOID, plus railway castings.",
     icon: Box,
   },
   {
@@ -135,15 +135,24 @@ export function ManufacturingMegaMenu({
       </div>
 
       {/* ── Bottom Operational Note ── */}
-      <div className="mt-4 flex items-center justify-between border-t border-structural-border pt-3 text-[11px] font-mono text-machined-slate dark:text-white/60">
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-structural-border pt-3 text-[11px] font-mono text-machined-slate dark:text-white/60">
         <span>Engineering Under One Roof: Design &rarr; Fabrication &rarr; ISO Testing</span>
-        <SiteLink
-          to="/manufacturing"
-          onClick={onItemClick}
-          className="text-steel-cobalt hover:underline font-semibold"
-        >
-          All Technical Specifications &rarr;
-        </SiteLink>
+        <span className="flex items-center gap-4">
+          <SiteLink
+            to="/sustainability"
+            onClick={onItemClick}
+            className="text-steel-cobalt hover:underline font-semibold"
+          >
+            Sustainability &rarr;
+          </SiteLink>
+          <SiteLink
+            to="/manufacturing"
+            onClick={onItemClick}
+            className="text-steel-cobalt hover:underline font-semibold"
+          >
+            All Technical Specifications &rarr;
+          </SiteLink>
+        </span>
       </div>
     </div>
   );

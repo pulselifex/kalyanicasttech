@@ -83,20 +83,18 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       expect(screen.queryByText(/KMT Engineering/i)).not.toBeInTheDocument();
     });
 
-    it("renders Section 3: Enterprise Scale & Quality Highlight Strip", () => {
+    it("renders Section 3: Services & Capability Grid (status-explicit)", () => {
       render(<HomePage />);
-      // Key scale metrics
-      expect(screen.getByText("Containers")).toBeInTheDocument();
-      expect(screen.getByText("Freight Solutions")).toBeInTheDocument();
-
-      expect(screen.getByText("Foundry")).toBeInTheDocument();
-      expect(screen.getByText("Ferrous Castings")).toBeInTheDocument();
-
-      expect(screen.getByText("Testing")).toBeInTheDocument();
-      expect(screen.getAllByText("Structural Load Testing").length).toBeGreaterThanOrEqual(1);
-
-      expect(screen.getAllByText("150 Acres").length).toBeGreaterThanOrEqual(1);
-      expect(screen.getByText("Shivlakha Platform")).toBeInTheDocument();
+      // Services & Capability Grid — status-explicit per Sprint 1 directive.
+      // Uses getAllByText: these labels also appear elsewhere on the page.
+      expect(screen.getAllByText("Containers").length).toBeGreaterThanOrEqual(1);
+      expect(screen.getAllByText("Ferrous Castings").length).toBeGreaterThanOrEqual(1);
+      expect(screen.getAllByText("Wagon Engineering").length).toBeGreaterThanOrEqual(1);
+      expect(screen.getAllByText("Operational GCT (KEGS)").length).toBeGreaterThanOrEqual(1);
+      expect(screen.getAllByText("30-Acre ICD").length).toBeGreaterThanOrEqual(1);
+      // Under-development capabilities carry explicit status badges (never colour alone)
+      expect(screen.getAllByText(/RDSO Stage-I/i).length).toBeGreaterThanOrEqual(1);
+      expect(screen.getAllByText(/CBIC LoI/i).length).toBeGreaterThanOrEqual(1);
     });
 
     it("renders Section 4: Selected Flagship Product Families Showcase with interactive tabs", () => {
@@ -131,11 +129,13 @@ describe("WP-5B.3 — Kalyani Corporate Homepage & Industrial Hero", () => {
       // KMT omitted per Management Clarification 1 (reserved exclusively for Shivlakha page introduction)
       expect(screen.queryByText(/KMT Engineering/i)).not.toBeInTheDocument();
 
-      // 150-Acre Land Allocation highlights
-      expect(screen.getByText(/30 Acres: Gati Shakti Terminal \(Operational · Dedicated Rail Siding\)/i)).toBeInTheDocument();
-      expect(screen.getByText(/30 Acres: Inland Container Terminal \(CBIC approval received on 10 September 2026 · Under development\)/i)).toBeInTheDocument();
+      // 150-Acre Land Allocation highlights — compliant wording per Sprint 1
+      // directive (ICD is "Under Development — CBIC LoI", never "CBIC-approved";
+      // GCT identified by station code KEGS).
+      expect(screen.getByText(/Gati Shakti Cargo Terminal \(KEGS\): Operational · Dedicated Rail Siding/i)).toBeInTheDocument();
+      expect(screen.getByText(/30 Acres: Customs Inland Container Depot — Under Development \(CBIC LoI, Sep 2026\)/i)).toBeInTheDocument();
       expect(screen.getByText(/5 Acres: Container and wagon manufacturing shed/i)).toBeInTheDocument();
-      expect(screen.getByText(/85 Acres: Future expansion reserve \(150 Acres Master Plan\)/i)).toBeInTheDocument();
+      expect(screen.getByText(/85 Acres: Future expansion reserve \(150-Acre Master Plan\)/i)).toBeInTheDocument();
 
       // Location links
       expect(screen.getByRole("link", { name: /View Rewari Works Details/i })).toHaveAttribute(

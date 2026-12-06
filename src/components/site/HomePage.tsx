@@ -13,10 +13,15 @@ import {
   Award,
   Layers,
   ChevronRight,
+  Leaf,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteLink } from "./SiteLink";
 import { HomeIntegratedHero } from "./HomeIntegratedHero";
+import { VerifiedStatsStrip } from "./VerifiedStatsStrip";
+import { AudienceRouterStrip } from "./AudienceRouterStrip";
+import { TerminalStatusBoard } from "./TerminalStatusBoard";
+import { MilestonesTimeline } from "./MilestonesTimeline";
 
 /* ------------------------------------------------------------------ */
 /* Data: Two Business Divisions Architecture                          */
@@ -59,16 +64,16 @@ const businessDivisions = [
     desc: "150-acre integrated development at Shivlakha, comprising terminal infrastructure, a container and wagon manufacturing shed, and land reserved for future expansion.",
     capabilities: [
       {
-        title: "Gati Shakti Terminal",
-        desc: "Operational 30-acre terminal with a dedicated broad-gauge railway siding connected directly to the Indian Railways network.",
+        title: "Gati Shakti Cargo Terminal (GCT · KEGS)",
+        desc: "Operational private rail-linked cargo terminal (Station Code KEGS, Western Railway PNU–SIOB section) with a dedicated broad-gauge railway siding.",
       },
       {
-        title: "Inland Container Terminal",
-        desc: "Under development; CBIC approval received 10 September 2026. Planned 30-acre customs-bonded terminal facility.",
+        title: "30-Acre Customs Inland Container Depot (ICD)",
+        desc: "Under Development — CBIC Letter of Intent (LoI) received September 2026; management target Q1 FY 2027–28. Not yet a bonded ICD in service.",
       },
       {
         title: "Integrated Development",
-        desc: "5-acre manufacturing shed and 85-acre land reserve for future expansion.",
+        desc: "5-acre container and wagon manufacturing shed and 85-acre land reserve within the 150-acre master plan.",
       },
     ],
     link: "/shivlakha-rail-logistics",
@@ -79,24 +84,43 @@ const businessDivisions = [
 ];
 
 /* ------------------------------------------------------------------ */
-/* Data: Key Enterprise Scale & Quality Highlight Metrics             */
+/* Data: Services & Capability Grid (compliant, status-explicit)       */
 /* ------------------------------------------------------------------ */
-const scaleMetrics = [
+const capabilityGrid = [
   {
-    stat: "Containers",
-    label: "Freight Solutions",
+    id: "containers",
+    title: "Containers",
+    status: null as string | null,
+    tone: "operational" as const,
+    desc: "ISO 1496 Series-1 standard, high-cube, open-top coiltainer and custom freight containers.",
   },
   {
-    stat: "Foundry",
-    label: "Ferrous Castings",
+    id: "castings",
+    title: "Ferrous Castings",
+    status: null as string | null,
+    tone: "operational" as const,
+    desc: "Corner castings manufactured as per ISO 1161 and heavy industrial castings from a Lloyd's Register–approved foundry.",
   },
   {
-    stat: "Testing",
-    label: "Structural Load Testing",
+    id: "wagon",
+    title: "Wagon Engineering",
+    status: "Under Development — RDSO Stage-I",
+    tone: "under-development" as const,
+    desc: "New wagon design at Stage-I concept approval; production target Q4 FY 2026–27.",
   },
   {
-    stat: "150 Acres",
-    label: "Shivlakha Platform",
+    id: "gct",
+    title: "Operational GCT (KEGS)",
+    status: "Operational",
+    tone: "operational" as const,
+    desc: "Gati Shakti Cargo Terminal, Station Code KEGS, on the Western Railway PNU–SIOB section.",
+  },
+  {
+    id: "icd",
+    title: "30-Acre ICD",
+    status: "Under Development — CBIC LoI",
+    tone: "under-development" as const,
+    desc: "Customs Inland Container Depot; CBIC Letter of Intent received, target Q1 FY 2027–28.",
   },
 ];
 
@@ -194,10 +218,10 @@ const facilityLocations = [
     imgAlt: "Operational broad-gauge railway siding and terminal layout at Shivlakha, Gujarat",
     desc: "150-acre integrated development at Shivlakha, comprising terminal infrastructure, a container and wagon manufacturing shed, and land reserved for future expansion.",
     highlights: [
-      "30 Acres: Gati Shakti Terminal (Operational · Dedicated Rail Siding)",
-      "30 Acres: Inland Container Terminal (CBIC approval received on 10 September 2026 · Under development)",
+      "Gati Shakti Cargo Terminal (KEGS): Operational · Dedicated Rail Siding",
+      "30 Acres: Customs Inland Container Depot — Under Development (CBIC LoI, Sep 2026)",
       "5 Acres: Container and wagon manufacturing shed",
-      "85 Acres: Future expansion reserve (150 Acres Master Plan)",
+      "85 Acres: Future expansion reserve (150-Acre Master Plan)",
     ],
     link: "/shivlakha-rail-logistics",
     linkText: "Explore Shivlakha Platform",
@@ -277,6 +301,16 @@ export function HomePage() {
       {/* SECTION 1: HERO & CORPORATE POSITIONING GATEWAY              */}
       {/* ============================================================ */}
       <HomeIntegratedHero />
+
+      {/* ============================================================ */}
+      {/* VERIFIED 4-METRIC STATS STRIP (directly below the fold)      */}
+      {/* ============================================================ */}
+      <VerifiedStatsStrip />
+
+      {/* ============================================================ */}
+      {/* AUDIENCE ROUTER STRIP (4 pathways)                           */}
+      {/* ============================================================ */}
+      <AudienceRouterStrip />
 
       {/* ============================================================ */}
       {/* SECTION 2: TWO BUSINESS DIVISIONS ARCHITECTURE SHOWCASE      */}
@@ -370,29 +404,106 @@ export function HomePage() {
       </section>
 
       {/* ============================================================ */}
-      {/* SECTION 3: ENTERPRISE SCALE & QUALITY HIGHLIGHT STRIP         */}
+      {/* SECTION 3: SERVICES & CAPABILITY GRID (status-explicit)       */}
       {/* ============================================================ */}
       <section
-        id="scale-metrics"
-        className="bg-[#f8fafc] py-12 border-b border-[#d9dfe6]"
+        id="capability-grid"
+        className="bg-[#f8fafc] py-14 border-b border-[#d9dfe6]"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 gap-6 lg:grid-cols-4 lg:gap-8">
-            {scaleMetrics.map((item, idx) => (
+          <div className="max-w-3xl">
+            <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#1b4b96]">
+              Services &amp; Capabilities
+            </span>
+            <h2 className="mt-2 font-display text-2xl font-bold text-[#101820] sm:text-3xl">
+              What We Build &amp; Operate
+            </h2>
+          </div>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            {capabilityGrid.map((cap) => (
               <div
-                key={item.label}
-                className={`flex flex-col ${
-                  idx !== 0 ? "lg:border-l lg:border-[#d9dfe6] lg:pl-8" : ""
-                }`}
+                key={cap.id}
+                className="flex flex-col rounded-xl border border-[#d9dfe6] bg-white p-5 shadow-xs transition-all hover:border-[#1b4b96] hover:shadow-md"
               >
-                <span className="font-mono text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#1b4b96]">
-                  {item.stat}
-                </span>
-                <h4 className="mt-2 font-display text-base font-bold text-[#101820]">
-                  {item.label}
-                </h4>
+                <h3 className="font-display text-base font-bold text-[#101820]">
+                  {cap.title}
+                </h3>
+                {cap.status && (
+                  <span
+                    className={`mt-2 inline-flex w-fit items-center gap-1.5 rounded-full border px-2 py-0.5 text-[10px] font-bold ${
+                      cap.tone === "operational"
+                        ? "border-emerald-600 bg-emerald-50 text-emerald-800"
+                        : "border-amber-600 bg-amber-50 text-amber-900"
+                    }`}
+                  >
+                    {cap.tone === "operational" ? "✔" : "◐"} {cap.status}
+                  </span>
+                )}
+                <p className="mt-2.5 flex-1 text-xs text-[#44505e] leading-relaxed">
+                  {cap.desc}
+                </p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ============================================================ */}
+      {/* SECTION 3B: TERMINAL OPERATIONS BOARD (compact teaser)        */}
+      {/* ============================================================ */}
+      <section
+        id="terminal-board-teaser"
+        className="bg-white py-14 border-b border-[#d9dfe6]"
+      >
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <TerminalStatusBoard compact />
+        </div>
+      </section>
+
+      {/* ============================================================ */}
+      {/* SECTION 3C: MILESTONES & PROOFS TIMELINE (teaser)            */}
+      {/* ============================================================ */}
+      <section
+        id="milestones-teaser"
+        className="bg-[#f1f4f8] py-14 border-b border-[#d9dfe6]"
+      >
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <MilestonesTimeline limit={3} />
+        </div>
+      </section>
+
+      {/* ============================================================ */}
+      {/* SECTION 3D: SUSTAINABILITY TEASER BAND                       */}
+      {/* ============================================================ */}
+      <section
+        id="sustainability-teaser"
+        data-testid="sustainability-teaser"
+        className="bg-white py-14 border-b border-[#d9dfe6]"
+      >
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col items-start justify-between gap-6 rounded-xl border border-[#d9dfe6] bg-[#f8fafc] p-6 sm:p-8 lg:flex-row lg:items-center">
+            <div className="flex items-start gap-4">
+              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-md bg-emerald-600/10 text-emerald-700">
+                <Leaf className="h-5 w-5" />
+              </span>
+              <div>
+                <p className="eyebrow text-emerald-700">Sustainability</p>
+                <h2 className="mt-1 font-display text-xl font-bold text-[#101820] sm:text-2xl">
+                  Lower-carbon freight, engineered from box to track.
+                </h2>
+                <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#44505e]">
+                  Electric rail modal shift, high-payload double-stack containers, SS-304 asset
+                  longevity and clean cold-chain technology — grounded in verified facts and cited
+                  public benchmarks.
+                </p>
+              </div>
+            </div>
+            <SiteLink
+              to="/sustainability"
+              className="inline-flex shrink-0 items-center gap-1.5 rounded-md bg-emerald-700 px-5 py-2.5 text-sm font-bold text-white hover:bg-emerald-800"
+            >
+              Explore Sustainability <ArrowRight className="h-4 w-4" />
+            </SiteLink>
           </div>
         </div>
       </section>
@@ -593,7 +704,7 @@ export function HomePage() {
           </div>
 
           <p className="mt-6 text-xs text-[#556579] text-center max-w-3xl mx-auto">
-            * Commercial freight movement at the Gati Shakti Terminal is subject to railway operating arrangements and scheduling. Inland Container Terminal is under active planning and construction backed by CBIC approval dated 10 September 2026.
+            * Commercial freight movement at the Gati Shakti Terminal is subject to railway operating arrangements and scheduling. The 30-acre Customs Inland Container Depot is under active planning and construction backed by a CBIC Letter of Intent (LoI) received in September 2026.
           </p>
         </div>
       </section>

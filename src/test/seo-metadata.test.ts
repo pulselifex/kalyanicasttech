@@ -10,8 +10,8 @@ import {
 } from "@/content/seo-metadata";
 
 describe("WP-5B.25A: SEO, Indexability & Structured Data Architecture", () => {
-  it("enforces exact 27 verified indexable canonical routes", () => {
-    expect(PRIMARY_CANONICAL_ROUTES).toHaveLength(27);
+  it("enforces exact 29 verified indexable canonical routes", () => {
+    expect(PRIMARY_CANONICAL_ROUTES).toHaveLength(29);
   });
 
   it("resolves canonical URLs to canonical production domain https://kalyanicasttech.com with self-referencing canonicals", () => {
@@ -69,7 +69,7 @@ describe("WP-5B.25A: SEO, Indexability & Structured Data Architecture", () => {
     expect(isRouteIndexable("/resources/product-data-sheets")).toBe(false);
   });
 
-  it("provides complete Open Graph, Twitter cards and JSON-LD schemas across all 27 canonical routes", () => {
+  it("provides complete Open Graph, Twitter cards and JSON-LD schemas across all 29 canonical routes", () => {
     for (const route of PRIMARY_CANONICAL_ROUTES) {
       const head = pageHead(route);
 
@@ -131,7 +131,7 @@ describe("WP-5B.25A: SEO, Indexability & Structured Data Architecture", () => {
       // Verify Corporation details
       const corp = parsedSchemas.find((s) => s["@type"] === "Corporation");
       expect(corp.name).toBe("Kalyani Cast Tech Limited");
-      expect(corp.identifier.some((id: any) => id.value === "L26990DL2012PLC242760")).toBe(true);
+      expect(corp.identifier.some((id: any) => id.value === "L30200DL2012PLC242760")).toBe(true);
       expect(corp.identifier.some((id: any) => id.value === "544023")).toBe(true);
     }
   });

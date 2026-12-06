@@ -69,7 +69,7 @@ const materialDisclosures = [
 
 const corporateDetails = [
   { item: "Company Name", detail: "Kalyani Cast Tech Limited (formerly Kalyani Cast Tech Private Limited)" },
-  { item: "Corporate Identification Number (CIN)", detail: "L26990DL2012PLC242760" },
+  { item: "Corporate Identification Number (CIN)", detail: "L30200DL2012PLC242760" },
   { item: "Stock Exchange Listing", detail: "BSE SME Platform" },
   { item: "BSE SME Scrip Code", detail: "544023" },
   { item: "ISIN", detail: "INE0N6U01018" },
@@ -238,7 +238,7 @@ export function InvestorRelationsPage() {
               <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-mono font-medium text-muted-foreground">
                 <span>BSE SME: <strong className="text-foreground">544023</strong></span>
                 <span>&middot;</span>
-                <span>CIN: <strong className="text-foreground">L26990DL2012PLC242760</strong></span>
+                <span>CIN: <strong className="text-foreground">L30200DL2012PLC242760</strong></span>
                 <span>&middot;</span>
                 <span>ISIN: <strong className="text-foreground">INE0N6U01018</strong></span>
               </div>

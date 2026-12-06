@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutUsRouteImport } from './routes/about-us'
 import { Route as BusinessEnquiryRouteImport } from './routes/business-enquiry'
+import { Route as CareersRouteImport } from './routes/careers'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as EngineeringQualityRouteImport } from './routes/engineering-quality'
 import { Route as FacilitiesRouteImport } from './routes/facilities'
@@ -21,6 +22,7 @@ import { Route as InvestorRelationsRouteImport } from './routes/investor-relatio
 import { Route as LeadershipRouteImport } from './routes/leadership'
 import { Route as OurJourneyRouteImport } from './routes/our-journey'
 import { Route as ProductsApplicationsRouteImport } from './routes/products-applications'
+import { Route as SustainabilityRouteImport } from './routes/sustainability'
 import { Route as CompanyIndexRouteImport } from './routes/company.index'
 import { Route as CompanyLeadershipRouteImport } from './routes/company.leadership'
 import { Route as CompanyOurBusinessRouteImport } from './routes/company.our-business'
@@ -71,6 +73,11 @@ const BusinessEnquiryRoute = BusinessEnquiryRouteImport.update({
   path: '/business-enquiry',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CareersRoute = CareersRouteImport.update({
+  id: '/careers',
+  path: '/careers',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
@@ -114,6 +121,11 @@ const OurJourneyRoute = OurJourneyRouteImport.update({
 const ProductsApplicationsRoute = ProductsApplicationsRouteImport.update({
   id: '/products-applications',
   path: '/products-applications',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SustainabilityRoute = SustainabilityRouteImport.update({
+  id: '/sustainability',
+  path: '/sustainability',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CompanyIndexRoute = CompanyIndexRouteImport.update({
@@ -317,6 +329,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/business-enquiry': typeof BusinessEnquiryRoute
+  '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/engineering-quality': typeof EngineeringQualityRoute
   '/facilities': typeof FacilitiesRoute
@@ -326,6 +339,7 @@ export interface FileRoutesByFullPath {
   '/leadership': typeof LeadershipRoute
   '/our-journey': typeof OurJourneyRoute
   '/products-applications': typeof ProductsApplicationsRoute
+  '/sustainability': typeof SustainabilityRoute
   '/company/leadership': typeof CompanyLeadershipRoute
   '/company/our-business': typeof CompanyOurBusinessRoute
   '/company/our-journey': typeof CompanyOurJourneyRoute
@@ -365,6 +379,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/business-enquiry': typeof BusinessEnquiryRoute
+  '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/engineering-quality': typeof EngineeringQualityRoute
   '/facilities': typeof FacilitiesRoute
@@ -374,6 +389,7 @@ export interface FileRoutesByTo {
   '/leadership': typeof LeadershipRoute
   '/our-journey': typeof OurJourneyRoute
   '/products-applications': typeof ProductsApplicationsRoute
+  '/sustainability': typeof SustainabilityRoute
   '/company/leadership': typeof CompanyLeadershipRoute
   '/company/our-business': typeof CompanyOurBusinessRoute
   '/company/our-journey': typeof CompanyOurJourneyRoute
@@ -414,6 +430,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/business-enquiry': typeof BusinessEnquiryRoute
+  '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/engineering-quality': typeof EngineeringQualityRoute
   '/facilities': typeof FacilitiesRoute
@@ -423,6 +440,7 @@ export interface FileRoutesById {
   '/leadership': typeof LeadershipRoute
   '/our-journey': typeof OurJourneyRoute
   '/products-applications': typeof ProductsApplicationsRoute
+  '/sustainability': typeof SustainabilityRoute
   '/company/leadership': typeof CompanyLeadershipRoute
   '/company/our-business': typeof CompanyOurBusinessRoute
   '/company/our-journey': typeof CompanyOurJourneyRoute
@@ -464,6 +482,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/business-enquiry'
+    | '/careers'
     | '/contact'
     | '/engineering-quality'
     | '/facilities'
@@ -473,6 +492,7 @@ export interface FileRouteTypes {
     | '/leadership'
     | '/our-journey'
     | '/products-applications'
+    | '/sustainability'
     | '/company/leadership'
     | '/company/our-business'
     | '/company/our-journey'
@@ -512,6 +532,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/business-enquiry'
+    | '/careers'
     | '/contact'
     | '/engineering-quality'
     | '/facilities'
@@ -521,6 +542,7 @@ export interface FileRouteTypes {
     | '/leadership'
     | '/our-journey'
     | '/products-applications'
+    | '/sustainability'
     | '/company/leadership'
     | '/company/our-business'
     | '/company/our-journey'
@@ -560,6 +582,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/business-enquiry'
+    | '/careers'
     | '/contact'
     | '/engineering-quality'
     | '/facilities'
@@ -569,6 +592,7 @@ export interface FileRouteTypes {
     | '/leadership'
     | '/our-journey'
     | '/products-applications'
+    | '/sustainability'
     | '/company/leadership'
     | '/company/our-business'
     | '/company/our-journey'
@@ -609,6 +633,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutUsRoute: typeof AboutUsRoute
   BusinessEnquiryRoute: typeof BusinessEnquiryRoute
+  CareersRoute: typeof CareersRoute
   ContactRoute: typeof ContactRoute
   EngineeringQualityRoute: typeof EngineeringQualityRoute
   FacilitiesRoute: typeof FacilitiesRoute
@@ -618,6 +643,7 @@ export interface RootRouteChildren {
   LeadershipRoute: typeof LeadershipRoute
   OurJourneyRoute: typeof OurJourneyRoute
   ProductsApplicationsRoute: typeof ProductsApplicationsRoute
+  SustainabilityRoute: typeof SustainabilityRoute
   CompanyLeadershipRoute: typeof CompanyLeadershipRoute
   CompanyOurBusinessRoute: typeof CompanyOurBusinessRoute
   CompanyOurJourneyRoute: typeof CompanyOurJourneyRoute
@@ -675,6 +701,13 @@ declare module '@tanstack/react-router' {
       path: '/business-enquiry'
       fullPath: '/business-enquiry'
       preLoaderRoute: typeof BusinessEnquiryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/careers': {
+      id: '/careers'
+      path: '/careers'
+      fullPath: '/careers'
+      preLoaderRoute: typeof CareersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -738,6 +771,13 @@ declare module '@tanstack/react-router' {
       path: '/products-applications'
       fullPath: '/products-applications'
       preLoaderRoute: typeof ProductsApplicationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sustainability': {
+      id: '/sustainability'
+      path: '/sustainability'
+      fullPath: '/sustainability'
+      preLoaderRoute: typeof SustainabilityRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/company/': {
@@ -985,6 +1025,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutUsRoute: AboutUsRoute,
   BusinessEnquiryRoute: BusinessEnquiryRoute,
+  CareersRoute: CareersRoute,
   ContactRoute: ContactRoute,
   EngineeringQualityRoute: EngineeringQualityRoute,
   FacilitiesRoute: FacilitiesRoute,
@@ -994,6 +1035,7 @@ const rootRouteChildren: RootRouteChildren = {
   LeadershipRoute: LeadershipRoute,
   OurJourneyRoute: OurJourneyRoute,
   ProductsApplicationsRoute: ProductsApplicationsRoute,
+  SustainabilityRoute: SustainabilityRoute,
   CompanyLeadershipRoute: CompanyLeadershipRoute,
   CompanyOurBusinessRoute: CompanyOurBusinessRoute,
   CompanyOurJourneyRoute: CompanyOurJourneyRoute,

@@ -57,7 +57,7 @@ export function AboutUsPage() {
                   <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
                   <span className="font-semibold text-white">BSE SME: 544023</span>
                   <span className="text-white/40">&middot;</span>
-                  <span>CIN: L26990DL2012PLC242760</span>
+                  <span>CIN: L30200DL2012PLC242760</span>
                   <span className="text-white/40">&middot;</span>
                   <span>Inc. Sep 2012</span>
                 </div>
@@ -163,7 +163,7 @@ export function AboutUsPage() {
                 <p>
                   <strong className="text-[#101820]">Kalyani Cast Tech Limited</strong> is an Indian listed
                   industrial engineering company incorporated in September 2012 (BSE SME: 544023, CIN:
-                  L26990DL2012PLC242760). The company develops, fabricates, and supplies specialised freight
+                  L30200DL2012PLC242760). The company develops, fabricates, and supplies specialised freight
                   containers, precision ferrous castings, and heavy engineering equipment designed to meet the
                   rigorous operating standards of rail logistics and industrial bulk transport.
                 </p>
@@ -199,7 +199,7 @@ export function AboutUsPage() {
                   </div>
                   <div className="py-2.5 flex justify-between items-center">
                     <dt className="text-[#44505e]">Corporate Identity Number</dt>
-                    <dd className="font-mono text-[#101820]">L26990DL2012PLC242760</dd>
+                    <dd className="font-mono text-[#101820]">L30200DL2012PLC242760</dd>
                   </div>
                   <div className="py-2.5 flex justify-between items-center">
                     <dt className="text-[#44505e]">Manufacturing Works</dt>

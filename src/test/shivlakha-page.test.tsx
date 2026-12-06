@@ -43,7 +43,7 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
       render(<ShivlakhaPage />);
       expect(
         screen.getByText(
-          /The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by SPV KMT Engineering Private Limited/i
+          /The Shivlakha Integrated Project is being developed by Kalyani Cast Tech Limited and operated by KMT Engineering Private Limited, a subsidiary of Kalyani Cast Tech Limited/i
         )
       ).toBeInTheDocument();
     });
@@ -93,7 +93,7 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
     it("renders Gati Shakti Terminal with 30 acres, 'Operational' badge, and 15 September 2026 inauguration", () => {
       render(<ShivlakhaPage />);
       expect(screen.getByRole("heading", { level: 3, name: /^Gati Shakti Terminal$/i })).toBeInTheDocument();
-      expect(screen.getByText("Operational")).toBeInTheDocument();
+      expect(screen.getAllByText("Operational").length).toBeGreaterThanOrEqual(1);
       expect(screen.getAllByText(/Connected to Indian Railways Network/i).length).toBeGreaterThanOrEqual(1);
     });
 
@@ -212,13 +212,14 @@ describe("Shivlakha Integrated Project Page (WP-5B.8)", () => {
   });
 
   describe("Strict Negative Safeguards & Perimeter Control", () => {
-    it("strictly omits unverified railway and siding codes (KEGS, 08524078) and dimension (720 m)", () => {
+    it("renders the verified KEGS station code and 2 × 720 m siding, but omits the unverified 08524078 code", () => {
       const { container } = render(<ShivlakhaPage />);
       const text = container.textContent || "";
-      expect(text).not.toMatch(/\bKEGS\b/);
+      // KEGS and 2 × 720 m are Sprint-2-APPROVED verified facts (hero stats) — they MUST render.
+      expect(text).toMatch(/\bKEGS\b/);
+      expect(text).toMatch(/2\s*×\s*720\s*m/i);
+      // 08524078 remains an unverified internal siding code — never render it.
       expect(text).not.toMatch(/\b08524078\b/);
-      expect(text).not.toMatch(/\b720\s*m\b/i);
-      expect(text).not.toMatch(/\b720m\b/i);
     });
 
     it("confirms NO separate KMT navigation item or corporate profile exists", () => {

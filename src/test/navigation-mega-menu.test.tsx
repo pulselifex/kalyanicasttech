@@ -89,9 +89,9 @@ describe("SiteHeader & Manufacturing Mega-Menu (WP-5B.2)", () => {
       // 2. Capabilities & Products
       expect(screen.getByText("Capabilities & Products")).toBeDefined();
       expect(
-        screen.getByText(/16 container models: ISO dry, dwarf, coiltainer, tank, hopper & CUBOID/i),
+        screen.getByText(/Data-driven container catalogue: ISO dry, dwarf, coiltainer, tank, hopper & CUBOID/i),
       ).toBeDefined();
-      expect(screen.getByText("16 Models & Castings")).toBeDefined();
+      expect(screen.getByText("Containers & Castings")).toBeDefined();
 
       // 3. Innovation & Concepts
       expect(screen.getByText("Innovation & Concepts")).toBeDefined();

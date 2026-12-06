@@ -2581,7 +2581,7 @@
     "name": "Investor Relations",
     "url": "/investor-relations",
     "seoTitle": "Investor Relations | Kalyani Cast Tech Limited (BSE SME: 544023)",
-    "meta": "Official statutory disclosures of Kalyani Cast Tech Limited (BSE SME: 544023, CIN: L26990DL2012PLC242760): audited financials, annual reports, and LODR filings.",
+    "meta": "Official statutory disclosures of Kalyani Cast Tech Limited (BSE SME: 544023, CIN: L30200DL2012PLC242760): audited financials, annual reports, and LODR filings.",
     "h1": "Listed. Disclosed. Audited.",
     "hero": "Official financial documents, stock-exchange disclosures, corporate governance policies and shareholder contacts.",
     "primaryCta": "Financial Results",
@@ -2715,6 +2715,76 @@
       {
         "label": "Shivlakha Rail Logistics",
         "to": "/shivlakha-rail-logistics"
+      }
+    ]
+  },
+  {
+    "area": "Company",
+    "name": "Sustainability",
+    "url": "/sustainability",
+    "seoTitle": "Sustainability & Green Rail Freight | Kalyani Cast Tech Limited",
+    "meta": "Lower-carbon freight via rail modal shift, high-payload double-stack containers, SS-304 asset longevity and clean cold-chain technology by Kalyani Cast Tech.",
+    "h1": "Lower-carbon freight, engineered from box to track.",
+    "hero": "Kalyani Cast Tech Limited advances lower-carbon logistics through electric rail freight at Shivlakha, high-payload container engineering, corrosion-resistant asset longevity, and clean cold-chain technology.",
+    "sections": [
+      {
+        "heading": "A freight engineering approach to sustainability",
+        "body": [
+          {
+            "p": "Four grounded pillars: modal shift to electric rail, payload efficiency, asset longevity, and clean cold-chain with campus stewardship."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Shivlakha Rail Logistics",
+        "to": "/shivlakha-rail-logistics"
+      },
+      {
+        "label": "Investor Relations",
+        "to": "/investor-relations"
+      }
+    ]
+  },
+  {
+    "area": "Company",
+    "name": "Careers",
+    "url": "/careers",
+    "seoTitle": "Careers at Kalyani Cast Tech | Join Our Talent Pool",
+    "meta": "Build a career in freight container engineering, precision castings and rail-linked logistics. Join the Kalyani Cast Tech talent pool for Rewari and Shivlakha roles.",
+    "h1": "Build a career in freight engineering.",
+    "hero": "Kalyani Cast Tech manufactures freight containers and precision castings and is developing rail-linked logistics at Shivlakha, Gujarat. We hire people who build to certified standards.",
+    "sections": [
+      {
+        "heading": "No current openings — join our talent pool",
+        "body": [
+          {
+            "p": "Submit your CV to the recruitment desk at careers@kalyanicasttech.com. Roles across container engineering, precision casting, quality and rail & logistics at Rewari or Shivlakha are published here when they open."
+          }
+        ]
+      },
+      {
+        "heading": "Hiring process",
+        "body": [
+          {
+            "p": "Application review, technical and domain interview, plant or site assessment, then a formal offer and safety-first onboarding."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Manufacturing",
+        "to": "/manufacturing"
+      },
+      {
+        "label": "Shivlakha Rail Logistics",
+        "to": "/shivlakha-rail-logistics"
+      },
+      {
+        "label": "Contact",
+        "to": "/contact"
       }
     ]
   }

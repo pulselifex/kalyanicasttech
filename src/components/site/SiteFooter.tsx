@@ -135,6 +135,16 @@ export function SiteFooter() {
                     Gallery
                   </SiteLink>
                 </li>
+                <li>
+                  <SiteLink to="/sustainability" className="text-white/75 transition-colors hover:text-white">
+                    Sustainability
+                  </SiteLink>
+                </li>
+                <li>
+                  <SiteLink to="/careers" className="text-white/75 transition-colors hover:text-white">
+                    Careers
+                  </SiteLink>
+                </li>
               </ul>
             </div>
 

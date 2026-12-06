@@ -172,7 +172,7 @@ export const APPROVED_NEWS_UPDATES: NewsUpdateItem[] = [
     year: 2012,
     title: "Kalyani Cast Tech Limited Incorporated & Rewari Works Founded",
     summary:
-      "Kalyani Cast Tech Limited was incorporated under the Companies Act (CIN: L26990DL2012PLC242760). Established an IS 12117 Class A ferrous foundry at Village Mamaria Thethar, District Rewari, Haryana.",
+      "Kalyani Cast Tech Limited was incorporated under the Companies Act (CIN: L30200DL2012PLC242760). Established an IS 12117 Class A ferrous foundry at Village Mamaria Thethar, District Rewari, Haryana.",
     category: "Corporate Announcement",
     source: "Certificate of Incorporation · RoC Delhi & Haryana",
     image: "/assets/manufacturing/factory-rewari-facade-01.png",

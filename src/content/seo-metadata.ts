@@ -10,7 +10,7 @@
 export const CANONICAL_DOMAIN = "https://kalyanicasttech.com";
 
 /**
- * Exactly 27 verified, high-value indexable canonical routes with unique content,
+ * Exactly 28 verified, high-value indexable canonical routes with unique content,
  * distinct search intent, and self-referencing canonical URLs.
  */
 export const PRIMARY_CANONICAL_ROUTES = [
@@ -24,9 +24,11 @@ export const PRIMARY_CANONICAL_ROUTES = [
   "/products-applications",
   "/innovation",
   "/engineering-quality",
+  "/sustainability",
   "/investor-relations",
   "/gallery",
   "/contact",
+  "/careers",
   "/resources",
 
   // Shivlakha Multimodal Platform & Logistics Services
@@ -329,6 +331,7 @@ export function getRouteBreadcrumbs(path: string = "/") {
       "/gallery": "Gallery",
       "/shivlakha-rail-logistics": "Shivlakha",
       "/contact": "Contact",
+      "/careers": "Careers",
       "/resources": "Resources",
     };
     items.push({ name: titles[cleanPath] || "Overview", item: `${CANONICAL_DOMAIN}${cleanPath}` });
@@ -358,7 +361,7 @@ export function generateStructuredData(path: string = "/") {
       {
         "@type": "PropertyValue",
         name: "CIN",
-        value: "L26990DL2012PLC242760",
+        value: "L30200DL2012PLC242760",
       },
       {
         "@type": "PropertyValue",

@@ -50,7 +50,7 @@ const horizons: HorizonItem[] = [
       "Annual manufacturing run of up to 6,000 standard and specialised containers",
       "Engineered configurations: ISO dry, 40'/42' dwarf double-stack, coiltainers, tanks & CUBOID",
       "Full-scale ISO 1496 Series-1 physical structural test rig at Rewari",
-      "BSE SME public listing (Scrip Code: 544023 · CIN: L26990DL2012PLC242760)",
+      "BSE SME public listing (Scrip Code: 544023 · CIN: L30200DL2012PLC242760)",
       "Dedicated broad-gauge private rail siding connecting to IR mainline at Shivlakha",
       "Gati Shakti Terminal platform ready",
     ],

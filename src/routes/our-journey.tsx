@@ -22,8 +22,8 @@ const companyMilestones = [
     title: "Incorporation & Rewari Works Established",
     badge: "Foundation Milestone",
     division: "Division 1 — Manufacturing",
-    desc: "Kalyani Cast Tech Limited was incorporated on 20 September 2012 (CIN: L26990DL2012PLC242760). Established a Class A ferrous foundry to IS 12117:1996 and precision machine shop at Village Mamaria Thethar, District Rewari, Haryana, supplying critical precision castings to Indian Railways, power, cement, and core engineering industries.",
-    evidence: "Certificate of Incorporation · RoC Delhi & Haryana · CIN: L26990DL2012PLC242760",
+    desc: "Kalyani Cast Tech Limited was incorporated on 20 September 2012 (CIN: L30200DL2012PLC242760). Established a Class A ferrous foundry to IS 12117:1996 and precision machine shop at Village Mamaria Thethar, District Rewari, Haryana, supplying critical precision castings to Indian Railways, power, cement, and core engineering industries.",
+    evidence: "Certificate of Incorporation · RoC Delhi & Haryana · CIN: L30200DL2012PLC242760",
     photo: "/assets/manufacturing/factory-rewari-facade-01.png",
     caption: "Rewari Manufacturing Works (Haryana) — Foundry & Container Fabrication Facility",
   },
@@ -257,7 +257,7 @@ export function OurJourneyPage() {
                 <div className="mt-4 space-y-3.5 text-sm sm:text-base leading-relaxed text-[#44505e]">
                   <p>
                     <strong className="text-[#101820]">Kalyani Cast Tech Limited</strong> was incorporated on 20 September 2012
-                    (BSE SME: 544023, CIN: L26990DL2012PLC242760). From our origins as a dedicated ferrous foundry and
+                    (BSE SME: 544023, CIN: L30200DL2012PLC242760). From our origins as a dedicated ferrous foundry and
                     precision engineering facility at Rewari Works, Haryana, the company has consistently focused on heavy
                     engineering hardware that demands structural reliability and metallurgical rigor.
                   </p>
@@ -815,7 +815,7 @@ export function OurJourneyPage() {
               </Button>
             </div>
             <div className="mt-8 pt-6 border-t border-[#e2e8f0] text-xs font-mono text-[#556579]">
-              Kalyani Cast Tech Limited · BSE SME: 544023 · CIN: L26990DL2012PLC242760
+              Kalyani Cast Tech Limited · BSE SME: 544023 · CIN: L30200DL2012PLC242760
             </div>
           </div>
         </section>
