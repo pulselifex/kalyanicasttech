@@ -2,9 +2,9 @@ import { lazy, useState } from "react";
 import { Box, CheckCircle2, TrainFront } from "lucide-react";
 import { ENGINEERING_LAB_MODELS } from "@/data/engineeringLab";
 import type { EngineeringModel3D } from "./types";
-import { Client3DBoundary } from "./Client3DBoundary";
+import { Client3DBoundary, lazyClient3D } from "./Client3DBoundary";
 
-const LazyEngineeringLab3D = lazy(() => import("./EngineeringLab3D"));
+const LazyEngineeringLab3D = lazyClient3D(() => import("./EngineeringLab3D"));
 
 function EngineeringLab2DFallback({ model }: { model: EngineeringModel3D }) {
   return (

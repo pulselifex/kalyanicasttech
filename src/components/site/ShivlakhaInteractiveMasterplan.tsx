@@ -31,9 +31,9 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { SiteLink } from "./SiteLink";
-import { Client3DBoundary } from "@/components/three/Client3DBoundary";
+import { Client3DBoundary, lazyClient3D } from "@/components/three/Client3DBoundary";
 
-const LazyShivlakhaCampus3D = lazy(() => import("@/components/three/ShivlakhaCampus3D"));
+const LazyShivlakhaCampus3D = lazyClient3D(() => import("@/components/three/ShivlakhaCampus3D"));
 import {
   SHIVLAKHA_ZONES,
   TOUR_STEPS,

@@ -3,9 +3,9 @@ import { ArrowRight, Play, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteLink } from "./SiteLink";
 import { HomeHeroCarousel } from "./HomeHeroCarousel";
-import { Client3DBoundary } from "@/components/three/Client3DBoundary";
+import { Client3DBoundary, lazyClient3D } from "@/components/three/Client3DBoundary";
 
-const LazyHero3DStage = lazy(() => import("@/components/three/Hero3DStage"));
+const LazyHero3DStage = lazyClient3D(() => import("@/components/three/Hero3DStage"));
 
 /**
  * KEGS Shivlakha corporate introduction film — self-hosted on Netlify in

@@ -1,6 +1,7 @@
 import {
   Component,
   Suspense,
+  lazy,
   useEffect,
   useRef,
   useState,
@@ -184,6 +185,25 @@ export function Client3DBoundary({
         </div>
       )}
     </div>
+  );
+}
+
+/**
+ * lazyClient3D — React.lazy wrapper that NEVER loads the 3D chunk on the server.
+ *
+ * `import.meta.env.SSR` is statically replaced by Vite: true in the SSR build,
+ * false in the client build. On the server we return a no-op stub and never
+ * invoke the dynamic import, so `three` / `@react-three/*` (ESM-only) are never
+ * pulled into the CJS Netlify SSR function (which cannot require() them).
+ * In the browser the real scene loads lazily exactly as before.
+ */
+export function lazyClient3D(
+  factory: () => Promise<{ default: React.ComponentType<any> }>,
+) {
+  return lazy(() =>
+    import.meta.env.SSR
+      ? Promise.resolve({ default: () => null })
+      : factory(),
   );
 }
 
